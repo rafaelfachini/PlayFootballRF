@@ -5,3 +5,4 @@ footage/*.mp4
 footage/*.webm
 deliverables/**/*.mp4
 node_modules/
+__pycache__/
