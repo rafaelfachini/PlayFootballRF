@@ -17,25 +17,42 @@ def sh(*a):
     return r.stdout
 def dur_of(f): return float(sh("ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", f))
 
-# ---------- 1. narration: trim silences between parts ----------
-trim, off, acc = {}, {}, 0.0
+# ---------- 1. narration: trim part edges and shrink every internal pause ----------
+KEEP_PAUSE = 0.28      # seconds of silence kept where a longer pause was
+keep, off, acc = {}, {}, 0.0
 for p in PARTS:
     segs = json.load(open(f"transcripts/parte_{p}.json"))
     words = [w for s in segs for w in s["words"]]
-    a = max(0.0, words[0]["s"] - 0.30); e = min(dur_of(f"audio/parte_{p}.wav"), words[-1]["e"] + 0.55)
-    trim[p] = (a, e); off[p] = acc; acc += e - a
+    a = max(0.0, words[0]["s"] - 0.20); e = min(dur_of(f"audio/parte_{p}.wav"), words[-1]["e"] + 0.40)
+    r = subprocess.run(["ffmpeg", "-i", f"audio/parte_{p}.wav", "-af", "silencedetect=noise=-38dB:d=0.40", "-f", "null", "-"], capture_output=True, text=True)
+    st = [float(l.split("silence_start:")[1]) for l in r.stderr.splitlines() if "silence_start:" in l]
+    en = [float(l.split("silence_end:")[1].split("|")[0]) for l in r.stderr.splitlines() if "silence_end:" in l]
+    cuts = []
+    for s0, s1 in zip(st, en):
+        s0, s1 = max(s0, a), min(s1, e)
+        if s1 - s0 > KEEP_PAUSE + 0.05: cuts.append((s0 + KEEP_PAUSE / 2, s1 - KEEP_PAUSE / 2))
+    ks, cur = [], a
+    for c0, c1 in cuts:
+        if c0 > cur: ks.append((cur, c0))
+        cur = max(cur, c1)
+    if e > cur: ks.append((cur, e))
+    keep[p] = ks; off[p] = acc; acc += sum(k1 - k0 for k0, k1 in ks)
 TOTAL = acc
 def G(p, t):
-    a, e = trim[p]; return off[p] + min(max(t, a), e) - a
+    g = off[p]
+    for k0, k1 in keep[p]:
+        if t <= k0: break
+        g += min(t, k1) - k0
+    return g
 nar = f"{B}/narration.wav"
-if not os.path.exists(nar):
-    ins, fl = [], []
-    for i, p in enumerate(PARTS):
-        a, e = trim[p]; ins += ["-i", f"audio/parte_{p}.wav"]
-        fl.append(f"[{i}:a]atrim={a:.3f}:{e:.3f},asetpts=PTS-STARTPTS,aresample=48000,aformat=channel_layouts=stereo[a{i}]")
-    fl.append("".join(f"[a{i}]" for i in range(len(PARTS))) + f"concat=n={len(PARTS)}:v=0:a=1[out]")
-    sh("ffmpeg", "-y", "-v", "error", *ins, "-filter_complex", ";".join(fl), "-map", "[out]", nar)
-print(f"narration {TOTAL:.2f}s", {p: round(off[p], 2) for p in PARTS})
+ins, fl = [], []
+for i, p in enumerate(PARTS):
+    sel = "+".join(f"between(t,{k0:.3f},{k1:.3f})" for k0, k1 in keep[p])
+    ins += ["-i", f"audio/parte_{p}.wav"]
+    fl.append(f"[{i}:a]aselect='{sel}',asetpts=N/SR/TB,aresample=48000,aformat=channel_layouts=stereo[a{i}]")
+fl.append("".join(f"[a{i}]" for i in range(len(PARTS))) + f"concat=n={len(PARTS)}:v=0:a=1[out]")
+sh("ffmpeg", "-y", "-v", "error", *ins, "-filter_complex", ";".join(fl), "-map", "[out]", nar)
+print(f"narration {TOTAL:.2f}s (real {dur_of(nar):.2f}s)", {p: round(off[p], 2) for p in PARTS})
 
 # ---------- 2. shot list in global time ----------
 cards = {c["id"]: c for c in json.load(open("mg/cards_list.json"))}
@@ -43,12 +60,28 @@ shots = []
 for p in PARTS:
     for (t, kind, ref, src, desc, opt) in edl.S[p]:
         if kind == "mg": t = cards[ref]["start"]
-        shots.append(dict(part=p, t=G(p, t), kind=kind, ref=ref, src=src, desc=desc, opt=opt))
+        shots.append(dict(part=p, t=G(p, t), kind=kind, ref=ref, src=src, desc=desc, opt=dict(opt)))
 shots.sort(key=lambda s: s["t"]); shots[0]["t"] = 0.0
 for i, s in enumerate(shots):
     s["end"] = shots[i + 1]["t"] if i + 1 < len(shots) else TOTAL
-    s["dur"] = round(s["end"] - s["t"], 3)
-shots = [s for s in shots if s["dur"] > 0.05]
+shots = [s for s in shots if s["end"] - s["t"] > 0.05]
+# dynamic pacing: split long clip shots into two cuts from different moments of the same clip
+MAXCLIP = 5.5
+out_shots = []
+for s in shots:
+    d = s["end"] - s["t"]
+    if s["kind"] == "yt" and d > MAXCLIP and not s["opt"].get("fifa"):
+        cut, _, ss = s["ref"].partition("@"); ss = float(ss or 0)
+        cd = dur_of(f"footage/cuts/{cut}.mp4") if os.path.exists(f"footage/cuts/{cut}.mp4") else 0
+        sp = 1.0 / s["opt"].get("slow", 1.0)
+        h = d / 2; ss2 = ss + h * sp + 3
+        if ss2 + h * sp > cd - 0.5: ss2 = max(0.0, ss - h * sp - 2)
+        out_shots.append(dict(s, end=s["t"] + h))
+        out_shots.append(dict(s, t=s["t"] + h, ref=f"{cut}@{ss2:.1f}"))
+    else:
+        out_shots.append(s)
+shots = out_shots
+for s in shots: s["dur"] = round(s["end"] - s["t"], 3)
 
 # ---------- 3. render shots ----------
 scale = f"scale={Wd}:{Hd}:force_original_aspect_ratio=increase,crop={Wd}:{Hd},setsar=1,fps={FPS}"
@@ -129,17 +162,31 @@ sh("ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", f"{B}/list
 ov = [c for c in cards.values() if c.get("alpha")]
 ins, fl, last = ["-i", f"{B}/video_base.mp4"], [], "0:v"
 for k, c in enumerate(ov):
-    t0 = G(c["part"], c["start"])
+    t0 = G(c["part"], c["start"]); t1 = min(t0 + c["dur"], G(c["part"], c["start"] + c["dur"]) + 0.6)
     ins += ["-itsoffset", f"{t0:.3f}", "-i", f"build/cards/{c['id']}.mov"]
-    fl.append(f"[{k+1}:v]scale={Wd}:{Hd}[o{k}];[{last}][o{k}]overlay=eof_action=pass:enable='between(t,{t0:.3f},{t0 + c['dur']:.3f})'[v{k}]"); last = f"v{k}"
+    fl.append(f"[{k+1}:v]scale={Wd}:{Hd}[o{k}];[{last}][o{k}]overlay=eof_action=pass:enable='between(t,{t0:.3f},{t1:.3f})'[v{k}]"); last = f"v{k}"
 ins += ["-i", nar]
 import glob
 music = sorted(glob.glob("audio/musica/*.mp3") + glob.glob("audio/musica/*.wav") + glob.glob("audio/musica/*.m4a"))
 na = len(ov) + 1
 if music:
-    ins += ["-stream_loop", "-1", "-i", music[0]]
-    fl.append(f"[{na+1}:a]volume=0.22,afade=t=out:st={TOTAL-4:.2f}:d=4[mus];[{na}:a]asplit[n1][n2];"
-              f"[mus][n1]sidechaincompress=threshold=0.03:ratio=8:attack=20:release=400[duck];"
+    order = ["audio/musica/beat_your_competition.mp3", "audio/musica/great_pig_in_the_sty.mp3", "audio/musica/duty_calls.mp3"]
+    order = [m for m in order if os.path.exists(m)] or music
+    seq, tot = [], 0.0
+    while tot < TOTAL + 5:
+        for m in order:
+            seq.append(m); tot += dur_of(m) - 3
+            if tot >= TOTAL + 5: break
+    bed = f"{B}/music_bed.wav"
+    mi = sum([["-i", m] for m in seq], [])
+    chain, prev = [], "0:a"
+    for j in range(1, len(seq)):
+        chain.append(f"[{prev}][{j}:a]acrossfade=d=3:c1=tri:c2=tri[x{j}]"); prev = f"x{j}"
+    chain.append(f"[{prev}]atrim=0:{TOTAL:.3f},afade=t=in:d=0.5,afade=t=out:st={TOTAL-3:.2f}:d=3,aresample=48000[bed]")
+    sh("ffmpeg", "-y", "-v", "error", *mi, "-filter_complex", ";".join(chain), "-map", "[bed]", bed)
+    ins += ["-i", bed]
+    fl.append(f"[{na+1}:a]volume=0.30[mus];[{na}:a]asplit[n1][n2];"
+              f"[mus][n1]sidechaincompress=threshold=0.025:ratio=6:attack=15:release=350[duck];"
               f"[n2][duck]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-14:TP=-1.0:LRA=11[aout]")
 else:
     fl.append(f"[{na}:a]loudnorm=I=-14:TP=-1.0:LRA=11[aout]")
