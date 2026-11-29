@@ -1,0 +1,578 @@
+[
+ {
+  "n": 1,
+  "k": 1,
+  "id": "SDorCZMJ2Po",
+  "start": 0,
+  "end": 65,
+  "desc": "fogos sobre o Lusail após a final",
+  "file": "footage/cuts/01_1.mp4"
+ },
+ {
+  "n": 2,
+  "k": 1,
+  "id": "ynaurX6CCUg",
+  "start": 21,
+  "end": 49,
+  "desc": "arquibancada lotada do Lusail",
+  "file": "footage/cuts/02_1.mp4"
+ },
+ {
+  "n": 3,
+  "k": 1,
+  "id": "cxsrNJ0HcxQ",
+  "start": 86,
+  "end": 109,
+  "desc": "torcedores na final no Lusail",
+  "file": "footage/cuts/03_1.mp4"
+ },
+ {
+  "n": 3,
+  "k": 2,
+  "id": "cxsrNJ0HcxQ",
+  "start": 276,
+  "end": 299,
+  "desc": "torcedores na final no Lusail",
+  "file": "footage/cuts/03_2.mp4"
+ },
+ {
+  "n": 4,
+  "k": 1,
+  "id": "eVvDeJi0TR4",
+  "start": 0,
+  "end": 49,
+  "desc": "título do Messi visto da arquibancada (FIFA: uso 4 s)",
+  "file": "footage/cuts/04_1.mp4"
+ },
+ {
+  "n": 5,
+  "k": 1,
+  "id": "i6HR4d5F2SA",
+  "start": 641,
+  "end": 659,
+  "desc": "argentinos saindo do estádio à noite",
+  "file": "footage/cuts/05_1.mp4"
+ },
+ {
+  "n": 6,
+  "k": 1,
+  "id": "ziHtacrX_eY",
+  "start": 236,
+  "end": 264,
+  "desc": "Lusail à noite, caminhada",
+  "file": "footage/cuts/06_1.mp4"
+ },
+ {
+  "n": 6,
+  "k": 2,
+  "id": "ziHtacrX_eY",
+  "start": 361,
+  "end": 389,
+  "desc": "Lusail à noite, caminhada",
+  "file": "footage/cuts/06_2.mp4"
+ },
+ {
+  "n": 7,
+  "k": 1,
+  "id": "Th2BcjAwfPI",
+  "start": 1396,
+  "end": 1429,
+  "desc": "fachada dourada do Lusail + torcida",
+  "file": "footage/cuts/07_1.mp4"
+ },
+ {
+  "n": 7,
+  "k": 2,
+  "id": "Th2BcjAwfPI",
+  "start": 2106,
+  "end": 2134,
+  "desc": "fachada dourada do Lusail + torcida",
+  "file": "footage/cuts/07_2.mp4"
+ },
+ {
+  "n": 8,
+  "k": 1,
+  "id": "QV7RQsz9mhw",
+  "start": 1046,
+  "end": 1074,
+  "desc": "skyline de Doha à noite",
+  "file": "footage/cuts/08_1.mp4"
+ },
+ {
+  "n": 9,
+  "k": 1,
+  "id": "pSDfUmmKRPE",
+  "start": 1176,
+  "end": 1204,
+  "desc": "metrô de Doha por dentro",
+  "file": "footage/cuts/09_1.mp4"
+ },
+ {
+  "n": 10,
+  "k": 1,
+  "id": "mN79I6yxZms",
+  "start": 986,
+  "end": 1009,
+  "desc": "aeroporto Hamad",
+  "file": "footage/cuts/10_1.mp4"
+ },
+ {
+  "n": 11,
+  "k": 1,
+  "id": "3GkyASJAn80",
+  "start": 556,
+  "end": 579,
+  "desc": "Lusail de carro, prédios novos",
+  "file": "footage/cuts/11_1.mp4"
+ },
+ {
+  "n": 11,
+  "k": 2,
+  "id": "3GkyASJAn80",
+  "start": 1121,
+  "end": 1144,
+  "desc": "Lusail de carro, prédios novos",
+  "file": "footage/cuts/11_2.mp4"
+ },
+ {
+  "n": 12,
+  "k": 1,
+  "id": "ugiZeZKmDOU",
+  "start": 376,
+  "end": 399,
+  "desc": "torres de Lusail na marina",
+  "file": "footage/cuts/12_1.mp4"
+ },
+ {
+  "n": 13,
+  "k": 1,
+  "id": "4fUbjjdRLEw",
+  "start": 21,
+  "end": 44,
+  "desc": "estádio iluminado visto do alto à noite",
+  "file": "footage/cuts/13_1.mp4"
+ },
+ {
+  "n": 14,
+  "k": 1,
+  "id": "3kJhgp9gbF8",
+  "start": 226,
+  "end": 249,
+  "desc": "Place Vendôme, Lusail",
+  "file": "footage/cuts/14_1.mp4"
+ },
+ {
+  "n": 15,
+  "k": 1,
+  "id": "BlR8arFMmKk",
+  "start": 851,
+  "end": 879,
+  "desc": "Lusail Boulevard na Copa Árabe",
+  "file": "footage/cuts/15_1.mp4"
+ },
+ {
+  "n": 16,
+  "k": 1,
+  "id": "R-W4BYW9yt0",
+  "start": 156,
+  "end": 179,
+  "desc": "festa da Copa da Ásia no Boulevard",
+  "file": "footage/cuts/16_1.mp4"
+ },
+ {
+  "n": 17,
+  "k": 1,
+  "id": "UVKRJyIAkNk",
+  "start": 146,
+  "end": 164,
+  "desc": "torcida chegando à final da Copa da Ásia",
+  "file": "footage/cuts/17_1.mp4"
+ },
+ {
+  "n": 18,
+  "k": 1,
+  "id": "aoqmspupT10",
+  "start": 36,
+  "end": 54,
+  "desc": "laser na final da Copa Árabe (FIFA: uso 4 s)",
+  "file": "footage/cuts/18_1.mp4"
+ },
+ {
+  "n": 19,
+  "k": 1,
+  "id": "XwuJYD10cYc",
+  "start": 166,
+  "end": 189,
+  "desc": "Al Bayt por fora e por dentro",
+  "file": "footage/cuts/19_1.mp4"
+ },
+ {
+  "n": 19,
+  "k": 2,
+  "id": "XwuJYD10cYc",
+  "start": 336,
+  "end": 354,
+  "desc": "Al Bayt por fora e por dentro",
+  "file": "footage/cuts/19_2.mp4"
+ },
+ {
+  "n": 20,
+  "k": 1,
+  "id": "YOesRqLzbEI",
+  "start": 2446,
+  "end": 2469,
+  "desc": "arquibancada do Al Bayt",
+  "file": "footage/cuts/20_1.mp4"
+ },
+ {
+  "n": 21,
+  "k": 1,
+  "id": "pncx4Kg4w6I",
+  "start": 131,
+  "end": 149,
+  "desc": "entorno do Al Bayt",
+  "file": "footage/cuts/21_1.mp4"
+ },
+ {
+  "n": 22,
+  "k": 1,
+  "id": "0VpfStyWO6c",
+  "start": 96,
+  "end": 114,
+  "desc": "parque do Al Bayt",
+  "file": "footage/cuts/22_1.mp4"
+ },
+ {
+  "n": 23,
+  "k": 1,
+  "id": "Rhwfe3cnwX4",
+  "start": 121,
+  "end": 139,
+  "desc": "Al Bayt: letreiro, teto e público",
+  "file": "footage/cuts/23_1.mp4"
+ },
+ {
+  "n": 23,
+  "k": 2,
+  "id": "Rhwfe3cnwX4",
+  "start": 251,
+  "end": 269,
+  "desc": "Al Bayt: letreiro, teto e público",
+  "file": "footage/cuts/23_2.mp4"
+ },
+ {
+  "n": 23,
+  "k": 3,
+  "id": "Rhwfe3cnwX4",
+  "start": 381,
+  "end": 399,
+  "desc": "Al Bayt: letreiro, teto e público",
+  "file": "footage/cuts/23_3.mp4"
+ },
+ {
+  "n": 24,
+  "k": 1,
+  "id": "RDiazOuagzg",
+  "start": 101,
+  "end": 119,
+  "desc": "abertura da Copa Árabe 2025 no Al Bayt (FIFA: uso 4 s)",
+  "file": "footage/cuts/24_1.mp4"
+ },
+ {
+  "n": 24,
+  "k": 2,
+  "id": "RDiazOuagzg",
+  "start": 156,
+  "end": 174,
+  "desc": "abertura da Copa Árabe 2025 no Al Bayt (FIFA: uso 4 s)",
+  "file": "footage/cuts/24_2.mp4"
+ },
+ {
+  "n": 25,
+  "k": 1,
+  "id": "e6DQBwQSspM",
+  "start": 111,
+  "end": 129,
+  "desc": "argentinos no Ahmad bin Ali",
+  "file": "footage/cuts/25_1.mp4"
+ },
+ {
+  "n": 25,
+  "k": 2,
+  "id": "e6DQBwQSspM",
+  "start": 171,
+  "end": 189,
+  "desc": "argentinos no Ahmad bin Ali",
+  "file": "footage/cuts/25_2.mp4"
+ },
+ {
+  "n": 26,
+  "k": 1,
+  "id": "373aNd-0h-k",
+  "start": 41,
+  "end": 69,
+  "desc": "arquibancada do Ahmad bin Ali",
+  "file": "footage/cuts/26_1.mp4"
+ },
+ {
+  "n": 27,
+  "k": 1,
+  "id": "vV2kuH5xlAo",
+  "start": 36,
+  "end": 59,
+  "desc": "Cidade da Educação por fora (fachada)",
+  "file": "footage/cuts/27_1.mp4"
+ },
+ {
+  "n": 27,
+  "k": 2,
+  "id": "vV2kuH5xlAo",
+  "start": 81,
+  "end": 99,
+  "desc": "Cidade da Educação por fora (fachada)",
+  "file": "footage/cuts/27_2.mp4"
+ },
+ {
+  "n": 27,
+  "k": 3,
+  "id": "vV2kuH5xlAo",
+  "start": 126,
+  "end": 144,
+  "desc": "Cidade da Educação por fora (fachada)",
+  "file": "footage/cuts/27_3.mp4"
+ },
+ {
+  "n": 28,
+  "k": 1,
+  "id": "5cVmNF3efRA",
+  "start": 0,
+  "end": 30,
+  "desc": "Cidade da Educação lotada",
+  "file": "footage/cuts/28_1.mp4"
+ },
+ {
+  "n": 29,
+  "k": 1,
+  "id": "IYCm5eRTdBM",
+  "start": 91,
+  "end": 109,
+  "desc": "arquibancada da Cidade da Educação",
+  "file": "footage/cuts/29_1.mp4"
+ },
+ {
+  "n": 30,
+  "k": 1,
+  "id": "wpWVBXPEJ48",
+  "start": 36,
+  "end": 54,
+  "desc": "Khalifa por fora",
+  "file": "footage/cuts/30_1.mp4"
+ },
+ {
+  "n": 30,
+  "k": 2,
+  "id": "wpWVBXPEJ48",
+  "start": 56,
+  "end": 74,
+  "desc": "Khalifa por fora",
+  "file": "footage/cuts/30_2.mp4"
+ },
+ {
+  "n": 31,
+  "k": 1,
+  "id": "NWnH4ZShvEM",
+  "start": 0,
+  "end": 48,
+  "desc": "Khalifa à noite",
+  "file": "footage/cuts/31_1.mp4"
+ },
+ {
+  "n": 32,
+  "k": 1,
+  "id": "Hdilpy29N2I",
+  "start": 271,
+  "end": 289,
+  "desc": "arquibancada do Khalifa",
+  "file": "footage/cuts/32_1.mp4"
+ },
+ {
+  "n": 33,
+  "k": 1,
+  "id": "s43sXWEttCY",
+  "start": 391,
+  "end": 409,
+  "desc": "área do Khalifa / Aspire de manhã, vazia",
+  "file": "footage/cuts/33_1.mp4"
+ },
+ {
+  "n": 34,
+  "k": 1,
+  "id": "53OFKbT94j0",
+  "start": 126,
+  "end": 144,
+  "desc": "Sub-17 2025 no Aspire",
+  "file": "footage/cuts/34_1.mp4"
+ },
+ {
+  "n": 34,
+  "k": 2,
+  "id": "53OFKbT94j0",
+  "start": 261,
+  "end": 279,
+  "desc": "Sub-17 2025 no Aspire",
+  "file": "footage/cuts/34_2.mp4"
+ },
+ {
+  "n": 35,
+  "k": 1,
+  "id": "wAb-gSdpuRg",
+  "start": 666,
+  "end": 684,
+  "desc": "campos de treino do Aspire na Sub-17",
+  "file": "footage/cuts/35_1.mp4"
+ },
+ {
+  "n": 36,
+  "k": 1,
+  "id": "PYMOpNujBYc",
+  "start": 86,
+  "end": 104,
+  "desc": "torcedores no Al Janoub",
+  "file": "footage/cuts/36_1.mp4"
+ },
+ {
+  "n": 37,
+  "k": 1,
+  "id": "E4ecMjvfJuw",
+  "start": 11,
+  "end": 34,
+  "desc": "jogo no Al Janoub",
+  "file": "footage/cuts/37_1.mp4"
+ },
+ {
+  "n": 38,
+  "k": 1,
+  "id": "5m5iVKKXyFc",
+  "start": 51,
+  "end": 74,
+  "desc": "Al Janoub cheio (Austrália)",
+  "file": "footage/cuts/38_1.mp4"
+ },
+ {
+  "n": 39,
+  "k": 1,
+  "id": "-hn1QbOsaPA",
+  "start": 31,
+  "end": 59,
+  "desc": "Al Janoub à noite",
+  "file": "footage/cuts/39_1.mp4"
+ },
+ {
+  "n": 40,
+  "k": 1,
+  "id": "dJb_ygiFRMA",
+  "start": 2166,
+  "end": 2189,
+  "desc": "Al Janoub e Al Thumama por fora",
+  "file": "footage/cuts/40_1.mp4"
+ },
+ {
+  "n": 40,
+  "k": 2,
+  "id": "dJb_ygiFRMA",
+  "start": 3256,
+  "end": 3279,
+  "desc": "Al Janoub e Al Thumama por fora",
+  "file": "footage/cuts/40_2.mp4"
+ },
+ {
+  "n": 41,
+  "k": 1,
+  "id": "O3_XlbONq44",
+  "start": 136,
+  "end": 154,
+  "desc": "Al Thumama por fora",
+  "file": "footage/cuts/41_1.mp4"
+ },
+ {
+  "n": 42,
+  "k": 1,
+  "id": "sQVJeDQA2gk",
+  "start": 41,
+  "end": 59,
+  "desc": "marroquinos no Al Thumama",
+  "file": "footage/cuts/42_1.mp4"
+ },
+ {
+  "n": 43,
+  "k": 1,
+  "id": "SapkfLCsF_A",
+  "start": 66,
+  "end": 89,
+  "desc": "974: por fora, contêineres e por dentro",
+  "file": "footage/cuts/43_1.mp4"
+ },
+ {
+  "n": 43,
+  "k": 2,
+  "id": "SapkfLCsF_A",
+  "start": 144,
+  "end": 162,
+  "desc": "974: por fora, contêineres e por dentro",
+  "file": "footage/cuts/43_2.mp4"
+ },
+ {
+  "n": 43,
+  "k": 3,
+  "id": "SapkfLCsF_A",
+  "start": 218,
+  "end": 239,
+  "desc": "974: por fora, contêineres e por dentro",
+  "file": "footage/cuts/43_3.mp4"
+ },
+ {
+  "n": 44,
+  "k": 1,
+  "id": "LrcgO8zI0bo",
+  "start": 171,
+  "end": 189,
+  "desc": "974 com o contêiner \"974\"",
+  "file": "footage/cuts/44_1.mp4"
+ },
+ {
+  "n": 45,
+  "k": 1,
+  "id": "tj6U317lrvM",
+  "start": 81,
+  "end": 99,
+  "desc": "974 de longe, à beira-mar",
+  "file": "footage/cuts/45_1.mp4"
+ },
+ {
+  "n": 46,
+  "k": 1,
+  "id": "vA7BBsSgUtk",
+  "start": 11,
+  "end": 29,
+  "desc": "974 em construção (as \"fotos antigas\")",
+  "file": "footage/cuts/46_1.mp4"
+ },
+ {
+  "n": 46,
+  "k": 2,
+  "id": "vA7BBsSgUtk",
+  "start": 36,
+  "end": 54,
+  "desc": "974 em construção (as \"fotos antigas\")",
+  "file": "footage/cuts/46_2.mp4"
+ },
+ {
+  "n": 47,
+  "k": 1,
+  "id": "EJNPAwNpRDk",
+  "start": 4,
+  "end": 20,
+  "desc": "torcedores na Copa Árabe 2025 (FIFA: uso 4 s)",
+  "file": "footage/cuts/47_1.mp4"
+ }
+]
