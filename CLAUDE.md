@@ -23,3 +23,42 @@
 - Música: Biblioteca de Áudio do YouTube.
 - Roteiros: os áudios recebidos já estão verificados; se o roteiro tiver trechos que não estão no áudio, siga o áudio.
 - Créditos das fotos do Commons: `images/credits.jsonl` (vão para a descrição do vídeo).
+- Para cumprir os 10% de motion graphics, cards que podem ficar por cima do vídeo (títulos de estádio, contadores, frases)
+  entram como sobreposição transparente sobre o clipe; só ficam em tela cheia os cards de comparação, placares, checklist e CTA.
+- Cada card deve começar junto com a fala do que ele mostra, nunca antes.
+
+## Regras de edição (obrigatórias)
+- **Clipes contínuos:** um clipe nunca é cortado para voltar a ele mesmo logo em seguida. Não divida um clipe em dois cortes
+  seguidos; se a cena é longa, deixe o trecho rodar contínuo ou troque por outro vídeo.
+- **Sem cortes ou efeitos internos:** escolha trechos sem cortes de edição, transições ou efeitos do vídeo original
+  (use detecção de cena para achar uma janela limpa do tamanho da cena).
+- **Duração mínima de cena: 2 s.** Nenhuma imagem ou clipe pode aparecer e sumir em menos de 2 s.
+- **Sem repetição próxima:** o mesmo trecho de vídeo não pode reaparecer pouco tempo depois (no mínimo ~60 s de distância
+  e, de preferência, outro momento do clipe).
+- **Nada parado:** nenhuma tela pode ficar estática (animação sem movimento ou imagem congelada). Fotos sempre com Ken Burns
+  e cards com movimento contínuo até o fim.
+- **Sem marcas d'água nem textos de terceiros:** nada de logos de canais, "The memories I make", PowerDirector, InShot,
+  botões de inscrever, legendas embutidas ou caixas de texto do vídeo original. Use um zoom leve ou recorte para escondê-los;
+  se não der, não use o trecho.
+- **Sem bordas pretas**, sem a mão de quem filma tapando a imagem e sem pessoas falando para a câmera (entrevistas, vlogs
+  em selfie) quando isso não tem relação com a fala.
+- **A imagem tem que corresponder à fala.** Confira o que aparece de fato (ex.: "974 em construção" precisa ser o 974, não
+  outro estádio). Não use fotos com políticos (ex.: Bolsonaro) nem imagens militares.
+- **Momentos-chave pedem a imagem certa** (ex.: "Messi levantando a taça" mostra o Messi com a taça).
+
+## Animações (legibilidade)
+- Textos pequenos nunca em LED pontilhado: no modelo Placar, títulos, rótulos e cabeçalhos usam fonte sólida (Anton/Bebas)
+  com brilho; o LED pontilhado fica só para palavras grandes.
+- Todo texto precisa caber na área do painel (reduza a fonte ou encurte) e ficar centralizado na vertical e na horizontal
+  dentro de retângulos e faixas.
+
+## Áudio
+- Encurtar as pausas da narração para ~0,3 s, deixando o vídeo dinâmico, mas manter as pausas dramáticas pedidas
+  (ex.: depois de uma pergunta como "Será que virou?" e antes do "Fui!" final, ~1 s a mais).
+- Deixar 1 s de silêncio depois da última fala; a música termina com fade-out de 4 s.
+- Tratar a voz (passa-alta, redução de ruído leve, de-esser, EQ de presença, compressão e limitador) e mixar a música em
+  ducking abaixo da voz; loudness final -14 LUFS.
+
+## Revisão antes de entregar
+- Antes de aprovar, gerar folha de contato de todas as cenas (início, meio e fim de cada uma) e conferir cada item destas
+  regras e do roteiro (cards pedidos, imagens sugeridas, proporções 75/15/10, regras FIFA/guerra). Só entregar depois disso.
