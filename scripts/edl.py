@@ -41,7 +41,7 @@ S = {
   (32.0, "yt", "15_1@4",  "", "Lusail Boulevard", {}),
   (35.2, "img", "lusail_04.jpg", "", "projeto do bairro de Lusail", {}),
   (39.4, "yt", "06_2@6",  "", "Lusail à noite (pausa 'será que virou?')", {}),
-  (41.8, "yt", "17_1@4",  "", "torcida da Copa da Ásia", {}),
+  (41.8, "yt", "02_1@20", "", "Lusail lotado: palco de finais", {}),
   (48.0, "yt", "16_1@4",  "", "festa do título", {}),
   (54.1, "yt", "07_2@12", "", "torcedores no Lusail", {}),
   (58.0, "yt", "18_1@4",  "", "laser na final da Copa Árabe", {"slow": .6, "fifa": True}),
@@ -58,7 +58,7 @@ S = {
   (5.5,  "yt", "13_1@4",  "", "fileiras de cadeiras", {}),
   (9.8,  "yt", "19_1@4",  "", "Al Bayt hoje, sem obras", {}),
   (16.5, "yt", "24_1@4",  "", "abertura da Copa Árabe 2025", {"slow": .6, "fifa": True}),
-  (21.0, "yt", "23_3@6",  "", "Al Bayt lotado", {}),
+  (21.0, "img", "albayt_01.jpg", "", "Al Bayt lotado", {}),
   (26.4, "mg", "c_albayt_vs", "", "", {}),
   (33.8, "yt", "20_1@4",  "", "entorno do Al Bayt à noite", {}),
   (39.5, "img", "albayt_02.jpg", "", "Al Bayt (e o hotel?)", {}),
@@ -121,7 +121,7 @@ S = {
   (28.0, "yt", "43_2@14.8", "", "974 de pé", {"slow": .5}),
   (33.9, "yt", "06_1@20", "", "Lusail à noite", {}),
   (39.8, "yt", "32_1@4",  "", "Khalifa conservado: não virou ruína", {}),
-  (44.4, "yt", "17_1@10", "", "multidão na Copa da Ásia", {}),
+  (44.4, "yt", "16_1@11", "", "festa no Boulevard de Lusail", {}),
   (48.0, "yt", "24_2@4",  "", "estádio lotado na Copa Árabe", {"slow": .6, "fifa": True}),
   (51.0, "yt", "extra_flamengo_2@5", "", "torcida do Flamengo", {}),
   (55.5, "yt", "21_1@7.6", "", "cadeiras", {}),
@@ -148,7 +148,11 @@ END_SILENCE = 1.0          # silence after the last word
 
 # region of each clip that is kept (x0, y0, x1, y1 as fractions) to hide watermarks / burned-in text
 WATERMARK_CROP = {
-    "06_1": (0.14, 0.14, 1.0, 1.0), "06_2": (0.14, 0.14, 1.0, 1.0),     # "Explore with Qasim 4K" logo (top-left)
+    "06_1": (0.18, 0.18, 1.0, 1.0), "06_2": (0.18, 0.18, 1.0, 1.0),     # "Explore with Qasim 4K" logo (top-left)
+    "07_1": (0.16, 0.0, 1.0, 0.84), "07_2": (0.16, 0.0, 1.0, 0.84),     # "4K Qatar Walks" (bottom-left)
+    "11_1": (0.16, 0.0, 1.0, 0.84), "20_1": (0.16, 0.0, 1.0, 0.84),     # "4K Qatar Walks" (bottom-left)
+    "08_1": (0.0, 0.0, 0.88, 0.88),                                      # "J UTAH" (bottom-right)
+    "25_2": (0.10, 0.22, 1.0, 1.0),                                      # round channel logo (top-left)
     "12_1": (0.0, 0.0, 0.88, 0.88),                                      # PowerDirector (bottom-right)
     "19_1": (0.0, 0.12, 0.88, 1.0), "19_2": (0.0, 0.12, 0.88, 1.0),     # YouTube icon (top-right)
     "03_1": (0.0, 0.0, 1.0, 0.88), "03_2": (0.0, 0.0, 1.0, 0.88),       # InShot (bottom-right)
