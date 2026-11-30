@@ -88,7 +88,7 @@ print(f"narration {TOTAL:.2f}s", {p: round(off[p], 2) for p in PARTS})
 cards = {c["id"]: c for c in json.load(open("mg/cards_list.json"))}
 os.makedirs("build/cards", exist_ok=True)
 def card_job(c):
-    t0, t1 = G(c["part"], c["start"]), G(c["part"], c["end"])
+    t0, t1 = G(c["part"], c["start"]), G(c.get("end_part", c["part"]), c["end"])
     p = json.loads(json.dumps(c["p"])); p["dur"] = round(t1 - t0, 3)
     for k, lt in c.get("cue", {}).items():
         v = round(G(c["part"], lt) - t0, 3)
@@ -96,7 +96,7 @@ def card_job(c):
         else: p[k] = v
     c["g0"], c["g1"], c["params"] = t0, t1, p
     ext = "mov" if c.get("alpha") else "mp4"; out = f"build/cards/{c['id']}.{ext}"
-    h = hashlib.md5((json.dumps(p, sort_keys=True) + open("mg/cards.html").read() + open("mg/common.js").read()).hexdigest().encode()).hexdigest()
+    h = hashlib.md5((json.dumps(p, sort_keys=True) + open("mg/cards.html").read() + open("mg/common.js").read()).encode()).hexdigest()
     hf = out + ".hash"
     if os.path.exists(out) and os.path.exists(hf) and open(hf).read() == h: return c["id"], "cached"
     args = ["node", "scripts/render_mg.js", "mg/cards.html", out, "30", "--hash", json.dumps(p, ensure_ascii=False)]
@@ -139,21 +139,28 @@ for s in shots: s["dur"] = round(s["end"] - s["t"], 3)
 _scenes, _dur = {}, {}
 def scenes(clip):
     if clip not in _scenes:
-        r = subprocess.run(["ffmpeg", "-i", clip, "-vf", "select='gt(scene,0.30)',showinfo", "-f", "null", "-"], capture_output=True, text=True)
-        _scenes[clip] = [float(l.split("pts_time:")[1].split()[0]) for l in r.stderr.splitlines() if "pts_time:" in l]
+        r = subprocess.run(["ffmpeg", "-i", clip, "-vf", "select='gt(scene,0.18)',showinfo", "-f", "null", "-"], capture_output=True, text=True)
+        sc = [float(l.split("pts_time:")[1].split()[0]) for l in r.stderr.splitlines() if "pts_time:" in l]
+        _scenes[clip] = [x for x in sc if x > 0.05]
         _dur[clip] = dur_of(clip)
     return _scenes[clip]
-def pick_window(clip, ss, need, rng=None):
+_used = {}
+def pick_window(clip, ss, need, rng=None, cut=None):
     sc = scenes(clip); D = _dur[clip] - 0.15
     lo, hi = (rng or (0.1, D)); hi = min(hi, D); lo = max(lo, 0.1)
-    def ok(x): return x >= lo and x + need <= hi and not any(x - 0.05 < c < x + need + 0.05 for c in sc)
-    for delta in np.arange(0, 30, 0.25):
-        for x in (ss + delta, ss - delta):
-            if ok(x): return x, True
+    bad = edl.EXCLUDE.get(cut, [])
+    def clean(x): return x >= lo and x + need <= hi and not any(x - 0.05 < c < x + need + 0.05 for c in sc) \
+                         and not any(x < b1 and b0 < x + need for b0, b1 in bad)
+    def fresh(x): return not any(x < u1 + 0.5 and u0 - 0.5 < x + need for u0, u1 in _used.get(clip, []))
+    for want_fresh in (True, False):
+        for delta in np.arange(0, 30, 0.25):
+            for x in (ss + delta, ss - delta):
+                if clean(x) and (fresh(x) or not want_fresh):
+                    _used.setdefault(clip, []).append((x, x + need)); return x, True
     # no clean window long enough: take the longest clean stretch
     bounds = [0.0] + sc + [D]
     a, b = max(zip(bounds, bounds[1:]), key=lambda ab: ab[1] - ab[0])
-    return a + 0.05, False
+    _used.setdefault(clip, []).append((a, b)); return a + 0.05, False
 def cropdet(clip, ss, d):
     r = subprocess.run(["ffmpeg", "-v", "info", "-ss", f"{ss:.2f}", "-i", clip, "-t", f"{min(d, 6):.2f}", "-vf", "cropdetect=limit=28:round=2:reset=0", "-f", "null", "-"], capture_output=True, text=True)
     c = [l.split("crop=")[-1].strip() for l in r.stderr.splitlines() if "crop=" in l]
@@ -177,14 +184,14 @@ for s in shots:
         s["ref"] = s["opt"]["fallback"]; cut, _, ss = s["ref"].partition("@"); clip = f"footage/cuts/{cut}.mp4"
     s["clip"] = clip
     need = s["dur"] * s["opt"].get("slow", 1.0)
-    x, clean = pick_window(clip, float(ss or 0), need, edl.CLIP_RANGE.get(cut))
+    x, clean = pick_window(clip, float(ss or 0), need, edl.CLIP_RANGE.get(cut), cut)
     if not clean: warnings.append(f"{cut}: sem janela limpa de {need:.1f}s (usando trecho mais longo)")
     s["ss"] = round(x, 2)
 # rule: the same stretch of a clip must not come back within 60 s
 for i, s in enumerate(shots):
     for o in shots[:i]:
         if s["kind"] == "yt" and o["kind"] == "yt" and s.get("clip") == o.get("clip") and s["t"] - o["end"] < 60 \
-           and "ss" in s and "ss" in o and s["ss"] < o["ss"] + o["dur"] * o["opt"].get("slow", 1) + 3 and o["ss"] < s["ss"] + s["dur"] * s["opt"].get("slow", 1) + 3:
+           and "ss" in s and "ss" in o and s["ss"] < o["ss"] + o["dur"] * o["opt"].get("slow", 1) and o["ss"] < s["ss"] + s["dur"] * s["opt"].get("slow", 1):
             warnings.append(f"REPETIÇÃO {s['ref']} em {s['t']:.1f}s (já usado em {o['t']:.1f}s)")
 
 # ---------- review sheet ----------
@@ -195,14 +202,17 @@ def frame_at(s, rel):
     return f"images/{s['ref']}", 0
 if SHEET:
     from PIL import Image, ImageDraw, ImageFont
-    os.makedirs(f"{B}/sheet", exist_ok=True)
+    import shutil
+    shutil.rmtree(f"{B}/sheet", ignore_errors=True); os.makedirs(f"{B}/sheet", exist_ok=True)
     fnt = ImageFont.truetype(FONT, 22)
     rows = []
     for i, s in enumerate(shots):
         ims = []
-        for k, rel in enumerate((0.05, 0.5, 0.95)):
+        for k, rel in enumerate((0.03, 0.27, 0.5, 0.73, 0.97)):
             f, t = frame_at(s, rel); o = f"{B}/sheet/{i:03d}_{k}.jpg"
-            vf = "scale=240:135:force_original_aspect_ratio=decrease,pad=240:135:-1:-1"
+            if s["kind"] == "img":
+                im = Image.open(f).convert("RGB"); im.thumbnail((192, 108)); im.save(o); ims.append(o); continue
+            vf = "scale=192:108:force_original_aspect_ratio=decrease,pad=192:108:-1:-1"
             if s["kind"] == "yt":
                 cut = s["ref"].split("@")[0]; wm = edl.WATERMARK_CROP.get(cut)
                 if wm: vf = f"crop=iw*{wm[2]-wm[0]}:ih*{wm[3]-wm[1]}:iw*{wm[0]}:ih*{wm[1]}," + vf
@@ -212,11 +222,11 @@ if SHEET:
     per = 30
     for b in range(0, len(rows), per):
         ch = rows[b:b + per]; cols = 2; R = (len(ch) + 1) // 2
-        S = Image.new("RGB", (cols * 960, R * 160), (25, 25, 25)); d = ImageDraw.Draw(S)
+        S = Image.new("RGB", (cols * 1200, R * 140), (25, 25, 25)); d = ImageDraw.Draw(S)
         for j, (i, s, ims) in enumerate(ch):
-            x0 = (j % cols) * 960; y0 = (j // cols) * 160
+            x0 = (j % cols) * 1200; y0 = (j // cols) * 140
             for k, o in enumerate(ims):
-                if os.path.exists(o): S.paste(Image.open(o), (x0 + 240 + k * 240, y0 + 20))
+                if os.path.exists(o): S.paste(Image.open(o), (x0 + 236 + k * 192, y0 + 16))
             d.text((x0 + 4, y0 + 2), f"{i:03d} {int(s['t']//60)}:{s['t']%60:04.1f} {s['dur']:.1f}s", font=fnt, fill=(255, 220, 0))
             d.text((x0 + 4, y0 + 30), f"{s['kind']} {s['ref'][:22]}", font=fnt, fill=(255, 255, 255))
             d.text((x0 + 4, y0 + 58), s["desc"][:24], font=fnt, fill=(200, 200, 200))
@@ -248,6 +258,12 @@ def render(i_s):
            "-vf", f"scale={Wd*2}:{Hd*2}:force_original_aspect_ratio=increase,crop={Wd*2}:{Hd*2},zoompan=z={z}:x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d={n}:s={Wd}x{Hd}:fps={FPS},setsar=1",
            "-frames:v", str(int(round(d * FPS))), *enc, out)
         if s["opt"].get("label"): add_label(out, s["opt"]["label"])
+        if s["opt"].get("fifa"):
+            tmp = out.replace(".mp4", "_f.mp4")
+            sh("ffmpeg", "-y", "-v", "error", "-i", out, "-vf",
+               f"drawbox=x=0:y=ih-{int(70*fs)}:w=iw:h={int(70*fs)}:color=0x0a0908@0.75:t=fill,"
+               f"drawtext=fontfile={FONT}:text='IMAGEM\\: FIFA':x={int(40*fs)}:y=h-{int(54*fs)}:fontsize={int(40*fs)}:fontcolor=0xf6f2ea", *enc, tmp)
+            os.replace(tmp, out)
     else:
         o, clip, ss = s["opt"], s["clip"], s["ss"]
         cut = s["ref"].split("@")[0]

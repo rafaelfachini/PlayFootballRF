@@ -12,7 +12,7 @@ S = {
  "A": [
   (0.0,  "yt", "02_1@4",  "", "arquibancada lotada do Lusail", {"slow": .6}),
   (5.0,  "yt", "01_1@15", "", "fogos sobre o Lusail", {"slow": .7}),
-  (10.2, "yt", "extra_messi_taca@3", "", "Messi levantando a taça, visto da arquibancada", {"slow": .5, "fifa": True, "fallback": "04_1@20"}),
+  (10.2, "img", "messi_taca.jpg", "", "Messi levantando a taça", {"fifa": True}),
   (14.6, "yt", "05_1@5",  "", "argentinos comemorando", {}),
   (18.0, "yt", "07_1@4",  "", "Lusail por dentro, torcida", {}),
   (24.0, "img", "althumama_03.jpg", "", "guindastes: o Catar se preparando por uma década", {}),
@@ -28,8 +28,7 @@ S = {
   (59.6, "mg", "a_money", "", "", {}),
   (69.8, "yt", "03_1@6",  "", "torcedores no Lusail", {}),
   (74.0, "yt", "07_2@4",  "", "torcedores indo embora", {}),
-  (78.0, "yt", "43_3@4",  "", "arquibancada vazia", {}),
-  (84.0, "yt", "33_1@4",  "", "estádio vazio, plano aberto", {}),
+  (78.0, "yt", "33_1@3",  "", "estádio vazio, plano aberto", {}),
   (88.0, "yt", "43_1@4",  "", "974 (prévia do último)", {}),
  ],
  "B": [
@@ -47,16 +46,16 @@ S = {
   (54.1, "yt", "07_2@12", "", "torcedores no Lusail", {}),
   (58.0, "yt", "18_1@4",  "", "laser na final da Copa Árabe", {"slow": .6, "fifa": True}),
   (62.0, "yt", "02_1@14", "", "Lusail lotado", {}),
-  (67.0, "yt", "11_2@4",  "", "Lusail ao entardecer", {}),
+  (67.0, "yt", "06_1@14", "", "Lusail à noite", {}),
   (74.6, "mg", "b_finalissima", "", "", {}),
   (80.0, "img", "albayt_03.png", "", "Al Bayt, a tenda", {}),
   (86.9, "img", "albayt_01.jpg", "", "Al Bayt por dentro", {}),
-  (92.5, "yt", "22_1@1",  "", "parque do Al Bayt", {}),
-  (99.2, "yt", "21_1@12", "", "cadeiras do Al Bayt", {}),
+  (92.5, "yt", "22_1@0.3", "", "parque do Al Bayt", {}),
+  (97.6, "yt", "21_1@8",  "", "cadeiras do Al Bayt", {}),
  ],
  "C": [
   (0.0,  "yt", "23_1@4",  "", "Al Bayt", {}),
-  (5.5,  "yt", "13_1@12", "", "fileiras de cadeiras", {}),
+  (5.5,  "yt", "13_1@4",  "", "fileiras de cadeiras", {}),
   (9.8,  "yt", "19_1@4",  "", "Al Bayt hoje, sem obras", {}),
   (16.5, "yt", "24_1@4",  "", "abertura da Copa Árabe 2025", {"slow": .6, "fifa": True}),
   (21.0, "yt", "23_3@6",  "", "Al Bayt lotado", {}),
@@ -66,7 +65,6 @@ S = {
   (46.5, "yt", "40_2@4",  "", "Ahmad bin Ali por fora", {}),
   (52.0, "yt", "25_2@4",  "", "argentinos no Ahmad bin Ali", {}),
   (58.5, "yt", "26_1@6",  "", "arquibancada do Ahmad bin Ali", {}),
-  (61.4, "yt", "40_1@4",  "", "estádio, plano aberto", {}),
   (68.3, "yt", "extra_flamengo_1@1", "", "torcedor do Flamengo em Doha", {}),
   (72.5, "yt", "extra_flamengo_2@1", "", "rubro-negros na arquibancada", {"slow": .7}),
   (77.5, "mg", "c_ahmad_vs", "", "", {}),
@@ -76,8 +74,8 @@ S = {
   (100.8,"img", "educationcity_02.jpg", "", "estádio lotado", {}),
  ],
  "D": [
-  (0.0,  "yt", "extra_palmeiras_1@2", "", "palmeirenses no Catar", {}),
-  (9.1,  "yt", "28_1@4",  "", "Cidade da Educação por dentro", {}),
+  (0.0,  "yt", "extra_palmeiras_1@3.1", "", "palmeirenses no Catar", {}),
+  (4.6,  "yt", "28_1@4",  "", "Cidade da Educação por dentro", {}),
   (13.0, "mg", "d_placares", "", "", {}),
   (21.6, "yt", "27_1@4",  "", "torcedores chegando ao estádio", {}),
   (27.0, "yt", "27_2@4",  "", "entorno do estádio", {}),
@@ -93,37 +91,41 @@ S = {
   (85.2, "yt", "34_2@4",  "", "jogo nos campos de treino do Aspire", {}),
   (94.2, "img", "khalifa_02.jpg", "", "Khalifa iluminado (só a final no estádio)", {}),
   (99.9, "yt", "36_1@0.5", "", "Al Janoub à noite, quase vazio", {}),
+  (105.0,"yt", "41_1@14", "", "Al Thumama por fora", {}),
  ],
  "E": [
-  (0.0,  "yt", "extra_aljanoub_fora@3", "", "Al Janoub por fora, teto em forma de vela", {"fallback": "39_1@4"}),
+  (0.0,  "img", "aljanoub_ext.jpg", "", "Al Janoub por fora: a casca em forma de vela", {}),
+  (6.5,  "yt", "39_1@4",  "", "teto do Al Janoub por dentro", {}),
   (13.0, "img", "althumama_02.jpg", "", "Al Thumama", {}),
   (16.5, "img", "althumama_01.jpg", "", "Al Thumama lotado", {}),
   (20.5, "yt", "41_1@4",  "", "Al Thumama por fora", {}),
   (28.5, "yt", "38_1@4",  "", "Al Janoub cheio (Austrália x Coreia)", {}),
-  (35.5, "yt", "39_1@4",  "", "Al Janoub por dentro", {}),
-  (40.8, "yt", "37_1@4",  "", "jogo da liga do Catar", {}),
-  (53.6, "yt", "22_1@1",  "", "arquibancada/área vazia (a 'foto do abandono')", {}),
-  (56.7, "yt", "36_1@10", "", "torcedores: segue recebendo jogos", {}),
+  (35.5, "yt", "36_1@10", "", "torcedores no Al Janoub", {}),
+  (40.8, "yt", "37_1@2.4", "", "jogo da liga do Catar", {}),
+  (47.0, "yt", "20_1@4",  "", "estádio quase vazio à noite", {}),
+  (53.6, "yt", "20_1@12", "", "área vazia à noite (a 'foto do abandono')", {}),
+  (56.7, "yt", "39_1@18", "", "Al Janoub: segue recebendo jogos", {}),
   (62.4, "yt", "33_1@12", "", "estádio silencioso", {"slow": .7}),
-  (67.3, "yt", "43_1@4",  "", "974", {}),
-  (72.0, "yt", "43_2@4",  "", "contêineres do 974", {}),
-  (79.0, "yt", "43_3@4",  "", "974 por dentro", {}),
-  (86.4, "yt", "44_1@4",  "", "974 visto de fora", {}),
-  (95.4, "yt", "extra_974_1@1", "", "torcedores brasileiros no 974 (último jogo)", {}),
-  (103.8,"yt", "extra_974_obra_1@3", "", "974 em construção", {"label": "FOTO ANTIGA", "fallback": "43_2@12"}),
+  (67.3, "yt", "43_1@9.5", "", "974", {}),
+  (72.0, "yt", "43_2@1",  "", "contêineres do 974", {}),
+  (86.4, "yt", "46_1@4.0", "", "974 visto de fora (contêiner 'Welcome')", {"slow": .6}),
+  (92.7, "yt", "43_3@6.1", "", "974 por dentro", {}),
+  (95.4, "yt", "extra_974_1@3.6", "", "torcedores brasileiros no 974", {}),
+  (98.8, "yt", "43_3@1",  "", "974: o último jogo da Copa", {}),
+  (103.8,"img", "s974_01.jpg", "", "Ras Abu Aboud (área do 974) + card de checagem", {}),
  ],
  "F": [
-  (0.0,  "yt", "extra_974_obra_2@3", "", "974 em construção", {"label": "FOTO ANTIGA", "fallback": "43_2@16"}),
-  (7.9,  "yt", "43_1@14", "", "974 de pé, com as placas da Copa", {}),
-  (14.1, "yt", "43_3@14", "", "974 recebendo jogos", {}),
-  (20.9, "yt", "44_1@14", "", "974 (Omã x Comores)", {}),
-  (28.0, "yt", "43_2@14", "", "974 de pé", {}),
+  (7.9,  "yt", "43_1@0.3", "", "974 de pé, com as placas da Copa", {}),
+  (14.1, "yt", "43_3@13", "", "974 recebendo jogos", {}),
+  (20.9, "yt", "46_1@8.0", "", "974 à noite, visto do alto (Omã x Comores)", {"slow": .55}),
+  (28.0, "yt", "43_2@13.9", "", "974 de pé", {"slow": .68}),
   (33.9, "yt", "06_1@20", "", "Lusail à noite", {}),
-  (39.8, "yt", "32_1@12", "", "Khalifa conservado: não virou ruína", {}),
+  (39.8, "yt", "32_1@4",  "", "Khalifa conservado: não virou ruína", {}),
   (44.4, "yt", "17_1@10", "", "multidão na Copa da Ásia", {}),
-  (48.0, "yt", "47_1@4",  "", "torcedores na Copa Árabe", {"slow": .6, "fifa": True}),
+  (48.0, "yt", "24_2@4",  "", "estádio lotado na Copa Árabe", {"slow": .6, "fifa": True}),
   (51.0, "yt", "extra_flamengo_2@5", "", "torcida do Flamengo", {}),
-  (55.5, "yt", "21_1@14", "", "cadeiras", {}),
+  (55.5, "yt", "21_1@7.6", "", "cadeiras", {}),
+  (60.0, "yt", "13_1@4",  "", "fileiras de cadeiras", {}),
   (63.9, "yt", "28_1@10", "", "estádio do tamanho da Copa", {}),
   (68.6, "mg", "f_checklist", "", "", {}),
   (75.6, "yt", "34_2@10", "", "Sub-17 nos campos de treino", {}),
@@ -153,10 +155,14 @@ WATERMARK_CROP = {
     "40_1": (0.0, 0.0, 0.86, 0.86), "40_2": (0.0, 0.0, 0.86, 0.86),     # stadium caption (bottom-right)
     "13_1": (0.09, 0.09, 1.0, 1.0),                                      # "Qatar 2022" (top-left)
     "34_1": (0.13, 0.13, 1.0, 1.0), "34_2": (0.13, 0.13, 1.0, 1.0),     # "The memories I make" (top-left)
-    "09_1": (0.0, 0.0, 0.88, 0.88),                                      # location caption (bottom-right)
+    "09_1": (0.0, 0.0, 0.88, 0.88),
+    "46_1": (0.0, 0.34, 0.64, 0.98),                                     # "SUBSCRIBED" button (top-right)                                      # location caption (bottom-right)
     "extra_palmeiras_1": (0.1, 0.0, 0.9, 0.8),                           # "Resenha Alviverde" / "Inscreva-se" (bottom)
 }
 # clips whose usable part is limited (burned-in text outside this range)
-CLIP_RANGE = {"22_1": (0.0, 9.0)}
+CLIP_RANGE = {"22_1": (0.0, 5.5), "13_1": (0.0, 13.0), "37_1": (2.3, 9.5), "43_1": (0.0, 15.0),
+              "32_1": (0.0, 13.0), "46_1": (4.0, 11.8), "41_1": (0.0, 11.0)}
+# stretches with transition effects that scene detection does not catch (seen in the review sheet)
+EXCLUDE = {"43_3": [(9.0, 12.8)]}
 
 MUSIC_ORDER = ["audio/musica/beat_your_competition.mp3", "audio/musica/great_pig_in_the_sty.mp3", "audio/musica/duty_calls.mp3"]
