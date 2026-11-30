@@ -91,7 +91,7 @@ S = {
   (85.2, "yt", "34_2@4",  "", "jogo nos campos de treino do Aspire", {}),
   (94.2, "img", "khalifa_02.jpg", "", "Khalifa iluminado (só a final no estádio)", {}),
   (99.9, "yt", "36_1@0.5", "", "Al Janoub à noite, quase vazio", {}),
-  (105.0,"yt", "41_1@14", "", "Al Thumama por fora", {}),
+  (105.0,"yt", "38_1@14", "", "Al Janoub por dentro", {}),
  ],
  "E": [
   (0.0,  "img", "aljanoub_ext.jpg", "", "Al Janoub por fora: a casca em forma de vela", {}),
@@ -107,7 +107,7 @@ S = {
   (56.7, "yt", "39_1@18", "", "Al Janoub: segue recebendo jogos", {}),
   (62.4, "yt", "33_1@12", "", "estádio silencioso", {"slow": .7}),
   (67.3, "yt", "43_1@9.5", "", "974", {}),
-  (72.0, "yt", "43_2@1",  "", "contêineres do 974", {}),
+  (72.0, "yt", "43_2@0.3", "", "contêineres do 974", {}),
   (86.4, "yt", "46_1@4.0", "", "974 visto de fora (contêiner 'Welcome')", {"slow": .6}),
   (92.7, "yt", "43_3@6.1", "", "974 por dentro", {}),
   (95.4, "yt", "extra_974_1@3.6", "", "torcedores brasileiros no 974", {}),
@@ -117,8 +117,8 @@ S = {
  "F": [
   (7.9,  "yt", "43_1@0.3", "", "974 de pé, com as placas da Copa", {}),
   (14.1, "yt", "43_3@13", "", "974 recebendo jogos", {}),
-  (20.9, "yt", "46_1@8.0", "", "974 à noite, visto do alto (Omã x Comores)", {"slow": .55}),
-  (28.0, "yt", "43_2@13.9", "", "974 de pé", {"slow": .68}),
+  (20.9, "yt", "46_1@8.0", "", "974 à noite, visto do alto (Omã x Comores)", {"slow": .52}),
+  (28.0, "yt", "43_2@14.8", "", "974 de pé", {"slow": .5}),
   (33.9, "yt", "06_1@20", "", "Lusail à noite", {}),
   (39.8, "yt", "32_1@4",  "", "Khalifa conservado: não virou ruína", {}),
   (44.4, "yt", "17_1@10", "", "multidão na Copa da Ásia", {}),
