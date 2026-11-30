@@ -111,6 +111,20 @@ function maskUp(s, x, y, k, o = {}) {
   ctx.rect(left, y - sz * 1.15, w, sz * 1.35); ctx.clip();
   txt(s, x, y + (1 - E.out5(k)) * sz * 1.3, o); ctx.restore();
 }
+// text centred on (x, cy) using real glyph bounds
+function txtMid(str, x, cy, o = {}) {
+  ctx.save(); ctx.font = `${o.weight || ''} ${o.size || 80}px ${o.font || 'Anton'}`; ctx.letterSpacing = (o.ls || 0) + 'px';
+  const m = ctx.measureText(str); ctx.restore();
+  const base = cy + (m.actualBoundingBoxAscent - m.actualBoundingBoxDescent) / 2;
+  const xx = (o.align || 'center') === 'center' ? x + (o.ls || 0) / 2 : x;
+  txt(str, xx, base, { align: 'center', ...o });
+}
+// largest size <= size that fits maxW
+function fit(str, maxW, o = {}) {
+  let size = o.size || 80;
+  while (size > 10 && measure(str, { ...o, size }) > maxW) size -= 2;
+  return { ...o, size };
+}
 function rrect(x, y, w, h, r) { ctx.beginPath(); ctx.roundRect(x, y, w, h, r); }
 
 // check / cross marks (no emoji dependency)
@@ -140,7 +154,15 @@ async function boot(scenes) {
     const s = list.find(s => t < s.t0 + s.dur) || list[list.length - 1];
     ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.globalAlpha = 1; ctx.globalCompositeOperation = 'source-over';
     ctx.clearRect(0, 0, W, H);
-    s.draw(t - s.t0, s.dur, s);
+    const lt = t - s.t0, z = 1 + 0.035 * lt / s.dur;           // slow continuous push-in: never a static frame
+    ctx.translate(W / 2, H / 2); ctx.scale(z, z); ctx.translate(-W / 2, -H / 2);
+    s.draw(lt, s.dur, s);
+    ctx.setTransform(1, 0, 0, 1, 0, 0);
+    if (window.OVERLAY_FADE) {                                     // overlays fade in/out instead of wiping
+      const a = Math.min(clamp(lt / .35), clamp((s.dur - lt) / .35));
+      ctx.globalCompositeOperation = 'destination-in'; ctx.fillStyle = `rgba(0,0,0,${a})`; ctx.fillRect(0, 0, W, H);
+      ctx.globalCompositeOperation = 'source-over';
+    }
   };
   window.renderFrame(0);
   window.READY = true;

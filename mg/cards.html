@@ -10,11 +10,13 @@ html,body{margin:0;background:transparent}canvas{display:block}
 // Card library — Play Football RF standard: Model A ("Quadra") + Model B ("Placar").
 // Usage: cards.html#{"type":"A.title","dur":5,...}
 const P = JSON.parse(decodeURIComponent(location.hash.slice(1) || '{"type":"A.title","dur":5}'));
+const OV = !!P.overlay; window.OVERLAY_FADE = OV;
 const woodA = makeWood(W + 300, H + 300, P.seed || 11);
 const woodB = makeWood(W, 260, 5);
 
 /* ============================ MODEL A — QUADRA ============================ */
 function bgA(t, dur, dark = 0) {
+  if (OV) { ctx.fillStyle = 'rgba(0,0,0,.5)'; ctx.fillRect(0, 0, W, H); return; }
   const z = 1 + t / dur * .05;
   ctx.save(); ctx.translate(W / 2, H / 2); ctx.scale(z, z); ctx.drawImage(woodA, -W / 2 - 150 - t * 6, -H / 2 - 150); ctx.restore();
   if (dark) { ctx.fillStyle = `rgba(0,0,0,${dark})`; ctx.fillRect(0, 0, W, H); }
@@ -28,10 +30,12 @@ function courtLines(k, cx = 1500, a = 1) {
   ctx.fillStyle = C.white; ctx.beginPath(); ctx.arc(cx, 540, 16, 0, 7); ctx.fill(); ctx.restore();
 }
 function wipeOutA(t, dur) {
+  if (OV) return;
   const k = E.inOut(prog(t, dur - .45, dur)); if (k <= 0) return; ctx.fillStyle = C.black;
   ctx.beginPath(); ctx.moveTo(-200, H); ctx.lineTo(-200 + k * 2600, H); ctx.lineTo(-200 + k * 2600 + 400, 0); ctx.lineTo(-200, 0); ctx.fill();
 }
 function wipeInA(t) {
+  if (OV) return;
   const k = E.inOut(prog(t, 0, .45)); if (k >= 1) return; ctx.fillStyle = C.black;
   ctx.beginPath(); ctx.moveTo(-200 + k * 2600, H); ctx.lineTo(2400, H); ctx.lineTo(2400, 0); ctx.lineTo(-200 + k * 2600 + 400, 0); ctx.fill();
 }
@@ -41,7 +45,7 @@ function stampA(s, x, y, k, kMark, type = 'x', rot = -.08, w = 520) {
   ctx.save(); ctx.translate(x, y); ctx.rotate(rot); ctx.scale(sc, sc); ctx.globalAlpha = clamp(k * 3);
   ctx.strokeStyle = C.white; ctx.lineWidth = 8; ctx.strokeRect(-w / 2, -70, w, 140);
   mark(type, -w / 2 + 85, 0, 90, kMark, C.white, 14);
-  txt(s, 50, 30, { size: 88, align: 'center' }); ctx.restore();
+  txtMid(s, 50, 0, fit(s, w - 210, { size: 88 })); ctx.restore();
 }
 
 const A = {
@@ -90,12 +94,12 @@ const A = {
   },
   money(t, dur) {
     bgA(t, dur, .35); vignette(.85); wipeInA(t);
-    const k = E.out(prog(t, .4, 2.2));
+    const tn = P.tNum ?? 2.2, k = E.out(prog(t, Math.max(.3, tn - 1.6), tn + .2));
     txt('US$', 262, 420, { size: 100, font: 'Bebas Neue', ls: 6, alpha: E.out(prog(t, .4, .8)), color: C.offwhite });
     txt(String(Math.round(P.usd * k)), 250, 760, { size: 380, ls: 4, shadow: 'rgba(0,0,0,.6)' });
     maskUp('BILHÕES', 262, 860, prog(t, .9, 1.4), { size: 110, font: 'Bebas Neue', ls: 14 });
     txt('(ESTIMATIVA)', 266, 920, { size: 40, font: 'Bebas Neue', ls: 8, color: C.offwhite, alpha: E.out(prog(t, 1.3, 1.8)) });
-    const bx = 1060, by1 = 470, by2 = 680, unit = 48, t2 = P.t2 || 5.4;
+    const bx = 1060, by1 = 470, by2 = 680, unit = 48, t2 = P.t2 ?? 5.4;
     const kb1 = E.out(prog(t, t2 - .5, t2)), kb2 = E.out5(prog(t, t2, t2 + 1.4));
     txt('BRASIL • COPA 2014', bx, by1 - 20, { size: 46, font: 'Bebas Neue', ls: 6, alpha: kb1, color: C.offwhite });
     ctx.fillStyle = C.white; ctx.globalAlpha = kb1; ctx.fillRect(bx, by1, unit * kb1, 90); ctx.globalAlpha = 1;
@@ -117,14 +121,14 @@ const A = {
     const ka = E.out(prog(t, .3, .7));
     if (P.title) { const tw = measure(P.title, { size: 70, font: 'Bebas Neue', ls: 18 }) + 80;
       ctx.globalAlpha = ka; ctx.fillStyle = C.white; ctx.fillRect(W / 2 - tw / 2, 60, tw, 90); ctx.globalAlpha = 1;
-      txt(P.title, W / 2 + 9, 130, { size: 70, font: 'Bebas Neue', ls: 18, align: 'center', color: C.black, alpha: ka }); }
+      txtMid(P.title, W / 2, 105, { size: 70, font: 'Bebas Neue', ls: 18, color: C.black, alpha: ka }); }
     maskUp('PROMESSA', W / 4, 300, prog(t, .5, 1), { size: 130, align: 'center', color: C.offwhite });
     maskUp(P.lbig, W / 4, 560, prog(t, .8, 1.3), { size: 220, align: 'center' });
     maskUp(P.lsub, W / 4, 650, prog(t, 1, 1.5), { size: 54, font: 'Bebas Neue', ls: 6, align: 'center', color: C.offwhite });
     maskUp('REALIDADE', W * 3 / 4, 300, prog(t, 1.5, 2), { size: 130, align: 'center' });
     txt(fmt(P.rnum * E.out(prog(t, 1.8, 3.2))), W * 3 / 4, 560, { size: 220, align: 'center', alpha: E.out(prog(t, 1.8, 2.1)), shadow: 'rgba(0,0,0,.7)' });
     maskUp(P.rsub, W * 3 / 4, 650, prog(t, 2, 2.5), { size: 54, font: 'Bebas Neue', ls: 6, align: 'center' });
-    stampA(P.stamp || 'NO PAPEL', W / 4, 850, prog(t, 3.2, 3.6), E.out(prog(t, 3.4, 3.8)));
+    const ts = P.tStamp ?? 3.2; stampA(P.stamp || 'NO PAPEL', W / 4, 850, prog(t, ts, ts + .4), E.out(prog(t, ts + .2, ts + .6)));
     grain(t); wipeOutA(t, dur);
   },
   // status list (974)
@@ -187,6 +191,11 @@ const A = {
 const [dotC, dotG] = mk(600, 240);
 function led(s, x, y, o = {}) {
   const cell = o.cell || 10, size = o.size || 200, k = o.k ?? 1;
+  if (cell <= 8) {   // small text: solid font with LED glow (dot matrix is unreadable at this size)
+    txt(s, x, y, { size: size * .92, font: o.font || 'Anton', ls: Math.min(o.ls || 0, 10), align: o.align, color: o.color || C.white,
+                   alpha: clamp(k * 1.5), shadow: 'rgba(255,240,220,.55)', blur: 16, sy: 0 });
+    return measure(s, { size: size * .92, font: o.font || 'Anton' });
+  }
   dotG.setTransform(1, 0, 0, 1, 0, 0); dotG.clearRect(0, 0, 600, 240);
   dotG.font = `${size / cell}px ${o.font || 'Anton'}`; dotG.letterSpacing = ((o.ls || 0) / cell) + 'px';
   const w = Math.min(600, Math.ceil(dotG.measureText(s).width) + 2), h = Math.ceil(size / cell * 1.25);
@@ -201,9 +210,12 @@ function led(s, x, y, o = {}) {
   ctx.restore(); return w * cell;
 }
 function frameB() {
-  ctx.fillStyle = C.black; ctx.fillRect(0, 0, W, H);
-  ctx.fillStyle = 'rgba(90,54,34,.28)';
-  for (let y = 95; y < H - 95; y += 14) for (let x = 95; x < W - 95; x += 14) ctx.fillRect(x, y, 3, 3);
+  if (OV) { ctx.fillStyle = 'rgba(10,9,8,.62)'; ctx.fillRect(70, 70, W - 140, H - 140); }
+  else {
+    ctx.fillStyle = C.black; ctx.fillRect(0, 0, W, H);
+    ctx.fillStyle = 'rgba(90,54,34,.28)';
+    for (let y = 95; y < H - 95; y += 14) for (let x = 95; x < W - 95; x += 14) ctx.fillRect(x, y, 3, 3);
+  }
   const p = ctx.createPattern(woodB, 'repeat'); ctx.fillStyle = p;
   ctx.fillRect(0, 0, W, 70); ctx.fillRect(0, H - 70, W, 70); ctx.fillRect(0, 0, 70, H); ctx.fillRect(W - 70, 0, 70, H);
   ctx.strokeStyle = 'rgba(0,0,0,.7)'; ctx.lineWidth = 6; ctx.strokeRect(70, 70, W - 140, H - 140);
@@ -225,7 +237,7 @@ function odo(n, x, y, size, k, o = {}) {
     ctx.fillStyle = 'rgba(0,0,0,.45)'; ctx.fillRect(cx - 4, y - size * .42, dw - 4, 3); ctx.restore(); cx += dw;
   });
 }
-function flashOut(t, dur) { const k = prog(t, dur - .3, dur); if (k > 0) { ctx.fillStyle = `rgba(0,0,0,${k})`; ctx.fillRect(0, 0, W, H); } }
+function flashOut(t, dur) { if (OV) return; const k = prog(t, dur - .3, dur); if (k > 0) { ctx.fillStyle = `rgba(0,0,0,${k})`; ctx.fillRect(0, 0, W, H); } }
 function ticker(msg, t, t0, y = 905, bg = C.white, fg = C.black) {
   const tk = prog(t, t0, t0 + .3); if (tk <= 0) return;
   ctx.save(); ctx.globalAlpha = tk; ctx.fillStyle = bg; ctx.fillRect(70, y, W - 140, 74);
@@ -236,14 +248,14 @@ function ticker(msg, t, t0, y = 905, bg = C.white, fg = C.black) {
 }
 function bannerB(s, t, t0, y = 790, blinkUntil = .8) {
   if (t < t0) return; const blink = t < t0 + blinkUntil ? Math.floor(t * 8) % 2 : 1;
-  const w = measure(s, { size: 100 }) + 120;
+  const o = fit(s, W - 360, { size: 100 }); const w = measure(s, o) + 120;
   ctx.fillStyle = blink ? C.white : C.black; ctx.fillRect(W / 2 - w / 2, y, w, 150);
-  txt(s, W / 2, y + 105, { size: 100, align: 'center', color: blink ? C.black : C.white });
+  txtMid(s, W / 2, y + 75, { ...o, color: blink ? C.black : C.white });
 }
 function headerB(s, y, t, t0 = 0) {
-  const w = measure(s, { size: 72, font: 'Bebas Neue', ls: 24 }) * 1.12 + 140;
+  const w = measure(s, { size: 62, font: 'Bebas Neue', ls: 12 }) + 140;
   panel(W / 2 - w / 2, y, w, 100, prog(t, t0, t0 + .3));
-  if (t > t0 + .2) led(s, W / 2, y + 80, { size: 70, cell: 5, align: 'center', font: 'Bebas Neue', ls: 24, k: prog(t, t0 + .2, t0 + .5) });
+  if (t > t0 + .2) txtMid(s, W / 2 + 0, y + 50, { size: 62, font: 'Bebas Neue', ls: 12, alpha: E.out(prog(t, t0 + .2, t0 + .5)), shadow: 'rgba(255,240,220,.5)', blur: 14, sy: 0 });
 }
 const B = {
   title(t, dur) {
@@ -283,8 +295,8 @@ const B = {
     if (t > .7) odo(P.ln, 480, 580, 150, prog(t, .7, 1.8), { align: 'center' });
     if (t > 1.2) odo(P.rn, 1440, 580, 150, prog(t, 1.2, 2.6), { align: 'center' });
     led('X', W / 2, 590, { size: 150, cell: 10, align: 'center', k: prog(t, 1, 1.3) });
-    txt(P.ls, 480, 690, { size: 46, font: 'Bebas Neue', ls: 6, align: 'center', alpha: E.out(prog(t, 1.4, 1.8)) });
-    txt(P.rs, 1440, 690, { size: 46, font: 'Bebas Neue', ls: 6, align: 'center', alpha: E.out(prog(t, 2.4, 2.8)) });
+    txt(P.ls, 480, 690, { ...fit(P.ls, 540, { size: 46, font: 'Bebas Neue', ls: 6 }), align: 'center', alpha: E.out(prog(t, 1.4, 1.8)) });
+    txt(P.rs, 1440, 690, { ...fit(P.rs, 540, { size: 46, font: 'Bebas Neue', ls: 6 }), align: 'center', alpha: E.out(prog(t, 2.4, 2.8)) });
     if (P.banner) bannerB(P.banner, t, P.tBanner || 3.2);
     grain(t, .6); flashOut(t, dur);
   },
@@ -299,7 +311,7 @@ const B = {
       odo(hs, 790, y + 125, 110, prog(t, t0 + .2, t0 + 1), { align: 'center' });
       odo(as, 1130, y + 125, 110, prog(t, t0 + .2, t0 + 1), { align: 'center' });
       led('X', 960, y + 120, { size: 80, cell: 7, align: 'center', k: 1 });
-      if (note) txt(note, 960, y + 158, { size: 34, font: 'Bebas Neue', ls: 8, align: 'center', color: C.offwhite, alpha: E.out(prog(t, t0 + .6, t0 + 1)) });
+      if (note) txt(note, 960, y + 158, { size: fit(note, W - 460, { size: 34, font: 'Bebas Neue', ls: 8 }).size, font: 'Bebas Neue', ls: 8, align: 'center', color: C.offwhite, alpha: E.out(prog(t, t0 + .6, t0 + 1)) });
     });
     grain(t, .6); flashOut(t, dur);
   },
@@ -335,7 +347,7 @@ const B = {
         ctx.fillStyle = ok ? C.white : 'transparent'; ctx.strokeStyle = C.white; ctx.lineWidth = 4;
         rrect(x + 440, y + 30, 310, 80, 8); ok ? ctx.fill() : ctx.stroke();
         mark(ok ? 'ok' : 'x', x + 478, y + 70, 40, E.out(ks), ok ? C.black : C.white, 8);
-        txt(st, x + 628, y + 88, { size: st.length > 10 ? 32 : 46, font: 'Bebas Neue', ls: 3, align: 'center', color: ok ? C.black : C.white }); ctx.restore(); }
+        txtMid(st, x + 628, y + 70, { ...fit(st, 230, { size: 46, font: 'Bebas Neue', ls: 3 }), color: ok ? C.black : C.white }); ctx.restore(); }
     });
     grain(t, .6); flashOut(t, dur);
   },
