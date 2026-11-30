@@ -49,8 +49,10 @@ for p in PARTS:
     for (pp, at, extra) in edl.EXTRA_PAUSES:            # requested dramatic pauses (silence inserted at local time `at`)
         if pp != p: continue
         for i, sg in enumerate(segs):
-            if sg[0] == "a" and sg[1] <= at <= sg[2]:
+            if sg[0] == "a" and sg[1] <= at <= sg[2]:          # inside kept audio: split there
                 segs[i:i + 1] = [["a", sg[1], at], ["s", at, extra], ["a", at, sg[2]]]; break
+            if sg[0] == "a" and sg[1] > at:                     # inside a removed pause: insert at the cut
+                segs.insert(i, ["s", sg[1] - 1e-4, extra]); break
     if p == PARTS[-1]: segs.append(["s", e, edl.END_SILENCE])
     pieces[p] = segs; off[p] = acc
     acc += sum((sg[2] - sg[1]) if sg[0] == "a" else sg[2] for sg in segs)
