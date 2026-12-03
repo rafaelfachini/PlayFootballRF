@@ -1,30 +1,30 @@
 {
- "pausa": 0.2,
+ "pausa": 0.12,
  "final": 1.0,
  "segmentos": [
   {
    "arquivo": "audio/rafa_v2/parte_01.mp3",
    "de": 0,
    "ate": 34.04,
-   "pausa_depois": 0.2
+   "pausa_depois": 0.12
   },
   {
    "arquivo": "audio/rafa_v2/parte_02.mp3",
    "de": 0,
    "ate": 2.64,
-   "pausa_depois": 0.2
+   "pausa_depois": 0.12
   },
   {
    "arquivo": "audio/rafa_v2/parte_01.mp3",
    "de": 35.8,
    "ate": null,
-   "pausa_depois": 0.5
+   "pausa_depois": 0.4
   },
   {
    "arquivo": "audio/rafa_v2/parte_02.mp3",
    "de": 2.64,
    "ate": null,
-   "pausa_depois": 0.5
+   "pausa_depois": 0.4
   },
   {
    "arquivo": "audio/rafa_v2/parte_03.mp3",
@@ -36,43 +36,43 @@
    "arquivo": "audio/rafa_v2/parte_04.mp3",
    "de": 0,
    "ate": null,
-   "pausa_depois": 0.5
+   "pausa_depois": 0.4
   },
   {
    "arquivo": "audio/rafa_v2/parte_05.mp3",
    "de": 0,
    "ate": null,
-   "pausa_depois": 0.5
+   "pausa_depois": 0.4
   },
   {
    "arquivo": "audio/rafa_v2/corr_06_inicio.mp3",
    "de": 0,
    "ate": 7.56,
-   "pausa_depois": 0.2
+   "pausa_depois": 0.12
   },
   {
    "arquivo": "audio/rafa_v2/parte_06.mp3",
    "de": 7.46,
    "ate": 25.06,
-   "pausa_depois": 0.2
+   "pausa_depois": 0.12
   },
   {
    "arquivo": "audio/rafa_v2/corr_06_inicio.mp3",
    "de": 7.56,
    "ate": 12.6,
-   "pausa_depois": 0.2
+   "pausa_depois": 0.12
   },
   {
    "arquivo": "audio/rafa_v2/parte_06.mp3",
    "de": 29.96,
    "ate": 38.4,
-   "pausa_depois": 0.2
+   "pausa_depois": 0.12
   },
   {
    "arquivo": "audio/rafa_v2/corr_06_dois_anos.mp3",
    "de": 0,
    "ate": 8.18,
-   "pausa_depois": 0.2
+   "pausa_depois": 0.12
   },
   {
    "arquivo": "audio/rafa_v2/parte_06.mp3",
@@ -84,19 +84,19 @@
    "arquivo": "audio/rafa_v2/corr_07_inicio.mp3",
    "de": 0,
    "ate": null,
-   "pausa_depois": 0.2
+   "pausa_depois": 0.12
   },
   {
    "arquivo": "audio/rafa_v2/parte_07.mp3",
    "de": 11.24,
    "ate": null,
-   "pausa_depois": 0.5
+   "pausa_depois": 0.4
   },
   {
    "arquivo": "audio/rafa_v2/parte_08.mp3",
    "de": 0,
    "ate": null,
-   "pausa_depois": 0.5
+   "pausa_depois": 0.4
   },
   {
    "arquivo": "audio/rafa_v2/parte_09.mp3",
@@ -108,19 +108,19 @@
    "arquivo": "audio/rafa_v2/parte_10.mp3",
    "de": 0,
    "ate": 36.1,
-   "pausa_depois": 0.2
+   "pausa_depois": 0.12
   },
   {
    "arquivo": "audio/rafa_v2/corr_10_entao.mp3",
    "de": 0,
    "ate": null,
-   "pausa_depois": 0.2
+   "pausa_depois": 0.12
   },
   {
    "arquivo": "audio/rafa_v2/parte_10.mp3",
    "de": 38.68,
    "ate": 90.52,
-   "pausa_depois": 0.2
+   "pausa_depois": 0.12
   },
   {
    "arquivo": "audio/rafa_v2/corr_10_final.mp3",
@@ -129,5 +129,5 @@
    "pausa_depois": 1.0
   }
  ],
- "velocidade": 1.025
+ "velocidade": 1.0
 }

@@ -77,6 +77,8 @@
 - **Nunca cortar o fim das palavras:** o "s" final decai devagar (até ~-55 dB) antes do silêncio real (~-75 dB). Cortes e
   encurtamento de pausas usam limiar de -62 dB, com crossfade, nunca silêncio digital emendado a seco
   (`scripts/montar_edicao.py`). Conferir depois que não há corte seco no fim de fala.
+- **Não acelerar a voz com time-stretch** (rubberband/atempo): mesmo 2,5% deixou o timbre diferente, robótico e com estalos.
+  Para deixar a narração mais rápida, encurtar as pausas (`pausa`/`pausa_depois` no config de `scripts/montar_edicao.py`).
 - Deixar 1 s de silêncio depois da última fala; a música termina com fade-out de 4 s.
 - Tratar a voz (passa-alta, de-esser, EQ de presença, compressão e limitador; **sem redução de ruído** em áudio gerado por IA) e mixar a música em
   ducking abaixo da voz; loudness final -14 LUFS.

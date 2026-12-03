@@ -6,7 +6,7 @@ config.json:
 {
   "pausa": 0.3,                      # silêncios internos maiores que isso viram 0,3 s
   "final": 1.0,                      # silêncio depois da última fala
-  "velocidade": 1.025,               # opcional: acelera sem mudar o tom (rubberband, alta qualidade para voz)
+  "velocidade": 1.025,               # opcional, NÃO USAR na voz: o time-stretch deixou a voz robótica (ver CLAUDE.md); para acelerar, encurte as pausas
   "segmentos": [
     {"arquivo": "audio/rafa_v2/parte_01.mp3", "de": 0, "ate": 34.04, "pausa_depois": 0.3},
     ...
