@@ -158,7 +158,7 @@ Deixa seu like, se inscreve no canal e ative o sininho pra não perder os próxi
 | Mason Mount | Mêison Máunt |
 | De Ketelaere | De Quetelare |
 | Tottenham | Tótenam |
-| Puskás | Púchcas |
+| Puskás | Púscas |
 
 **Pausas para anúncio** (momentos de tensão, 1,2 a 2,5 s, conforme o CLAUDE.md):
 1. Bloco 3, depois de "E esse… ele não copiou." (~2:45)
