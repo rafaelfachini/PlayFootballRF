@@ -1,142 +1,140 @@
 # COMO UM PONTA FOMINHA DESTRUIU A PRÓPRIA CARREIRA
 
-*Roteiro para a voz clonada. Os títulos dos blocos não são lidos. As reticências (…) marcam as pausas dramáticas.*
+*Roteiro para a voz clonada (versão 2). Os títulos dos blocos não são lidos. As reticências (…) marcam as pausas dramáticas.*
 
 ---
 
-**BLOCO 1**
+**BLOCO 1 — O BANCO VAZIO**
 
-Novembro de 2026. Champions League, em Istambul. Na lista do Aston Villa, o técnico Unai Emery leva dois goleiros reservas… e deixa de fora um ponta que custou cerca de 40 milhões de libras.
+Novembro de 2026. Champions League, em Istambul. O técnico do Aston Villa relaciona dois goleiros reservas… e ainda deixa uma cadeira vazia no banco. Mas não chama um ponta que custou cerca de 40 milhões de libras.
 
-Dois anos antes, esse mesmo jogador tinha feito o gol mais bonito do mundo e decidido uma final contra o Manchester City. Com 19 anos.
+Dois anos antes, esse jogador tinha feito o gol mais bonito do mundo. Agora, perde a vaga pra uma cadeira vazia.
 
-O nome dele é Alejandro Garnacho. Talento nunca foi o problema. O problema é como alguém joga tudo isso fora tão rápido.
+O nome dele é Alejandro Garnacho. E não, ele nunca disse que era melhor que o Messi. Mas, no país do Messi, escolheu comemorar como o Cristiano. E pagou caro por isso.
 
-E não, ele nunca disse que era melhor que o Messi. Mas, na Argentina, já foi criticado por chamar outros jogadores de melhor do mundo. E isso é só o começo.
+Só que essa queda não começa com uma briga. Começa com um aviso. O próprio ídolo dele avisou o que acontecia com garotos que não escutam. E o Garnacho fez exatamente o contrário.
 
-Hoje eu vou te mostrar os cinco erros que destruíram a carreira do Garnacho. Do primeiro aviso… até o dia em que os próprios companheiros resolveram enquadrar ele. E no final, tem um detalhe que fecha essa história como roteiro de filme.
+E no final, tem um detalhe que fecha essa história como roteiro de filme.
 
-**BLOCO 2**
+**BLOCO 2 — O MENINO QUE QUERIA SER O CRISTIANO**
 
-Pra entender a queda, você precisa entender o tamanho da subida.
+O Garnacho nasce em Madri, filho de pai espanhol e mãe argentina. Joga no Getafe, depois na base do Atlético de Madrid. Mas o sonho dele veste vermelho: ser o próximo Cristiano Ronaldo.
 
-O Garnacho nasceu em Madri, filho de pai espanhol e mãe argentina. Começou no Getafe, passou pelo Atlético de Madrid e, com 16 anos, foi contratado pelo Manchester United por cerca de 420 mil libras. Troco, pra um clube daquele tamanho.
+Com 16 anos, o Manchester United paga cerca de 420 mil libras e leva o garoto pra Inglaterra. Em 2022, ele estreia no time principal. No jogo em que o Cristiano marcou.
 
-Em 2022, estreou no time principal. Em novembro, marcou o primeiro gol na Premier League, nos acréscimos, valendo a vitória.
+Em novembro daquele ano, chega o momento que ele esperou a vida inteira. Liga Europa, contra a Real Sociedad. O Cristiano dá o passe… e o Garnacho faz o primeiro gol pelo United. Comemora imitando o ídolo e escreve nas redes: obrigado, ídolo.
 
-E aí veio novembro de 2023. Contra o Everton, uma bicicleta perfeita. O gol ganhou o Puskás, o prêmio da FIFA de gol mais bonito do ano.
+E naquela noite, o próprio Bruno Fernandes admitiu na TV: no começo da temporada, a atitude do garoto não era das melhores.
 
-Em maio de 2024, ele abriu o placar na final da Copa da Inglaterra, contra o City do Guardiola. Vitória do United. Semanas depois, estava no grupo da Argentina campeão da Copa América, ao lado do Messi.
+E naquela mesma semana, o ídolo ia dizer uma frase que perseguiria o Garnacho pelos anos seguintes.
 
-Em dois anos, o valor de mercado dele saltou de 5 para 50 milhões de euros. Tinha 20 anos e o mundo aos pés.
+**BLOCO 3 — O AVISO**
 
-Só que, enquanto todo mundo olhava pros gols… tinha gente dentro do clube olhando pra outra coisa.
+Novembro de 2022. O Cristiano dá uma entrevista explosiva ao jornalista Piers Morgan. Fala mal do clube, do técnico… e dos jovens.
 
-**BLOCO 3**
+Diz que os garotos de hoje não são como a geração dele. Que eles escutam os conselhos… mas que a gente tem dois ouvidos. Ou seja: entra por um e sai pelo outro.
 
-Erro número um: achar que o talento bastava.
+Quando perguntam quais jovens do United ele admira, o Cristiano cita três: Dalot, Lisandro Martínez e Casemiro. O Garnacho não está na lista.
 
-Segundo o jornal inglês Daily Mail, ainda em 2022, na pré-temporada do United na Ásia, o Garnacho levou advertências por chegar atrasado várias vezes. Bruno Fernandes e Lisandro Martínez, dois líderes do elenco, tentaram aconselhar o garoto. Não adiantou.
+Dias depois, o United rescinde o contrato do Cristiano. Dezenove dias depois do passe pro primeiro gol do Garnacho, o ídolo vai embora.
 
-Parece pouco, né? Um menino de 18 anos atrasando. Só que no futebol de elite, atraso não é sobre o relógio. É sobre o recado que você passa pro grupo: as regras valem pra todo mundo… menos pra mim.
+O Garnacho continua copiando as comemorações dele. Mas o que ia decidir a carreira dele era o aviso. E esse… ele não copiou.
 
-E quando ninguém te para cedo, o problema cresce junto com a fama.
+**BLOCO 4 — O HERÓI DE OLD TRAFFORD**
 
-**BLOCO 4**
+Sem o Cristiano, o United precisa de um novo herói. E o Garnacho quer esse lugar.
 
-Erro número dois: jogar pra câmera.
+Em novembro de 2023, contra o Everton, ele acerta uma bicicleta perfeita, corre pra torcida e pula como o Cristiano. O gol ganha o Puskás, o prêmio da FIFA de gol mais bonito do ano.
 
-Depois de ganhar a final da Copa da Inglaterra, o Garnacho levou o streamer iShowSpeed pro vestiário, e os dois recriaram os gols da final. Viralizou. Mas, segundo a imprensa inglesa, nem todo mundo dentro do clube achou graça.
+Só que, no mês seguinte, aparece a palavra que ia grudar nele. O ídolo do United Paul Scholes diz que o Garnacho é egoísta. Que não levanta a cabeça. Que só pensa no próprio gol.
 
-Nas redes, era a mesma coisa. O ídolo dele sempre foi o Cristiano Ronaldo. Até aí, tudo bem. Mas em maio de 2024, ele comentou num post do Vini Jr: "melhor jogador do mundo". Na Argentina, isso pegou mal. O melhor do mundo, pra eles, tinha nome e sobrenome. E jogava na seleção ao lado dele.
+O Garnacho responde em campo. Em maio de 2024, final da Copa da Inglaterra, contra o City do Guardiola. Ele abre o placar, o United vence, e ele vira o primeiro adolescente a marcar numa final da Copa da Inglaterra desde… o Cristiano Ronaldo.
 
-E segundo o mesmo Daily Mail, ele ainda curtia publicações que criticavam os próprios treinadores.
+Logo atrás do ídolo, até no livro de recordes. Só que, naquele verão, ele ia pra Copa América ao lado do Messi. E no país do Messi, imitar o Cristiano tem preço.
 
-Sozinha, cada coisa parece bobagem. Juntas, mostram um jogador que se importava muito com a própria imagem… e pouco com o vestiário.
+**BLOCO 5 — NO PAÍS DO MESSI**
 
-E aí chegou um técnico que não ia deixar passar.
+O Garnacho já tinha jogado pela Espanha na base. Mas escolheu a Argentina. Disse que se sentia argentino.
 
-**BLOCO 5**
+Só que, na Argentina, todo mundo reparava nas comemorações. O Di María, um dos maiores parceiros do Messi, deu um conselho público: ele não comemoraria como o Cristiano. E em maio de 2024, o Garnacho comentou num post do Vini Jr: melhor jogador do mundo. Pra quem joga ao lado do Messi, pegou mal.
 
-Erro número três: peitar o técnico.
+Na Copa América de 2024, ele é titular em um jogo só. A Argentina é campeã, mas ele nunca vira peça importante.
 
-Em novembro de 2024, o Rúben Amorim assume o United. Logo no primeiro mês, num jogo da Liga Europa contra o Viktoria Plzeň, segundo a imprensa inglesa, o Garnacho ignora as instruções do treinador.
+Ele realizou o sonho de jogar com o Messi. Mas nunca deixou de mostrar que o ídolo de verdade era outro.
 
-A resposta veio rápido. No clássico seguinte, contra o Manchester City, o Amorim deixa o Garnacho fora da lista. E o United vence sem ele.
+E de volta a Manchester, ia chegar um técnico que não aceitava nada disso.
 
-Em fevereiro de 2025, contra o Ipswich, ele é substituído… e vai direto pro vestiário, sem passar pelo banco. A punição do Amorim? Ele teve que pagar um jantar pro elenco inteiro.
+**BLOCO 6 — O TÉCNICO QUE NÃO DEIXOU PASSAR**
 
-E é aqui que acontece a cena que eu te prometi lá no começo. Segundo o jornal The Sun, três dos maiores líderes do vestiário, Bruno Fernandes, Casemiro e Harry Maguire, chamaram o Garnacho pra conversar. O assunto: um comportamento que eles viam como centrado demais nele mesmo. Pediram, mais de uma vez, que ele pensasse no time.
+Novembro de 2024. Chega o Rúben Amorim, um técnico que exige que os pontas defendam tanto quanto atacam. Em dezembro, ele deixa o Garnacho fora do clássico contra o City. E o United vence sem ele.
 
-Ele não ouviu.
+Em fevereiro de 2025, contra o Ipswich, o United fica com dez. O Amorim precisa de um defensor e tira o Garnacho antes do intervalo. O Garnacho passa reto pelo banco e vai direto pro túnel.
 
-E em maio de 2025, veio a noite que mudou tudo.
+Lembra do ídolo? Em outubro de 2022, o Cristiano fez a mesma coisa contra o Tottenham: saiu antes do apito final, direto pro vestiário. O Garnacho copiou a bicicleta, copiou o pulo… e agora copiava a saída.
 
-**BLOCO 6**
+A punição? Pagar um jantar pro elenco inteiro.
 
-Erro número quatro: explodir em público.
+E aqui vem a cena que pouca gente conhece. Segundo o jornal The Sun, três líderes do vestiário, Bruno Fernandes, Casemiro e Harry Maguire, chamaram o Garnacho pra conversar. O assunto: um comportamento que eles viam como centrado demais nele mesmo. Pediram, mais de uma vez, que ele pensasse no time.
 
-Final da Liga Europa, em Bilbao, contra o Tottenham. O Garnacho tinha jogado todas as fases até ali. Mas começa no banco. Entra só nos últimos 20 minutos. E o United perde por um a zero.
+Repara nos nomes. Casemiro. Um dos três jovens que o Cristiano tinha elogiado. Agora era ele dando o aviso.
 
-Ainda no estádio, ele desabafa pra imprensa argentina: a temporada tinha sido uma porcaria, só que com uma palavra bem mais pesada. Ajudou em todas as fases e, na final, jogou 20 minutos. E ia aproveitar o verão pra ver o que acontecia.
+E o Garnacho… não ouviu.
 
-Na mesma noite, o irmão dele publicou nas redes que o Garnacho tinha sido jogado aos leões.
+**BLOCO 7 — A NOITE DE BILBAO**
 
-Três dias depois, segundo o Daily Mail, ele e o Amorim discutiram forte no centro de treinamento. Resultado: o Garnacho foi separado do elenco, junto com Rashford, Sancho e Antony. Ele só treinava depois que os outros iam embora.
+Maio de 2025. Final da Liga Europa, contra o Tottenham. O Garnacho tinha jogado todas as fases. Mas começa no banco, entra faltando uns 20 minutos, e o United perde por um a zero.
 
-Naquele verão, ainda viralizou um vídeo dele empurrando um torcedor que só queria saber uma coisa: quem é melhor, Messi ou Cristiano.
+Ainda no estádio, ele desabafa: a temporada tinha sido uma porcaria, só que com uma palavra bem mais pesada. Na mesma noite, o irmão dele publica que o Garnacho foi jogado aos leões.
 
-O United, que meses antes pedia 80 milhões de euros por ele, aceitou vender pro Chelsea por cerca de 46.
+Dias depois, segundo o Daily Mail, o Amorim avisa na frente do elenco inteiro: é melhor você rezar pra encontrar um clube que te compre.
 
-Parecia o recomeço perfeito.
+O Garnacho é separado do grupo. Treina à tarde, quando o time principal já foi embora. Em um ano, vai de herói de Wembley pro grupo dos encostados.
 
-Só que tem uma coisa que não muda quando você troca de camisa.
+Em agosto, o Chelsea paga cerca de 40 milhões de libras e dá um contrato de sete anos. Uma página em branco.
 
-**BLOCO 7**
+Só que ele levou a mesma caneta.
 
-Erro número cinco: levar a mesma cabeça pro Chelsea.
+**BLOCO 8 — A MESMA CABEÇA EM LONDRES**
 
-Em outubro de 2025, o campeão do mundo Oscar Ruggeri disse na TV argentina que alguém precisava trazer o Garnacho de volta pra terra.
+Em novembro de 2025, o técnico Enzo Maresca dá o recado: o Garnacho veio de um clube onde não treinava cem por cento.
 
-Em novembro, o técnico Enzo Maresca alfinetou: disse que ele tinha chegado de um clube onde não treinava cem por cento.
+Em abril de 2026, contra o Manchester United, ele entra aos 16 minutos e perde a bola 15 vezes. O Chelsea perde por um a zero. Segundo o The Sun, no intervalo, alguns companheiros partem pra cima dele. Em campo, o Cole Palmer é visto dando bronca.
 
-Em dezembro, antes de enfrentar a Atalanta na Champions, o Garnacho disse que a última vez que tinha visto a Atalanta foi dois anos antes. Soou como desdém. A Atalanta virou, ganhou de dois a um, e o autor do gol da vitória, o belga De Ketelaere, mandou o recado: agora ele sabe quem a gente é.
+No United, foram os líderes. No Chelsea, de novo os companheiros. O clube mudou. O problema… não.
 
-E em abril de 2026, justamente contra o Manchester United, ele entra aos 16 minutos e perde a bola 15 vezes. O Chelsea perde por um a zero. Segundo o The Sun, no intervalo, alguns companheiros partiram pra cima dele no vestiário. Em campo, o Cole Palmer foi visto dando bronca nele.
+No mesmo mês, à Sky, o Garnacho finalmente admite: comecei a fazer umas coisas erradas. Eu só tinha 20 anos.
 
-Repara: no United, foram os líderes do vestiário. No Chelsea, de novo os companheiros. O clube mudou. O problema… não.
+A temporada termina com um gol em 24 jogos de Premier League. E aí sai a lista da Copa do Mundo.
 
-A temporada terminou com 43 jogos e 8 gols. Na Premier League, só um.
+**BLOCO 9 — A COPA QUE ELE VIU DE CASA**
 
-**BLOCO 8**
+O nome do Garnacho não está.
 
-E aí a conta chegou. Toda de uma vez.
+Em julho de 2026, a Argentina chega à final. O adversário? A Espanha. O país onde ele nasceu. A seleção que ele recusou. E a Espanha vence na prorrogação.
 
-Em maio de 2026, o Chelsea contrata o Xabi Alonso. E o Garnacho não entra nos planos. Semanas depois, ele é cortado da lista final da Argentina pra Copa do Mundo. Segundo a imprensa, a comissão técnica sentia que ele estava jogando seguro demais.
+E tem um detalhe que dói ainda mais. O Amorim não encostou só o Garnacho. O Rashford também foi afastado. Foi emprestado pro Barcelona, fez 14 gols, foi campeão espanhol e foi pra Copa. O Kobbie Mainoo não tinha começado nenhum jogo de Premier League com o Amorim naquela temporada. Continuou treinando, ganhou a vaga quando o técnico mudou… e também foi pra Copa.
 
-Repara na ironia: o ponta que queria a bola só pra ele… agora tinha medo de arriscar.
+O mesmo técnico, o mesmo castigo. A diferença foi o que cada um fez depois.
 
-Em julho, ele vai emprestado pro Aston Villa, dizendo que quer reencontrar a confiança. Se cumprisse algumas metas, o Villa seria obrigado a comprar ele por 51 milhões de euros.
+**BLOCO 10 — DE VOLTA AO COMEÇO**
 
-Não chegou nem perto. Segundo a imprensa inglesa, até o fim de novembro, foram sete jogos e só 95 minutos em campo.
+Em julho, o Garnacho vai emprestado pro Aston Villa. Diz que quer voltar a ser o jogador que era.
 
-E aí a gente volta pro começo desse vídeo. Istambul. Dois goleiros reservas na lista. E o Emery explica: os melhores jogadores pra jogar com a gente estavam aqui.
+Até o fim de novembro, foram sete jogos, todos saindo do banco. Menos de 100 minutos em campo.
 
-Hoje, o Garnacho vale menos da metade do que já valeu. O Chelsea, que tem contrato com ele até 2032, não quer ele de volta. Times da Arábia Saudita já ligaram. E um clube espanhol perguntou por ele.
+E aí a gente volta pra Istambul. Dois goleiros reservas, uma cadeira vazia. E o técnico Unai Emery explica: os melhores pra estar aqui com a gente são os que vieram.
+
+Hoje, segundo a imprensa inglesa, o Villa quer fugir da obrigação de compra. O Chelsea não quer ele de volta. E, segundo a imprensa espanhola, um clube perguntou por ele.
 
 Lembra do detalhe que eu falei no começo? O clube é o Getafe. O lugar onde o Garnacho começou a jogar bola, ainda criança.
 
-**BLOCO 9**
+Então, ele destruiu a própria carreira?
 
-Então, o Garnacho destruiu a própria carreira?
+Tem os dois lados. Ele virou estrela com 18 anos, num United em crise, com um técnico atrás do outro. E muita coisa dessa história vem de reportagens que o lado dele nunca confirmou.
 
-Tem os dois lados. Ele virou estrela com 18 anos, num United em crise, com um técnico atrás do outro. Ninguém amadurece fácil assim. E muita coisa dessa história vem de reportagens que o lado dele nunca confirmou.
+Mas o Cristiano avisou: os garotos escutam por um ouvido… e deixam sair pelo outro. O Garnacho copiou a comemoração, o pulo, até a saída pelo túnel. Só não copiou o que fez o Cristiano durar mais de 20 anos na elite.
 
-Mas o padrão se repete demais pra ser azar. Atraso, desabafo, briga com técnico, bronca de companheiro. Em clubes diferentes.
-
-O talento abre a porta. Mas é a atitude que te mantém lá dentro. E o mais louco é que a mesma confiança que fez ele tentar aquela bicicleta contra o Everton… é a que fez ele achar que não precisava ouvir ninguém.
-
-Ele tem só 22 anos. Dá tempo de virar o jogo. A pergunta é se ele quer.
+Ele tem só 22 anos. Ainda dá tempo de provar que o ídolo estava errado. Mas, dessa vez, vai ter que escutar.
 
 E pra você: o Garnacho ainda vira craque ou já era? Comenta aqui: VIRA ou JÁ ERA.
 
@@ -153,70 +151,94 @@ Deixa seu like, se inscreve no canal e ativa o sininho pra não perder os próxi
 | Garnacho | Garnátcho |
 | Getafe | Rretáfe |
 | Unai Emery | Unái Êmeri |
-| Viktoria Plzeň | Victória Pílzen |
+| Erik ten Hag | Érik ten Rrág |
+| Piers Morgan | Píers Mórgan |
+| Dalot | Dalô |
+| Paul Scholes | Pól Scôuls |
 | Ipswich | Ípsuitch |
 | Maguire | Maguáier |
-| iShowSpeed | Ai Xou Spid |
-| Oscar Ruggeri | Óscar Rruguéri |
+| Mason Mount | Mêison Máunt |
 | De Ketelaere | De Quetelare |
-| Xabi Alonso | Tchábi Alonso |
+| Kobbie Mainoo | Cóbi Mêinu |
 | Tottenham | Tótenam |
-| Fulham | Fúlam |
 | Puskás | Púchcas |
 
 **Pausas para anúncio** (momentos de tensão, 1,2 a 2,5 s, conforme o CLAUDE.md):
-1. Bloco 2, antes de "tinha gente dentro do clube olhando pra outra coisa" (~2:10)
-2. Bloco 5, depois de "Ele não ouviu." (~4:55)
-3. Bloco 6, depois de "não muda quando você troca de camisa." (~6:25)
-4. Bloco 8, antes de "O clube é o Getafe." (~9:05)
+1. Bloco 3, depois de "E esse… ele não copiou." (~2:45)
+2. Bloco 6, depois de "E o Garnacho… não ouviu." (~6:00)
+3. Bloco 9, antes de "O mesmo técnico, o mesmo castigo." (~8:35)
+4. Bloco 10, antes de "O clube é o Getafe." (~9:35)
 
-**Duração estimada:** ~1.540 palavras narradas, cerca de 10:30 no ritmo do último vídeo (≈147 palavras/min). Se a voz clonada sair mais lenta e passar de 11 min, aumente a velocidade dela em 5% a 10% em vez de cortar texto.
+**Duração estimada:** cerca de 1.560 palavras narradas, perto de 10:40 no ritmo do vídeo do Musiala (≈147 palavras/min). Se passar de 11 min, acelere a voz em 5% a 10% em vez de cortar texto.
 
 ---
 
 ## Checagem dos fatos
 
-- **Origem:** nasceu em julho de 2004, em Madri, filho de pai espanhol e mãe argentina. Passou por Getafe e Atlético de Madrid (desde 2015). Foi para o United em outubro de 2020, por cerca de £420 mil.
-- **Base e estreia:** dois gols na final da FA Youth Cup (maio de 2022). Estreia no time principal em abril de 2022. Primeiro gol na Premier League em novembro de 2022, nos acréscimos, contra o Fulham.
-- **Auge:** bicicleta contra o Everton em novembro de 2023, que ganhou o Prêmio Puskás. Gol na final da Copa da Inglaterra contra o City em maio de 2024 (vitória por 2 a 1). No grupo campeão da Copa América 2024, com 1 jogo.
-- **Valor:** de €5 milhões (novembro de 2022) para €50 milhões cerca de dois anos depois. Hoje vale €22,5 milhões (Transfermarkt, via A Bola).
-- **Atrasos e conselhos:** advertências por atrasos na pré-temporada na Ásia em 2022, conselhos de Bruno e Lisandro, gols recriados com o iShowSpeed e curtidas em críticas aos técnicos. Tudo segundo o Daily Mail. **Reportagem, não confirmada pelo jogador.**
-- **Vini Jr.:** comentou "melhor jogador do mundo" num post dele em maio de 2024, o que gerou críticas na Argentina. Já tinha sido criticado por chamar o Cristiano de melhor do mundo e imitar as comemorações dele.
-- **Amorim:** Garnacho ignorou instruções contra o Plzeň (dezembro de 2024) e ficou fora do clássico contra o City. Contra o Ipswich (fevereiro de 2025), foi direto para o vestiário e teve que pagar um jantar ao elenco (confirmado pelo Amorim).
-- **Líderes do vestiário:** Bruno, Casemiro e Maguire o confrontaram pelo comportamento "egocêntrico", segundo o The Sun. **Reportagem.**
-- **Final da Liga Europa:** maio de 2025, derrota por 1 a 0 para o Tottenham. Ele jogou cerca de 20 minutos e reclamou à TyC Sports. O irmão Roberto disse que ele foi "jogado aos leões" (o original fala em "thrown under the bus").
-- **Afastamento:** discussão com o Amorim três dias depois e separação do elenco, segundo o Daily Mail. O vídeo empurrando um torcedor que perguntou "Messi ou Cristiano" foi de meados de 2025.
-- **Venda:** o United pedia €80 milhões ao Napoli e vendeu ao Chelsea por cerca de €46 milhões (£40 milhões) em agosto de 2025.
+- **Istambul:** em novembro de 2026, Galatasaray x Aston Villa. Emery relacionou dois goleiros reservas e deixou uma vaga sobrando no banco. A frase dele foi traduzida da coletiva (FourFourTwo / Sports Mole).
+- **Origem:** Madri, pai espanhol e mãe argentina. Passou por Getafe e Atlético. Foi para o United em 2020, por cerca de £420 mil.
+- **Base e estreia:** final da FA Youth Cup em maio de 2022 contra o Nottingham Forest, com público recorde de cerca de 67 mil e dois gols dele. Estreou no time principal em abril de 2022, contra o Chelsea, num jogo com gol do Cristiano.
+- **Primeiro gol:** novembro de 2022, Real Sociedad 0 x 1 United, com assistência do Cristiano. Comemorou como ele e postou agradecendo ao "ídolo".
+- **Atitude:** fora de amistosos da pré-temporada por atrasos, segundo a imprensa inglesa. Bruno disse na TV que a atitude dele na pré-temporada não era a melhor.
+- **Entrevista do Cristiano:** com Piers Morgan, em novembro de 2022. Disse que os jovens "não são como a minha geração" e que escutam, "mas temos dois ouvidos". Elogiou Dalot, Lisandro e Casemiro. O contrato foi rescindido em 22 de novembro de 2022, 19 dias depois do passe. **Atenção:** o vídeo de referência diz que o Cristiano previu que os jovens "não teriam carreiras longas". Não encontrei registro dessa frase, então ela ficou fora.
+- **Ascensão:**
+  - Copa da Liga em fevereiro de 2023.
+  - Bicicleta contra o Everton em novembro de 2023, que ganhou o Puskás.
+  - Scholes chamou Garnacho e Antony de "egoístas" em dezembro de 2023.
+  - Em abril de 2024, curtidas em críticas ao ten Hag, seguidas de pedido de desculpas.
+  - Final da Copa da Inglaterra em maio de 2024: Garnacho e Mainoo foram os primeiros adolescentes a marcar numa final desde o Cristiano.
+- **Argentina:** jogou pela Espanha sub-18. Di María deu o conselho em janeiro de 2024 (A Bola). Comentário no post do Vini Jr. em maio de 2024. Titular em um jogo da Copa América 2024, contra o Peru. Respondeu com uma foto à acusação de ter ignorado o Messi.
+- **Amorim:**
+  - Gol sem comemoração contra o Leicester em novembro de 2024, explicado pelo Bruno (ESPN).
+  - Fora do clássico contra o City em dezembro de 2024.
+  - Ipswich em fevereiro de 2025: substituído aos 43 minutos, foi direto para o túnel e pagou o jantar.
+  - O Cristiano saiu antes do fim contra o Tottenham em outubro de 2022.
+  - Confronto dos líderes do vestiário, segundo o The Sun. **Reportagem.**
+- **Bilbao:** maio de 2025, derrota por 1 a 0. Mount começou jogando e Garnacho entrou aos 71 minutos. Houve o desabafo e o post do irmão. A frase "é melhor rezar…" é do Daily Mail (**reportagem**). Foi para o grupo dos afastados e depois para o Chelsea em agosto de 2025, por cerca de £40 milhões, com contrato até 2032.
 - **Chelsea:**
-  - Ruggeri o criticou na ESPN/TNT Argentina (outubro de 2025).
-  - Maresca: "não treinava 100%" (novembro de 2025).
-  - Atalanta 2 x 1 Chelsea (dezembro de 2025), com a resposta do De Ketelaere.
-  - Chelsea 0 x 1 United (abril de 2026): 15 bolas perdidas, bronca do Palmer e cobrança no intervalo, segundo o The Sun.
-  - Temporada: 43 jogos e 8 gols, 1 deles na Premier League (Wikipedia).
-- **2026:**
-  - Xabi Alonso contratado pelo Chelsea em maio.
-  - Cortado da lista final da Argentina para a Copa. Não jogava pela seleção havia mais de 18 meses, e a comissão o achava "seguro demais", segundo a beIN.
-  - Emprestado ao Villa em julho, com obrigação de compra de €51 milhões condicionada a metas.
-  - 7 jogos e 95 minutos (34 na Premier League) até o fim de novembro.
-  - Fora da lista contra o Galatasaray, com a frase do Emery.
-  - Contrato com o Chelsea até 2032. Sondagens da Arábia Saudita (Fabrizio Romano) e do Getafe (Christian Vaquero).
-- **A frase da thumbnail:** não há registro de o Garnacho ter dito "sou melhor que o Messi". O roteiro deixa isso claro no gancho.
+  - Maresca em novembro de 2025.
+  - Atalanta 2 x 1 Chelsea em dezembro de 2025, com a resposta do De Ketelaere.
+  - Chelsea 0 x 1 United em abril de 2026: 15 bolas perdidas e cobrança no intervalo, segundo o The Sun.
+  - Entrevista à Sky em abril de 2026: "comecei a fazer umas coisas erradas" e "eu só tinha 20 anos".
+  - 1 gol em 24 jogos de Premier League.
+- **Copa de 2026:**
+  - Garnacho foi cortado na lista final.
+  - Argentina 2 x 1 Inglaterra na semifinal, em julho de 2026.
+  - A Espanha venceu a final na prorrogação.
+  - Rashford, emprestado ao Barcelona, fez 14 gols e 12 assistências, foi campeão e convocado pela Inglaterra.
+  - Mainoo não teve nenhum jogo como titular na Premier League com o Amorim em 2025-26, virou titular com o Carrick e foi convocado.
+- **Hoje:**
+  - Empréstimo ao Villa em julho de 2026, com obrigação de compra ligada ao número de jogos.
+  - 7 jogos, todos saindo do banco, com cerca de 96 minutos.
+  - O Villa quer evitar a compra (FourFourTwo).
+  - Sondagens da Arábia Saudita (Fabrizio Romano) e do Getafe (jornalista Christian Vaquero, via Football365). **O interesse do Getafe vem de uma única fonte.**
 
 ## Fontes
 
+- [FourFourTwo — Emery e Istambul](https://www.fourfourtwo.com/person/player/aston-villa-manager-unai-emery-drops-humiliating-update-on-alejandro-garnacho)
+- [Sports Mole — situação do empréstimo](https://www.sportsmole.co.uk/football/aston-villa/transfer-talk/news/how-may-chelsea-consider-ending-garnachos-deflating-aston-villa-loan-stint_610000.html)
 - [Wikipedia — Alejandro Garnacho](https://en.wikipedia.org/wiki/Alejandro_Garnacho)
-- [Soccerway — o relatório por trás da saída do United (Daily Mail)](https://pt.soccerway.com/noticias/futebol-premier-league-o-relatorio-secreto-com-conflitos-e-sancoes-por-tras-da-saida-de-garnacho-do-united/n1xBGKge)
-- [GOAL — líderes do United confrontaram o Garnacho (The Sun)](https://www.goal.com/en/lists/man-utd-leadership-group-intervention-alejandro-garnacho-selfish-attitude-before-exile-chelsea-exit/blt3d41496d0bb676aa)
-- [theScore — jantar pago após o jogo contra o Ipswich](https://www.thescore.com/news/3229483/sms:)
-- [GOAL — desabafo após a final e post do irmão](https://www.goal.com/en-gb/lists/alejandro-garnacho-hits-out-europa-league-final-defeat-man-utd-brother-rages-ruben-amorim/bltd697e82f4df02fd7)
-- [Soccerway — empurrão no torcedor](https://es.soccerway.com/noticias/futbol-premier-league-garnacho-pierde-los-papeles-con-un-aficionado-al-ser-preguntado-entre-ronaldo-y-messi/2s87VfnL)
+- [Sky Sports — primeiro gol, passe do Cristiano](https://www.skysports.com/football/news/26806/12737330/real-sociedad-0-1-manchester-united-alejandro-garnachos-first-senior-goal-in-vain-as-hosts-top-europa-league-group)
+- [442 — crítica do Bruno à atitude](https://442.perfil.com/noticias/futbol/garnacho-le-dio-la-victoria-al-manchester-united-pero-una-figura-del-equipo-lo-critico.phtml)
+- [Sports Mole — entrevista do Cristiano sobre os jovens](https://www.sportsmole.co.uk/football/man-utd/news/cristiano-ronaldo-young-players-in-modern-football-do-not-listen_499852.html)
+- [Football365 — Scholes: "egoístas"](https://www.football365.com/news/scholes-selfish-man-utd-pair-foiling-big-worry-champions-league-exit)
+- [Outlook India — primeiros adolescentes desde o Cristiano](https://www.outlookindia.com/sports/football/fa-cup-final-manchester-derby-uniteds-alejandro-garnacho-kobbie-mainoo-first-teenagers-to-score-in-title-clash-since-cristiano-ronaldo)
+- [A Bola — conselho do Di María](https://www.abola.pt/noticias/di-maria-deixa-conselho-a-garnacho-nao-festejaria-como-cristiano-2024013020081454377)
 - [Canal 26 — comentário no post do Vini Jr.](https://www.canal26.com/deportes/nueva-polemica-con-garnacho-definio-a-un-brasileno-como-el-mejor-jugador-del-mundo--374145)
-- [Yardbarker — Ruggeri](https://www.yardbarker.com/soccer/articles/someone_has_to_enzo_maresca_urged_to_bring_full_of_himself_chelsea_star_back_down_to_earth/s1_15956_42991663)
+- [GOAL — foto com o Messi](https://www.goal.com/en/lists/alejandro-garnacho-responds-accusation-ignored-lionel-messi-copa-america-final-argentina-man-utd-winger-labelled-proper-cristiano-ronaldo-fanboy/blt96c99e6bbf94eea3)
+- [ESPN — gol sem comemoração contra o Leicester](https://global.espn.com/football/story/_/id/42308351/man-united-bruno-fernandes-explains-alejandro-garnacho-non-celebration)
+- [theScore — jantar após o jogo contra o Ipswich](https://www.thescore.com/news/3229483/sms:)
+- [GOAL — líderes do United (The Sun)](https://www.goal.com/en/lists/man-utd-leadership-group-intervention-alejandro-garnacho-selfish-attitude-before-exile-chelsea-exit/blt3d41496d0bb676aa)
+- [GOAL — desabafo após a final](https://www.goal.com/en-gb/lists/alejandro-garnacho-hits-out-europa-league-final-defeat-man-utd-brother-rages-ruben-amorim/bltd697e82f4df02fd7)
+- [Sports Mole — "é melhor rezar" (Daily Mail)](https://www.sportsmole.co.uk/football/man-utd/transfer-talk/news/you-better-pray-amorim-slams-garnacho-in-heated-outburst-in-front-of-man-united-squad_573678.html)
 - [GOAL — Maresca](https://www.goal.com/en-au/lists/enzo-maresca-fires-shots-man-utd-alejandro-garnacho-chelsea-main-message/bltcde078f65c4aecad)
-- [GOAL — De Ketelaere e a Atalanta](https://www.goal.com/en-in/lists/charles-de-ketelaere-roasts-alejandro-garnacho-pre-match-dig-atalanta-chelsea-shock-champions-league-defeat/blt0761d8447899471a)
-- [GOAL — cobrança dos companheiros no Chelsea (The Sun)](https://www.goal.com/en-us/lists/chelsea-players-confronted-alejandro-garnacho-man-utd-premier-league/blt0b914da0c3ab8851)
-- [ESPN — Xabi Alonso no Chelsea](https://www.espn.com/soccer/story/_/id/48789151)
-- [World Soccer Talk — fora da Copa de 2026](https://worldsoccertalk.com/world-cup/why-alejandro-garnacho-is-missing-the-2026-world-cup-for-argentina/)
-- [A Bola — fora da lista do Villa, valor de mercado](https://www.abola.pt/noticias/em-declinio-riscado-por-unai-emery-apos-ser-rejeitado-por-amorim-e-xabi-alonso-2026112517574157750)
-- [LiveScore — 95 minutos pelo Villa e sondagens sauditas](https://www.livescore.com/en/news/football/premier-league/chelsea-receive-alejandro-garnacho-enquiries-and-it-sums-his-downfall-up-the-pride-of-london/)
-- [Football365 — 7 jogos, contrato até 2032, Getafe](https://www.football365.com/news/alejandro-garnacho-chelsea-aston-villa-getafe-january-2027-transfer)
+- [GOAL — De Ketelaere](https://www.goal.com/en-in/lists/charles-de-ketelaere-roasts-alejandro-garnacho-pre-match-dig-atalanta-chelsea-shock-champions-league-defeat/blt0761d8447899471a)
+- [GOAL — cobrança no Chelsea (The Sun)](https://www.goal.com/en-us/lists/chelsea-players-confronted-alejandro-garnacho-man-utd-premier-league/blt0b914da0c3ab8851)
+- [Sky Sports — "comecei a fazer umas coisas erradas"](https://www.skysports.com/football/news/12040/13530397/alejandro-garnacho-opens-up-on-manchester-united-exit-saying-he-regrets-the-way-he-left-club)
+- [World Soccer Talk — fora da Copa](https://worldsoccertalk.com/world-cup/why-alejandro-garnacho-is-missing-the-2026-world-cup-for-argentina/)
+- [Telemundo — Argentina 2 x 1 Inglaterra](https://www.telemundo.com/noticias/noticias-telemundo/internacional/live-blog/argentina-vs-inglaterra-semifinal-mundial-2026-rcna587668)
+- [Folha de Pernambuco — Espanha campeã na prorrogação](https://www.folhape.com.br/esportes/espanha-argentina-copa-do-mundo/501341/)
+- [FC Barcelona — Rashford na Copa](https://www.fcbarcelona.com/en/news/4507984/marcus-rashford-going-to-the-world-cup-with-england)
+- [SI — Mainoo e Carrick](https://www.si.com/soccer/the-curious-case-kobbie-mainoo-2026-world-cup)
+- [Football365 — contrato até 2032, Getafe](https://www.football365.com/news/alejandro-garnacho-chelsea-aston-villa-getafe-january-2027-transfer)
+- [LiveScore — sondagens sauditas](https://www.livescore.com/en/news/football/premier-league/chelsea-receive-alejandro-garnacho-enquiries-and-it-sums-his-downfall-up-the-pride-of-london/)

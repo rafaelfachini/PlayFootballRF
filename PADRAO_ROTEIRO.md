@@ -35,7 +35,8 @@ Use este documento como prompt ou checklist em qualquer chat novo.
 - Detalhes da técnica na seção 4 (Retenção).
 
 ### Corpo
-- Estrutura clara: **lista numerada** ("X motivos", "X casos", "X curiosidades") ou **blocos narrativos em ordem cronológica**.
+- Estrutura clara: **lista numerada** ("X motivos", "X casos", "X curiosidades") ou **capítulos narrativos em ordem cronológica**.
+- **Qual escolher:** lista numerada para polêmicas e casos soltos (ex.: "19 polêmicas do Neymar"). Capítulos narrativos para **biografias de ascensão e queda** (ex.: Garnacho, Musiala): a lista transforma a história num dossiê de acusações, e o capítulo cria envolvimento com o personagem. Ver "Biografias de ascensão e queda" na seção 4.
 - Sequência típica de um caso: quem ele era → a virada ("o problema não é X, é Y") → como tudo começou → o problema em si → o dinheiro/interesses → a polêmica → quem apoiou → o futuro.
 - **Retenção:** viradas ("só que…", "e aí veio o pior"), frases de suspense no fim de cada bloco ("É aqui que o caso deixa de ser médico. E fica sombrio.").
 - **Datas na narração: só mês e ano**, no máximo. Nada de dia ("em abril de 2025", não "em 13 de abril").
@@ -71,7 +72,7 @@ Técnicas tiradas do manual interno de produção do MrBeast (vazado em 2024), d
 - **Começar pelo fim (in medias res):** abrir no ponto mais baixo ou mais chocante da história (ex.: "o Villa levou dois goleiros reservas e deixou ele de fora") e só depois voltar ao começo. O vídeo então "volta pro começo" no clímax, fechando o círculo.
 - **Contraste brutal:** colocar lado a lado o auge e a queda na mesma frase ("dois anos antes, tinha feito o gol mais bonito do mundo").
 - **Cumprir a promessa da thumbnail e do título logo no gancho.** Se a thumbnail sugere algo, o gancho trata disso (e corrige com honestidade se for exagero). Quem se sente enganado sai nos primeiros segundos.
-- **Mapa do vídeo:** dizer o que vem pela frente ("os cinco erros…") para o espectador saber que tem um caminho e querer chegar ao último item.
+- **Mapa do vídeo:** dizer o que vem pela frente para o espectador saber que tem um caminho. Em lista: "os cinco erros…". Em narrativa: apresentar o **fio condutor** ("essa queda começa com um aviso").
 - **Duas promessas abertas no gancho**, pagas em momentos diferentes: uma no meio do vídeo (ex.: "o dia em que os companheiros enquadraram ele") e uma no final (ex.: "um detalhe que fecha a história como roteiro de filme").
 
 ### Ao longo do vídeo
@@ -84,6 +85,32 @@ Técnicas tiradas do manual interno de produção do MrBeast (vazado em 2024), d
 - **Ironia e padrão:** mostrar que o mesmo erro se repete em contextos diferentes ("No United, foram os líderes. No Chelsea, de novo os companheiros. O clube mudou. O problema, não.").
 - **Frases curtas e pausas** nos momentos de tensão. As pausas também servem de ponto para anúncio (ver `CLAUDE.md`).
 - **Uma ideia por frase.** Números arredondados ou com contexto ("menos da metade do que já valeu") são mais fáceis de lembrar do que números soltos.
+
+### Biografias de ascensão e queda
+
+Regras tiradas da análise de um vídeo viral sobre o Garnacho (dezembro de 2026), comparado com o primeiro roteiro do canal sobre o mesmo tema.
+
+- **Fio condutor único.** Escolher **uma ideia** que amarra a vida inteira do personagem e apresentá-la no gancho (ex.: o aviso do ídolo que ele não escutou). Cada capítulo volta a ela com uma frase, e o final a transforma na tese. Sem fio condutor, o vídeo vira uma lista de acontecimentos.
+- **Personagem com desejo.** Cada capítulo começa dizendo o que o personagem **quer** naquele momento ("ele quer ser o novo herói de Old Trafford"). Desejo + obstáculo é o que faz o público torcer, mesmo por um personagem que erra.
+- **Fórmula do capítulo** (cerca de 1 min cada):
+  1. Abertura: o desejo ou a pergunta do capítulo.
+  2. Fatos concretos: mês/ano, adversário, minuto, frase de quem disse.
+  3. Frase-resumo: "Em um ano, ele foi de herói de Wembley pro grupo dos encostados."
+  4. Virada + gancho para o próximo: "Só que, naquele verão…"
+- **Subida e queda alternadas, não uma descida reta.** Mostrar o auge em detalhe e os momentos de redenção parcial (pediu desculpas, ganhou um título, foi elogiado). Cada recaída dói mais porque veio depois de uma esperança.
+- **Narrar no presente.** "Ele nasce em Madri", "o Cristiano dá o passe". O presente histórico deixa a cena viva. Datas continuam só com mês e ano.
+- **Provar o rótulo do título.** Se o título diz "fominha", "egoísta" ou "arrogante", o roteiro precisa mostrar **quem disse** e **o que aconteceu em campo**. Um adjetivo sem prova parece ataque gratuito.
+- **Personagem-espelho.** Comparar com alguém que passou pela mesma situação e reagiu diferente (ex.: Rashford e Mainoo, afastados pelo mesmo técnico, foram pra Copa; o Garnacho não). É a forma mais forte de mostrar que a escolha foi dele.
+- **Ironias de destino** valem um bloco: o país que ele recusou foi campeão do mundo contra a seleção que ele escolheu.
+- **Callbacks visuais e verbais:** repetir um gesto ou uma cena em contextos diferentes (o pulo do Cristiano na bicicleta, a saída pelo túnel, o Casemiro elogiado pelo ídolo dando o aviso anos depois).
+- **Confissão do personagem perto do fim**, se existir ("comecei a fazer umas coisas erradas"). Ela humaniza e prepara a tese com dois lados.
+- **Final retoma o fio condutor** e termina com um desafio aberto ("ainda dá tempo de provar que o ídolo estava errado").
+
+### Usando vídeos virais como referência
+
+- Estudar a **estrutura** (divisão em capítulos, ganchos, fio condutor), **nunca traduzir ou copiar frases**. O texto é sempre escrito do zero.
+- **Verificar cada fato do vídeo de referência.** Vídeos virais também exageram: no caso do Garnacho, a "previsão" do Cristiano de que os jovens "não teriam carreiras longas" não foi encontrada em nenhuma fonte e ficou fora do roteiro.
+- Registrar no PADRÃO o que foi aprendido, como nesta seção.
 
 ### O final
 - **O maior payoff fica por último** (o detalhe prometido no gancho).
@@ -159,6 +186,12 @@ O plano de edição é feito na montagem, seguindo o `CLAUDE.md` e o áudio grav
 - [ ] Datas só com mês e ano na narração
 - [ ] Gancho começa no ponto mais forte da história e cumpre a promessa da thumbnail
 - [ ] Mapa do vídeo + duas promessas abertas, ambas pagas
+- [ ] Biografia: fio condutor no gancho, em cada capítulo e na tese
+- [ ] Biografia: desejo do personagem no início de cada capítulo, frase-resumo e gancho no fim
+- [ ] Rótulo do título provado (quem disse + o que aconteceu)
+- [ ] Personagem-espelho ou ironia de destino, se houver
+- [ ] Narração no presente histórico
+- [ ] Fatos de vídeos de referência verificados um a um; nenhuma frase copiada
 - [ ] Blocos ligados por "mas/então", em escada de intensidade
 - [ ] Re-ganchos por volta de 3 e 6 minutos
 - [ ] Tese com dois lados
