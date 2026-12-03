@@ -27,7 +27,8 @@ def load(p):
     return np.frombuffer(raw, np.int16).astype(np.float32) / 32768
 
 
-def silences(a, thr_db=-40, min_len=0.08):
+def silences(a, thr_db=-62, min_len=0.08):
+    # -62 dB: o silêncio real do ElevenLabs fica perto de -75 dB; o "s" final das palavras decai até ~-55 dB e não pode ser cortado
     h = int(SR * HOP); n = len(a) // h
     db = 20 * np.log10(np.sqrt(np.mean(a[: n * h].reshape(n, h) ** 2, axis=1)) + 1e-9)
     q = db < thr_db; res, i = [], 0
@@ -54,27 +55,29 @@ for k, s in enumerate(cfg["segmentos"]):
         st = sil[0][1] - 0.04 if sil and sil[0][0] <= 0.02 else 0.0
     else:
         c = [x for x in sil if de - 0.9 <= x[1] <= de + 0.15]
-        st = (max(c, key=lambda x: x[1])[1] - 0.04) if c else de - 0.03
+        st = (max(c, key=lambda x: x[1])[1] - 0.06) if c else de - 0.03
     # fim: começo do silêncio perto de "ate" (ou fim do arquivo)
     ate = s.get("ate")
     if ate is None:
-        en = sil[-1][0] + 0.06 if sil and sil[-1][1] >= dur - 0.03 else dur
+        en = min(sil[-1][0] + 0.12, dur) if sil and sil[-1][1] >= dur - 0.03 else dur
     else:
         c = [x for x in sil if ate - 1.2 <= x[0] <= ate + 0.1]
-        en = (max(c, key=lambda x: x[0])[0] + 0.06) if c else ate - 0.03
+        en = (max(c, key=lambda x: x[0])[0] + 0.12) if c else ate - 0.03
     seg = a[int(st * SR): int(en * SR)].copy()
-    # encurta silêncios internos para a pausa padrão (mantém 0,1 s de respiro em cada ponta)
-    inner = [x for x in silences(seg, min_len=0.25)]
-    outp, pos = [], 0.0
+    # encurta silêncios internos para a pausa padrão: mantém o começo e o fim do próprio silêncio (respiro e ambiente
+    # originais) e junta os dois com crossfade, sem inserir silêncio digital (evita estalos)
+    inner = silences(seg, min_len=0.2)
+    xf = int(0.02 * SR); half = cfg["pausa"] / 2
+    outp, pos = [], 0
     for x0, x1 in inner:
-        if x0 < 0.05 or x1 > len(seg) / SR - 0.05: continue
-        if x1 - x0 > cfg["pausa"]:
-            outp.append(seg[int(pos * SR): int((x0 + 0.1) * SR)])
-            outp.append(np.zeros(int(max(cfg["pausa"] - 0.2, 0) * SR), np.float32))
-            pos = x1 - 0.1
-    outp.append(seg[int(pos * SR):])
+        if x0 < 0.05 or x1 > len(seg) / SR - 0.05 or x1 - x0 <= cfg["pausa"] + 0.05: continue
+        a_end = int((x0 + half) * SR); b_start = int((x1 - half) * SR)
+        head = seg[pos:a_end + xf].copy(); tail = seg[b_start:b_start + xf]
+        head[-xf:] = head[-xf:] * np.linspace(1, 0, xf) + tail * np.linspace(0, 1, xf)
+        outp.append(head); pos = b_start + xf
+    outp.append(seg[pos:])
     seg = np.concatenate(outp)
-    fade = int(0.008 * SR); seg[:fade] *= np.linspace(0, 1, fade); seg[-fade:] *= np.linspace(1, 0, fade)
+    fade = int(0.015 * SR); seg[:fade] *= np.linspace(0, 1, fade); seg[-fade:] *= np.linspace(1, 0, fade)
     pieces.append(seg)
     gap = s.get("pausa_depois", cfg["pausa"]) if k < len(cfg["segmentos"]) - 1 else cfg["final"]
     pieces.append(np.zeros(int(gap * SR), np.float32))
