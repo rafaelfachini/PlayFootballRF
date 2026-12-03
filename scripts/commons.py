@@ -21,8 +21,11 @@ api = "https://commons.wikimedia.org/w/api.php?" + urllib.parse.urlencode({
     "gsrnamespace": 6, "gsrlimit": n * 3, "prop": "imageinfo", "iiprop": "url|size|extmetadata", "iiurlwidth": 1280})
 pages = sorted(get(api).get("query", {}).get("pages", {}).values(), key=lambda p: p.get("index", 0))
 meta_path = os.path.join(out, "credits.jsonl")
+seen = {json.loads(l)["title"] for l in open(meta_path)} if os.path.exists(meta_path) else set()
 got = 0
 for p in pages:
+    if p["title"] in seen:  # a mesma foto já veio de outra busca
+        continue
     ii = p["imageinfo"][0]
     if ii["width"] < 1200 or ii["width"] < ii["height"]:
         continue

@@ -16,4 +16,13 @@ Arquivos em `audio/rafa_v2/`. Edições pedidas pelo Rafa (tempos do Whisper; os
   6. `parte_06` de "O Garnátcho copiou a bicicleta" (~46,2 s) até o fim
 - **Parte 7:** `corr_07_inicio` ("Final da Liga Europa, contra o Tóterram.") + `parte_07` a partir de "Se o United ganha…" (~11,2 s).
   O começo da `parte_07` ("Dois anos antes…" e o primeiro "Final da Liga Europa") não entra.
-- Partes 8 em diante: aguardando.
+
+- **Partes 8 e 9:** inteiras.
+- **Parte 10** (`parte_10`): até "um clube perguntou por ele." (pausa de 1,8 s para anúncio), depois "O Rretáfe… ainda criança.";
+  "Então, ele destruiu a própria carreira?" vem da correção `corr_10_entao` (19_06_19, "E então, ele destruiu a própria carreira?");
+  segue a `parte_10` de "Tem os dois lados" até "que ajuda muito."; o "Então é isso. Fui!" vem da correção `corr_10_final` (19_05_28).
+
+Montagem: `python3 scripts/montar_edicao.py deliverables/garnacho_narracao_rafa_config.json audio/garnacho_narracao_v2.mp3`
+→ **9:21**, pausas de ~0,3 s entre frases, 0,6 s entre blocos, 1,8 s nas pausas para anúncio (depois de "ele não copiou", "não ouve",
+"vence na prorrogação" e "perguntou por ele"), 1,3 s depois de "própria carreira?" e antes do "Fui!", 1 s de silêncio no fim.
+Conferido pela transcrição: todas as frases na ordem certa, nenhuma repetida, nenhum trecho descartado sobrando.

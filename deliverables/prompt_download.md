@@ -21,11 +21,13 @@ Preciso baixar o material do vídeo do Garnacho do canal PlayFootballRF e subir 
    - Conferência de marca d'água: para cada corte, extraia 3 quadros (início, meio e fim) com ffmpeg e olhe os 4 cantos ampliados
      (logo de canal, bug de TV, placar, legenda embutida, botão de inscrever, marca de app de edição). Se algum corte tiver, apague o
      arquivo, tire a entrada dele do manifest.json e me avise o número. Não procure substituto por conta própria.
+     Exceção: os cortes 21, 22 e 23 são lances de transmissão escolhidos de propósito; neles o escudo ou placar no canto é esperado
+     (vai sair com recorte na edição). Só descarte esses se houver marca d'água no meio da imagem.
 
 4. Baixe as fotos livres:
    python3 scripts/baixar_fotos.py
-   As fotos têm que ser predominantemente do Garnacho (United, Argentina, Chelsea e Aston Villa). Abra cada foto nova em images/ e confira se mostra a pessoa certa: Garnacho (arquivos garnacho_*) e, só como apoio, Cristiano Ronaldo, Bruno Fernandes, Casemiro, Harry Maguire, Diogo Dalot, Lisandro Martínez, Paul Scholes, Ángel Di María, Rúben Amorim, Enzo Maresca, Cole Palmer, Unai Emery e Piers Morgan. Apague as erradas (por exemplo, uma foto "do Garnacho" em que ele não aparece ou aparece pequeno no fundo) e remova a linha delas de images/credits.jsonl.
-   Se ficarem menos de 10 fotos do Garnacho, busque mais com: python3 scripts/commons.py images "Garnacho <clube ou ano>" 2 garnacho_extra
+   As fotos têm que ser predominantemente do Garnacho (United, Argentina, Chelsea e Aston Villa): neste vídeo elas cobrem vários momentos que ficaram sem vídeo, então quanto mais fotos boas dele, melhor (meta: 20 ou mais). Abra cada foto nova em images/ e confira se mostra a pessoa certa: Garnacho (arquivos garnacho_*) e, só como apoio, Cristiano Ronaldo, Bruno Fernandes, Casemiro, Harry Maguire, Diogo Dalot, Lisandro Martínez, Paul Scholes, Ángel Di María, Rúben Amorim, Enzo Maresca, Cole Palmer, Unai Emery e Piers Morgan. Apague as erradas (por exemplo, uma foto "do Garnacho" em que ele não aparece ou aparece pequeno no fundo) e remova a linha delas de images/credits.jsonl.
+   Se ficarem menos de 20 fotos do Garnacho, busque mais com: python3 scripts/commons.py images "Garnacho <clube, seleção ou ano>" 3 garnacho_extraN (troque N a cada busca; o script já pula fotos repetidas). Descarte fotos em que ele aparece pequeno, de costas ou cortado.
    Para quem ficar sem foto, rode de novo com outra busca: python3 scripts/commons.py images "<nome> <clube ou ano>" 1 <prefixo>. Não use fotos que não sejam da Wikimedia Commons com licença CC ou domínio público.
 
 5. Prints (se você tiver um navegador que eu possa acompanhar; senão, me peça para eu tirar e salvar). Salve em images/ em PNG, tela cheia, sem barra do navegador:
