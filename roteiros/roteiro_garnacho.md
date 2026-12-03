@@ -16,23 +16,23 @@ Só que essa queda não começa com uma briga. Começa com um aviso. A maior ref
 
 **BLOCO 2 — O MENINO QUE QUERIA SER O CRISTIANO**
 
-Desde criança, o Garnacho tem um ídolo. E o ídolo veste vermelho.
+Vamos entender como tudo isso começou.
 
-Ele nasce em Madri, de pai espanhol e mãe argentina, joga no Getafe e na base do Atlético. Mas o sonho dele é um só: ser o próximo Cristiano Ronaldo.
+Garnacho nasceu em Madri, de pai espanhol e mãe argentina, jogou no Getafe e na base do Atlético. Mas o sonho dele era um só: ser o próximo Cristiano Ronaldo.
 
-Com 16 anos, o Manchester United leva o garoto pra Inglaterra. Com 17, ele estreia no time principal. No mesmo jogo em que o Cristiano marca.
+Com 16 anos, o Manchester United levou o garoto pra Inglaterra. Com 17, ele estreia no time principal. No mesmo jogo em que o Cristiano marcou um gol.
 
-Com 18, chega a noite que ele esperou a vida inteira. Liga Europa, contra a Real Sociedad. O Cristiano dá o passe… e o Garnacho faz o primeiro gol pelo United. Comemora imitando o ídolo e escreve nas redes: obrigado, ídolo.
+Com 18, chega a noite que ele esperou a vida inteira. Liga Europa, contra a Real Sociedad. O Cristiano dá o passe… e o Garnacho faz o primeiro gol pelo United. Comemora imitando o papai Cris e escreve nas redes: obrigado, ídolo.
 
 Só que, depois desse jogo, o Bruno Fernandes solta na TV: no começo da temporada, a atitude do garoto não era das melhores.
 
-E duas semanas depois, o ídolo diz uma frase que vai perseguir o Garnacho pelos anos seguintes.
+E duas semanas depois, CR7 diz uma frase que vai perseguir o Garnacho pelos anos seguintes.
 
 **BLOCO 3 — O AVISO**
 
 O Cristiano dá uma entrevista explosiva ao jornalista Piers Morgan. Fala mal do clube, do técnico… e dos jovens.
 
-Diz que os garotos de hoje não são como a geração dele. Que eles escutam os conselhos… mas que a gente tem dois ouvidos. Ou seja: entra por um e sai pelo outro.
+Diz que os garotos de hoje não são como a geração dele. Que eles escutam os conselhos, mas entram por um ouvido e saem pelo outro.
 
 Quando perguntam quais jovens do United ele admira, o Cristiano cita três: Dalot, Lisandro Martínez e Casemiro. O Garnacho não está na lista.
 
