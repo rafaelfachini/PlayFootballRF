@@ -6,6 +6,7 @@ config.json:
 {
   "pausa": 0.3,                      # silêncios internos maiores que isso viram 0,3 s
   "final": 1.0,                      # silêncio depois da última fala
+  "velocidade": 1.025,               # opcional: acelera sem mudar o tom (rubberband, alta qualidade para voz)
   "segmentos": [
     {"arquivo": "audio/rafa_v2/parte_01.mp3", "de": 0, "ate": 34.04, "pausa_depois": 0.3},
     ...
@@ -79,7 +80,8 @@ for k, s in enumerate(cfg["segmentos"]):
     seg = np.concatenate(outp)
     fade = int(0.015 * SR); seg[:fade] *= np.linspace(0, 1, fade); seg[-fade:] *= np.linspace(1, 0, fade)
     pieces.append(seg)
-    gap = s.get("pausa_depois", cfg["pausa"]) if k < len(cfg["segmentos"]) - 1 else cfg["final"]
+    vel = cfg.get("velocidade", 1.0)
+    gap = s.get("pausa_depois", cfg["pausa"]) if k < len(cfg["segmentos"]) - 1 else cfg["final"] * vel  # o silêncio final fica com 1 s depois de acelerar
     pieces.append(np.zeros(int(gap * SR), np.float32))
     log.append(dict(arquivo=f, de=round(st, 2), ate=round(en, 2), pausa_depois=gap))
     print(f"{k+1:02d} {f.split('/')[-1]:24s} {st:6.2f}–{en:6.2f}  pausa {gap}", flush=True)
@@ -87,6 +89,6 @@ for k, s in enumerate(cfg["segmentos"]):
 y = np.concatenate(pieces)
 pcm = (np.clip(y, -1, 1) * 32767).astype(np.int16).tobytes()
 subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "s16le", "-ar", str(SR), "-ac", "1", "-i", "-",
-                "-af", "loudnorm=I=-16:TP=-1.5:LRA=11", "-ar", str(SR), "-b:a", "192k", out], input=pcm, check=True)
-json.dump(dict(duracao=round(len(y) / SR, 2), segmentos=log), open(out + ".json", "w"), ensure_ascii=False, indent=1)
-print("duração", round(len(y) / SR, 1), "s")
+                "-af", (f"rubberband=tempo={cfg['velocidade']}:pitchq=quality:window=short:formant=preserved," if cfg.get("velocidade", 1.0) != 1.0 else "") + "loudnorm=I=-16:TP=-1.5:LRA=11", "-ar", str(SR), "-b:a", "192k", out], input=pcm, check=True)
+json.dump(dict(duracao=round(len(y) / SR / cfg.get("velocidade", 1.0), 2), velocidade=cfg.get("velocidade", 1.0), segmentos=log), open(out + ".json", "w"), ensure_ascii=False, indent=1)
+print("duração", round(len(y) / SR / cfg.get("velocidade", 1.0), 1), "s")
