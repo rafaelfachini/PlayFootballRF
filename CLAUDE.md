@@ -69,6 +69,8 @@
   dentro de retângulos e faixas.
 
 ## Áudio
+- Narração gerada no ElevenLabs com a voz clonada do Rafa: seguir `REGRAS_VOZ.md` (configuração, escolha da versão
+  comparando com a voz real e as regras de pronúncia do Rafa). A narração é enviada ao Rafa antes da edição.
 - Encurtar as pausas da narração para ~0,3 s, deixando o vídeo dinâmico, mas manter as pausas dramáticas pedidas
   (ex.: depois de uma pergunta como "Será que virou?" e antes do "Fui!" final, ~1 s a mais).
 - Deixar 1 s de silêncio depois da última fala; a música termina com fade-out de 4 s.
@@ -80,3 +82,8 @@
   só aparecem assim). Não usar vídeo de agência de notícias nem gravação de tela de transmissão (placar/bug de TV na tela).
 - Antes de aprovar, gerar folha de contato de todas as cenas (início, meio e fim de cada uma) e conferir cada item destas
   regras e do roteiro (cards pedidos, imagens sugeridas, proporções 75/15/10, regras FIFA/guerra). Só entregar depois disso.
+
+## Regras acrescentadas no vídeo do Garnacho
+- **Vídeos e imagens predominantemente do jogador:** clipes e fotos de outras pessoas (Cristiano, técnicos, companheiros) e de
+  estádios só quando a fala cita alguém, como apoio curto de no máximo 2 a 3 s. No resto do tempo o jogador fica na tela com
+  card por cima. As fotos do Commons também são, na maioria, do jogador.

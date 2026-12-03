@@ -20,7 +20,7 @@ Só que essa queda não começa com uma briga. Começa com um aviso. A maior ref
 ```text
 Vamo entendê como tudo isso começou.
 
-Garnátcho nasceu em Madri, de pai espanhol e mãe argentina, jogou no Rretáfe e na base do Atlético. Mas o sonho dele era um só: Sê o próximo Cristiano Ronaldo.
+Garnátcho nasceu em Madri, de pai espanhol e mãe argentina, jogou no Rretáfe e na base do Atlético. Mas o sonho dele era um só: sê o próximo Cristiano Ronaldo.
 
 Com 16 anos, o Manchester United levou o garoto pra Inglaterra. Com 17, ele estreia no time principal. No mesmo jogo em que o Cristiano marcou um gol.
 

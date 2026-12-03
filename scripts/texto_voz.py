@@ -26,7 +26,7 @@ P = {"Unai Emery":"Unái Êmeri","Piers Morgan":"Píers Mórgan","Paul Scholes":
 WR = re.compile(r"(?<![\wÀ-ÿ])(" + "|".join(sorted(map(re.escape, W), key=len, reverse=True)) + r")(?![\wÀ-ÿ])", re.I)
 def rep(m):
     w = m.group(0); r = W[next(k for k in W if k.lower() == w.lower())]
-    start = m.start() == 0 or re.search(r"[.!?…:]\s*$", m.string[:m.start()])
+    start = m.start() == 0 or re.search(r"[.!?]\s*$", m.string[:m.start()])
     return r[0].upper() + r[1:] if start or (w[0].isupper() and w.lower() != w and not w.isupper()) else r
 blocks, cur = [], None
 for line in text.split("\n"):
