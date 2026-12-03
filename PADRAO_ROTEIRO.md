@@ -39,7 +39,13 @@ Use este documento como prompt ou checklist em qualquer chat novo.
 - **Qual escolher:** lista numerada para polêmicas e casos soltos (ex.: "19 polêmicas do Neymar"). Capítulos narrativos para **biografias de ascensão e queda** (ex.: Garnacho, Musiala): a lista transforma a história num dossiê de acusações, e o capítulo cria envolvimento com o personagem. Ver "Biografias de ascensão e queda" na seção 4.
 - Sequência típica de um caso: quem ele era → a virada ("o problema não é X, é Y") → como tudo começou → o problema em si → o dinheiro/interesses → a polêmica → quem apoiou → o futuro.
 - **Retenção:** viradas ("só que…", "e aí veio o pior"), frases de suspense no fim de cada bloco ("É aqui que o caso deixa de ser médico. E fica sombrio.").
-- **Datas na narração: só mês e ano**, no máximo. Nada de dia ("em abril de 2025", não "em 13 de abril").
+- **Datas na narração: o mínimo possível.** Referência: o vídeo viral sobre o Garnacho tem **um único ano em 11 minutos**. Data com ano soa como relatório e quebra o ritmo.
+  - Use **marcas relativas**: "dias depois", "duas semanas depois", "um ano depois", "dois anos antes", "no mês seguinte", "no fim da janela".
+  - Use **a idade do personagem** como relógio da história: "com 16 anos", "com 19", "com 22 anos". Mostra o tempo passando e lembra o público de que ele era muito jovem.
+  - Mês sem ano só quando ajuda a cena ("em novembro, contra o Everton…").
+  - **Ano: no máximo 1 ou 2 vezes no vídeo**, e só quando for indispensável. Nunca dia.
+  - Datas completas ficam na **Checagem dos fatos**, não na narração.
+- **Nunca abrir um bloco ou capítulo com data** ("Novembro de 2022. O Cristiano…"). Abra com a cena, o desejo do personagem ou uma pergunta. A ligação de tempo vem no gancho do bloco anterior ("e duas semanas depois…").
 
 ### Tese e payoff
 - Conclusão com **nuance e dois lados**, não só ataque ou só defesa. Exemplos:
@@ -73,6 +79,8 @@ Técnicas tiradas do manual interno de produção do MrBeast (vazado em 2024), d
 - **Contraste brutal:** colocar lado a lado o auge e a queda na mesma frase ("dois anos antes, tinha feito o gol mais bonito do mundo").
 - **Cumprir a promessa da thumbnail e do título logo no gancho.** Se a thumbnail sugere algo, o gancho trata disso (e corrige com honestidade se for exagero). Quem se sente enganado sai nos primeiros segundos.
 - **Mapa do vídeo:** dizer o que vem pela frente para o espectador saber que tem um caminho. Em lista: "os cinco erros…". Em narrativa: apresentar o **fio condutor** ("essa queda começa com um aviso").
+- **Promessas concretas, não vagas.** "Você vai descobrir qual clube perguntou por ele agora" prende mais que "tem um detalhe que parece roteiro de filme". Diga *o que* vai ser revelado, sem revelar a resposta.
+- **Não desarmar a curiosidade no gancho.** Em vez de negar a promessa da thumbnail ("não, ele nunca disse isso"), transforme em mistério honesto ("ele nunca disse… mas fez uma coisa que soou quase igual").
 - **Duas promessas abertas no gancho**, pagas em momentos diferentes: uma no meio do vídeo (ex.: "o dia em que os companheiros enquadraram ele") e uma no final (ex.: "um detalhe que fecha a história como roteiro de filme").
 
 ### Ao longo do vídeo
@@ -183,7 +191,7 @@ O plano de edição é feito na montagem, seguindo o `CLAUDE.md` e o áudio grav
 - [ ] Pesquisa feita e fatos conferidos com fontes atuais
 - [ ] Premissa do pedido verificada
 - [ ] Nenhuma fala inventada; citações curtas e atribuídas
-- [ ] Datas só com mês e ano na narração
+- [ ] Datas: marcas relativas e idade; ano no máximo 1–2 vezes; nenhum bloco abre com data
 - [ ] Gancho começa no ponto mais forte da história e cumpre a promessa da thumbnail
 - [ ] Mapa do vídeo + duas promessas abertas, ambas pagas
 - [ ] Biografia: fio condutor no gancho, em cada capítulo e na tese

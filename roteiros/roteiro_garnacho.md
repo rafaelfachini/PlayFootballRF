@@ -1,36 +1,38 @@
 # COMO UM PONTA FOMINHA DESTRUIU A PRÓPRIA CARREIRA
 
-*Roteiro para a voz clonada (versão 2). Os títulos dos blocos não são lidos. As reticências (…) marcam as pausas dramáticas.*
+*Roteiro para a voz clonada (versão 3). Os títulos dos blocos não são lidos. As reticências (…) marcam as pausas dramáticas.*
 
 ---
 
 **BLOCO 1 — O BANCO VAZIO**
 
-Novembro de 2026. Champions League, em Istambul. O técnico do Aston Villa relaciona dois goleiros reservas… e ainda deixa uma cadeira vazia no banco. Mas não chama um ponta que custou cerca de 40 milhões de libras.
+Um time da Champions League viaja pra Istambul. O técnico relaciona dois goleiros reservas… e ainda deixa uma cadeira vazia no banco. Uma cadeira vazia. Mesmo assim, não chama um ponta que custou cerca de 40 milhões de libras.
 
-Dois anos antes, esse jogador tinha feito o gol mais bonito do mundo. Agora, perde a vaga pra uma cadeira vazia.
+Esse ponta, dois anos antes, tinha feito o gol mais bonito do mundo.
 
-O nome dele é Alejandro Garnacho. E não, ele nunca disse que era melhor que o Messi. Mas, no país do Messi, escolheu comemorar como o Cristiano. E pagou caro por isso.
+O nome dele é Alejandro Garnacho. Ele nunca disse que era melhor que o Messi. Mas fez uma coisa que, no país do Messi, soou quase igual. E pagou caro por isso.
 
 Só que essa queda não começa com uma briga. Começa com um aviso. O próprio ídolo dele avisou o que acontecia com garotos que não escutam. E o Garnacho fez exatamente o contrário.
 
-E no final, tem um detalhe que fecha essa história como roteiro de filme.
+E no final, você vai descobrir qual clube perguntou por ele agora. E por que isso parece roteiro de filme.
 
 **BLOCO 2 — O MENINO QUE QUERIA SER O CRISTIANO**
 
-O Garnacho nasce em Madri, filho de pai espanhol e mãe argentina. Joga no Getafe, depois na base do Atlético de Madrid. Mas o sonho dele veste vermelho: ser o próximo Cristiano Ronaldo.
+Desde criança, o Garnacho tem um ídolo. E o ídolo veste vermelho.
 
-Com 16 anos, o Manchester United paga cerca de 420 mil libras e leva o garoto pra Inglaterra. Em 2022, ele estreia no time principal. No jogo em que o Cristiano marcou.
+Ele nasce em Madri, de pai espanhol e mãe argentina, joga no Getafe e na base do Atlético. Mas o sonho dele é um só: ser o próximo Cristiano Ronaldo.
 
-Em novembro daquele ano, chega o momento que ele esperou a vida inteira. Liga Europa, contra a Real Sociedad. O Cristiano dá o passe… e o Garnacho faz o primeiro gol pelo United. Comemora imitando o ídolo e escreve nas redes: obrigado, ídolo.
+Com 16 anos, o Manchester United leva o garoto pra Inglaterra. Com 17, ele estreia no time principal. No mesmo jogo em que o Cristiano marca.
 
-E naquela noite, o próprio Bruno Fernandes admitiu na TV: no começo da temporada, a atitude do garoto não era das melhores.
+Com 18, chega a noite que ele esperou a vida inteira. Liga Europa, contra a Real Sociedad. O Cristiano dá o passe… e o Garnacho faz o primeiro gol pelo United. Comemora imitando o ídolo e escreve nas redes: obrigado, ídolo.
 
-E naquela mesma semana, o ídolo ia dizer uma frase que perseguiria o Garnacho pelos anos seguintes.
+Só que, depois desse jogo, o Bruno Fernandes solta na TV: no começo da temporada, a atitude do garoto não era das melhores.
+
+E duas semanas depois, o ídolo diz uma frase que vai perseguir o Garnacho pelos anos seguintes.
 
 **BLOCO 3 — O AVISO**
 
-Novembro de 2022. O Cristiano dá uma entrevista explosiva ao jornalista Piers Morgan. Fala mal do clube, do técnico… e dos jovens.
+O Cristiano dá uma entrevista explosiva ao jornalista Piers Morgan. Fala mal do clube, do técnico… e dos jovens.
 
 Diz que os garotos de hoje não são como a geração dele. Que eles escutam os conselhos… mas que a gente tem dois ouvidos. Ou seja: entra por um e sai pelo outro.
 
@@ -44,65 +46,67 @@ O Garnacho continua copiando as comemorações dele. Mas o que ia decidir a carr
 
 Sem o Cristiano, o United precisa de um novo herói. E o Garnacho quer esse lugar.
 
-Em novembro de 2023, contra o Everton, ele acerta uma bicicleta perfeita, corre pra torcida e pula como o Cristiano. O gol ganha o Puskás, o prêmio da FIFA de gol mais bonito do ano.
+Um ano depois, contra o Everton, ele acerta uma bicicleta perfeita. Corre pra torcida e pula como o Cristiano. O gol ganha o Puskás, o prêmio da FIFA de gol mais bonito do ano.
 
-Só que, no mês seguinte, aparece a palavra que ia grudar nele. O ídolo do United Paul Scholes diz que o Garnacho é egoísta. Que não levanta a cabeça. Que só pensa no próprio gol.
+Só que, no mês seguinte, aparece a palavra que vai grudar nele. A lenda do United Paul Scholes diz que o Garnacho é egoísta. Que não levanta a cabeça. Que só pensa no próprio gol.
 
-O Garnacho responde em campo. Em maio de 2024, final da Copa da Inglaterra, contra o City do Guardiola. Ele abre o placar, o United vence, e ele vira o primeiro adolescente a marcar numa final da Copa da Inglaterra desde… o Cristiano Ronaldo.
+O Garnacho responde em campo. Final da Copa da Inglaterra, contra o City do Guardiola. Ele abre o placar, o United vence, e com 19 anos ele vira o primeiro adolescente a marcar numa final da Copa da Inglaterra desde… o Cristiano Ronaldo.
 
-Logo atrás do ídolo, até no livro de recordes. Só que, naquele verão, ele ia pra Copa América ao lado do Messi. E no país do Messi, imitar o Cristiano tem preço.
+Só que, semanas depois, ele vai pra Copa América ao lado do Messi. E no país do Messi, imitar o Cristiano tem preço.
 
 **BLOCO 5 — NO PAÍS DO MESSI**
 
-O Garnacho já tinha jogado pela Espanha na base. Mas escolheu a Argentina. Disse que se sentia argentino.
+O Garnacho já tinha jogado pela Espanha na base. Mas escolheu a Argentina. E ele quer que a Argentina goste dele como Old Trafford gosta.
 
-Só que, na Argentina, todo mundo reparava nas comemorações. O Di María, um dos maiores parceiros do Messi, deu um conselho público: ele não comemoraria como o Cristiano. E em maio de 2024, o Garnacho comentou num post do Vini Jr: melhor jogador do mundo. Pra quem joga ao lado do Messi, pegou mal.
+Só que, na Argentina, todo mundo repara nas comemorações. O Di María, um dos maiores parceiros do Messi, dá um conselho em público: no lugar dele, não comemoraria como o Cristiano. E o Garnacho ainda comenta num post do Vini Jr: melhor jogador do mundo. Pra quem joga ao lado do Messi, pega mal.
 
-Na Copa América de 2024, ele é titular em um jogo só. A Argentina é campeã, mas ele nunca vira peça importante.
+Na Copa América, ele é titular em um jogo só. A Argentina é campeã. E depois da final, circula um vídeo que acusa o Garnacho de ignorar o Messi na comemoração. Ele precisa postar uma foto abraçado com o camisa 10 pra provar que não.
 
 Ele realizou o sonho de jogar com o Messi. Mas nunca deixou de mostrar que o ídolo de verdade era outro.
 
-E de volta a Manchester, ia chegar um técnico que não aceitava nada disso.
+E de volta a Manchester, vai chegar um técnico que não aceita nada disso.
 
 **BLOCO 6 — O TÉCNICO QUE NÃO DEIXOU PASSAR**
 
-Novembro de 2024. Chega o Rúben Amorim, um técnico que exige que os pontas defendam tanto quanto atacam. Em dezembro, ele deixa o Garnacho fora do clássico contra o City. E o United vence sem ele.
+Antes disso, uma cena estranha. Contra o Leicester, o Garnacho faz um golaço… e não comemora. O Bruno explica: ele sente que perdeu a confiança de parte da torcida. Com 20 anos, o herói de Old Trafford já se sente vaiado em casa.
 
-Em fevereiro de 2025, contra o Ipswich, o United fica com dez. O Amorim precisa de um defensor e tira o Garnacho antes do intervalo. O Garnacho passa reto pelo banco e vai direto pro túnel.
+Aí chega o Rúben Amorim. No primeiro mês, ele deixa o Garnacho fora do clássico contra o City. E o United vence sem ele.
 
-Lembra do ídolo? Em outubro de 2022, o Cristiano fez a mesma coisa contra o Tottenham: saiu antes do apito final, direto pro vestiário. O Garnacho copiou a bicicleta, copiou o pulo… e agora copiava a saída.
+Dois meses depois, contra o Ipswich, o United fica com dez. O Amorim precisa de um defensor e tira o Garnacho antes do intervalo. O Garnacho passa reto pelo banco e vai direto pro túnel.
+
+Lembra do ídolo? Dois anos antes, o Cristiano tinha feito a mesma coisa contra o Tottenham: saiu antes do apito final, direto pro vestiário. O Garnacho copiou a bicicleta, copiou o pulo… e agora copiava a saída.
 
 A punição? Pagar um jantar pro elenco inteiro.
 
-E aqui vem a cena que pouca gente conhece. Segundo o jornal The Sun, três líderes do vestiário, Bruno Fernandes, Casemiro e Harry Maguire, chamaram o Garnacho pra conversar. O assunto: um comportamento que eles viam como centrado demais nele mesmo. Pediram, mais de uma vez, que ele pensasse no time.
+E aqui vem a cena que pouca gente conhece. Segundo o jornal The Sun, três líderes do vestiário, Bruno Fernandes, Casemiro e Harry Maguire, chamam o Garnacho pra conversar. O motivo: um comportamento centrado demais nele mesmo. Pedem, mais de uma vez, que ele pense no time.
 
 Repara nos nomes. Casemiro. Um dos três jovens que o Cristiano tinha elogiado. Agora era ele dando o aviso.
 
-E o Garnacho… não ouviu.
+E o Garnacho… não ouve.
 
 **BLOCO 7 — A NOITE DE BILBAO**
 
-Maio de 2025. Final da Liga Europa, contra o Tottenham. O Garnacho tinha jogado todas as fases. Mas começa no banco, entra faltando uns 20 minutos, e o United perde por um a zero.
+Final da Liga Europa, contra o Tottenham. Se o United ganha, salva uma temporada horrível e volta pra Champions. O Garnacho jogou todas as fases até ali. Mas começa no banco, entra faltando uns 20 minutos, e o United perde por um a zero.
 
-Ainda no estádio, ele desabafa: a temporada tinha sido uma porcaria, só que com uma palavra bem mais pesada. Na mesma noite, o irmão dele publica que o Garnacho foi jogado aos leões.
+Ainda no estádio, ele desabafa: a temporada foi uma porcaria, só que com uma palavra bem mais pesada. Na mesma noite, o irmão dele publica que o Garnacho foi jogado aos leões.
 
 Dias depois, segundo o Daily Mail, o Amorim avisa na frente do elenco inteiro: é melhor você rezar pra encontrar um clube que te compre.
 
-O Garnacho é separado do grupo. Treina à tarde, quando o time principal já foi embora. Em um ano, vai de herói de Wembley pro grupo dos encostados.
+O Garnacho é separado do grupo. Em um ano, vai de herói de Wembley pro grupo dos encostados.
 
-Em agosto, o Chelsea paga cerca de 40 milhões de libras e dá um contrato de sete anos. Uma página em branco.
+No fim da janela, o Chelsea paga cerca de 40 milhões de libras e dá um contrato de sete anos. Uma página em branco.
 
 Só que ele levou a mesma caneta.
 
 **BLOCO 8 — A MESMA CABEÇA EM LONDRES**
 
-Em novembro de 2025, o técnico Enzo Maresca dá o recado: o Garnacho veio de um clube onde não treinava cem por cento.
+Três meses depois, o técnico Enzo Maresca dá o recado: o Garnacho veio de um clube onde não treinava cem por cento.
 
-Em abril de 2026, contra o Manchester United, ele entra aos 16 minutos e perde a bola 15 vezes. O Chelsea perde por um a zero. Segundo o The Sun, no intervalo, alguns companheiros partem pra cima dele. Em campo, o Cole Palmer é visto dando bronca.
+E aí chega o jogo que ele mais queria jogar. Chelsea contra o Manchester United. Ele entra aos 16 minutos e perde a bola 15 vezes. O Chelsea perde por um a zero. Segundo o The Sun, no intervalo, alguns companheiros partem pra cima dele. Em campo, o Cole Palmer é visto dando bronca.
 
 No United, foram os líderes. No Chelsea, de novo os companheiros. O clube mudou. O problema… não.
 
-No mesmo mês, à Sky, o Garnacho finalmente admite: comecei a fazer umas coisas erradas. Eu só tinha 20 anos.
+No mesmo mês, numa entrevista, o Garnacho finalmente admite: comecei a fazer umas coisas erradas. Eu só tinha 20 anos.
 
 A temporada termina com um gol em 24 jogos de Premier League. E aí sai a lista da Copa do Mundo.
 
@@ -110,23 +114,23 @@ A temporada termina com um gol em 24 jogos de Premier League. E aí sai a lista 
 
 O nome do Garnacho não está.
 
-Em julho de 2026, a Argentina chega à final. O adversário? A Espanha. O país onde ele nasceu. A seleção que ele recusou. E a Espanha vence na prorrogação.
+A Argentina vai até a final. E o adversário é a Espanha. O país onde ele nasceu. A seleção que ele recusou. E a Espanha vence na prorrogação.
 
-E tem um detalhe que dói ainda mais. O Amorim não encostou só o Garnacho. O Rashford também foi afastado. Foi emprestado pro Barcelona, fez 14 gols, foi campeão espanhol e foi pra Copa. O Kobbie Mainoo não tinha começado nenhum jogo de Premier League com o Amorim naquela temporada. Continuou treinando, ganhou a vaga quando o técnico mudou… e também foi pra Copa.
+E tem um detalhe que dói ainda mais. O Amorim não encostou só o Garnacho. O Rashford também foi afastado. Foi emprestado pro Barcelona, fez 14 gols, foi campeão espanhol e foi pra Copa. O Kobbie Mainoo não começou um jogo sequer de Premier League com o Amorim naquela temporada. Continuou treinando, ganhou a vaga quando o técnico mudou… e também foi pra Copa.
 
 O mesmo técnico, o mesmo castigo. A diferença foi o que cada um fez depois.
 
 **BLOCO 10 — DE VOLTA AO COMEÇO**
 
-Em julho, o Garnacho vai emprestado pro Aston Villa. Diz que quer voltar a ser o jogador que era.
+Com 22 anos, o Garnacho vai emprestado pro Aston Villa.
 
-Até o fim de novembro, foram sete jogos, todos saindo do banco. Menos de 100 minutos em campo.
+Sete jogos depois, nenhum como titular. Menos de 100 minutos em campo.
 
 E aí a gente volta pra Istambul. Dois goleiros reservas, uma cadeira vazia. E o técnico Unai Emery explica: os melhores pra estar aqui com a gente são os que vieram.
 
 Hoje, segundo a imprensa inglesa, o Villa quer fugir da obrigação de compra. O Chelsea não quer ele de volta. E, segundo a imprensa espanhola, um clube perguntou por ele.
 
-Lembra do detalhe que eu falei no começo? O clube é o Getafe. O lugar onde o Garnacho começou a jogar bola, ainda criança.
+O Getafe. O clube onde o Garnacho começou a jogar bola, ainda criança.
 
 Então, ele destruiu a própria carreira?
 
@@ -165,11 +169,11 @@ Deixa seu like, se inscreve no canal e ativa o sininho pra não perder os próxi
 
 **Pausas para anúncio** (momentos de tensão, 1,2 a 2,5 s, conforme o CLAUDE.md):
 1. Bloco 3, depois de "E esse… ele não copiou." (~2:45)
-2. Bloco 6, depois de "E o Garnacho… não ouviu." (~6:00)
-3. Bloco 9, antes de "O mesmo técnico, o mesmo castigo." (~8:35)
-4. Bloco 10, antes de "O clube é o Getafe." (~9:35)
+2. Bloco 6, depois de "E o Garnacho… não ouve." (~6:25)
+3. Bloco 9, antes de "O mesmo técnico, o mesmo castigo." (~9:05)
+4. Bloco 10, antes de "O Getafe." (~10:00)
 
-**Duração estimada:** cerca de 1.560 palavras narradas, perto de 10:40 no ritmo do vídeo do Musiala (≈147 palavras/min). Se passar de 11 min, acelere a voz em 5% a 10% em vez de cortar texto.
+**Duração estimada:** cerca de 1590 palavras narradas, perto de 10:48 no ritmo do vídeo do Musiala (≈147 palavras/min). Se passar de 11 min, acelere a voz em 5% a 10% em vez de cortar texto.
 
 ---
 
