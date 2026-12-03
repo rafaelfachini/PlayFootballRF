@@ -1,0 +1,95 @@
+   0.00-   5.16 | orig    2.06 | O caso do Musiala nos mostra que nada bate tão forte quanto a vida.
+   5.63-  11.04 | orig    8.28 | Ele surgiu na mesma geração de Jude Bellingham, Virts, Pedri, Bukayo Saka,
+  11.28-  15.68 | orig   13.92 | os garotos que iam dominar o futebol mundial na próxima década.
+  15.76-  19.86 | orig   18.40 | E o Musiala tinha tudo pra ser tão grande quanto qualquer um deles.
+  20.20-  24.12 | orig   23.12 | Hoje, aos 23 anos, o futuro dele não tá claro.
+  24.12-  27.60 | orig   27.26 | E ninguém sabe ainda o que vai acontecer com ele.
+  27.74-  32.66 | orig   30.88 | Para entender o tamanho disso, você precisa lembrar quem era o Muziala.
+  32.86-  37.02 | orig   36.30 | Formado na base do Chelsea, ele chegou ao Bayern com 16 anos.
+  37.28-  39.82 | orig   40.94 | Estreou pela seleção alemã com 18.
+  40.18-  46.03 | orig   43.92 | Na Eurocopa de 2024, em casa, terminou entre os artilheiros do torneio.
+  46.15-  53.16 | orig   49.94 | Pelo Bayern, já são 71 gols em 235 jogos e 6 títulos da Bundesliga.
+  53.38-  60.86 | orig   57.26 | Ele era aquele tipo de jogador que dribla 3 em um espaço de 1 metro quadrado, como se a bola tivesse colada no pé.
+  61.04-  65.11 | orig   65.06 | Na Alemanha, falavam dele como o rosto da próxima década.
+  65.33-  70.66 | orig   69.72 | Só que o problema do Musiala não é um daqueles que a gente está acostumado a ver no futebol.
+  70.80-  75.96 | orig   75.52 | Não é balada, não é falta de disciplina, não é falta de talento nem de vontade.
+  76.26-  79.38 | orig   80.98 | O problema do Musiala é o próprio corpo.
+  79.38-  85.43 | orig   84.26 | E pra entender como tudo chegou até aqui, a gente precisa voltar um ano e meio no tempo.
+  85.79-  87.43 | orig   91.36 | Fevereiro de 2025.
+  88.05-  91.72 | orig   93.62 | O Bayer renova o contrato de Muziala até 2030.
+  92.28-  94.55 | orig   97.96 | É o maior contrato do elenco.
+  94.76-  98.06 | orig  100.66 | Dois meses depois, começam as coisas estranhas.
+  98.50- 104.42 | orig  105.04 | Em abril, eles se envolvem em um acidente de carro numa autoestrada alemã em alta velocidade.
+ 104.42- 111.64 | orig  110.96 | cidade. Ele e a irmã saem ilesos. Os representantes dele negam qualquer ligação com o que viria
+ 111.64- 118.74 | orig  118.38 | depois. E a promotoria de Munique tratou os dois assuntos separadamente. Mas o detalhe é que poucos
+ 118.74- 125.80 | orig  125.66 | dias depois, ainda em abril, o Musiala é examinado pela primeira vez por sintomas parecidos com crises
+ 125.80- 133.14 | orig  132.72 | de ausência. Ninguém fica sabendo. Em junho, na Copa do Mundo de clubes, contra o Boca, ele entra
+ 133.14- 139.97 | orig  140.88 | e sai do jogo cerca de 20 minutos depois. Oficialmente, problema na panturrilha. Em julho,
+ 139.97- 148.16 | orig  148.18 | contra o PSG, o choque com o Donnarumma. Fratura na fíbula e lesão no tornozelo. Seis meses fora.
+ 148.16- 156.35 | orig  156.92 | E segundo a imprensa alemã, em abril de 2026, na véspera do jogo contra o Real Madrid, ele teria tido uma crise.
+ 156.65- 158.98 | orig  166.00 | O lado dele nunca confirmou.
+ 159.33- 166.88 | orig  169.32 | Até que chega agosto de 2026, um amistoso de pré-temporada contra o Leipzig, desses que ninguém lembra.
+ 167.00- 171.78 | orig  177.08 | O Musiala cai em campo, sozinho, sem ninguém encostar nele.
+ 171.78- 178.09 | orig  182.18 | ele. Poucos dias depois, ele entra no segundo tempo de um jogo e cai de novo. Jogadores dos
+ 178.09- 184.61 | orig  189.14 | dois times fazem uma roda em volta dele. Duas quedas em quatro dias na frente de todo mundo.
+ 184.93- 192.54 | orig  196.22 | E aí o Musiala vai no Instagram e conta a verdade. O diagnóstico, crises de ausência, causadas por
+ 192.54- 196.58 | orig  205.18 | por uma disfunção neurológica ligada à epilepsia.
+ 196.83- 201.16 | orig  209.48 | Na prática, é como se o cérebro desligasse por alguns segundos.
+ 201.55- 203.82 | orig  214.96 | O Muziala disse que é tratável.
+ 204.09- 208.94 | orig  217.76 | Disse que ele está otimista e que não corre nenhum risco extra jogando futebol.
+ 209.22- 214.55 | orig  223.20 | O técnico Kompany explicou que as quedas vieram de uma mudança no tratamento,
+ 214.63- 216.83 | orig  229.06 | que causou efeitos colaterais.
+ 217.17- 218.71 | orig  232.34 | Parecia sob controle
+ 218.71- 222.43 | orig  234.14 | Só que em novembro, no meio de uma semana de treinos
+ 222.43- 223.99 | orig  238.00 | Veio mais uma crise
+ 223.99- 227.11 | orig  239.56 | Ele treinou normalmente no dia seguinte
+ 227.11- 229.70 | orig  242.84 | E os médicos ajustaram a medicação
+ 229.70- 231.77 | orig  245.52 | Mas naquela mesma noite
+ 231.77- 236.23 | orig  247.76 | O conselho do Bayer se reuniu para discutir o caso Muziala
+ 236.23- 238.29 | orig  252.22 | E o presidente de honra do clube
+ 238.29- 240.65 | orig  254.96 | Eu não sei pronunciar o nome dele
+ 240.65- 242.62 | orig  257.32 | Já tinha dito em público
+ 242.62- 247.62 | orig  259.56 | É uma doença que não se cura simplesmente, só se controla com remédio.
+ 247.70- 249.98 | orig  264.70 | Agora, pensa pelo lado do Bayer.
+ 250.08- 256.70 | orig  267.30 | Segundo a imprensa alemã, o Musiala recebe cerca de 25 milhões de euros por temporada.
+ 257.04- 261.83 | orig  274.26 | A revista Stern ainda fala em um bônus de assinatura de 22 milhões.
+ 262.27- 266.77 | orig  279.70 | Ele era o mais bem pago do elenco até o Harry Kane renovar.
+ 266.83- 269.98 | orig  284.48 | E desde o diagnóstico, o corpo não ajuda.
+ 269.98- 277.72 | orig  287.74 | Em setembro, rompeu um músculo da coxa pela seleção, e a previsão de 4 semanas virou quase 8.
+ 277.97- 286.26 | orig  296.48 | Voltou contra o Colônia, jogou contra o Lille, e dois dias depois, nova lesão muscular, fora até 2027.
+ 286.98- 290.98 | orig  306.24 | É aqui que o caso deixa de ser médico e fica sombrio.
+ 291.62- 297.00 | orig  311.22 | No começo de novembro, o Raunes, alguém me ensina a pronunciar o nome desse cara aqui, eu tô sem internet.
+ 297.46- 303.02 | orig  317.74 | Disse numa rádio que o que o Muziala consegue fazer hoje já não corresponde ao contrato.
+ 303.19- 308.94 | orig  323.62 | Semanas depois, foi a vez de Carol Hines-Humann, misericórdia o nome desses caras.
+ 309.04- 314.33 | orig  329.52 | Na Sky, ele disse ter sérias dúvidas de que o Muziala volte ao nível antigo.
+ 314.39- 318.80 | orig  335.06 | E falou que aqueles valores, com todo respeito, já não são viáveis.
+ 319.10- 323.23 | orig  339.94 | A ideia era que o jogador aceitasse reduzir o salário.
+ 323.56- 328.02 | orig  345.04 | Repara, um jogador de 23 anos com uma doença neurológica
+ 328.02- 332.66 | orig  349.78 | tendo o salário discutido na televisão pelos próprios dirigentes.
+ 332.84- 336.67 | orig  354.60 | E mais, na mesma semana em que teve uma nova crise.
+ 337.11- 341.82 | orig  359.00 | A imprensa inglesa chegou a noticiar que o Bayer estuda até vendê-lo.
+ 341.92- 347.03 | orig  364.16 | E segundo a Sky, o company tinha dúvidas sobre colocá-lo contra o Lille.
+ 347.03- 351.72 | orig  369.42 | Mas o Muziala quis jogar justamente por causa da pressão pública.
+ 351.98- 354.03 | orig  374.72 | Saiu de lá com outra lesão.
+ 354.24- 355.08 | orig  377.68 | O outro lado.
+ 355.41- 358.82 | orig  379.46 | O Bayern diz que a saúde do jogador vem acima de tudo.
+ 359.19- 366.42 | orig  383.62 | No fim de novembro, o clube e a agência dele soltaram um comunicado conjunto, prometendo apoio total.
+ 367.03- 372.21 | orig  392.24 | E o diretor executivo garantiu que o contrato até 2030 continua de pé.
+ 372.21- 381.09 | orig  397.42 | O comunicado também deixou claro que os sintomas começaram depois da renovação, ou seja, ninguém escondeu nada na hora de assinar.
+ 381.23- 383.52 | orig  407.22 | E aí o vestiário falou.
+ 384.01- 392.03 | orig  410.62 | O Kimmich, capitão do Bayern naquele jogo, disse que o clube é maior que os jogadores, mas não maior que a pessoa.
+ 392.42- 399.90 | orig  419.56 | Classificou a situação como inaceitável e disse que esse assunto tinha que ser tratado a portas fechadas.
+ 400.06- 408.24 | orig  427.42 | A FIFPRO, o sindicato mundial dos jogadores, acusou o Bayern de uma campanha coordenada para pressionar o Musiala.
+ 408.49- 414.24 | orig  436.66 | O Olize curtiu uma publicação que dizia, o Bayern tem que respeitar o Musiala.
+ 414.41- 421.51 | orig  442.86 | Wohler, dirigente da seleção alemã, saiu em defesa dele, pediu calma e lembrou que ele está jogando.
+ 421.51- 425.28 | orig  450.52 | E logo depois das quedas, o Harry Kane já tinha dito
+ 425.28- 427.96 | orig  454.70 | A gente apoia ele 100%
+ 427.96- 430.45 | orig  457.66 | Tem uma frase que resume esse caso
+ 430.45- 433.68 | orig  460.78 | O Bayern não tá errado em fazer contas
+ 433.68- 438.38 | orig  464.24 | O erro foi fazer as contas em público com um menino doente no meio
+ 438.38- 441.73 | orig  469.08 | O talento continua ali, mas o corpo deixa
+ 441.73- 446.68 | orig  473.00 | E pra você, o Musiala ainda pode voltar a jogar futebol como antes?
+ 447.30- 449.38 | orig  478.68 | Responde sim ou não nos comentários.
+ 449.90- 455.51 | orig  481.52 | Também deixa seu like, se inscreve no canal e ative o sininho pra não perder os próximos vídeos.
+ 455.73- 461.72 | orig  487.54 | E se você tá vendo esse vídeo pouco tempo depois dele ser lançado, deixa seu hype que ajuda muito.
+ 462.08- 463.42 | orig  494.02 | Então é isso. Fui.
