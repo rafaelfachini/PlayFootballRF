@@ -4,6 +4,8 @@ Guia completo para escrever, gravar, editar e publicar os vídeos do canal **Pla
 
 Use este documento como prompt ou checklist em qualquer chat novo.
 
+> **Divisão dos documentos:** este arquivo cuida do **roteiro** (pesquisa, texto, retenção, publicação). As regras de **edição, identidade visual, áudio e revisão** ficam no `CLAUDE.md` do repositório, que tem prioridade sobre qualquer orientação visual deste arquivo.
+
 ---
 
 ## 1. Idioma e tom
@@ -25,11 +27,12 @@ Use este documento como prompt ou checklist em qualquer chat novo.
 
 ## 3. Estrutura do roteiro
 
-### Gancho (primeiros 20–40 s)
+### Gancho (primeiros 30–60 s)
 - Abre com uma **frase de impacto** ou um fato forte. Nunca "Olá, pessoal".
 - Pode abrir com uma imagem forte (ex.: o jogador caindo) **sem explicar na narração**. A explicação vem mais tarde no vídeo, criando um **loop aberto**: o público vê no primeiro segundo e só entende minutos depois.
 - Contextualiza o tamanho da história (ex.: comparar com outros jogadores da mesma geração).
 - Pode terminar com incerteza ("o futuro dele não está claro") em vez de uma pergunta direta.
+- Detalhes da técnica na seção 4 (Retenção).
 
 ### Corpo
 - Estrutura clara: **lista numerada** ("X motivos", "X casos", "X curiosidades") ou **blocos narrativos em ordem cronológica**.
@@ -48,6 +51,7 @@ Use este documento como prompt ou checklist em qualquer chat novo.
   - "Responde só SIM ou NÃO aqui nos comentários."
   - "Comenta o NÚMERO do motivo."
 - A pergunta vem **antes** do encerramento fixo.
+- Melhor ainda com **duas palavras prontas** para o público copiar ("VIRA ou JÁ ERA", "SIM ou NÃO"): resposta curta gera mais comentários.
 
 ### Encerramento fixo (todos os vídeos)
 
@@ -58,60 +62,74 @@ Use este documento como prompt ou checklist em qualquer chat novo.
 - Nunca colocar informação importante depois do encerramento.
 - O encerramento dura cerca de 12 s e coincide com a **tela final** do YouTube (card de próximo vídeo + botão de inscrição).
 
-## 4. Formatos e duração
+## 4. Retenção (o que segura o espectador até o fim)
+
+Técnicas tiradas do manual interno de produção do MrBeast (vazado em 2024), de guias de storytelling para YouTube e da estrutura de documentários esportivos. Todas valem para os roteiros do canal.
+
+### O primeiro minuto
+- **É o minuto que mais perde gente.** O roteiro gasta mais tempo nele do que em qualquer outro trecho.
+- **Começar pelo fim (in medias res):** abrir no ponto mais baixo ou mais chocante da história (ex.: "o Villa levou dois goleiros reservas e deixou ele de fora") e só depois voltar ao começo. O vídeo então "volta pro começo" no clímax, fechando o círculo.
+- **Contraste brutal:** colocar lado a lado o auge e a queda na mesma frase ("dois anos antes, tinha feito o gol mais bonito do mundo").
+- **Cumprir a promessa da thumbnail e do título logo no gancho.** Se a thumbnail sugere algo, o gancho trata disso (e corrige com honestidade se for exagero). Quem se sente enganado sai nos primeiros segundos.
+- **Mapa do vídeo:** dizer o que vem pela frente ("os cinco erros…") para o espectador saber que tem um caminho e querer chegar ao último item.
+- **Duas promessas abertas no gancho**, pagas em momentos diferentes: uma no meio do vídeo (ex.: "o dia em que os companheiros enquadraram ele") e uma no final (ex.: "um detalhe que fecha a história como roteiro de filme").
+
+### Ao longo do vídeo
+- **Mas / então, nunca "e depois":** cada bloco é causa ou obstáculo do seguinte ("só que…", "e a resposta veio rápido", "resultado:"). Se dá para trocar dois blocos de ordem sem quebrar a história, é uma lista solta, não uma narrativa.
+- **Escada de intensidade:** os itens da lista crescem de gravidade. O mais forte fica por último (ex.: erro nº 5 leva à consequência final).
+- **Re-gancho a cada ~2–3 minutos**, com um momento forte por volta de 3 min e outro por volta de 6 min. Pode ser a revelação de um loop aberto ou uma virada.
+- **Última frase de cada bloco é um gancho** para o próximo ("E aí chegou um técnico que não ia deixar passar.").
+- **Avisar quando paga uma promessa** ("E é aqui que acontece a cena que eu te prometi lá no começo"). Isso recompensa quem ficou e prova que as outras promessas também serão pagas.
+- **Callbacks:** retomar uma imagem ou frase do começo (ex.: a bicicleta do Puskás volta na tese final).
+- **Ironia e padrão:** mostrar que o mesmo erro se repete em contextos diferentes ("No United, foram os líderes. No Chelsea, de novo os companheiros. O clube mudou. O problema, não.").
+- **Frases curtas e pausas** nos momentos de tensão. As pausas também servem de ponto para anúncio (ver `CLAUDE.md`).
+- **Uma ideia por frase.** Números arredondados ou com contexto ("menos da metade do que já valeu") são mais fáceis de lembrar do que números soltos.
+
+### O final
+- **O maior payoff fica por último** (o detalhe prometido no gancho).
+- **Tese com dois lados** antes da pergunta.
+- **Não anunciar o fim antes da hora.** O encerramento fixo é curto, e o "Então é isso" fica colado no "Fui!".
+
+Referências: [manual de produção do MrBeast](https://www.alexanderjarvis.com/memo-how-to-succeed-in-mrbeast-production/) · [Social Media Examiner — retenção até o fim](https://www.socialmediaexaminer.com/how-to-keep-people-watching-youtube-videos-to-the-end/) · [princípios de cinema para retenção (mas/então)](https://videotoblog.ai/blog/youtube-retention-cinema-story-mechanics-show-intention-obstacle-cause-effect)
+
+## 5. Formatos e duração
 
 | Formato | Ritmo | Observações |
 |---|---|---|
-| Narrado longo (8–11 min) | ~150 palavras/min (≈1.400–1.500 palavras para ~9:40) | Texto corrido por blocos |
+| Narrado longo (8–11 min) | ~147 palavras/min na narração editada (referência: Musiala, 1.180 palavras → 8:03) | **Mínimo de ~1.300 palavras** para passar de 8 min com folga. Faixa ideal: 1.400–1.550 palavras (≈9:30–10:30) |
 | Highlights com pouca fala (~10 min) | Falas de 10–15 s | Alternar 🎬 lances e 🎙️ curiosidades. **Nunca mais de 1 min sem fala** (ideal: máx. 50 s). Cada curiosidade com card na tela |
 | Curto (até 5 min) | ~720 palavras | Gancho, contexto, momento principal, personagem, CTA |
 
-- Se a duração não for informada, perguntar ou propor uma.
+- Se a duração não for informada, propor uma dentro do padrão (8–11 min).
+- Contar as palavras do texto narrado antes de entregar e informar a duração estimada.
 
-## 5. Como o roteiro é entregue
+### Narração com voz clonada
+- Escrever **números por extenso quando houver risco de leitura errada** e nunca usar símbolos (€, £, %, x, 2-1). Escrever "40 milhões de libras", "dois a um".
+- **Reticências (…)** marcam as pausas dramáticas. A ferramenta de voz respeita pontuação.
+- Entregar uma **tabela de pronúncia** com os nomes estrangeiros escritos do jeito que a voz deve falar (ex.: "Garnátcho", "Unái Êmeri"). O roteiro mantém a grafia correta; a troca é feita só no texto que vai para a ferramenta.
+- Listar os **pontos de pausa para anúncio** (momentos de tensão) com a frase de referência.
+- Se a duração passar de 11 min, ajustar a velocidade da voz (5–10%) antes de cortar texto.
+
+## 6. Como o roteiro é entregue
 
 1. Avisos de premissa (se houver).
-2. Sugestões de título (2 opções).
-3. Roteiro com **blocos numerados e timestamps**, indicações visuais entre `[colchetes]`, cards como `[CARD: …]` e efeitos como `SOM: …`.
-4. Plano de edição (seção 6).
-5. Cuidados de monetização e direitos.
-6. Checagem dos fatos.
-7. Fontes.
+2. Sugestões de título (2 opções) e alerta sobre a thumbnail, se for o caso.
+3. Roteiro limpo: só o texto narrado, com os títulos dos blocos (que não são lidos).
+4. Notas de narração: pronúncia, pausas para anúncio e duração estimada.
+5. Checagem dos fatos.
+6. Fontes.
 
-Para gravar, entregar também uma **versão limpa**: só o texto narrado, com os títulos dos blocos (que não são lidos).
+O plano de edição é feito na montagem, seguindo o `CLAUDE.md` e o áudio gravado (que tem prioridade sobre o texto do roteiro).
 
-## 6. Plano de edição
+## 7. Thumbnail, monetização e cuidados
 
-**Padrão técnico:** 1920×1080, 30 fps. Cortes a cada 2–4 s. Legendas dinâmicas em amarelo com borda preta. Color grading ajustado ao tom de cada bloco (frio em partes tensas, quente em partes de esperança).
-
-**Tabela por bloco:** visual principal · texto na tela · som/trilha.
-
-**Fontes de imagem, em ordem de preferência:**
-1. Vídeos de **torcedor**, arquibancada, beira de campo, aquecimento.
-2. Fotos livres da **Wikimedia Commons** e posts oficiais dos clubes (prints).
-3. Imagens genéricas (estádio, cidade, gráficos, animações simples).
-4. Trechos de transmissão: **no máximo 3–5 s**, sempre com zoom, câmera lenta ou texto por cima.
-
-Intercalar o jogador principal com **outros jogadores, pessoas e lugares** citados na narração.
-
-**Arquivos para a montagem** (nomeados para seguir a ordem):
-- Narração: um arquivo único com **2 s de silêncio entre os blocos** ou um arquivo por bloco (`bloco1.mp3`…).
-- Clipes: `01_…mp4`, `02_…mp4`…
-- Fotos e prints: `nome_descritivo.jpg/png`.
-- Se faltar algum arquivo, substituir por card, gráfico animado ou foto livre. O vídeo nunca fica com buraco.
-
-**Gravação da narração:** ambiente silencioso, microfone a ~15 cm, sem música de fundo, 1 s de silêncio no começo e no fim. Ler só o texto narrado.
-
-## 7. Regras visuais e de monetização
-
-- **Nada gráfico:** sem close de crises, quedas, lesões expostas, reanimação, ambulância ou familiares chorando. Mostrar o momento em **plano aberto, câmera lenta, P&B e com corte antes do impacto**, ou a reação (roda de jogadores).
+- **Nada de frase entre aspas que a pessoa não disse.** Thumbnail com citação inventada de um jogador real é enganosa e pode render denúncia. Use pergunta ("SE ACHAVA MELHOR QUE O MESSI?") ou uma frase real. Se a thumbnail exagerar, o gancho esclarece.
 - Temas pesados (morte, doença, violência) em tom **informativo**, nunca sensacionalista.
 - "Morreu" pode ser usado, alternando com "faleceu", "perdeu a vida", "não resistiu".
-- Música da **Biblioteca de Áudio do YouTube**.
-- Riscos a avisar sempre: **Content ID** (Liga, UEFA, Premier League, emissoras) e **conteúdo reutilizado** em vídeos com pouca narração. A narração própria reduz esse risco.
-- Prints de posts em vez de reproduzir vídeos inteiros de terceiros.
+- Riscos a avisar sempre: **Content ID** (Liga, UEFA, Premier League, emissoras) e **conteúdo reutilizado** em vídeos com pouca narração.
+- Regras de imagem, cor, cenas sensíveis e música: ver `CLAUDE.md`.
 
-## 8. Pacote de publicação
+## 8. Pacote de publicação (quando pedido)
 
 **Título:** pergunta ou conflito + palavra-chave quente, em CAIXA ALTA, com 1 emoji. Conferir a ortografia.
 
@@ -139,10 +157,14 @@ Intercalar o jogador principal com **outros jogadores, pessoas e lugares** citad
 - [ ] Premissa do pedido verificada
 - [ ] Nenhuma fala inventada; citações curtas e atribuídas
 - [ ] Datas só com mês e ano na narração
-- [ ] Gancho com frase de impacto e loop aberto
+- [ ] Gancho começa no ponto mais forte da história e cumpre a promessa da thumbnail
+- [ ] Mapa do vídeo + duas promessas abertas, ambas pagas
+- [ ] Blocos ligados por "mas/então", em escada de intensidade
+- [ ] Re-ganchos por volta de 3 e 6 minutos
 - [ ] Tese com dois lados
 - [ ] Pergunta polarizadora antes do encerramento
 - [ ] Encerramento fixo, com "Então é isso. Fui!" no final
-- [ ] Nenhuma imagem gráfica
-- [ ] Duração dentro do pedido
+- [ ] Thumbnail sem citação inventada
+- [ ] Palavras contadas e duração entre 8 e 11 min
+- [ ] Notas para voz clonada (pronúncia, pausas)
 - [ ] Checagem dos fatos + fontes
