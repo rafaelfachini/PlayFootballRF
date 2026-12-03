@@ -88,6 +88,6 @@
   estádios só quando a fala cita alguém, como apoio curto de no máximo 2 a 3 s. No resto do tempo o jogador fica na tela com
   card por cima. As fotos do Commons também são, na maioria, do jogador.
 - **Direitos autorais (ver `deliverables/direitos_autorais.md`):** priorizar vídeo de torcedor (arquibancada, beira de campo), entrevistas
-  e treinos sem logo, fotos do Commons e prints. Não usar transmissão de jogo nem canal oficial com logo. "No copyright"/"scenepack"
+  e treinos sem logo, fotos do Commons e prints. Transmissão de jogo só em 2 ou 3 lances-chave por vídeo (2–3 s por uso, câmera lenta, sem áudio original, recorte do logo e card por cima); canal oficial só sem logo na tela. "No copyright"/"scenepack"
   de jogo é imagem de transmissão: no máximo 3–4 s por uso, transformada, e no máximo 2 usos por fonte. Reupload marcado como
   Creative Commons não vale. Subir primeiro como não listado e esperar a verificação de direitos autorais do YouTube Studio.

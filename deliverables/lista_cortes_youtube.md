@@ -15,6 +15,10 @@ Legenda de risco:
 - 🟡 **médio** — imagem de transmissão republicada como "no copyright" ou "scenepack" (o rótulo não vale: os direitos continuam com
   a liga ou a emissora) e entrevista de canal oficial de clube. **Máx. 3–4 s por uso**, em câmera lenta, com zoom e card por cima,
   e no máximo 2 usos por fonte no vídeo.
+- 🔴 **alto** — transmissão oficial, só nos 3 lances-chave aprovados pelo Rafa (opção 3): **2–3 s por uso, no máximo 2 usos por fonte**,
+  câmera lenta, sem o áudio original, recorte de ~12% para tirar escudo e placar dos cantos, e card por cima. É provável que gere
+  reivindicação do Content ID (perde a monetização desse vídeo ou o trecho precisa ser cortado no Studio); por isso o vídeo sobe
+  primeiro como não listado.
 
 A ordem segue a do roteiro (bloco entre colchetes). **Apoio curto** = não mostra o Garnacho, máx. 2–3 s.
 
@@ -38,6 +42,9 @@ A ordem segue a do roteiro (bloco entre colchetes). **Apoio curto** = não mostr
 18. https://youtu.be/M7w8hO_x000?t=0 — 0:00–0:40 — [B7] 🟢 torcida do United cantando em Bilbao na véspera da final (torcedor) · **apoio curto**
 19. https://youtu.be/TV_38ABcfmk?t=0 — 0:00–0:21 — [B8] 🟢 Garnacho bate pênalti pelo Chelsea e a torcida canta o nome dele (torcedor; ele aparece pequeno: zoom leve)
 20. https://youtu.be/JaQZ0i_AKGA?t=0 — 0:00–0:11 — [B9/B10] 🟢 silhueta de torcedores aplaudindo no estádio (banco de imagens livre) · **apoio curto**
+21. https://youtu.be/QRDxK2c6X7o?t=40 — 0:40–1:30 — [B2] 🔴 primeiro gol do Garnacho, Real Sociedad 0x1 United, com o passe do Cristiano (canal do Man Utd; escudo no canto superior direito e placar no superior esquerdo: recortar). Usar 2–3 s do passe e chute e 2 s da comemoração
+22. https://youtu.be/7nstavtGBdA?t=0 — 0:00–0:30 | 1:40–2:00 — [B4] 🔴 bicicleta contra o Everton (0:00–0:30) e o Garnacho comemorando com a torcida em close (1:49) (canal do Man Utd; escudo pequeno no canto superior direito: recortar). Usar 3 s do chute em câmera lenta e 2 s da comemoração
+23. https://youtu.be/XQERmwj6uNQ?t=0 — 0:00–3:57 — [B4] 🔴 Garnacho na final da Copa da Inglaterra contra o City, câmera só nele: o gol e closes (canal da FA Cup; conferir os cantos). Usar 2–3 s do gol e 2 s de close
 
 ## Descartados nesta revisão (não baixar)
 - **Marca d'água, bug de TV, legenda ou botão na tela:** `tw2m_HLBh3g`, `yPWHyg0ej24`, `eQ2YNMALzIY`, `uSxjTJ0lAdo`, `R1x8Fhgk-d0`,
@@ -45,22 +52,22 @@ A ordem segue a do roteiro (bloco entre colchetes). **Apoio curto** = não mostr
   `brMCU4NHSZg`, `W8QzGIAK4gU`, `VHCgQo1poeg`, `R7THil2gyg4`, `mtsjlaYYVkU` (KineMaster), `nMtYVfbWrho`, `x0evYKiG1qM`,
   `rIJX1QuZ1iw`, `Zl0jNrXLDMI`, `VvIY0PuL4Co`, `5C5vmvkTvyI`, `7iavowHRvu0`, `BZA5fTs1bpU`, `1gx2mz2Ut6g`, `dvlaTlBCLsw`,
   `iM4R6uE_1dE`, `pAQO5KXI6yo`, `tup5D-F9DCk`, `xxvtmtf1_5A`, `Js-rrXiasAM`, `iNT24QrC0jE`, `IxJcHxTDPms`, `WcyrnU-tC2c`.
-- **Transmissão ou canal oficial com logo (alto risco de reivindicação ou strike):** `7nstavtGBdA`, `QRDxK2c6X7o`, `xkvlhwqNPNY`,
-  `XQERmwj6uNQ`, `9SpJfjyr2Rs`, `kIL296fz8VM`, `9KP9TIxre7k`, `Lgf6QCtKG44`, `Vhb5PfQbnS4`, `6HaHNYjnghE`, `TymjE9cRrXI`,
+- **Transmissão ou canal oficial com logo (alto risco de reivindicação ou strike):** `xkvlhwqNPNY`, `9SpJfjyr2Rs`, `kIL296fz8VM`, `9KP9TIxre7k`, `Lgf6QCtKG44`, `Vhb5PfQbnS4`, `6HaHNYjnghE`, `TymjE9cRrXI`,
   `cXxAEVVE8dI`, `1XiE9BcNws8`, `pxjtMJpHr10`, `JtW_5wmyoNA`, `-_BWG_6cUcI`, `h7MeBsgfEH8`, `QXzOiHA-zbU`, `HEqP82UnGXs`,
-  `mpmV1un7iAo`, `JvI9Ooz218s`, `bHx--kGaoG4`.
+  `mpmV1un7iAo`, `JvI9Ooz218s`, `bHx--kGaoG4` (exceto os 3 lances-chave 21–23).
+- **Marca d'água translúcida no meio da imagem:** `Lgf6QCtKG44`.
 - **Bordas pretas, vertical ou selfie:** `byQnB4hBHkQ`, `LiXF8i6INqg`, `e1dZCTYV6Ms`, `-5VrIZf4d_c`, `hAjacdPHR78`, `WRNi0QCHwzA`,
   `IfOzbAfHSNM`, `UysUBNJ7Pl8`.
 - **Marcados como Creative Commons no YouTube, mas são reupload de transmissão** (a licença de quem republicou não vale para imagem
   de terceiros): `UVAstfAODfs`, `Lx8D28TgUL4`, `AG_PzyZTZXY`, `FhGCbUCdqyg`.
 
 ## O que fica sem vídeo (cobrir com foto do Commons + card)
-Usando só fontes de risco baixo ou médio, estes momentos ficam sem vídeo limpo:
+Fora os 3 lances-chave 🔴, estes momentos ficam sem vídeo limpo:
 - Garnacho criança no Atlético e a final da FA Youth Cup;
-- o primeiro gol com passe do Cristiano e a entrevista do Cristiano ao Piers Morgan;
-- a bicicleta contra o Everton e a final da Copa da Inglaterra;
+- a entrevista do Cristiano ao Piers Morgan;
 - o treino com o Messi e o vestiário da Copa América;
-- o primeiro treino do Amorim e a final de Bilbao em campo;
+- o primeiro treino do Amorim e a final de Bilbao em campo (o único vídeo sem logo de canto, `Lgf6QCtKG44`, tem marca d'água
+  translúcida "BriNa…" no meio da imagem: descartado);
 - a coletiva e o gol pelo Chelsea, e a bronca do Palmer;
 - a final da Copa de 2026 e o estádio do Getafe.
 

@@ -16,7 +16,7 @@ de um jeito que reduz o risco. Isto não é parecer jurídico.
 
 | Fonte | Content ID | Strike | Como usar |
 |---|---|---|---|
-| Transmissão de jogo (Premier League, UEFA, FIFA, Copa da Inglaterra, emissoras) | **muito provável** | **possível** (a Premier League e a FIFA pedem remoção) | Não usar neste vídeo. Se for indispensável, no máximo 3 s, câmera lenta, zoom e gráfico por cima |
+| Transmissão de jogo (Premier League, UEFA, FIFA, Copa da Inglaterra, emissoras) | **muito provável** | **possível** (a Premier League e a FIFA pedem remoção) | Só lances-chave aprovados (no Garnacho: primeiro gol, bicicleta e final da Copa da Inglaterra): 2–3 s por uso, câmera lenta, sem áudio original, recorte e gráfico por cima |
 | Canal oficial de clube (Man Utd, Chelsea, Villa) | provável, sobretudo com logo | raro | Só sem logo na tela, 3–4 s por uso, com card por cima |
 | "Scenepack" / "no copyright" de jogo | possível (é imagem de transmissão) | raro | 3–4 s por uso, transformado (câmera lenta, zoom, card) |
 | Reupload marcado como Creative Commons | o mesmo da imagem original | o mesmo | A licença só vale se quem publicou filmou. Reupload de transmissão não serve |

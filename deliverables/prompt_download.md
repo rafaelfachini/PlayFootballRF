@@ -14,7 +14,7 @@ Preciso baixar o material do vídeo do Garnacho do canal PlayFootballRF e subir 
 
 3. Baixe os cortes do YouTube:
    python3 scripts/baixar_cortes.py
-   O script lê deliverables/lista_cortes_youtube.md (20 vídeos, 24 cortes), grava footage/cuts/NN_k.mp4 e footage/cuts/manifest.json e recomprime sozinho qualquer arquivo acima de 95 MB.
+   O script lê deliverables/lista_cortes_youtube.md (23 vídeos, 28 cortes), grava footage/cuts/NN_k.mp4 e footage/cuts/manifest.json e recomprime sozinho qualquer arquivo acima de 95 MB.
    - Se algum corte falhar, rode o script de novo (ele pula o que já foi baixado). Se o erro for "Sign in to confirm you're not a bot", rode com cookies do navegador onde eu uso o YouTube: adicione "--cookies-from-browser", "chrome" (ou o meu navegador) na lista de argumentos do yt-dlp dentro do script, só nesta execução, sem fazer commit dessa mudança.
    - Se um vídeo tiver sido removido ou estiver privado, não procure substituto: anote o número dele para me avisar.
    - No fim, confira: nenhum arquivo em footage/cuts/ pode ter mais de 95 MB (find footage/cuts -size +95M deve vir vazio).
