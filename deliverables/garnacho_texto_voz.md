@@ -1,7 +1,7 @@
 # Garnacho — texto para o ElevenLabs
 
 Gerado de `roteiros/roteiro_garnacho.md` com as regras de `REGRAS_VOZ.md` (`scripts/texto_voz.py`). **Este texto não é o roteiro:** a grafia foi mudada de propósito para a voz falar do jeito do Rafa.
-Gere cada trecho separado (pelo menos 3 versões de cada, ver `REGRAS_VOZ.md`). Os títulos `## Trecho` não são lidos.
+Gere cada trecho separado (uma única geração por trecho, que já traz 2 versões para escolher; Eleven v4, estabilidade 50%, similaridade 100%, intensidade da clonagem 100%). Os títulos `## Trecho` não são lidos.
 
 ## Trecho 01 — O BANCO VAZIO (665 caracteres)
 
