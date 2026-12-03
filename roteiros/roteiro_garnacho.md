@@ -6,7 +6,7 @@
 
 **BLOCO 1**
 
-Novembro de 2026. Champions League, em Istambul. Na lista do Aston Villa, o técnico Unai Emery leva dois goleiros reservas… e deixa de fora um ponta que custou mais de 40 milhões de libras.
+Novembro de 2026. Champions League, em Istambul. Na lista do Aston Villa, o técnico Unai Emery leva dois goleiros reservas… e deixa de fora um ponta que custou cerca de 40 milhões de libras.
 
 Dois anos antes, esse mesmo jogador tinha feito o gol mais bonito do mundo e decidido uma final contra o Manchester City. Com 19 anos.
 
@@ -26,7 +26,7 @@ Em 2022, estreou no time principal. Em novembro, marcou o primeiro gol na Premie
 
 E aí veio novembro de 2023. Contra o Everton, uma bicicleta perfeita. O gol ganhou o Puskás, o prêmio da FIFA de gol mais bonito do ano.
 
-Em maio de 2024, ele abriu o placar na final da Copa da Inglaterra, contra o City do Guardiola. Vitória do United. Um mês depois, estava no grupo da Argentina campeão da Copa América, ao lado do Messi.
+Em maio de 2024, ele abriu o placar na final da Copa da Inglaterra, contra o City do Guardiola. Vitória do United. Semanas depois, estava no grupo da Argentina campeão da Copa América, ao lado do Messi.
 
 Em dois anos, o valor de mercado dele saltou de 5 para 50 milhões de euros. Tinha 20 anos e o mundo aos pés.
 
@@ -64,7 +64,7 @@ Em novembro de 2024, o Rúben Amorim assume o United. Logo no primeiro mês, num
 
 A resposta veio rápido. No clássico seguinte, contra o Manchester City, o Amorim deixa o Garnacho fora da lista. E o United vence sem ele.
 
-Em fevereiro de 2025, contra o Ipswich, ele é substituído no primeiro tempo… e vai direto pro vestiário, sem passar pelo banco. A punição do Amorim? Ele teve que pagar um jantar pro elenco inteiro.
+Em fevereiro de 2025, contra o Ipswich, ele é substituído… e vai direto pro vestiário, sem passar pelo banco. A punição do Amorim? Ele teve que pagar um jantar pro elenco inteiro.
 
 E é aqui que acontece a cena que eu te prometi lá no começo. Segundo o jornal The Sun, três dos maiores líderes do vestiário, Bruno Fernandes, Casemiro e Harry Maguire, chamaram o Garnacho pra conversar. O assunto: um comportamento que eles viam como centrado demais nele mesmo. Pediram, mais de uma vez, que ele pensasse no time.
 
