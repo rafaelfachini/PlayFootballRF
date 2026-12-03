@@ -10,11 +10,9 @@ Um time da Champions League viaja pra Istambul. O técnico relaciona dois goleir
 
 Esse ponta, dois anos antes, tinha feito o gol mais bonito do mundo.
 
-O nome dele é Alejandro Garnacho. Ele talvez não tenha dito com palavras que era melhor que o Messi. Mas fez uma coisa que, no país do Messi, soou quase igual. E pagou caro por isso.
+O nome dele é Alejandro Garnacho. Ele talvez não tenha dito com palavras que era melhor que o Messi. Mas fez uma coisa que, no país do Messi, soou pior que isso. E pagou caro por isso.
 
-Só que essa queda não começa com uma briga. Começa com um aviso. O próprio ídolo dele avisou o que acontecia com garotos que não escutam. E o Garnacho fez exatamente o contrário.
-
-E no final, você vai descobrir qual clube perguntou por ele agora. E por que isso parece roteiro de filme.
+Só que essa queda não começa com uma briga. Começa com um aviso. A maior referência do Garnacho, o Cristiano Ronaldo, avisou antes. Mas o Garnacho fez exatamente o contrário.
 
 **BLOCO 2 — O MENINO QUE QUERIA SER O CRISTIANO**
 
