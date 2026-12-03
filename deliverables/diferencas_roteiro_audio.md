@@ -5,7 +5,7 @@ Comparação de `deliverables/roteiro_musiala.md` com a narração (`Musiala_Vid
 
 Tempos em dois formatos:
 - **áudio**: posição no MP3 original (8:17)
-- **vídeo**: posição na linha do tempo final, já com as pausas encurtadas para ~0,3 s (7:45). Este é o tempo que vale para a edição.
+- **vídeo**: posição na linha do tempo final, já com as pausas de ~0,3 s e as pausas para anúncio (8:03). Este é o tempo que vale para a edição.
 
 ---
 
@@ -15,16 +15,16 @@ Regra: a imagem fica P&B a partir da primeira sílaba da tentativa e volta à co
 
 | # | vídeo: P&B começa | vídeo: cor volta | áudio original | o que você fala | nome no roteiro |
 |---|---|---|---|---|---|
-| 1 | **3:58.67** (238,67 s) | **4:01.16** (241,16 s) | 255,34 → 258,10 | "…presidente de honra do clube, **[tentativa de 'Uli Hoeness'] eu não sei pronunciar o nome dele**" → volta em "Já tinha dito em público" | Uli Hoeness |
-| 2 | **4:53.58** (293,58 s) | **4:57.60** (297,60 s) | 313,40 → 317,88 | "No começo de novembro, o **Raunes… alguém me ensina a pronunciar o nome desse cara aqui, eu tô sem internet**" → volta em "Disse numa rádio" | Hoeness |
-| 3 | **5:05.50** (305,50 s) | **5:09.29** (309,29 s) | 325,98 → 329,96 | "Semanas depois, foi a vez de **Carol Hines-Rumen… misericórdia o nome desses caras**" → volta em "Na Sky" | Karl-Heinz Rummenigge |
+| 1 | **4:06.97** (246,97 s) | **4:09.46** (249,46 s) | 255,34 → 258,10 | "…presidente de honra do clube, **[tentativa de 'Uli Hoeness'] eu não sei pronunciar o nome dele**" → volta em "Já tinha dito em público" | Uli Hoeness |
+| 2 | **5:06.58** (306,58 s) | **5:10.60** (310,60 s) | 313,40 → 317,88 | "No começo de novembro, o **Raunes… alguém me ensina a pronunciar o nome desse cara aqui, eu tô sem internet**" → volta em "Disse numa rádio" | Hoeness |
+| 3 | **5:18.50** (318,50 s) | **5:22.29** (322,29 s) | 325,98 → 329,96 | "Semanas depois, foi a vez de **Carol Hines-Rumen… misericórdia o nome desses caras**" → volta em "Na Sky" | Karl-Heinz Rummenigge |
 
 Detalhes de cada um:
-- **#1:** "do clube" termina em 238,6 s, seguido de um silêncio de 0,1 s. Logo depois vem a hesitação ("eu… não…", que o Whisper às vezes entende como uma tentativa de "Hoeness") e "eu não sei pronunciar o nome dele", até 240,87 s. "Já tinha dito em público" começa em 241,16 s. O P&B não pega "do clube".
-- **#2:** "No começo de novembro, o" fica em cor e o P&B entra exatamente em "Raunes" (há um silêncio de 0,1 s antes, em 293,5 s). "Internet" termina em 297,30 s e "Disse" começa em 297,60 s.
-- **#3:** "foi a vez de" fica em cor e o P&B entra em "Carol" (depois de um silêncio de 0,15 s). "Caras" termina em 308,99 s e "Na Sky" começa em 309,29 s.
+- **#1:** "do clube" termina em 246,9 s, seguido de um silêncio de 0,1 s. Logo depois vem a hesitação ("eu… não…", que o Whisper às vezes entende como uma tentativa de "Hoeness") e "eu não sei pronunciar o nome dele", até 249,17 s. "Já tinha dito em público" começa em 249,46 s. O P&B não pega "do clube".
+- **#2:** "No começo de novembro, o" fica em cor e o P&B entra exatamente em "Raunes" (há um silêncio de 0,1 s antes, em 306,5 s). "Internet" termina em 310,30 s e "Disse" começa em 310,60 s.
+- **#3:** "foi a vez de" fica em cor e o P&B entra em "Carol" (depois de um silêncio de 0,15 s). "Caras" termina em 321,99 s e "Na Sky" começa em 322,29 s.
 - Os momentos 2 e 3 estão a 8 s um do outro. Entre eles ("Disse numa rádio… foi a vez de") a imagem fica **colorida**.
-- **"Wohler" (Völler), em 6:54 (414,4 s):** a pronúncia saiu diferente, mas você não parou nem comentou, então **não** entra em P&B. Se quiser, dá para colocar.
+- **"Wohler" (Völler), em 7:10 (430,3 s):** a pronúncia saiu diferente, mas você não parou nem comentou, então **não** entra em P&B. Se quiser, dá para colocar.
 - **Para o P&B ficar só com a piada:** as quedas do Musiala (agosto de 2026) **não** usam P&B, mesmo o padrão de imagens sensíveis permitindo. Nelas uso cor fria e dessaturada, câmera lenta e corte antes da queda.
 
 ## 2. Trechos do roteiro que não foram gravados
@@ -60,9 +60,12 @@ Detalhes de cada um:
 - Bloco 9: "Mas o corpo deixa?" foi dito sem entonação de pergunta clara. O card põe o "?" para manter a dúvida. "ainda volta a jogar" → "ainda **pode voltar** a jogar".
 - Encerramento: "Deixa seu like" → "**Também** deixa seu like"; "**ativa** o sininho" → "**ative** o sininho" (o padrão pede o "você" informal, "ativa"; é bom lembrar na próxima gravação). "Então é isso. Fui!" ficou colado, como pede o padrão.
 
-## 5. Pausas (vídeo dinâmico)
+## 5. Pausas (vídeo dinâmico, com mais de 8 min)
 
-- Todas as pausas foram encurtadas para **~0,3 s**. O áudio de 8:17 vira **7:45**.
-- Batidas curtas mantidas: 0,7 s depois de "…e fica sombrio" (virada do vídeo), 0,5 s antes de "O talento continua ali", 0,6 s depois de "mas o corpo deixa", 0,45 s depois da pergunta do CTA e 0,5 s entre "Então é isso." e "Fui." (mais curta que o 1 s do padrão, a seu pedido). Nenhuma pausa passa de 0,7 s.
+- Pausas comuns encurtadas para **~0,3 s**.
+- **14 pausas maiores (1,2 a 2,5 s) nos momentos de tensão e dúvida**, que servem também de intervalo para anúncio. Quando o silêncio gravado era mais curto, foi completado com silêncio digital (a gravação não tem ruído de fundo, então não aparece emenda).
+- Resultado: o áudio de 8:17 vira **8:03,4** (483,4 s), acima do mínimo de 8:00.
+- Marcadores de anúncio sugeridos (YouTube Studio): **2:30.8** ("Seis meses fora"), **3:10.2** ("Duas quedas em quatro dias…"), **4:16.0** ("…só se controla com remédio"), **5:02.5** ("…e fica sombrio"), **6:07.1** ("Saiu de lá com outra lesão") e **7:38.6** ("…mas o corpo deixa?"). A lista completa, com a imagem de cada pausa, está em `plano_de_edicao.md`.
+- "Então é isso." → "Fui." com 0,5 s, colado como pede o padrão. 1 s de silêncio depois do "Fui".
 - Foi removido um estalo/respiração no começo do arquivo (0,4–0,7 s). O vídeo abre direto em "O caso do Musiala…".
 - Arquivos: `scripts/narracao.py` gera `audio/narracao_editada.wav` e `transcripts/timemap.json` (tabela de conversão áudio → vídeo). A transcrição com os tempos do vídeo está em `transcripts/musiala_editado.txt`.

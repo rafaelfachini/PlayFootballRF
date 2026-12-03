@@ -26,6 +26,13 @@ for it in items:
                             "-o", out, f"https://www.youtube.com/watch?v={it['id']}"])
         if r.returncode or not os.path.exists(out):
             fails.append(out); print("FALHOU", out, file=sys.stderr); continue
+    # GitHub refuses files over 100 MB: recompress long cuts (same 1080p, higher CRF) until they fit
+    for crf in (23, 27, 31):
+        if os.path.getsize(out) <= 95 * 1024 * 1024: break
+        tmp = out.replace(".mp4", "_tmp.mp4")
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", out, "-c:v", "libx264", "-preset", "medium", "-crf", str(crf),
+                        "-vf", "scale='min(1920,iw)':-2", "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart", tmp], check=True)
+        os.replace(tmp, out); print("recomprimido", out, f"crf {crf}", os.path.getsize(out) // 2**20, "MB", flush=True)
     it["file"] = out; manifest.append(it); print("ok", out, flush=True)
 json.dump(manifest, open("footage/cuts/manifest.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 print(f"{len(manifest)} cortes baixados, {len(fails)} falhas", fails)

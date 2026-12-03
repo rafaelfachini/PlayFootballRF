@@ -53,7 +53,8 @@
   primeira sílaba da tentativa até a primeira palavra do roteiro depois dela (marcar pelo Whisper com tempo por palavra e
   conferir transcrevendo o trecho isolado). Nesses momentos, mostrar a foto da pessoa citada, com o nome correto na tela.
   Por isso, cenas sensíveis usam cor fria e dessaturada, nunca P&B.
-- **Pausas curtas:** ~0,3 s entre frases; batidas dramáticas de no máximo 0,7 s (o canal pede vídeo dinâmico).
+- **Pausas:** ~0,3 s entre frases (vídeo dinâmico). Nos momentos de tensão e dúvida, pausas de 1,2 a 2,5 s, que servem de
+  intervalo para anúncio. A imagem nunca para durante a pausa (câmera lenta + batida grave). Vídeo com **no mínimo 8 min**.
 - **O roteiro do repositório não é lido em voz alta palavra por palavra:** comparar com o áudio e registrar as diferenças
   em `deliverables/diferencas_roteiro_audio.md` (trechos cortados, nomes trocados). Os cards seguem o áudio.
 - **Temas de epilepsia ou convulsão:** nenhum flash, estrobo ou piscada no vídeo inteiro.
