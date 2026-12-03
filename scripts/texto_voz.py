@@ -19,7 +19,7 @@ W = {  # 3.1 verbs ending in R (only verbs!)
  "vamos":"vamo","nós":"nóis",
  # 3.5 names of this video (table in the script) and acronyms
  "Garnacho":"Garnátcho","Getafe":"Rretáfe","Dalot":"Dalô","Ipswich":"Ípsuitch","Maguire":"Maguáier",
- "Tottenham":"Tóterram","Puskás":"Púscas","CR7":"cê érre sete",
+ "Tottenham":"Tóterram","Leicester":"Leicistêr","City":"Síri","Puskás":"Púscas","CR7":"cê érre sete",
 }
 P = {"Unai Emery":"Unái Êmeri","Piers Morgan":"Píers Mórgan","Paul Scholes":"Pól Scôuls","Vini Jr":"Vini Júnior",
      "VIRA ou JÁ ERA":"vira ou já era"}
