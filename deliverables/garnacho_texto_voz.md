@@ -54,7 +54,7 @@ Um ano depois, contra o Everton, ele acerta uma bicicleta perfeita. Corre pra to
 
 Só que, no mês seguinte, aparece a palavra que vai grudá nele. A lenda do United Pól Scôuls dis que o Garnátcho é egoísta. Que não levanta a cabeça. Que só pensa no próprio gol.
 
-O Garnátcho responde em campo. Final da Copa da Inglaterra, contra o City do Guardiola. Ele abre o placar, o United vence, e com 19 anos ele vira o primeiro adolescente a marcá numa final da Copa da Inglaterra desde… o Cristiano Ronaldo.
+O Garnátcho responde em campo. Final da Copa da Inglaterra, contra o Síri do Guardiola. Ele abre o placar, o United vence, e com 19 anos ele vira o primeiro adolescente a marcá numa final da Copa da Inglaterra desde… o Cristiano Ronaldo.
 
 Só que, semanas depois, ele vai pra Copa América ao lado do Messi. E no país do Messi, imitá o Cristiano tem preço.
 ```
@@ -76,9 +76,9 @@ E de volta a Manchester, vai chegá um técnico que não aceita nada disso.
 ## Trecho 06 — O TÉCNICO QUE NÃO DEIXOU PASSAR (1201 caracteres)
 
 ```text
-Antes disso, uma cena estranha. Contra o Leicester, o Garnátcho fais um golaço… e não comemora. O Bruno explica: ele sente que perdeu a confiança de parte da torcida. Com 20 anos, o herói de Old Trafford já se sente vaiado em casa.
+Antes disso, uma cena estranha. Contra o Leicistêr, o Garnátcho fais um golaço… e não comemora. O Bruno explica: ele sente que perdeu a confiança de parte da torcida. Com 20 anos, o herói de Old Trafford já se sente vaiado em casa.
 
-Aí chega o Rúben Amorim. No primeiro mês, ele deixa o Garnátcho fora do clássico contra o City. E o United vence sem ele.
+Aí chega o Rúben Amorim. No primeiro mês, ele deixa o Garnátcho fora do clássico contra o Síri. E o United vence sem ele.
 
 Dois meses depois, contra o Ípsuitch, o United fica com deis. O Amorim precisa de um defensor e tira o Garnátcho antes do intervalo. O Garnátcho passa reto pelo banco e vai direto pro túnel.
 
