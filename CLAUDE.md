@@ -1,0 +1,82 @@
+# Play Football RF — padrão do canal
+
+## Identidade visual (obrigatória em toda animação)
+- Cores: **marrom escuro** (predominante; é o piso de uma quadra de futsal marrom escura), **preto** e **branco**.
+  Tokens em `mg/common.js` (`C.brown #3a2215`, `C.brownDeep`, `C.brownMid`, `C.brownLight`, `C.black #0a0908`, `C.white #f6f2ea`).
+- Fontes: Anton (títulos e números), Bebas Neue (rótulos espaçados), Archivo Black (reserva). Arquivos em `mg/fonts/`.
+
+## Motion graphics: padrão = Modelo A + Modelo B intercalados
+- **Modelo A — "Quadra"** (`mg/styleA.html`): fundo de parquet marrom com as linhas da quadra se desenhando em branco,
+  "#N" gigante vazado, texto subindo por máscara, barra preta com contador, carimbo "NO PAPEL", wipe preto diagonal.
+- **Modelo B — "Placar"** (`mg/styleB.html`): painel de LED branco sobre preto com moldura de madeira marrom,
+  números em odômetro, barras segmentadas, faixa de texto correndo, placar "PROMESSA × REALIDADE".
+- Intercalar: alterne A e B ao longo do vídeo (por exemplo, títulos de seção em A e dados/placares em B), sem repetir
+  o mesmo estilo mais de duas vezes seguidas.
+- O Modelo C ("Recorte") foi descartado.
+- Renderização: `node scripts/render_mg.js <pagina.html> <saida.mp4> 30` (1920x1080, 30 fps). Página dos cards do vídeo: `mg/cards.html#<json>`.
+
+## Composição dos vídeos
+- ~75% clipes do YouTube sem transmissão (torcedores, vlogs, imagens do local), ~15% fotos (Wikimedia Commons / prints de
+  posts oficiais), ~10% motion graphics. As imagens devem corresponder à fala; use o Whisper para alinhar (`scripts/transcribe.py`).
+- Imagens da FIFA (finais, Copa Árabe, Intercontinental): no máximo 3 a 5 s por clipe, em câmera lenta e com gráfico por cima.
+- Guerras e conflitos: só em texto ou card, nunca imagens de míssil ou explosão.
+- Música: Biblioteca de Áudio do YouTube.
+- Roteiros: os áudios recebidos já estão verificados; se o roteiro tiver trechos que não estão no áudio, siga o áudio.
+- Créditos das fotos do Commons: `images/credits.jsonl` (vão para a descrição do vídeo).
+- Para cumprir os 10% de motion graphics, cards que podem ficar por cima do vídeo (títulos de estádio, contadores, frases)
+  entram como sobreposição transparente sobre o clipe; só ficam em tela cheia os cards de comparação, placares, checklist e CTA.
+- Cada card deve começar junto com a fala do que ele mostra, nunca antes.
+
+## Regras de edição (obrigatórias)
+- **Clipes contínuos:** um clipe nunca é cortado para voltar a ele mesmo logo em seguida. Não divida um clipe em dois cortes
+  seguidos; se a cena é longa, deixe o trecho rodar contínuo ou troque por outro vídeo.
+- **Sem cortes ou efeitos internos:** escolha trechos sem cortes de edição, transições ou efeitos do vídeo original
+  (use detecção de cena para achar uma janela limpa do tamanho da cena).
+- **Duração mínima de cena: 2 s.** Nenhuma imagem ou clipe pode aparecer e sumir em menos de 2 s.
+- **Sem repetição próxima:** o mesmo trecho de vídeo não pode reaparecer pouco tempo depois (no mínimo ~60 s de distância
+  e, de preferência, outro momento do clipe).
+- **Nada parado:** nenhuma tela pode ficar estática (animação sem movimento ou imagem congelada). Fotos sempre com Ken Burns
+  e cards com movimento contínuo até o fim.
+- **Sem marcas d'água nem textos de terceiros:** nada de logos de canais, "The memories I make", PowerDirector, InShot,
+  botões de inscrever, legendas embutidas ou caixas de texto do vídeo original. Use um zoom leve ou recorte para escondê-los;
+  se não der, não use o trecho.
+- **Sem bordas pretas**, sem a mão de quem filma tapando a imagem e sem pessoas falando para a câmera (entrevistas, vlogs
+  em selfie) quando isso não tem relação com a fala.
+- **A imagem tem que corresponder à fala.** Confira o que aparece de fato (ex.: "974 em construção" precisa ser o 974, não
+  outro estádio). Não use fotos com políticos (ex.: Bolsonaro) nem imagens militares.
+- **Momentos-chave pedem a imagem certa** (ex.: "Messi levantando a taça" mostra o Messi com a taça).
+
+## Regras acrescentadas no vídeo do Musiala
+- **Vídeo de jogador: o jogador aparece em quase todas as cenas** (treinos, entrevistas, coletivas, bastidores, jogadas).
+  Pessoas citadas, estádios e cidade entram só como apoio curto; cards de texto ficam por cima do vídeo do jogador.
+- **P&B = piada dos nomes:** quando o narrador não consegue pronunciar um nome, a imagem fica em preto e branco da
+  primeira sílaba da tentativa até a primeira palavra do roteiro depois dela (marcar pelo Whisper com tempo por palavra e
+  conferir transcrevendo o trecho isolado). Nesses momentos, mostrar a foto da pessoa citada, com o nome correto na tela.
+  Por isso, cenas sensíveis usam cor fria e dessaturada, nunca P&B.
+- **Pausas:** ~0,3 s entre frases (vídeo dinâmico). Nos momentos de tensão e dúvida, pausas de 1,2 a 2,5 s, que servem de
+  intervalo para anúncio. A imagem nunca para durante a pausa (câmera lenta + batida grave). Vídeo com **no mínimo 8 min**.
+- **O roteiro do repositório não é lido em voz alta palavra por palavra:** comparar com o áudio e registrar as diferenças
+  em `deliverables/diferencas_roteiro_audio.md` (trechos cortados, nomes trocados). Os cards seguem o áudio.
+- **Temas de epilepsia ou convulsão:** nenhum flash, estrobo ou piscada no vídeo inteiro.
+- **Download de vídeos:** o YouTube bloqueia download e miniaturas completas a partir da nuvem. Daqui só é possível buscar
+  (`scripts/yt_search.sh`) e conferir as miniaturas públicas (`scripts/thumbs.py`, a 25/50/75% do vídeo). O download é
+  feito em outro computador com `scripts/baixar_cortes.py`, que lê `deliverables/lista_cortes_youtube.md`.
+
+## Animações (legibilidade)
+- Textos pequenos nunca em LED pontilhado: no modelo Placar, títulos, rótulos e cabeçalhos usam fonte sólida (Anton/Bebas)
+  com brilho; o LED pontilhado fica só para palavras grandes.
+- Todo texto precisa caber na área do painel (reduza a fonte ou encurte) e ficar centralizado na vertical e na horizontal
+  dentro de retângulos e faixas.
+
+## Áudio
+- Encurtar as pausas da narração para ~0,3 s, deixando o vídeo dinâmico, mas manter as pausas dramáticas pedidas
+  (ex.: depois de uma pergunta como "Será que virou?" e antes do "Fui!" final, ~1 s a mais).
+- Deixar 1 s de silêncio depois da última fala; a música termina com fade-out de 4 s.
+- Tratar a voz (passa-alta, redução de ruído leve, de-esser, EQ de presença, compressão e limitador) e mixar a música em
+  ducking abaixo da voz; loudness final -14 LUFS.
+
+## Revisão antes de entregar
+- Conferir os 4 cantos de cada clipe ampliados (marcas d'água pequenas como "4K Qatar Walks", "AA" da Anadolu, "J UTAH"
+  só aparecem assim). Não usar vídeo de agência de notícias nem gravação de tela de transmissão (placar/bug de TV na tela).
+- Antes de aprovar, gerar folha de contato de todas as cenas (início, meio e fim de cada uma) e conferir cada item destas
+  regras e do roteiro (cards pedidos, imagens sugeridas, proporções 75/15/10, regras FIFA/guerra). Só entregar depois disso.
