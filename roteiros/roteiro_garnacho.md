@@ -6,7 +6,7 @@
 
 **BLOCO 1 — O BANCO VAZIO**
 
-Um time da Champions League viaja pra Istambul. O técnico relaciona dois goleiros reservas… e ainda deixa uma cadeira vazia no banco. Uma cadeira vazia. Mesmo assim, não chama um ponta que custou cerca de 40 milhões de libras.
+Um time da Champions League viaja pra Istambul. O técnico relaciona dois goleiros reservas… e ainda deixa uma cadeira vazia no banco. Mesmo com uma cadeira vazia, ele não chama um ponta que custou cerca de 40 milhões de libras.
 
 Esse ponta, dois anos antes, tinha feito o gol mais bonito do mundo.
 
