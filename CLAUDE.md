@@ -87,3 +87,7 @@
 - **Vídeos e imagens predominantemente do jogador:** clipes e fotos de outras pessoas (Cristiano, técnicos, companheiros) e de
   estádios só quando a fala cita alguém, como apoio curto de no máximo 2 a 3 s. No resto do tempo o jogador fica na tela com
   card por cima. As fotos do Commons também são, na maioria, do jogador.
+- **Direitos autorais (ver `deliverables/direitos_autorais.md`):** priorizar vídeo de torcedor (arquibancada, beira de campo), entrevistas
+  e treinos sem logo, fotos do Commons e prints. Não usar transmissão de jogo nem canal oficial com logo. "No copyright"/"scenepack"
+  de jogo é imagem de transmissão: no máximo 3–4 s por uso, transformada, e no máximo 2 usos por fonte. Reupload marcado como
+  Creative Commons não vale. Subir primeiro como não listado e esperar a verificação de direitos autorais do YouTube Studio.

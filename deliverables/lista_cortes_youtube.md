@@ -1,61 +1,75 @@
 # Cortes do YouTube — Garnacho: como um ponta fominha destruiu a própria carreira
 
 Para o outro computador: `python3 -m pip install -U yt-dlp` (com ffmpeg no PATH) e depois `python3 scripts/baixar_cortes.py`.
-O script lê esta lista, baixa só os trechos (com 4 s de folga em cada ponta) em `footage/cuts/NN_k.mp4` e grava `footage/cuts/manifest.json`. Em seguida, `python3 scripts/baixar_fotos.py` baixa as fotos livres (Wikimedia Commons). Depois é só fazer commit de `footage/cuts/` e `images/` nesta branch (`git add -f`, porque as pastas estão no .gitignore).
+O script lê esta lista, baixa só os trechos (com 4 s de folga em cada ponta) em `footage/cuts/NN_k.mp4` e grava `footage/cuts/manifest.json`. Em seguida, `python3 scripts/baixar_fotos.py` baixa as fotos livres (Wikimedia Commons).
 
-Os tempos foram conferidos pelas miniaturas automáticas do YouTube (a 25%, 50% e 75% do vídeo), com janela de ~25 s em volta de cada uma. Vídeos curtos (até ~4 min) vêm inteiros, e o trecho é escolhido na montagem.
-**Vídeos e imagens predominantemente do Garnacho** (pedido do Rafa para este vídeo): ele aparece em quase todas as cenas. Estádios, Cristiano, técnicos e companheiros entram só como apoio curto (máx. 2–3 s, marcados abaixo) e só quando a fala cita alguém; no resto do tempo, o Garnacho continua na tela com o card do nome por cima.
-A ordem segue a do roteiro (bloco entre colchetes).
-Legenda: **TV** = imagem de transmissão (máx. 3 a 5 s por uso, em câmera lenta, com zoom ou texto por cima) · **FIFA** = mesma regra, sempre com gráfico por cima · **logo** = cortar ou dar zoom para esconder a marca no canto · **recortar** = há texto ou botão de terceiros na imagem, que precisa sair com zoom ou recorte (se não der, não usar o trecho).
+**Revisão 2 (sem marca d'água e com menos risco de direitos autorais).** Saíram todos os vídeos com logo de canal, bug de TV, placar,
+legenda embutida, botão de inscrição ou marca de programa de edição. Saíram também todos os vídeos de transmissão
+(Premier League, UEFA, FIFA, Copa da Inglaterra) e de canal oficial com logo. Os cantos foram conferidos em miniaturas ampliadas;
+depois do download, conferir de novo (ver `deliverables/prompt_download.md`).
+Avaliação de risco de cada tipo de fonte: `deliverables/direitos_autorais.md`.
 
-01. https://youtu.be/BY7uc0ppNvA?t=65 — 1:05–1:30 | 2:25–2:50 | 3:40–4:05 — [B1/B10] Rams Park lotado antes de Galatasaray x Aston Villa: luzes apagadas, estádio vermelho, cerimônia da Champions no gramado (vídeo de torcedor) · **apoio curto, máx. 2–3 s**
-02. https://youtu.be/XpDaVA9nuDI?t=120 — 2:00–2:25 | 4:10–4:35 | 6:20–6:45 — [B1/B10] Emery na coletiva depois do jogo em Istambul, close: "os melhores pra estar aqui são os que vieram" (logo Beanyman no canto superior direito) · **apoio curto, máx. 2–3 s**
-03. https://youtu.be/7nstavtGBdA?t=0 — 0:00–3:39 — [B1/B4/B10] bicicleta contra o Everton de todos os ângulos, Garnacho comemorando com a torcida (Man Utd; logo)
-04. https://youtu.be/xkvlhwqNPNY?t=0 — 0:00–2:35 — [B4] gol da vitória do Garnacho contra o Fulham nos acréscimos e a festa (Man Utd; logo)
-05. https://youtu.be/tw2m_HLBh3g?t=0 — 0:00–2:38 — [B1/B7] Garnacho na primeira entrevista pelo Chelsea, close (Chelsea; legenda embutida embaixo: recortar)
-06. https://youtu.be/JvI9Ooz218s?t=0 — 0:00–2:20 — [B2/B10] Garnacho criança no Atlético contra o Real Madrid sub-12 (logo; depois de 2:20 é vinheta do canal)
-07. https://youtu.be/bHx--kGaoG4?t=0 — 0:00–1:30 — [B2] Garnacho no sub-14 do Atlético, close com a camisa (logo; vinheta depois de 1:30)
-08. https://youtu.be/W8QzGIAK4gU?t=85 — 1:25–1:50 | 3:00–3:25 | 4:40–5:05 — [B2/B4] "Um dia na vida" do Garnacho no United: close sorrindo, assinando o contrato e abraçado com a família no gramado de Old Trafford (Man Utd; logo)
-09. https://youtu.be/HEqP82UnGXs?t=75 — 1:15–1:40 | 4:05–4:30 — [B2] final da FA Youth Cup em Old Trafford: torcida lotada e Garnacho em close (FA Cup)
-10. https://youtu.be/gzL2idD_y3A?t=0 — 0:00–0:15 — [B2] torcida aplaude a estreia do Garnacho contra o Chelsea em Old Trafford (vídeo de torcedor)
-11. https://youtu.be/QRDxK2c6X7o?t=0 — 0:00–2:02 — [B2] Real Sociedad 0x1 United: Cristiano dá o passe e Garnacho marca o primeiro gol (Man Utd; logo)
-12. https://youtu.be/Khbf986Xt7g?t=35 — 0:35–0:55 — [B2] abraço do Cristiano no Garnacho depois do primeiro gol (logo "United Daily" no canto: recortar)
-13. https://youtu.be/cXxAEVVE8dI?t=0 — 0:00–2:36 — [B2/B6] Bruno Fernandes na entrevista depois do jogo: "no começo ele não tinha a melhor atitude" (TV)
-14. https://youtu.be/-_BWG_6cUcI?t=0 — 0:00–4:11 — [B2/B3] a temporada de revelação do Garnacho no United, gols e comemorações (Man Utd; logo; usar só os trechos com o Garnacho)
-15. https://youtu.be/1XiE9BcNws8?t=0 — 0:00–1:55 — [B3] Cristiano na entrevista ao Piers Morgan, close (tarja TalkTV embaixo e logo no canto: recortar) · **apoio curto, máx. 2–3 s**
-16. https://youtu.be/pxjtMJpHr10?t=380 — 6:20–6:45 | 9:35–10:00 — [B3/B6] treino do United: Garnacho brincando no campo; Bruno e Casemiro juntos (Man Utd; logo)
-17. https://youtu.be/9SpJfjyr2Rs?t=0 — 0:00–0:34 — [B4] gol vencedor do Puskás 2024 (FIFA)
-18. https://youtu.be/XQERmwj6uNQ?t=0 — 0:00–3:57 — [B4] Garnacho na final da Copa da Inglaterra contra o City: closes e o gol (FA Cup; logo)
-19. https://youtu.be/kIL296fz8VM?t=320 — 5:20–5:45 | 16:25–16:50 — [B4] festa do título em Wembley (FA Cup; conferir se o Garnacho aparece; se não, usar só como apoio de 2 s)
-20. https://youtu.be/R1x8Fhgk-d0?t=0 — 0:00–2:32 — [B5] Garnacho treinando com Messi e Lautaro na Argentina, em Miami (logo Beanyman)
-21. https://youtu.be/1u-pffAZHi4?t=0 — 0:00–2:00 — [B5] estreia do Garnacho pela Argentina, closes (logo HDB; vinheta depois de 2:00)
-22. https://youtu.be/NqBLcCeSxcs?t=10 — 0:10–0:34 — [B5] Garnacho imita a comemoração do Cristiano na placa de publicidade contra o West Ham (placar no canto; texto embutido antes de 0:10)
-23. https://youtu.be/WUw2HBxXDk8?t=0 — 0:00–3:46 — [B5] vestiário da Argentina campeã da Copa América 2024 (vídeo vertical com logo CSPN: recortar; conferir onde o Garnacho aparece)
-24. https://youtu.be/yPWHyg0ej24?t=0 — 0:00–2:12 — [B6] gol contra o Leicester e Garnacho sem comemorar (vídeo de torcedor; logo no canto superior direito e texto embaixo: recortar)
-25. https://youtu.be/JtW_5wmyoNA?t=195 — 3:15–3:40 | 4:55–5:20 — [B6] primeiro treino do Amorim no United: close e no campo (Man Utd; logo) · **apoio curto, máx. 2–3 s**
-26. https://youtu.be/TymjE9cRrXI?t=0 — 0:00–2:52 — [B6] United 3x2 Ipswich: entrada dos times e o United com dez (TV curto; logo TNT) · **apoio curto, máx. 2–3 s**
-27. https://youtu.be/eQ2YNMALzIY?t=0 — 0:00–1:35 — [B6] Garnacho substituído contra o Ipswich passa reto pelo banco e vai pro túnel (vídeo de torcedor; logo)
-28. https://youtu.be/JuLiN5djlFQ?t=0 — 0:00–0:06 — [B6] Cristiano saindo pro túnel antes do fim contra o Tottenham (vídeo de torcedor) · **apoio curto, máx. 2–3 s**
-29. https://youtu.be/9KP9TIxre7k?t=0 — 0:00–1:58 — [B7] final da Liga Europa em Bilbao: taça, jogo e torcida do Tottenham (Man Utd; logo) · **apoio curto, máx. 2–3 s**
-30. https://youtu.be/Lgf6QCtKG44?t=0 — 0:00–1:23 — [B7] Garnacho na final de Bilbao: dribles, close e a medalha de vice (TV)
-31. https://youtu.be/VHCgQo1poeg?t=285 — 4:45–5:10 | 14:40–15:05 — [B8] coletiva do Chelsea: Garnacho em close (14:40); Maresca (4:45) só como apoio curto, máx. 2–3 s (Chelsea)
-32. https://youtu.be/QXzOiHA-zbU?t=20 — 0:20–0:45 | 1:05–1:30 — [B8] treino do Chelsea (Chelsea; logo; conferir em qual trecho o Garnacho aparece)
-33. https://youtu.be/h7MeBsgfEH8?t=0 — 0:00–2:24 — [B8] primeiro gol do Garnacho pelo Chelsea, contra o Sunderland: closes de cabelo descolorido (logo no canto superior direito)
-34. https://youtu.be/Vhb5PfQbnS4?t=135 — 2:15–2:40 | 4:40–5:05 | 7:05–7:30 — [B8] Chelsea 0x1 United em Stamford Bridge: usar só os trechos com o Garnacho; Palmer e Bruno só como apoio (Chelsea; TV curto)
-35. https://youtu.be/brMCU4NHSZg?t=0 — 0:00–0:50 — [B8] Palmer dando bronca no Garnacho depois do gol do United (vídeo de torcedor; botão de inscrição depois de 0:50)
-36. https://youtu.be/uSxjTJ0lAdo?t=150 — 2:30–2:55 | 5:10–5:35 | 7:50–8:15 — [B8] Garnacho sozinho na coletiva da Champions pelo Chelsea, close (logo MightyBlues no canto superior direito)
-37. https://youtu.be/spJ-RMxUhSM?t=380 — 6:20–6:45 | 12:50–13:15 — [B8/B10] Garnacho em close na "Big Interview" da Premier League (repostagem com logo no canto e texto "The Big Interview" em 12:58: recortar)
-38. https://youtu.be/QCYvzK2JRJ0?t=50 — 0:50–1:15 | 2:40–3:05 — [B8/B10] Garnacho num treino da Pro:Direct com garotos, close sorrindo (logo pequeno no canto superior direito)
-39. https://youtu.be/6HaHNYjnghE?t=0 — 0:00–1:58 — [B9] final da Copa de 2026: Espanha 1x0 Argentina (FIFA) · **apoio curto, máx. 2–3 s**
-40. https://youtu.be/zaPb7paWcgs?t=0 — 0:00–2:47 — [B10] Garnacho chega ao Aston Villa: close e aperto de mão com o Emery (Aston Villa)
-41. https://youtu.be/VZcvz3MWsq8?t=0 — 0:00–2:51 — [B10] Garnacho de camisa 17 no primeiro jogo pelo Villa (botões de inscrição na direita: recortar)
-42. https://youtu.be/mpmV1un7iAo?t=0 — 0:00–2:26 — [B10] Coliseum Alfonso Pérez, estádio do Getafe, e a torcida (Getafe) · **apoio curto, máx. 2–3 s**
+Legenda de risco:
+- 🟢 **baixo** — filmado da arquibancada ou da beira do campo por torcedor, ou vídeo de banco de imagens livre. Esse tipo de vídeo
+  quase nunca está no Content ID. Usar trechos curtos e sempre com narração e card por cima.
+- 🟡 **médio** — imagem de transmissão republicada como "no copyright" ou "scenepack" (o rótulo não vale: os direitos continuam com
+  a liga ou a emissora) e entrevista de canal oficial de clube. **Máx. 3–4 s por uso**, em câmera lenta, com zoom e card por cima,
+  e no máximo 2 usos por fonte no vídeo.
 
-## Descartados na conferência (não baixar)
-Compilações com texto, emojis ou botões por cima (Spy Football `g-hZuPsz2k8`/`9vKg6y0J2dI`, Fotbolera `K0YvSCdKud4`, `AJHJGyy6kPg`, `vT_mzpqpquw`, `P1umi-5G3k0`), estúdio da Sky (`RmNUNRulvRQ`), vlogs em selfie (`QLSORVDuhvY`, `C_7q8Pm68eU`), vídeo vertical com legenda (`EdPFOXzo-cs`), Cristiano pela seleção (`861w5Y0ydGE`) vídeo de reação (`i8CCSnFPAwI`), entrevista só com o Mainoo (`jVdmG-sDFV0`), jogo da Argentina só em plano aberto (`9koToz-sC38`) e clipes de apoio sem o Garnacho, retirados para ele predominar (`garyiJqcnyQ`, `E1bo_2v1p7o`, `cMy0vVSKXw4`, `M7w8hO_x000`, `k2uwzeM15kQ`, `bsl33855tE0`).
+A ordem segue a do roteiro (bloco entre colchetes). **Apoio curto** = não mostra o Garnacho, máx. 2–3 s.
+
+01. https://youtu.be/BY7uc0ppNvA?t=65 — 1:05–1:30 | 2:25–2:50 — [B1/B10] 🟢 Rams Park lotado antes de Galatasaray x Aston Villa: luzes apagadas e estádio vermelho (torcedor) · **apoio curto**
+02. https://youtu.be/zaPb7paWcgs?t=30 — 0:30–0:55 | 1:15–1:40 | 1:55–2:20 — [B1/B10] 🟡 primeira entrevista do Garnacho pelo Aston Villa: close, aperto de mão com o Emery e o Garnacho comemorando (canal oficial do Villa, sem logo na tela)
+03. https://youtu.be/gzL2idD_y3A?t=0 — 0:00–0:15 — [B2] 🟢 torcida aplaude a estreia do Garnacho contra o Chelsea em Old Trafford (torcedor)
+04. https://youtu.be/K_GBAVduhO4?t=0 — 0:00–0:09 — [B2/B5] 🟡 Garnacho conversa com o Cristiano na comemoração, em close (imagem de transmissão republicada: máx. 3 s)
+05. https://youtu.be/uIP0aTVXja4?t=0 — 0:00–0:10 — [B2/B4] 🟢 Garnacho de colete laranja aquecendo na beira do campo, torcida cantando o nome dele (torcedor)
+06. https://youtu.be/G2yMfdtAT9s?t=0 — 0:00–0:35 — [B4] 🟢 aquecimento do United em Old Trafford com a torcida gritando (torcedor; jogadores pequenos: usar como plano aberto)
+07. https://youtu.be/GUzmiDDpM0M?t=0 — 0:00–0:15 — [B4] 🟢 aquecimento em Old Trafford visto da arquibancada (torcedor; plano aberto)
+08. https://youtu.be/X_MKGZcb7CQ?t=0 — 0:00–0:22 — [B4/B6] 🟢 Old Trafford antes do jogo, chuva e arquibancada (torcedor; plano aberto)
+09. https://youtu.be/qmPDN_imLAQ?t=0 — 0:00–0:48 — [B3/B4] 🟡 Garnacho em close e em jogadas contra o Barnsley (scenepack de transmissão: trechos de até 3–4 s)
+10. https://youtu.be/sx9fa8XOLN4?t=0 — 0:00–0:17 | 0:26–0:42 — [B3/B6] 🟡 Garnacho contra o Barnsley, outros ângulos (scenepack; pular 0:18–0:25, que tem placar)
+11. https://youtu.be/epb1F9i-4pk?t=0 — 0:00–0:32 — [B4/B8] 🟡 closes do Garnacho em 4K (scenepack; depois de 0:32 há texto)
+12. https://youtu.be/gkOpkrF5JOE?t=0 — 0:00–0:23 — [B5/B8] 🟡 Garnacho em câmera lenta, closes (scenepack)
+13. https://youtu.be/y7cB5E2jIys?t=0 — 0:00–0:05 — [B10] 🟡 close do Garnacho (scenepack de 5 s)
+14. https://youtu.be/un4KDO7K-fE?t=0 — 0:00–0:09 — [B6] 🟢 gol do Garnacho contra o Leicester visto da arquibancada de Old Trafford (torcedor)
+15. https://youtu.be/JZN9WCm_10s?t=0 — 0:00–0:21 — [B6] 🟢 Garnacho substituído saindo pela lateral em Old Trafford (torcedor, Stretford End)
+16. https://youtu.be/eWj9S_zHjDU?t=0 — 0:00–0:20 — [B6] 🟢 outra substituição do Garnacho, ele caminhando para o banco (torcedor; outro jogo, não usar logo depois do 15)
+17. https://youtu.be/JuLiN5djlFQ?t=0 — 0:00–0:06 — [B6] 🟢 Cristiano saindo pro túnel antes do fim contra o Tottenham (torcedor) · **apoio curto**
+18. https://youtu.be/M7w8hO_x000?t=0 — 0:00–0:40 — [B7] 🟢 torcida do United cantando em Bilbao na véspera da final (torcedor) · **apoio curto**
+19. https://youtu.be/TV_38ABcfmk?t=0 — 0:00–0:21 — [B8] 🟢 Garnacho bate pênalti pelo Chelsea e a torcida canta o nome dele (torcedor; ele aparece pequeno: zoom leve)
+20. https://youtu.be/JaQZ0i_AKGA?t=0 — 0:00–0:11 — [B9/B10] 🟢 silhueta de torcedores aplaudindo no estádio (banco de imagens livre) · **apoio curto**
+
+## Descartados nesta revisão (não baixar)
+- **Marca d'água, bug de TV, legenda ou botão na tela:** `tw2m_HLBh3g`, `yPWHyg0ej24`, `eQ2YNMALzIY`, `uSxjTJ0lAdo`, `R1x8Fhgk-d0`,
+  `1u-pffAZHi4`, `WUw2HBxXDk8`, `Khbf986Xt7g`, `NqBLcCeSxcs`, `XpDaVA9nuDI`, `spJ-RMxUhSM`, `QCYvzK2JRJ0`, `VZcvz3MWsq8`,
+  `brMCU4NHSZg`, `W8QzGIAK4gU`, `VHCgQo1poeg`, `R7THil2gyg4`, `mtsjlaYYVkU` (KineMaster), `nMtYVfbWrho`, `x0evYKiG1qM`,
+  `rIJX1QuZ1iw`, `Zl0jNrXLDMI`, `VvIY0PuL4Co`, `5C5vmvkTvyI`, `7iavowHRvu0`, `BZA5fTs1bpU`, `1gx2mz2Ut6g`, `dvlaTlBCLsw`,
+  `iM4R6uE_1dE`, `pAQO5KXI6yo`, `tup5D-F9DCk`, `xxvtmtf1_5A`, `Js-rrXiasAM`, `iNT24QrC0jE`, `IxJcHxTDPms`, `WcyrnU-tC2c`.
+- **Transmissão ou canal oficial com logo (alto risco de reivindicação ou strike):** `7nstavtGBdA`, `QRDxK2c6X7o`, `xkvlhwqNPNY`,
+  `XQERmwj6uNQ`, `9SpJfjyr2Rs`, `kIL296fz8VM`, `9KP9TIxre7k`, `Lgf6QCtKG44`, `Vhb5PfQbnS4`, `6HaHNYjnghE`, `TymjE9cRrXI`,
+  `cXxAEVVE8dI`, `1XiE9BcNws8`, `pxjtMJpHr10`, `JtW_5wmyoNA`, `-_BWG_6cUcI`, `h7MeBsgfEH8`, `QXzOiHA-zbU`, `HEqP82UnGXs`,
+  `mpmV1un7iAo`, `JvI9Ooz218s`, `bHx--kGaoG4`.
+- **Bordas pretas, vertical ou selfie:** `byQnB4hBHkQ`, `LiXF8i6INqg`, `e1dZCTYV6Ms`, `-5VrIZf4d_c`, `hAjacdPHR78`, `WRNi0QCHwzA`,
+  `IfOzbAfHSNM`, `UysUBNJ7Pl8`.
+- **Marcados como Creative Commons no YouTube, mas são reupload de transmissão** (a licença de quem republicou não vale para imagem
+  de terceiros): `UVAstfAODfs`, `Lx8D28TgUL4`, `AG_PzyZTZXY`, `FhGCbUCdqyg`.
+
+## O que fica sem vídeo (cobrir com foto do Commons + card)
+Usando só fontes de risco baixo ou médio, estes momentos ficam sem vídeo limpo:
+- Garnacho criança no Atlético e a final da FA Youth Cup;
+- o primeiro gol com passe do Cristiano e a entrevista do Cristiano ao Piers Morgan;
+- a bicicleta contra o Everton e a final da Copa da Inglaterra;
+- o treino com o Messi e o vestiário da Copa América;
+- o primeiro treino do Amorim e a final de Bilbao em campo;
+- a coletiva e o gol pelo Chelsea, e a bronca do Palmer;
+- a final da Copa de 2026 e o estádio do Getafe.
+
+Nesses trechos, usar uma foto do Garnacho do Commons (com Ken Burns) e o card do fato, os prints abaixo ou cards em tela cheia
+do modelo Placar.
 
 ## Prints para capturar (não são vídeos)
-Salvar em `images/` com estes nomes (PNG, tela cheia, sem barra do navegador):
+Salvar em `images/` com estes nomes (PNG, tela cheia, sem barra do navegador). Os prints de posts entram com recorte, borda e card
+por cima, poucos segundos cada:
 - `print_instagram_idolo.png`: post do Garnacho depois do primeiro gol (novembro de 2022), com a foto ao lado do Cristiano e o agradecimento ao "ídolo"
 - `print_comentario_vini.png`: o comentário do Garnacho no post do Vini Jr. (maio de 2024): "melhor jogador do mundo"
 - `print_foto_messi.png`: a foto do Garnacho abraçado com o Messi depois da final da Copa América 2024
