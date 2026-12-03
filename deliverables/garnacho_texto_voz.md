@@ -73,16 +73,16 @@ Ele realizou o sonho de jogá com o Messi. Mas nunca deixou de mostrá que o íd
 E de volta a Manchester, vai chegá um técnico que não aceita nada disso.
 ```
 
-## Trecho 06 — O TÉCNICO QUE NÃO DEIXOU PASSAR (1201 caracteres)
+## Trecho 06 — O TÉCNICO QUE NÃO DEIXOU PASSAR (1202 caracteres)
 
 ```text
 Antes disso, uma cena estranha. Contra o Leicistêr, o Garnátcho fais um golaço… e não comemora. O Bruno explica: ele sente que perdeu a confiança de parte da torcida. Com 20 anos, o herói de Old Trafford já se sente vaiado em casa.
 
 Aí chega o Rúben Amorim. No primeiro mês, ele deixa o Garnátcho fora do clássico contra o Síri. E o United vence sem ele.
 
-Dois meses depois, contra o Ípsuitch, o United fica com deis. O Amorim precisa de um defensor e tira o Garnátcho antes do intervalo. O Garnátcho passa reto pelo banco e vai direto pro túnel.
+Dois meses depois, contra o Ípsuitch, o United fica com déis. O Amorim precisa de um defensor e tira o Garnátcho antes do intervalo. O Garnátcho passa reto pelo banco e vai direto pro túnel.
 
-Dois anos antes, o Cristiano tinha feito a mesma coisa contra o Tóterram: saiu antes do apito final, direto pro vestiário. O Garnátcho copiou a bicicleta, copiou o pulo… e agora copiava a saída.
+Dois anos antes, o Cristiano tinha feito a mesma coisa contra o Tottenham: saiu antes do apito final, direto pro vestiário. O Garnátcho copiou a bicicleta, copiou o pulo… e agora copiava a saída.
 
 A punição? Pagá um jantar pro elenco inteiro.
 
@@ -93,10 +93,10 @@ Repara nos nomes. Casemiro. Um dos três jovens que o Cristiano tinha elogiado. 
 E o Garnátcho… não ouve.
 ```
 
-## Trecho 07 — A NOITE DE BILBAO (821 caracteres)
+## Trecho 07 — A NOITE DE BILBAO (822 caracteres)
 
 ```text
-Final da Liga Europa, contra o Tóterram. Se o United ganha, salva uma temporada horrível e volta pra Champions. O Garnátcho jogou todas as fases até ali. Mas começa no banco, entra faltando uns 20 minutos, e o United perde por um a zero.
+Final da Liga Europa, contra o Tottenham. Se o United ganha, salva uma temporada horrível e volta pra Champions. O Garnátcho jogou todas as fases até ali. Mas começa no banco, entra faltando uns 20 minutos, e o United perde por um a zero.
 
 Ainda no estádio, ele desabafa: a temporada foi uma porcaria, só que com uma palavra bem mais pesada. Na mesma noite, o irmão dele publica que o Garnátcho foi jogado aos leões.
 
@@ -157,4 +157,4 @@ E pra você: o Garnátcho ainda vira craque ou já era? Comenta aqui: vira ou j�
 Deixa seu like, se inscreve no canal e ative o sininho pra não perdê os próximos vídeos. E se você tá vendo esse vídeo pouco tempo depois dele sê lançado, deixa seu hype, que ajuda muito. Então é isso. Fui!
 ```
 
-**Total:** 8033 caracteres em 10 trechos.
+**Total:** 8035 caracteres em 10 trechos.

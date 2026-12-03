@@ -14,12 +14,12 @@ W = {  # 3.1 verbs ending in R (only verbs!)
  "está":"tá","estão":"tão","estou":"tô","estava":"tava","estavam":"tavam","estive":"tive","esteve":"teve",
  "estiveram":"tiveram","estivesse":"tivesse","estando":"tando","estar":"tá",
  # 3.2 Z final (stressed last syllable)
- "fez":"feis","faz":"fais","vez":"veis","dez":"deis","talvez":"talveis","diz":"dis","paz":"pais","voz":"vois",
+ "fez":"feis","faz":"fais","vez":"veis","dez":"déis","talvez":"talveis","diz":"dis","paz":"pais","voz":"vois",
  # 3.4
  "vamos":"vamo","nós":"nóis",
  # 3.5 names of this video (table in the script) and acronyms
  "Garnacho":"Garnátcho","Getafe":"Rretáfe","Dalot":"Dalô","Ipswich":"Ípsuitch","Maguire":"Maguáier",
- "Tottenham":"Tóterram","Leicester":"Leicistêr","City":"Síri","Puskás":"Púscas","CR7":"cê érre sete",
+ "Leicester":"Leicistêr","City":"Síri","Puskás":"Púscas","CR7":"cê érre sete",
 }
 P = {"Unai Emery":"Unái Êmeri","Piers Morgan":"Píers Mórgan","Paul Scholes":"Pól Scôuls","Vini Jr":"Vini Júnior",
      "VIRA ou JÁ ERA":"vira ou já era"}

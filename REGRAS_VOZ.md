@@ -53,7 +53,7 @@ Só em **verbos** (infinitivo, futuro do subjuntivo e formas como "quer"). A úl
 **Não mudam** (não são verbos): jogador, melhor, pior, maior, defensor, lugar, placar, **jantar** (o substantivo: "pagá um jantar"), mar, amor, por (preposição), nomes próprios (Manchester, Leicester, Palmer, Premier League).
 
 ### 3.2. Palavras terminadas em Z: "i" antes do Z, que vira S
-Quando a última sílaba é tônica: arroz → **arrois**, paz → **pais**, vez → **veis**, fez → **feis**, faz → **fais**, dez → **deis**, talvez → **talveis**, voz → **vois**, capaz → **capais**. Se já houver "i" antes do Z, só troca o Z: diz → **dis**.
+Quando a última sílaba é tônica: arroz → **arrois**, paz → **pais**, vez → **veis**, fez → **feis**, faz → **fais**, dez → **déis**, talvez → **talveis**, voz → **vois**, capaz → **capais**. Se já houver "i" antes do Z, só troca o Z: diz → **dis**.
 Nomes estrangeiros com a última sílaba átona ficam como estão (Martínez, Fernández).
 
 ### 3.3. Verbo "estar": sem o "es"
