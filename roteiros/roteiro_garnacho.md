@@ -36,7 +36,7 @@ Diz que os garotos de hoje não são como a geração dele. Que eles escutam os 
 
 Quando perguntam quais jovens do United ele admira, o Cristiano cita três: Dalot, Lisandro Martínez e Casemiro. O Garnacho não está na lista.
 
-Dias depois, o United rescinde o contrato do Cristiano. Dezenove dias depois do passe pro primeiro gol do Garnacho, o ídolo vai embora.
+Dias depois, o United rescinde o contrato do Cristiano. Dezenove dias depois do passe pro primeiro gol do Garnacho, CR7 vai embora.
 
 O Garnacho continua copiando as comemorações dele. Mas o que ia decidir a carreira dele era o aviso. E esse… ele não copiou.
 
@@ -72,7 +72,7 @@ Aí chega o Rúben Amorim. No primeiro mês, ele deixa o Garnacho fora do cláss
 
 Dois meses depois, contra o Ipswich, o United fica com dez. O Amorim precisa de um defensor e tira o Garnacho antes do intervalo. O Garnacho passa reto pelo banco e vai direto pro túnel.
 
-Lembra do ídolo? Dois anos antes, o Cristiano tinha feito a mesma coisa contra o Tottenham: saiu antes do apito final, direto pro vestiário. O Garnacho copiou a bicicleta, copiou o pulo… e agora copiava a saída.
+Dois anos antes, o Cristiano tinha feito a mesma coisa contra o Tottenham: saiu antes do apito final, direto pro vestiário. O Garnacho copiou a bicicleta, copiou o pulo… e agora copiava a saída.
 
 A punição? Pagar um jantar pro elenco inteiro.
 
@@ -88,13 +88,13 @@ Final da Liga Europa, contra o Tottenham. Se o United ganha, salva uma temporada
 
 Ainda no estádio, ele desabafa: a temporada foi uma porcaria, só que com uma palavra bem mais pesada. Na mesma noite, o irmão dele publica que o Garnacho foi jogado aos leões.
 
-Dias depois, segundo o Daily Mail, o Amorim avisa na frente do elenco inteiro: é melhor você rezar pra encontrar um clube que te compre.
+Dias depois, segundo o Daily Mail, o Amorim avisa na frente do elenco inteiro: é melhor você orar pra encontrar um clube que te compre.
 
 O Garnacho é separado do grupo. Em um ano, vai de herói de Wembley pro grupo dos encostados.
 
-No fim da janela, o Chelsea paga cerca de 40 milhões de libras e dá um contrato de sete anos. Uma página em branco.
+No fim da janela, o Chelsea paga cerca de 40 milhões de libras e dá um contrato de sete anos. Era a chance de começar do zero.
 
-Só que ele levou a mesma caneta.
+Só que ele levou os mesmos hábitos pra Londres.
 
 **BLOCO 8 — A MESMA CABEÇA EM LONDRES**
 
@@ -114,10 +114,6 @@ O nome do Garnacho não está.
 
 A Argentina vai até a final. E o adversário é a Espanha. O país onde ele nasceu. A seleção que ele recusou. E a Espanha vence na prorrogação.
 
-E tem um detalhe que dói ainda mais. O Amorim não encostou só o Garnacho. O Rashford também foi afastado. Foi emprestado pro Barcelona, fez 14 gols, foi campeão espanhol e foi pra Copa. O Kobbie Mainoo não começou um jogo sequer de Premier League com o Amorim naquela temporada. Continuou treinando, ganhou a vaga quando o técnico mudou… e também foi pra Copa.
-
-O mesmo técnico, o mesmo castigo. A diferença foi o que cada um fez depois.
-
 **BLOCO 10 — DE VOLTA AO COMEÇO**
 
 Com 22 anos, o Garnacho vai emprestado pro Aston Villa.
@@ -126,17 +122,17 @@ Sete jogos depois, nenhum como titular. Menos de 100 minutos em campo.
 
 E aí a gente volta pra Istambul. Dois goleiros reservas, uma cadeira vazia. E o técnico Unai Emery explica: os melhores pra estar aqui com a gente são os que vieram.
 
-Hoje, segundo a imprensa inglesa, o Villa quer fugir da obrigação de compra. O Chelsea não quer ele de volta. E, segundo a imprensa espanhola, um clube perguntou por ele.
+Hoje, segundo a imprensa inglesa, o Aston Villa quer fugir da obrigação de compra. O Chelsea não quer ele de volta. E, segundo a imprensa espanhola, um clube perguntou por ele.
 
 O Getafe. O clube onde o Garnacho começou a jogar bola, ainda criança.
 
 Então, ele destruiu a própria carreira?
 
-Tem os dois lados. Ele virou estrela com 18 anos, num United em crise, com um técnico atrás do outro. E muita coisa dessa história vem de reportagens que o lado dele nunca confirmou.
+Tem os dois lados. Ele virou estrela com 18 anos, num United em crise. E muita coisa dessa história vem de reportagens que o lado dele nunca confirmou.
 
 Mas o Cristiano avisou: os garotos escutam por um ouvido… e deixam sair pelo outro. O Garnacho copiou a comemoração, o pulo, até a saída pelo túnel. Só não copiou o que fez o Cristiano durar mais de 20 anos na elite.
 
-Ele tem só 22 anos. Ainda dá tempo de provar que o ídolo estava errado. Mas, dessa vez, vai ter que escutar.
+Ele tem só 22 anos. Ainda dá tempo de provar que CR7 estava errado. Mas, dessa vez, vai ter que escutar.
 
 E pra você: o Garnacho ainda vira craque ou já era? Comenta aqui: VIRA ou JÁ ERA.
 
@@ -161,17 +157,16 @@ Deixa seu like, se inscreve no canal e ative o sininho pra não perder os próxi
 | Maguire | Maguáier |
 | Mason Mount | Mêison Máunt |
 | De Ketelaere | De Quetelare |
-| Kobbie Mainoo | Cóbi Mêinu |
 | Tottenham | Tótenam |
 | Puskás | Púchcas |
 
 **Pausas para anúncio** (momentos de tensão, 1,2 a 2,5 s, conforme o CLAUDE.md):
 1. Bloco 3, depois de "E esse… ele não copiou." (~2:45)
 2. Bloco 6, depois de "E o Garnacho… não ouve." (~6:25)
-3. Bloco 9, antes de "O mesmo técnico, o mesmo castigo." (~9:05)
+3. Bloco 9, depois de "E a Espanha vence na prorrogação." (~8:30)
 4. Bloco 10, antes de "O Getafe." (~10:00)
 
-**Duração estimada:** cerca de 1590 palavras narradas, perto de 10:48 no ritmo do vídeo do Musiala (≈147 palavras/min). Se passar de 11 min, acelere a voz em 5% a 10% em vez de cortar texto.
+**Duração estimada:** cerca de 1480 palavras narradas, perto de 10:05 no ritmo do vídeo do Musiala (≈147 palavras/min).
 
 ---
 
@@ -207,8 +202,6 @@ Deixa seu like, se inscreve no canal e ative o sininho pra não perder os próxi
   - Garnacho foi cortado na lista final.
   - Argentina 2 x 1 Inglaterra na semifinal, em julho de 2026.
   - A Espanha venceu a final na prorrogação.
-  - Rashford, emprestado ao Barcelona, fez 14 gols e 12 assistências, foi campeão e convocado pela Inglaterra.
-  - Mainoo não teve nenhum jogo como titular na Premier League com o Amorim em 2025-26, virou titular com o Carrick e foi convocado.
 - **Hoje:**
   - Empréstimo ao Villa em julho de 2026, com obrigação de compra ligada ao número de jogos.
   - 7 jogos, todos saindo do banco, com cerca de 96 minutos.
@@ -240,7 +233,5 @@ Deixa seu like, se inscreve no canal e ative o sininho pra não perder os próxi
 - [World Soccer Talk — fora da Copa](https://worldsoccertalk.com/world-cup/why-alejandro-garnacho-is-missing-the-2026-world-cup-for-argentina/)
 - [Telemundo — Argentina 2 x 1 Inglaterra](https://www.telemundo.com/noticias/noticias-telemundo/internacional/live-blog/argentina-vs-inglaterra-semifinal-mundial-2026-rcna587668)
 - [Folha de Pernambuco — Espanha campeã na prorrogação](https://www.folhape.com.br/esportes/espanha-argentina-copa-do-mundo/501341/)
-- [FC Barcelona — Rashford na Copa](https://www.fcbarcelona.com/en/news/4507984/marcus-rashford-going-to-the-world-cup-with-england)
-- [SI — Mainoo e Carrick](https://www.si.com/soccer/the-curious-case-kobbie-mainoo-2026-world-cup)
 - [Football365 — contrato até 2032, Getafe](https://www.football365.com/news/alejandro-garnacho-chelsea-aston-villa-getafe-january-2027-transfer)
 - [LiveScore — sondagens sauditas](https://www.livescore.com/en/news/football/premier-league/chelsea-receive-alejandro-garnacho-enquiries-and-it-sums-his-downfall-up-the-pride-of-london/)
