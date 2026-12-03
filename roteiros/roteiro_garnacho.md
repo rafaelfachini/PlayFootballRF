@@ -142,7 +142,7 @@ Ele tem só 22 anos. Ainda dá tempo de provar que o ídolo estava errado. Mas, 
 
 E pra você: o Garnacho ainda vira craque ou já era? Comenta aqui: VIRA ou JÁ ERA.
 
-Deixa seu like, se inscreve no canal e ativa o sininho pra não perder os próximos vídeos. E se você está vendo esse vídeo pouco tempo depois dele ser lançado, deixa seu hype, que ajuda muito. Então é isso. Fui!
+Deixa seu like, se inscreve no canal e ative o sininho pra não perder os próximos vídeos. E se você está vendo esse vídeo pouco tempo depois dele ser lançado, deixa seu hype, que ajuda muito. Então é isso. Fui!
 
 ---
 
