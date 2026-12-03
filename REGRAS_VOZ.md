@@ -18,7 +18,8 @@ Regras para gerar a narração dos vídeos do canal no **ElevenLabs** com a voz 
 | Idioma | Português do Brasil |
 | Velocidade | 1,0 (só ajustar 5–10% se o vídeo passar de 11 min, ver `PADRAO_ROTEIRO.md`) |
 
-- Como gerar pelo conector do ElevenLabs (Claude): voz **Rafa** = `voice_id Fzjbv7nWQV8LEibmDIT8` (a voz profissional da conta, PT-BR; não confundir com as vozes "Rafa" da biblioteca, que são de outras pessoas). Criar um fluxo, um nó `tts` por trecho com `model_id eleven_v4`, `language_code pt` e `voice_settings {"stability": 0.5, "similarity": 1.0}`, e rodar **uma vez** com `generations_count 2` (o ElevenLabs entrega 2 versões por geração; escolher a mais parecida com a voz real). A ferramenta rápida (`creative_generate_speech`) não aceita os ajustes de voz: usar os nós.
+- Como gerar pelo conector do ElevenLabs (Claude): voz **Rafa** = `voice_id Fzjbv7nWQV8LEibmDIT8` (a voz profissional da conta, PT-BR; não confundir com as vozes "Rafa" da biblioteca, que são de outras pessoas). Criar um fluxo, um nó `tts` por trecho com `model_id eleven_v4`, `language_code pt` e `voice_settings {"stability": 0.5, "similarity": 1.0}`, e rodar **uma única vez**, sem passar `generations_count` (fica no padrão: o ElevenLabs já entrega 2 versões para escolher, sem custo extra; escolher a mais parecida com a voz real).
+- **Nunca** gerar mais de uma versão por trecho (nada de `generations_count` 3 ou mais) e nunca rodar de novo um trecho já gerado sem o Rafa autorizar. No vídeo do Garnacho foram geradas 3 versões por trecho (~24 mil créditos), e isso não pode se repetir. A ferramenta rápida (`creative_generate_speech`) não aceita os ajustes de voz: usar os nós.
 - **Intensidade da clonagem:** o Eleven v4 pelo conector só expõe estabilidade e similaridade. Se for um ajuste do site, conferir no fluxo (no navegador) se ele está em 100%.
 - Se a ferramenta usar outro nome para algum desses ajustes, confirme qual é antes de gerar e anote aqui.
 - **Não usar** tags de emoção entre colchetes (`[excited]` etc.) a não ser que o Rafa peça. A interpretação vem da pontuação: reticências (…) para pausas dramáticas, frases curtas para ritmo.
@@ -27,7 +28,7 @@ Regras para gerar a narração dos vídeos do canal no **ElevenLabs** com a voz 
 
 O ElevenLabs às vezes entrega, entre as opções geradas, uma voz bem diferente da do Rafa. Por isso:
 
-1. Gerar o texto **por bloco** (um trecho por bloco do roteiro), **uma geração por trecho**, que traz 2 versões. Antes de gerar, informar ao Rafa a estimativa de créditos (`estimate_only`).
+1. Gerar o texto **por bloco** (um trecho por bloco do roteiro), **uma única geração por trecho** (o ElevenLabs entrega 2 versões sem custo extra). Antes de gerar, informar ao Rafa a estimativa de créditos (`estimate_only`).
 2. Comparar cada versão com **áudios de vídeos anteriores do canal gravados com a voz real do Rafa**. Se não houver nenhum na sessão, pedir ao Rafa antes de escolher (o YouTube bloqueia download a partir da nuvem, então o áudio tem que vir dele). As amostras originais da voz clonada não são acessíveis pelo conector.
 3. Comparação objetiva, já que o agente não ouve o áudio:
    - **semelhança de locutor** (embedding de voz, por exemplo `resemblyzer` ou ECAPA do `speechbrain`, similaridade de cosseno com a média dos áudios reais);
