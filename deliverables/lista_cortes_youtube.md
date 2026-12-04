@@ -143,3 +143,85 @@ Toda janela escolhida ainda passa pela conferência quadro a quadro a cada 0,25 
 - Pessoas citadas na narração sem vídeo: Hoeneß e Rummenigge (os momentos em P&B), Kimmich, Olise (7:13, a curtida), Donnarumma (2:23, o choque no jogo contra o PSG), e Bellingham, Pedri e Saka (0:05, a geração dele). Kompany (3:40) já tem os cortes 01_2, 34_1 e 40_1; o diretor-executivo Dreesen (6:29), o 43_1.
 - Momentos-chave sem imagem própria: o choque com o Donnarumma (2:23) e a queda no amistoso contra o Leipzig (2:46); deste só a comemoração do gol em 32_1.
 - Copa de Clubes 2025: só closes do Musiala em transmissão (28_1, 🔴). Usar no máximo 2 vezes, 3–4 s cada.
+
+## Lista complementar (cortes 44–87, dezembro de 2026)
+
+Feita só pelas regras do vídeo do Garnacho (`CLAUDE.md` da main, `MODELO_EDICAO.md`, `deliverables/direitos_autorais.md`) para cobrir o que
+faltou na conferência acima: **freeclips do Musiala primeiro** (ele precisa estar na tela desde o primeiro segundo e em quase todo o vídeo)
+e as pessoas citadas em vídeo, cada uma só quando o nome é falado. Os cantos foram conferidos nas miniaturas públicas do YouTube
+(a 25, 50 e 75% do vídeo), com janela de ~25 s em volta de cada uma; vídeos de até ~4 min vêm inteiros. Depois do download, tudo passa
+de novo pela conferência (folha de contato, 4 cantos e quadro a quadro a cada 0,25 s nos trechos escolhidos).
+
+Blocos do áudio (narração de 8:12):
+- **B1** 0:00–1:28: abertura e quem era o Musiala (a geração, Chelsea, Bayern aos 16, estreia na seleção aos 18, Euro 2024, gols, dribles, "o problema é o corpo")
+- **B2** 1:28–2:46: os sinais (renovação até 2030, acidente na autoestrada, primeiros exames, Boca, choque com o Donnarumma, véspera do Real Madrid)
+- **B3** 2:46–4:22: as quedas e o diagnóstico (amistoso contra o Leipzig, segunda queda, a roda, Instagram, Kompany, crise de novembro, conselho, Hoeneß em P&B)
+- **B4** 4:22–5:03: o dinheiro e o corpo (salário, Stern, Kane, lesão na coxa pela seleção, Colônia, Lille, fora até 2027)
+- **B5** 5:03–6:15: o caso fica sombrio (Hoeneß e Rummenigge em P&B, Sky, venda, Kompany e o jogo contra o Lille)
+- **B6** 6:15–7:33: o outro lado e o vestiário (comunicado, Dreesen, Kimmich, FIFPro, Olise, Völler, Kane)
+- **B7** 7:33–8:12: fecho e chamada para comentar
+
+Risco (`direitos_autorais.md`): 🟢 baixo (torcedor) · 🟡 médio (freeclip/scenepack, entrevista de canal oficial: highlight máx. 4 s por uso e
+2 usos por fonte; entrevista sem limite de 4 s) · 🔴 alto (transmissão: só nos lances-chave, 2–3 s por uso, câmera lenta, sem áudio original,
+recorte do logo e card por cima). **Lances-chave de transmissão deste vídeo (no máximo 3):** o choque com o Donnarumma (2:23), a queda no
+amistoso contra o Leipzig (2:54) e a roda dos jogadores (3:04). Os outros cortes 🔴 da lista (02, 10, 15, 28, 32, 82, 83) ficam para closes
+curtos do Musiala, dentro do limite de 4 s, ou como reserva.
+**Tema de convulsão:** nos cortes das quedas, nada de close dele no chão; plano aberto, cor fria e dessaturada (nunca P&B, que é a piada dos
+nomes) e nenhum flash. **Apoio curto** = não mostra o Musiala, máx. 2–3 s.
+
+44. https://youtu.be/PBnPqOLxz5w?t=0 — 0:00–2:14 — [todos] 🟡 freeclips do Musiala sem marca: comemorações, banco, entrevista no sofá (primeira fonte da fila de freeclips)
+45. https://youtu.be/Wmx_FhcSHNY?t=0 — 0:00–3:52 — [todos] 🟡 freeclips de 2023 sem marca: dribles, comemoração com o Sané, closes no gramado
+46. https://youtu.be/T9tiUvN1X1c?t=0 — 0:00–2:01 — [todos] 🟡 scenepack com closes sorrindo; bug "Bundesliga" no canto inferior direito em parte dos planos (recorte _BR)
+47. https://youtu.be/cSAQiY70-_M?t=0 — 0:00–1:22 — [B3/B5/B7] 🟡 twixtor (câmera lenta pronta) com closes: serve para as pausas longas (câmera lenta + batida grave)
+48. https://youtu.be/Z9bEMZNgt8U?t=0 — 0:00–0:25 — [B1/B4] 🟡 closes: entrevista pela seleção (microfone da Telekom), comemoração com a camisa 10 da Alemanha, com o Davies no Bayern
+49. https://youtu.be/s1Eo0SEQNpU?t=0 — 0:00–1:05 — [B1/B4] 🟡 twixtor: entrevista no Colônia (boné), comemoração com o Kane, close na Allianz; placar no canto superior esquerdo em parte (recorte _TL)
+50. https://youtu.be/BBobTQedXo8?t=0 — 0:00–0:23 — [todos] 🟡 closes no Bayern e na seleção, sem marca
+51. https://youtu.be/_qzGGrFKWtQ?t=0 — 0:00–0:42 — [B6] 🟡 scenepack: o Kimmich abraçando o Musiala, comemoração (serve na fala do Kimmich, 6:46)
+52. https://youtu.be/AYgNrqkdWrA?t=0 — 0:00–0:27 — [B1] 🟡 comemoração em close na Champions
+53. https://youtu.be/o9dCuLWjxx4?t=0 — 0:00–0:16 — [B2] 🟡 Musiala contra o Real Madrid (fala da véspera do jogo contra o Real, 2:37)
+54. https://youtu.be/151lYEDuLI4?t=0 — 0:00–2:47 — [B1] 🟡 dribles e gols solo (canal oficial da Bundesliga): "dribla três em um metro quadrado" (0:54); logo da Bundesliga no canto inferior direito (recorte _BR); máx. 4 s por uso
+55. https://youtu.be/cT-zjU82KEY?t=30 — 0:30–1:30 — [reserva] 🟡 freeclips de 2022; o começo tem efeito de partículas e o fim tem a tela "Thanks for watching" (fora da janela)
+56. https://youtu.be/1inDEpfEdAQ?t=100 — 1:40–2:05 | 5:25–5:50 — [B1/B7] 🟡 entrevista oficial do FC Bayern, Musiala de perto no sofá respondendo perguntas; evitar a tela gráfica com foto (~3:45)
+57. https://youtu.be/ZofJjxIWgII?t=420 — 7:00–7:25 | 14:15–14:40 — [B3/B4] 🟡 Musiala de terno na coletiva da Champions ao lado do Kompany (FC Bayern; selo no canto superior direito, recorte _TR)
+58. https://youtu.be/IFhO2K_SdbQ?t=705 — 11:45–12:10 — [B1] 🟡 Musiala sozinho na coletiva da seleção (DFB); evitar os planos de jornalistas
+59. https://youtu.be/vzNBoclJMqA?t=75 — 1:15–1:40 | 4:00–4:25 — [B1/B7] 🟡 Musiala no CT do Bayern conversando com o apresentador (BBC MOTDx); logos nos dois cantos superiores → recorte (.1,.1,.9,.9)
+60. https://youtu.be/alKxwUMx7XI?t=680 — 11:20–11:45 | 22:50–23:15 — [B1/B7] 🟡 podcast, Musiala rindo de moletom vermelho (entrevista longa, plano fixo)
+61. https://youtu.be/7nLd_PI_FFs?t=0 — 0:00–3:36 — [B6] 🟡 FC Bayern: Musiala com o Olise, e o Kimmich com o Kim (serve para Kimmich, 6:46, e Olise, 7:13); selo pequeno no canto superior direito (_TR)
+62. https://youtu.be/QNQe0k7pOpk?t=0 — 0:00–5:22 — [B4/B5] 🟡 último treino antes do jogo contra o Lille (FC Bayern; selo, _TR): conferir se o Musiala aparece; senão, só apoio curto
+63. https://youtu.be/99dX6RcJZfM?t=165 — 2:45–3:10 | 8:45–9:10 — [B4/B5] 🟡 bastidores em Lille (FC Bayern): Kompany na entrevista e o time perfilado; conferir se o Musiala aparece
+64. https://youtu.be/4-IAhCohU6c?t=5 — 0:05–0:25 — [B2] 🔴 lance-chave: o choque com o Donnarumma (2:23). Usar só o choque (2–3 s, câmera lenta), nada do Musiala caído com o tornozelo. **Vídeo com restrição de idade** (ver o prompt de download)
+65. https://youtu.be/qy3dtrrY32I?t=30 — 0:30–0:55 | 1:15–1:40 — [B3] 🔴 lance-chave: amistoso contra o Leipzig, Musiala sozinho em campo (2:54) e jogadores dos dois times em volta (3:04). Logo do canal no canto superior direito e escudos no inferior esquerdo → recorte (.1,.1,.9,.9); plano aberto, cor fria
+66. https://youtu.be/7OkQrErv5sc?t=40 — 0:40–1:05 — [B3] 🔴 a roda de jogadores em volta dele na segunda queda (3:04); logo "AZ40K" no canto superior direito (_TR); depois de ~1:10 entra o texto do Instagram por cima e em ~0:24 há borda com efeito (fora da janela)
+67. https://youtu.be/4dEEpLPbddc?t=15 — 0:15–0:55 — [B3, reserva do 65] 🔴 Musiala com a mão no rosto e a comissão em volta; faixa "SCORER" embaixo (recorte); canal com nome enganoso, usar só se o 65 reprovar
+68. https://youtu.be/H4mbMBkpifg?t=300 — 5:00–5:45 — [B3] 🔴 melhores momentos oficiais do Bayern no amistoso contra o Leipzig, logo depois do gol do Musiala: conferir se mostram a queda; "TELEKOM CUP" no canto superior direito (_TR)
+69. https://youtu.be/EJQdDjCqOao?t=475 — 7:55–8:20 | 16:10–16:35 — [B3/B5] 🟡 Pressetalk do FC Bayern: Rummenigge (~8:12) e Hoeneß (~16:24) de perto, para os momentos em P&B #1 (Hoeneß) e #3 (Rummenigge); "FC BAYERN.TV" no canto superior direito (_TR)
+70. https://youtu.be/xnnGFhAdEoA?t=325 — 5:25–5:50 | 16:40–17:05 — [B5] 🟡 Hoeneß no púlpito (FC Bayern), para o P&B #2 ("o Raunes", 5:10) sem repetir o 69; "FC BAYERN.TV" no canto superior direito (_TR)
+71. https://youtu.be/YtJ3-dtAJYs?t=195 — 3:15–3:40 — [B5] 🟡 Rummenigge de perto em entrevista do FC Bayern, para "Na Sky, ele disse…" (5:27), logo depois do P&B; selo "LIVE" no canto superior direito (_TR)
+72. https://youtu.be/kjSNDXmJm-o?t=490 — 8:10–8:35 — [B5, reserva] 🟡 Rummenigge em close limpo, sem logo
+73. https://youtu.be/2nagv1eMuM8?t=195 — 3:15–3:40 | 10:15–10:40 — [B6] 🟡 Kimmich de perto em entrevista do FC Bayern (selo pequeno, _TR)
+74. https://youtu.be/l1LaQ9L7MjM?t=75 — 1:15–1:40 | 2:40–3:05 — [B6] 🟡 Kimmich na zona mista depois do jogo contra o Lille, falando do caso (é a imagem da fala, 6:46); marca "BR24Sport" no canto superior esquerdo (_TL)
+75. https://youtu.be/QNDbqKYFOeQ?t=0 — 0:00–5:11 — [B6] 🟡 Olise nos primeiros dias no Bayern (FC Bayern; selo, _TR): close dele para a curtida (7:13)
+76. https://youtu.be/AUU7wam_8Vk?t=360 — 6:00–6:25 | 12:15–12:40 — [B6] 🟡 Rudi Völler na coletiva da seleção (DFB), close, para "Wohler" (7:19)
+77. https://youtu.be/MuwjftlIyVc?t=315 — 5:15–5:40 — [B2] 🟡 Donnarumma de perto em entrevista do Manchester City, para "o choque com o Donnarumma" (2:23); a legenda embutida só aparece mais adiante (~8:09, fora da janela)
+78. https://youtu.be/1JCoZzuZ_Bw?t=0 — 0:00–2:30 — [B1] 🟡 freeclips do Bellingham (0:05), apoio curto
+79. https://youtu.be/UHlDEk3Ebxw?t=0 — 0:00–4:00 — [B1] 🟡 freeclips do Pedri (0:05), apoio curto
+80. https://youtu.be/-BTCMMTOY2g?t=0 — 0:00–0:49 — [B1] 🟡 freeclips do Saka (0:05), apoio curto
+81. https://youtu.be/vo9KS-s73r4?t=0 — 0:00–1:00 — [B1, reserva] 🟡 freeclips do Bellingham
+82. https://youtu.be/Z1ZTcb3ers4?t=0 — 0:00–3:49 — [B1] 🔴 Alemanha 3x0 Islândia, março de 2021, estreia do Musiala pela seleção (0:37): conferir se mostra a entrada dele; máx. 3 s
+83. https://youtu.be/86nSvxxI07k?t=0 — 0:00–3:39 — [B1, reserva] 🔴 Colônia 1x2 Bayern, 2023: o gol do título é do Musiala ("6 títulos", 0:46); conferir se o gol e a comemoração dele estão no vídeo
+84. https://youtu.be/naXXXKeFwlQ?t=25 — 0:25–1:15 — [B4] 🟡 Musiala de volta contra o Lille, closes no banco e no gramado (4:53); marca "ELEVEN90" fraca embaixo no centro → recorte (.1,0,.9,.8); se não sumir, reprovar
+85. https://youtu.be/cqcqpoWTj3s?t=30 — 0:30–0:55 | 2:05–2:30 — [B2] 🟢 Allianz lotada contra o Real Madrid, abril de 2026 (2:37), torcedor · **apoio curto**
+86. https://youtu.be/rNYcIapIys0?t=0 — 0:00–1:00 — [B1, reserva] 🟡 freeclips do Pedri
+87. https://youtu.be/k6VUKifJS6k?t=0 — 0:00–2:15 — [B1, reserva] 🟡 freeclips do Saka
+
+### Procurados e descartados (não baixar)
+- Quedas: `Zwr7wB8h9_4` (palavras e marca do canal por cima), `cgngDUs12w8` (imagem parada), `ASu74bFjIRc` e `RqsbQranYso` (texto por cima e marca), `x4q65MOOceM` e `c-KMOzXQRwc` (círculo, texto, post e tela dividida), `tAhjr8q2A_E` e `SAxbmgOiPEY` (prints de tweets e legendas), `KYSXDVIJY3Q` e `HS6GUJwEzp0` (agência de notícias).
+- Freeclips: `r_V-1r0pKKQ` (brilho e efeitos de cor), `uK8Lxl7ssSw` (filtro forte que deixa a imagem com cara de desenho).
+- Pessoas: `Oba59WVIMWg` (reupload com marca "INSIDE"), `JifNt_WDyvY` (Hoeneß com legenda embutida), `NcMvnS3kb6I` (Hoeneß com político), `oVV4q2tUXSk` (quem aparece não é o Olise), `MhSi_1SuXhA` (marca "Courtesy of FIFA" e de canal), `RP-AC5M3XP8` (placar com rostos por cima), `SbWenbxuIzs` (marca "Jamal Musiala 42" no centro), `YwukW5DnnZ4` (logo de canal e placar), `vn2xASjEQ-4` (base filmada de longe, ninguém é reconhecível).
+- Notícias e reações (kicker, SPORT1, WELT, BILD, CBS, canais de reação): fora, por ser agência ou TV.
+
+### O que continua sem vídeo próprio
+- O jogo contra o Boca (2:09) não tem vídeo do Musiala: usar o 28_1 (Copa de Clubes, closes) com o estádio de Miami (27_1, apoio).
+- O conselho reunido (4:02): sem vídeo de dentro; usar a Allianz à noite (07_1/18_1) ou o Musiala de perto, com cor fria.
+- Lesão na coxa pela seleção (4:45): Musiala com a camisa da Alemanha (48, 13_1, 26_x), sem lance da lesão.
+- Prints que faltam: `images/print_comunicado_bayern.png` (obrigatório) e `images/print_stern.png` (opcional).
