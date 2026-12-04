@@ -160,3 +160,16 @@ por cima, poucos segundos cada:
   `Q4W3bOnG_2o`, `WmLM3cUC46M`, `cRw090auT4U`, `RBGkY-IJbTw`, `htvMe5y9-UE`, `QVftJWEhfIs`, `mnKASF3KcMY`, `wqVvo-RIprw`,
   `WhzG4uO5ueU`, `DDiopKeEw2o`, `y4Dx6o6abMY`, `9gtj0BmgZVw`, `qxew5rcz8tk`, `64fP9I9FM4A`, `CTocvJ1soMk`, `RAMegLG-rYo` (PowerDirector),
   `HLM_pz3nBCw`, `T4JdoRl4Et8`, `T2QpSkeEfjM` (políticos na imagem).
+
+## Conferência dos cortes baixados (revisão 3, dezembro de 2026)
+Conferidos quadro a quadro (cantos ampliados e detecção de cena). Não entram na edição:
+- **24_1** (`0r77NrVZTqU`): montagem com corte a cada ~1 s, sem janela limpa de 2 s.
+- **25_1** (`4mcG67hfEXU`): marca d'água "Alight Motion", barras laterais e baixa qualidade.
+- **40_1 / 40_2** (`RWVCOQ_vxF8`): câmera tática aberta (jogador minúsculo) e marca d'água "VACABALL".
+- **47_1** (`MUn8eKpfpOM`): treino da Argentina sem o Garnacho reconhecível.
+- **57_1** (`9212nxRqB-4`): efeito de neve caindo sobre a entrevista do Casemiro e logo "nicosarante" (trocado pelo close do 58_1).
+- **73_1** (`2obgeqA1hpU`): números de agência no canto e pessoas borradas.
+- **37_1**: só 0:00–0:05 serve (banco e close dele no Villa); depois é plano aberto de transmissão.
+Usados só em trechos limpos: 09_1 (só 0:35–0:38; o resto tem abertura/encerramento com logo do YouTube e placar), 12_1 (montagem: janelas de
+2,5–3 s), 42_1 (logo "OLD STUFF 1961" recortado; trechos sem partículas: banco com o Messi 0:20–0:24 e a comemoração 0:55–1:00),
+46_1 (recorte do logo em cima e embaixo), 58_1 (recorte da legenda e do logo do clube).
