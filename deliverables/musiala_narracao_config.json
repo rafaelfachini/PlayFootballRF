@@ -85,18 +85,5 @@
    "de": 473.94,
    "ate": null
   }
- ],
- "correcoes": [
-  {
-   "arquivo": "audio/musiala.mp3",
-   "de": 87.22,
-   "ate": 87.56,
-   "banda": [
-    3500,
-    10000
-   ],
-   "ganho_db": -10,
-   "nota": "'aqui' em 1:23 (antes da correção): chiado agudo de 3,5 a 9 kHz no 'qui', já presente na gravação original (não é corte)"
-  }
  ]
 }

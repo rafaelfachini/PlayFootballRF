@@ -84,7 +84,7 @@ Narração refeita em dezembro de 2026 com o modelo aprovado no vídeo do Garnac
 | 7:47.6 | 2,0 s | "O talento continua ali, mas o corpo deixa?" | **7:48.7** |
 
 - **Ritmo normal (0,3 s)** depois de "…o que vai acontecer com ele" (0:27.9; você achou longa demais) e, pela regra do vídeo do Garnacho ("na dúvida, ritmo normal"), depois de "…com um menino doente no meio", depois da pergunta do CTA ("…como antes?") e entre "Então é isso." e "Fui!".
-- **"aqui" em 1:23.2** ("…como tudo chegou até aqui"): tinha um chiado agudo (3,5 a 9 kHz) no "qui". Ele já estava na gravação original, não veio de corte, e ficava mais evidente porque a montagem sobe o volume da narração (~+4,7 dB nesse trecho). Foi atenuado em 10 dB só nessa faixa e só nessa sílaba (`correcoes` no config), sem mexer no tempo.
+- **"aqui" em 1:22.9** ("…como tudo chegou até aqui"): tem um chiado agudo (3,5 a 9 kHz) no "qui", que já está na gravação original (não é corte). Testei uma atenuação de 10 dB nessa sílaba, mas você preferiu como estava: fica sem correção.
 - Resultado: o áudio de 8:17 vira **8:12,1** (492,1 s), acima do mínimo de 8:00, com 1,1 s de silêncio depois do "Fui".
 - Foi removido um estalo/respiração no começo do arquivo (antes de 2,7 s). O vídeo abre direto em "O caso do Musiala…".
 - Arquivos: `audio/musiala_narracao.mp3` (narração), `transcripts/musiala_final_words.json` (Whisper com tempo por palavra, na narração nova) e `transcripts/timemap.json` (conversão áudio original → narração, gerada por `scripts/timemap_edicao.py`).
