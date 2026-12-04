@@ -99,6 +99,24 @@
   "file": "footage/cuts/08_1.mp4"
  },
  {
+  "n": 9,
+  "k": 1,
+  "id": "qmPDN_imLAQ",
+  "start": 0,
+  "end": 52,
+  "desc": "[B3/B4] 🟡 Garnacho em close e em jogadas contra o Barnsley (scenepack de transmissão: trechos de até 3–4 s)",
+  "file": "footage/cuts/09_1.mp4"
+ },
+ {
+  "n": 10,
+  "k": 1,
+  "id": "sx9fa8XOLN4",
+  "start": 0,
+  "end": 21,
+  "desc": "[B3/B6] 🟡 Garnacho contra o Barnsley, outros ângulos (scenepack; pular 0:18–0:25, que tem placar)",
+  "file": "footage/cuts/10_1.mp4"
+ },
+ {
   "n": 10,
   "k": 2,
   "id": "sx9fa8XOLN4",
@@ -106,6 +124,24 @@
   "end": 46,
   "desc": "[B3/B6] 🟡 Garnacho contra o Barnsley, outros ângulos (scenepack; pular 0:18–0:25, que tem placar)",
   "file": "footage/cuts/10_2.mp4"
+ },
+ {
+  "n": 11,
+  "k": 1,
+  "id": "epb1F9i-4pk",
+  "start": 0,
+  "end": 36,
+  "desc": "[B4/B8] 🟡 closes do Garnacho em 4K (scenepack; depois de 0:32 há texto)",
+  "file": "footage/cuts/11_1.mp4"
+ },
+ {
+  "n": 12,
+  "k": 1,
+  "id": "gkOpkrF5JOE",
+  "start": 0,
+  "end": 27,
+  "desc": "[B5/B8] 🟡 Garnacho em câmera lenta, closes (scenepack)",
+  "file": "footage/cuts/12_1.mp4"
  },
  {
   "n": 13,
@@ -214,5 +250,221 @@
   "end": 241,
   "desc": "[B4] 🔴 Garnacho na final da Copa da Inglaterra contra o City, câmera só nele: o gol e closes (canal da FA Cup; conferir os cantos). Usar 2–3 s do gol e 2 s de close",
   "file": "footage/cuts/23_1.mp4"
+ },
+ {
+  "n": 24,
+  "k": 1,
+  "id": "0r77NrVZTqU",
+  "start": 0,
+  "end": 9,
+  "desc": "[todos] 🟡 closes do Garnacho em 4K: continência, de costas com o Cristiano (camisa 49 e 7), comemorando na arquibancada",
+  "file": "footage/cuts/24_1.mp4"
+ },
+ {
+  "n": 25,
+  "k": 1,
+  "id": "4mcG67hfEXU",
+  "start": 0,
+  "end": 10,
+  "desc": "[B2/B4] 🟡 Garnacho faz o \"siuu\" em Old Trafford (4K)",
+  "file": "footage/cuts/25_1.mp4"
+ },
+ {
+  "n": 26,
+  "k": 1,
+  "id": "iqN5i6ZMRWw",
+  "start": 0,
+  "end": 249,
+  "desc": "[todos] 🟡 Garnacho comemorando com Mount, Hannibal e Martial na Copa da Liga, closes (sem logo)",
+  "file": "footage/cuts/26_1.mp4"
+ },
+ {
+  "n": 27,
+  "k": 1,
+  "id": "yRHycKWMdmE",
+  "start": 0,
+  "end": 49,
+  "desc": "[todos] 🟡 Garnacho de agasalho em Old Trafford, de costas \"GARNACHO 17\", close (recorte: placar no canto em ~0:33)",
+  "file": "footage/cuts/27_1.mp4"
+ },
+ {
+  "n": 28,
+  "k": 1,
+  "id": "LBUJeuhPUxo",
+  "start": 0,
+  "end": 9,
+  "desc": "[B4] 🟡 bicicleta contra o Everton, câmera atrás (só até 0:05; depois vira o Cristiano)",
+  "file": "footage/cuts/28_1.mp4"
+ },
+ {
+  "n": 29,
+  "k": 1,
+  "id": "2BHceUGqp64",
+  "start": 0,
+  "end": 50,
+  "desc": "[todos] 🟡 Garnacho comemorando com a camisa, substituição com o Ten Hag e close do Garnacho de agasalho de goleiro (recorte: bug pequeno nos cantos)",
+  "file": "footage/cuts/29_1.mp4"
+ },
+ {
+  "n": 30,
+  "k": 1,
+  "id": "4p7oYd72Hmg",
+  "start": 0,
+  "end": 54,
+  "desc": "[todos] 🟡 Garnacho mostrando a camisa 49, substituição com o Ten Hag, close (recorte: placar e logo nos cantos)",
+  "file": "footage/cuts/30_1.mp4"
+ },
+ {
+  "n": 31,
+  "k": 1,
+  "id": "S-ZYzEUZoRs",
+  "start": 0,
+  "end": 24,
+  "desc": "[B2] 🟡 Garnacho jovem (49) arrancando e comemorando sem camisa (recorte: placar e logo nos cantos)",
+  "file": "footage/cuts/31_1.mp4"
+ },
+ {
+  "n": 32,
+  "k": 1,
+  "id": "wVYZVwqeDNw",
+  "start": 0,
+  "end": 56,
+  "desc": "[todos] 🟡 Garnacho apontando em campo e em entrevistas sorrindo (recorte: texto \"full scenepack link\" no canto inferior direito)",
+  "file": "footage/cuts/32_1.mp4"
+ },
+ {
+  "n": 33,
+  "k": 1,
+  "id": "h2uofQjN_zE",
+  "start": 0,
+  "end": 11,
+  "desc": "[B4/B6] 🟡 Garnacho comemorando entre os fotógrafos (recorte: placar no canto superior esquerdo)",
+  "file": "footage/cuts/33_1.mp4"
+ },
+ {
+  "n": 34,
+  "k": 1,
+  "id": "an6xpMVCLm0",
+  "start": 0,
+  "end": 16,
+  "desc": "[B2] 🟡 Garnacho jovem (camisa 2021/22) faz gol e o \"siuu\" em Old Trafford",
+  "file": "footage/cuts/34_1.mp4"
+ },
+ {
+  "n": 35,
+  "k": 1,
+  "id": "MxU2ml56fCc",
+  "start": 0,
+  "end": 32,
+  "desc": "[todos] 🟡 Garnacho comemorando de braços abertos, sem camisa na placa (recorte: placar e logo; pular a faixa de nome em ~0:30–0:40)",
+  "file": "footage/cuts/35_1.mp4"
+ },
+ {
+  "n": 36,
+  "k": 1,
+  "id": "wWlhS-z5VOI",
+  "start": 0,
+  "end": 16,
+  "desc": "[B6] 🟡 Garnacho sentado no gramado sorrindo (recorte: placar e logo nos cantos)",
+  "file": "footage/cuts/36_1.mp4"
+ },
+ {
+  "n": 37,
+  "k": 1,
+  "id": "dtGFyBg2KAw",
+  "start": 1,
+  "end": 19,
+  "desc": "[B10] 🟡 Garnacho no banco do Aston Villa esperando para entrar (placa de substituição)",
+  "file": "footage/cuts/37_1.mp4"
+ },
+ {
+  "n": 38,
+  "k": 1,
+  "id": "OA-Ohn0PAcI",
+  "start": 6,
+  "end": 54,
+  "desc": "[B6] 🟢 Garnacho pulando a placa e comemorando com a torcida, filmado da arquibancada perto da bandeirinha (torcedor)",
+  "file": "footage/cuts/38_1.mp4"
+ },
+ {
+  "n": 39,
+  "k": 1,
+  "id": "Vpf6UgMmG08",
+  "start": 0,
+  "end": 37,
+  "desc": "[B4] 🔴 o gol do Garnacho na final da Copa da Inglaterra contra o City e o close dele (canal da FA Cup: no lugar do 23 em \"ele abre o placar\", que mostrava um chute para fora). Usar 2–3 s do gol em câmera lenta",
+  "file": "footage/cuts/39_1.mp4"
+ },
+ {
+  "n": 40,
+  "k": 1,
+  "id": "RWVCOQ_vxF8",
+  "start": 11,
+  "end": 34,
+  "desc": "[B7] 🟡 final de Bilbao: o Garnacho entrando no segundo tempo (placa) e agachado no gramado no apito final (recorte: texto no canto superior esquerdo e o placar embaixo)",
+  "file": "footage/cuts/40_1.mp4"
+ },
+ {
+  "n": 40,
+  "k": 2,
+  "id": "RWVCOQ_vxF8",
+  "start": 51,
+  "end": 74,
+  "desc": "[B7] 🟡 final de Bilbao: o Garnacho entrando no segundo tempo (placa) e agachado no gramado no apito final (recorte: texto no canto superior esquerdo e o placar embaixo)",
+  "file": "footage/cuts/40_2.mp4"
+ },
+ {
+  "n": 41,
+  "k": 1,
+  "id": "V1X2s2BiHXc",
+  "start": 26,
+  "end": 114,
+  "desc": "[B6] 🟢 United x Ipswich filmado da arquibancada: o Garnacho substituído saindo e indo direto pro túnel (torcedor; conferir que é o jogo certo, 26/02/2025)",
+  "file": "footage/cuts/41_1.mp4"
+ },
+ {
+  "n": 58,
+  "k": 1,
+  "id": "RaNSQfZcZ9U",
+  "start": 106,
+  "end": 144,
+  "desc": "[B6] 🟡 Casemiro com o elenco do United (recorte: escudo no canto superior direito; pular trechos com legenda)",
+  "file": "footage/cuts/58_1.mp4"
+ },
+ {
+  "n": 59,
+  "k": 1,
+  "id": "DCXIWtj9x1s",
+  "start": 6,
+  "end": 84,
+  "desc": "[B2/B6] 🟡 entrevista do Bruno Fernandes à Sky, close",
+  "file": "footage/cuts/59_1.mp4"
+ },
+ {
+  "n": 60,
+  "k": 1,
+  "id": "VA43HriKq7I",
+  "start": 36,
+  "end": 184,
+  "desc": "[B6] 🟡 outra entrevista do Bruno Fernandes pelo United (recorte: placar no canto inferior esquerdo)",
+  "file": "footage/cuts/60_1.mp4"
+ },
+ {
+  "n": 61,
+  "k": 1,
+  "id": "tXceGR7Bpto",
+  "start": 26,
+  "end": 184,
+  "desc": "[B6/B7] 🟡 coletiva do Rúben Amorim como técnico do United",
+  "file": "footage/cuts/61_1.mp4"
+ },
+ {
+  "n": 62,
+  "k": 1,
+  "id": "DRPRQmq9_bA",
+  "start": 116,
+  "end": 424,
+  "desc": "[B6] 🟡 o Amorim falando do jantar que o Garnacho vai pagar depois da saída pelo túnel (coletiva, Sky News)",
+  "file": "footage/cuts/62_1.mp4"
  }
 ]
