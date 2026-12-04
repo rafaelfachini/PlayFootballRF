@@ -144,8 +144,8 @@ const A = {
       ctx.fillStyle = C.black; ctx.fillRect(150, y, 1180 * k, 120);
       ctx.fillStyle = m === 'ok' ? C.white : C.brownLight; ctx.fillRect(150, y, 14, 120 * k);
       ctx.save(); ctx.beginPath(); ctx.rect(150, y, 1180 * k, 120); ctx.clip();
-      txt(a, 200, y + 82, { size: 54, font: 'Bebas Neue', ls: 6, color: C.offwhite });
-      txt(b, 200 + measure(a, { size: 54, font: 'Bebas Neue', ls: 6 }) + 26, y + 86, { size: 74 });
+      txt(a, 200, y + 84, { size: 64, font: 'Bebas Neue', ls: 6, color: C.offwhite });
+      txt(b, 200 + measure(a, { size: 64, font: 'Bebas Neue', ls: 6 }) + 30, y + 92, { size: 90 });
       ctx.restore();
       if (m) mark(m, 1260, y + 60, 70, E.out(prog(t, t0 + .4, t0 + .8)), C.white, 12);
     });
@@ -288,7 +288,7 @@ const B = {
     headerB(P.head, 150, t, .1);
     led(P.big, W / 2, 560, { size: Math.min(260, Math.floor(260 * 7 / Math.max(7, P.big.length))), cell: 11, align: 'center', k: prog(t, .5, 1.1) });
     if (P.sub) txt(P.sub, W / 2, 680, { ...fit(P.sub, W - 300, { size: 80 }), align: 'center', alpha: E.out(prog(t, P.tSub ?? 1, (P.tSub ?? 1) + .4)) });
-    bannerB(P.banner, t, P.tBanner || 2);
+    if (P.banner) bannerB(P.banner, t, P.tBanner || 2);
     if (P.ticker) ticker(P.ticker, t, 1.2, 905 + 0, C.black, C.white);
     grain(t, .6); flashOut(t, dur);
   },
@@ -298,8 +298,8 @@ const B = {
     panel(360, 340, 1200, 300, prog(t, .3, .7));
     if (t > .4) odo(P.n, W / 2, 570, 210, prog(t, .4, 2.2), { align: 'center' });
     led(P.label, W / 2, 800, { size: 140, cell: 7, align: 'center', k: prog(t, 1.2, 1.7) });
-    if (P.sub) txt(P.sub, W / 2, 880, { ...fit(P.sub, W - 300, { size: 60, font: 'Bebas Neue', ls: 12 }), font: 'Bebas Neue', ls: 12, align: 'center', color: C.offwhite, alpha: E.out(prog(t, 1.7, 2.1)) });
-    if (P.banner) bannerB(P.banner, t, P.tBanner || 3, 750);
+    if (P.sub && !(P.banner && t > (P.tBanner || 3))) txt(P.sub, W / 2, 880, { ...fit(P.sub, W - 300, { size: 60, font: 'Bebas Neue', ls: 12 }), font: 'Bebas Neue', ls: 12, align: 'center', color: C.offwhite, alpha: E.out(prog(t, 1.7, 2.1)) });
+    if (P.banner) bannerB(P.banner, t, P.tBanner || 3, 838);
     grain(t, .6); flashOut(t, dur);
   },
   vs(t, dur) {

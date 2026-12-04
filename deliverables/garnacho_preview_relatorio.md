@@ -1,0 +1,150 @@
+# Relatório da montagem
+
+- duração 552.3s, 137 cenas, 39 sobreposições
+- composição: clip 185s (33%), img 215s (39%), card 153s (28%); sobreposições 142s
+- Garnacho na tela (fotos e clipes dele): 276s (50%), mais os cards por cima
+- sequência de modelos: ABAABABABAABABABBAABABBABAABABABABABABAABBABAABAABABAABABABAABBAABABA
+
+## Avisos
+- APOIO LONGO amorim_01.jpg 3.6s em 371.2s
+- APOIO LONGO maresca_01.jpg 3.8s em 396.8s
+- 02_1: janela pedida 7.0 -> 10.7 (corte interno ou fim do arquivo) em 461.2s
+
+## Cenas
+- 0:00.00 (3.1s) clip 01_2 @ 8.0s x0.8
+- 0:03.07 (6.2s) card A.status
+- 0:09.23 (6.6s) img garnacho_extra_07.jpg
+- 0:15.80 (2.5s) img garnacho_extra_03.png
+- 0:18.33 (2.7s) clip 22_2 @ 20.45s x0.5
+- 0:21.03 (2.5s) clip 10_2 @ 10.4s x0.8
+- 0:23.57 (4.6s) img garnacho_arg_02.jpg
+- 0:28.17 (3.9s) clip 04_1 @ 3.4s x0.8
+- 0:32.03 (2.6s) clip 15_1 @ 7.5s x1.0
+- 0:34.67 (4.4s) clip 08_1 @ 12.0s x1.0
+- 0:39.03 (2.6s) img ronaldo_03.jpg
+- 0:41.60 (2.2s) img garnacho_utd_01.jpg
+- 0:43.80 (3.3s) clip 13_1 @ 0.3s x0.85
+- 0:47.07 (2.7s) card B.title
+- 0:49.77 (4.3s) img garnacho_extra_06.jpg
+- 0:54.03 (2.5s) img garnacho_extra_04.png
+- 0:56.57 (2.4s) img ronaldo_01.jpg
+- 0:59.00 (2.5s) img garnacho_extra_02.png
+- 1:01.50 (4.4s) clip 06_1 @ 13.0s x1.0
+- 1:05.87 (6.3s) clip 03_1 @ 1.0s x1.0
+- 1:12.13 (3.9s) img garnacho_extra_01.png
+- 1:16.00 (3.9s) card B.scores
+- 1:19.93 (3.0s) clip 21_1 @ 0.1s x0.75
+- 1:22.97 (2.1s) clip 04_1 @ 0.3s x0.8
+- 1:25.07 (3.4s) img garnacho_extra_03.png
+- 1:28.47 (2.8s) img bruno_01.jpg
+- 1:31.30 (5.8s) clip 05_1 @ 2.4s x1.0
+- 1:37.10 (6.8s) clip 07_1 @ 1.0s x1.0
+- 1:43.93 (2.7s) img ronaldo_03.jpg
+- 1:46.63 (2.0s) img piers_01.jpg
+- 1:48.67 (3.2s) card B.checklist
+- 1:51.83 (3.9s) img garnacho_extra_07.jpg
+- 1:55.73 (5.0s) clip 16_1 @ 3.0s x1.0
+- 2:00.70 (5.1s) clip 06_1 @ 24.0s x1.0
+- 2:05.83 (5.2s) card B.checklist
+- 2:11.00 (4.0s) img garnacho_extra_04.png
+- 2:15.00 (5.8s) clip 17_1 @ 0.1s x1.0
+- 2:20.77 (3.8s) clip 10_2 @ 1.6s x0.85
+- 2:24.57 (3.4s) img garnacho_extra_06.jpg
+- 2:27.97 (3.1s) clip 15_1 @ 13.0s x0.6
+- 2:31.03 (3.1s) card A.title
+- 2:34.13 (2.3s) img garnacho_extra_01.png
+- 2:36.47 (2.0s) img garnacho_utd_01.jpg
+- 2:38.47 (2.5s) clip 22_1 @ 25.9s x0.6
+- 2:41.00 (3.2s) img garnacho_extra_02.png
+- 2:44.23 (4.3s) card B.title
+- 2:48.57 (4.9s) clip 16_1 @ 10.0s x1.0
+- 2:53.47 (2.3s) img scholes_01.jpg
+- 2:55.73 (5.3s) clip 03_1 @ 7.5s x1.0
+- 3:01.07 (2.1s) clip 23_1 @ 15.2s x0.7
+- 3:03.17 (2.9s) card B.scores
+- 3:06.07 (2.1s) clip 23_1 @ 10.4s x0.8
+- 3:08.20 (4.4s) img garnacho_extra_07.jpg
+- 3:12.57 (2.6s) img garnacho_extra_03.png
+- 3:15.17 (2.2s) img ronaldo_03.jpg
+- 3:17.37 (5.1s) img garnacho_arg_03.jpg
+- 3:22.47 (3.8s) clip 13_1 @ 1.8s x0.75
+- 3:26.27 (5.2s) card A.vs
+- 3:31.47 (3.9s) clip 07_1 @ 8.0s x1.0
+- 3:35.40 (4.2s) clip 20_1 @ 4.0s x0.8
+- 3:39.63 (3.1s) img dimaria_01.jpg
+- 3:42.70 (4.5s) img garnacho_utd_01.jpg
+- 3:47.17 (7.7s) card B.alert
+- 3:54.87 (3.1s) img garnacho_arg_02.jpg
+- 3:57.97 (2.1s) card A.title
+- 4:00.03 (5.8s) img garnacho_extra_06.jpg
+- 4:05.83 (4.5s) img garnacho_extra_01.png
+- 4:10.33 (4.4s) img garnacho_extra_04.png
+- 4:14.73 (2.1s) img ronaldo_01.jpg
+- 4:16.87 (5.1s) card A.title
+- 4:21.93 (2.3s) clip 08_1 @ 15.0s x1.0
+- 4:24.27 (4.4s) clip 14_1 @ 0.3s x1.0
+- 4:28.70 (2.0s) img bruno_01.jpg
+- 4:30.73 (6.9s) clip 16_1 @ 12.0s x1.0
+- 4:37.60 (2.8s) img amorim_01.jpg
+- 4:40.40 (4.8s) card B.scores
+- 4:45.17 (5.2s) clip 06_1 @ 2.0s x1.0
+- 4:50.33 (4.3s) clip 15_1 @ 1.5s x1.0
+- 4:54.63 (3.9s) clip 05_1 @ 4.4s x0.85
+- 4:58.57 (4.9s) clip 17_1 @ 0.2s x1.0
+- 5:03.50 (3.2s) img ronaldo_03.jpg
+- 5:06.73 (4.9s) card B.checklist
+- 5:11.67 (2.7s) img garnacho_utd_01.jpg
+- 5:14.37 (3.1s) clip 07_1 @ 1.0s x0.8
+- 5:17.43 (8.4s) card B.checklist
+- 5:25.80 (3.9s) img garnacho_extra_06.jpg
+- 5:29.67 (4.6s) clip 06_1 @ 19.0s x1.0
+- 5:34.23 (2.7s) img casemiro_01.jpg
+- 5:36.97 (3.0s) clip 16_1 @ 0.5s x1.0
+- 5:39.97 (5.9s) img garnacho_extra_07.jpg
+- 5:45.90 (3.2s) card B.title
+- 5:49.07 (2.0s) clip 18_1 @ 3.0s x1.0
+- 5:51.10 (2.9s) img garnacho_extra_04.png
+- 5:54.03 (5.5s) card B.scores
+- 5:59.53 (3.0s) img garnacho_arg_02.jpg
+- 6:02.50 (4.3s) img garnacho_extra_03.png
+- 6:06.77 (4.4s) clip 18_1 @ 24.0s x1.0
+- 6:11.20 (3.6s) img amorim_01.jpg
+- 6:14.77 (4.8s) img garnacho_extra_01.png
+- 6:19.57 (2.2s) img garnacho_utd_01.jpg
+- 6:21.77 (4.0s) card A.vs
+- 6:25.73 (6.2s) clip 19_1 @ 1.5s x1.0
+- 6:31.97 (4.8s) img garnacho_extra_06.jpg
+- 6:36.77 (3.8s) img maresca_01.jpg
+- 6:40.53 (4.7s) img garnacho_extra_02.png
+- 6:45.23 (5.2s) clip 19_1 @ 14.5s x1.0
+- 6:50.43 (6.8s) card B.counter
+- 6:57.20 (4.8s) img garnacho_extra_07.jpg
+- 7:02.03 (2.9s) card B.alert
+- 7:04.97 (7.5s) card A.vs
+- 7:12.43 (4.2s) img garnacho_extra_04.png
+- 7:16.67 (4.1s) img garnacho_arg_02.jpg
+- 7:20.73 (4.3s) img garnacho_extra_03.png
+- 7:25.03 (4.8s) card A.status
+- 7:29.83 (3.9s) clip 20_1 @ 0.0s x0.8
+- 7:33.73 (3.9s) img garnacho_arg_03.jpg
+- 7:37.63 (3.6s) card B.alert
+- 7:41.20 (4.2s) clip 02_1 @ 10.7s x0.9
+- 7:45.43 (5.2s) card B.vs
+- 7:50.63 (2.1s) clip 01_1 @ 22.1s x1.0
+- 7:52.77 (2.9s) card A.status
+- 7:55.67 (2.3s) img emery_01.jpg
+- 7:58.00 (3.1s) clip 02_1 @ 27.8s x0.9
+- 8:01.07 (7.1s) card B.checklist
+- 8:08.20 (3.6s) img garnacho_extra_01.png
+- 8:11.77 (4.9s) card B.title
+- 8:16.70 (2.9s) img garnacho_extra_07.jpg
+- 8:19.63 (9.7s) card A.vs
+- 8:29.33 (2.1s) img ronaldo_03.jpg
+- 8:31.43 (3.3s) img garnacho_extra_04.png
+- 8:34.73 (9.4s) card B.checklist
+- 8:44.17 (2.1s) img garnacho_extra_02.png
+- 8:46.23 (6.3s) img garnacho_arg_03.jpg
+- 8:52.53 (5.8s) card B.cta
+- 8:58.33 (5.5s) img garnacho_extra_06.jpg
+- 9:03.87 (6.0s) clip 06_1 @ 7.0s x1.0
+- 9:09.83 (2.5s) clip 01_2 @ 19.0s x0.8

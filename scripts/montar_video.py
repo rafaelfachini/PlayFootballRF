@@ -182,9 +182,12 @@ print("cards ok", flush=True)
 def esc(t): return t.replace("\\", "\\\\").replace(":", "\\:").replace("'", "’")
 
 
+RCODE = hashlib.md5(open(__file__, "rb").read()).hexdigest().encode()  # código mudou: renderiza de novo
+
+
 def render(s):
     out = f"{B}/shots/{s['i']:03d}.mp4"; n = s["n"]
-    key = hashlib.md5(json.dumps({k: v for k, v in s.items() if k not in ("i",)}, sort_keys=True, default=str).encode() + str(FINAL).encode()).hexdigest()
+    key = hashlib.md5(json.dumps({k: v for k, v in s.items() if k not in ("i",)}, sort_keys=True, default=str).encode() + str(FINAL).encode() + (card_file(s["params"], False).encode() if s["k"] == "card" else b"") + RCODE).hexdigest()
     if os.path.exists(out) and os.path.exists(out + ".key") and open(out + ".key").read() == key: return s
     if s["k"] == "card":
         sh("ffmpeg", "-y", "-v", "error", "-i", card_file(s["params"], False), "-vf", f"fps={FPS},tpad=stop_mode=clone:stop_duration=2,setsar=1", "-frames:v", str(n), *ENC, out)
@@ -193,12 +196,18 @@ def render(s):
         z0, z1 = s["z0"], s["z1"]; fx, fy = s["fx"], s["fy"]; px, py = s.get("px", fx), s.get("py", fy)
         U = 3  # zoompan on a 3x canvas: sub-pixel smooth motion
         if s.get("fit") == "blur":
-            # vertical photo: whole photo over a blurred, darkened copy of itself; slow zoom on the composite
-            pre = (f"split[a][b];[a]scale={Wd}:{Hd}:force_original_aspect_ratio=increase,crop={Wd}:{Hd},boxblur=40:4,eq=brightness=-0.18[bg];"
+            # vertical photo: whole photo over a heavily blurred, dark, desaturated copy of itself
+            pre = (f"split[a][b];[a]scale={Wd // 8}:{Hd // 8}:force_original_aspect_ratio=increase,crop={Wd // 8}:{Hd // 8},boxblur=6:3,"
+                   f"scale={Wd}:{Hd},eq=brightness=-0.32:saturation=0.45[bg];"
                    f"[b]scale=-2:{Hd}[fg];[bg][fg]overlay=(W-w)/2:0,scale={Wd * U}:{Hd * U}")
             fx = fy = px = py = .5
         else:
-            pre = f"scale={Wd * U}:{Hd * U}:force_original_aspect_ratio=increase,crop={Wd * U}:{Hd * U}"
+            # fill: crop the 16:9 canvas around the focus point (not the centre), then zoom on the focus inside it
+            sc = max(Wd * U / W0, Hd * U / H0); iw, ih = W0 * sc, H0 * sc
+            ox = min(max(0, fx * iw - Wd * U / 2), iw - Wd * U); oy = min(max(0, fy * ih - Hd * U / 2), ih - Hd * U)
+            pre = f"scale={int(round(iw))}:{int(round(ih))},crop={Wd * U}:{Hd * U}:{int(ox)}:{int(oy)}"
+            tr = lambda a, b, o, size, full: (a * full - o) / size
+            fx, px = tr(fx, 0, ox, Wd * U, iw), tr(px, 0, ox, Wd * U, iw); fy, py = tr(fy, 0, oy, Hd * U, ih), tr(py, 0, oy, Hd * U, ih)
         zz = f"({z0}+({z1}-{z0})*on/{n})"
         cx = f"(({fx})+(({px})-({fx}))*on/{n})*iw"; cy = f"(({fy})+(({py})-({fy}))*on/{n})*ih"
         xe = f"max(0,min(iw-iw/zoom,{cx}-iw/zoom/2))"; ye = f"max(0,min(ih-ih/zoom,{cy}-ih/zoom/2))"

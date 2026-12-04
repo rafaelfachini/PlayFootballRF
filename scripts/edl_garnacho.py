@@ -80,7 +80,7 @@ t = at("mesmo com uma cadeira")
 sh(t, img("garnacho_extra_07.jpg", fit="blur", z0=1.0, z1=1.08))
 ov(at("40 milhões") - .2, at("esse ponta"), type="B.mini", head="CUSTOU CERCA DE", n=40, label="MILHÕES DE LIBRAS")
 sh(at("esse ponta"), img("garnacho_extra_03.png", .72, .55, 1.15, 1.35))
-sh(at("o gol mais bonito") - .35, clip("22_2", 20.2, .5))                  # bicicleta, ângulo de cima (🔴 uso 1 de 2)
+sh(at("o gol mais bonito") - .35, clip("22_2", 20.45, .5))                  # bicicleta, ângulo de cima (🔴 uso 1 de 2)
 sh(at("o nome dele"), clip("10_2", 10.4, .8))                              # costas "GARNACHO 17" (🟡 uso 1 de 2)
 ov(at("alejandro"), at("alejandro") + 3.6, type="A.lower", num="17", name="ALEJANDRO GARNACHO", sub="PONTA • 22 ANOS")
 sh(at("ele talvez"), img("garnacho_arg_02.jpg", .56, .5, 1.5, 1.75))
@@ -90,7 +90,7 @@ sh(at("só que essa queda"), clip("08_1", 12))
 ov(at("só que essa queda"), at("a maior referência"), type="A.frase", label="NÃO COMEÇA COM UMA BRIGA", text="COMEÇA COM UM AVISO",
    cue={"t2": at("começa com um aviso")})
 sh(at("a maior referência"), img("ronaldo_03.jpg", .5, .42, 1.35, 1.55))
-sh(at("avisou antes") - .95, img("garnacho_utd_01.jpg", .2, .45, 1.9, 2.05))
+sh(at("avisou antes") - .95, img("garnacho_utd_01.jpg", .2, .33, 1.7, 1.85))
 sh(at("mas o garnatio fez"), clip("13_1", .3, .85))                         # close comemorando (🟡 uso 1 de 2)
 
 # ---------------- BLOCO 2 — O MENINO QUE QUERIA SER O CRISTIANO ----------------
@@ -135,14 +135,14 @@ sh(at("dias depois o united"), img("garnacho_extra_04.png", .78, .5, 1.5, 1.3))
 sh(at("19 dias depois"), clip("17_1", .2))                                  # Cristiano indo pro túnel (apoio)
 ov(at("19 dias"), at("o garnatio continua"), type="B.mini", head="DO PASSE AO ADEUS", n=19, label="DIAS")
 sh(at("o garnatio continua"), clip("10_2", 1.0, .85))                      # passos e meião (🟡 uso 2 de 2)
-sh(at("mas o que ia decidir"), img("garnacho_extra_06.jpg", .5, .3, 1.0, 1.15))
+sh(at("mas o que ia decidir"), img("garnacho_extra_06.jpg", .5, .22, 1.0, 1.15))
 sh(at("e esse ele não copiou"), clip("15_1", 13, .6))
 ov(at("e esse ele não copiou"), at("sem o cristiano"), type="A.frase", label="E ESSE…", text="ELE NÃO COPIOU", cue={"t2": at("ele não copiou")})
 
 # ---------------- BLOCO 4 — O HERÓI DE OLD TRAFFORD ----------------
 sh(at("sem o cristiano"), card(type="A.title", num="2", name="O HERÓI", sub="DE OLD TRAFFORD", nameSize=230, noOut=False))
 sh(at("e o garnatio quer") - .5, img("garnacho_extra_01.png", .55, .5, 1.1, 1.3))
-sh(at("um ano depois"), img("garnacho_utd_01.jpg", .18, .45, 1.6, 1.8))
+sh(at("um ano depois"), img("garnacho_utd_01.jpg", .18, .35, 1.5, 1.7))
 sh(at("acerta uma bicicleta") - .2, clip("22_1", 25.3, .6))                # bicicleta (🔴 uso 2 de 2)
 sh(at("corre para a torcida"), img("garnacho_extra_02.png", .45, .45, 1.1, 1.35))
 sh(at("o gol ganhou"), card(type="B.title", num="PRÊMIO DA FIFA", name="PUSKÁS", sub="O GOL MAIS BONITO DO ANO", nameSize=300))
@@ -170,7 +170,7 @@ sh(at("o garnatio já tinha"), card(type="A.vs", ltop="NA BASE", lbig="ESPANHA",
 sh(at("e ele quer que a argentina"), clip("07_1", 8))
 sh(at("só que na argentina"), clip("20_1", 4, .8))
 sh(at("o de maria"), img("dimaria_01.jpg", .5, .4, 1.3, 1.45))
-sh(at("dá um conselho"), img("garnacho_utd_01.jpg", .2, .42, 1.9, 1.7))
+sh(at("dá um conselho"), img("garnacho_utd_01.jpg", .2, .33, 1.75, 1.55))
 ov(at("o de maria"), at("e o garnatio ainda comenta"), type="A.frase", label="DI MARÍA, PARCEIRO DO MESSI:", text="“NÃO COMEMORARIA COMO O CRISTIANO”",
    cue={"t2": at("no lugar dele")})
 sh(at("e o garnatio ainda comenta"), card(type="B.alert", head="COMENTÁRIO NO POST DO VINI JR.", big="VINI JR.", sub="“MELHOR JOGADOR DO MUNDO”",
@@ -203,13 +203,13 @@ sh(at("dois anos antes", 290), clip("17_1", .2))                                
 sh(at("saiu antes") + .45, img("ronaldo_03.jpg", .5, .45, 1.2, 1.4))
 sh(at("o garnatio copiou a bicicleta"), card(type="B.checklist", title="O QUE O GARNACHO COPIOU", rows=[["A BICICLETA", "COPIOU", True], ["O PULO", "COPIOU", True], ["A SAÍDA", "COPIOU", True]],
                                              cue={"rowT.0": at("copiou a bicicleta"), "rowT.1": at("copiou o pulo"), "rowT.2": at("copiava a saída")}))
-sh(at("a punição"), img("garnacho_utd_01.jpg", .25, .45, 1.4, 1.6))
+sh(at("a punição"), img("garnacho_utd_01.jpg", .22, .38, 1.35, 1.55))
 ov(at("a punição"), at("e aqui vem"), type="A.frase", label="A PUNIÇÃO:", text="PAGAR UM JANTAR PRO ELENCO INTEIRO", cue={"t2": at("pagar um jantar")})
 sh(at("e aqui vem"), clip("07_1", 1, .8))
 sh(at("segundo o jornal"), card(type="B.checklist", title="SEGUNDO O THE SUN: OS LÍDERES DO VESTIÁRIO",
                                 rows=[["BRUNO FERNANDES", "LÍDER", True], ["CASEMIRO", "LÍDER", True], ["HARRY MAGUIRE", "LÍDER", True], ["GARNACHO", "CHAMADO", False]],
                                 cue={"rowT.0": at("bruno fernandes", 317), "rowT.1": at("kazemiro", 318), "rowT.2": at("harry maguire"), "rowT.3": at("chamam o garnatio")}))
-sh(at("o motivo"), img("garnacho_extra_06.jpg", .5, .32, 1.15, 1.0))
+sh(at("o motivo"), img("garnacho_extra_06.jpg", .5, .22, 1.15, 1.0))
 ov(at("o motivo"), at("pede mais de uma vez"), type="A.frase", label="O MOTIVO:", text="CENTRADO DEMAIS NELE MESMO", cue={"t2": at("um comportamento")})
 sh(at("pede mais de uma vez"), clip("06_1", 19))
 sh(at("kazemiro um dos"), img("casemiro_01.jpg", .5, .35, 1.1, 1.25))
@@ -231,7 +231,7 @@ ov(at("jogado aos leões") - .2, at("dias depois segundo"), type="B.mini", head=
 sh(at("dias depois segundo"), img("amorim_01.jpg", .6, .4, 1.3, 1.5))
 sh(at("na frente do elenco"), img("garnacho_extra_01.png", .3, .5, 1.5, 1.3))
 ov(at("é melhor você"), at("o garnatio é separado"), type="A.frase", label="AMORIM, SEGUNDO O DAILY MAIL:", text="“É MELHOR VOCÊ ORAR…”")
-sh(at("o garnatio é separado"), img("garnacho_utd_01.jpg", .15, .5, 1.3, 1.5))
+sh(at("o garnatio é separado"), img("garnacho_utd_01.jpg", .17, .4, 1.25, 1.45))
 sh(at("em 1 ano vai"), card(type="A.vs", ltop="MAIO DE 2024", lbig="HERÓI", lsub="DE WEMBLEY", rtop="MAIO DE 2025", rbig="ENCOSTADO", rsub="FORA DO GRUPO",
                             stamp="EM 1 ANO", stampSide="c", stampMark="x", stampW=440, cue={"tR": at("pro grupo"), "tStamp": at("encostados")}))
 sh(at("no fim da janela"), clip("19_1", 1))
@@ -246,7 +246,7 @@ ov(at("o garnatio veio", 400), at("e aí chega o jogo"), type="A.frase", label="
 sh(at("e aí chega o jogo"), clip("19_1", 14.5))
 sh(at("ele entra aos"), card(type="B.counter", head="CHELSEA X MAN. UNITED • ABRIL DE 2026", n=15, label="BOLAS PERDIDAS", sub="ENTROU AOS 16 MINUTOS",
                              banner="CHELSEA 0 X 1 UNITED", cue={"tBanner": at("o chelsea perde por")}))
-sh(at("segundo o the sun no intervalo"), img("garnacho_extra_07.jpg", .5, .28, 1.1, 1.25))
+sh(at("segundo o the sun no intervalo"), img("garnacho_extra_07.jpg", .5, .2, 1.1, 1.25))
 ov(at("segundo o the sun no intervalo"), at("em campo o cole"), type="A.frase", label="SEGUNDO O THE SUN, NO INTERVALO:", text="COMPANHEIROS PARTEM PRA CIMA DELE",
    cue={"t2": at("alguns companheiros")})
 sh(at("em campo o cole"), card(type="B.alert", head="EM CAMPO", big="PALMER", sub="VISTO DANDO BRONCA NO GARNACHO", tSub=1.0))
@@ -264,7 +264,7 @@ ov(at("um gol em"), at("e aí sai a lista"), type="B.mini", head="PREMIER LEAGUE
 sh(at("e aí sai a lista"), card(type="A.status", head="LISTA DA ARGENTINA", rows=[["COPA DO MUNDO", "2026", ""], ["GARNACHO", "FORA", "x"]],
                                 cue={"rowT.0": at("da copa do mundo"), "rowT.1": at("o nome do garnatio")}))
 sh(at("a argentina vai até"), clip("20_1", 0, .8))
-sh(at("o país onde ele nasceu"), img("garnacho_arg_03.jpg", .62, .5, 1.6, 1.85))
+sh(at("o país onde ele nasceu"), img("garnacho_arg_03.jpg", .3, .62, 1.3, 1.5))
 sh(at("e a espanha vence"), card(type="B.alert", head="FINAL DA COPA DO MUNDO 2026", big="ESPANHA", sub="CAMPEÃ NA PRORROGAÇÃO", tSub=1.2,
                                  banner="O PAÍS ONDE ELE NASCEU", tBanner=2.6))
 
@@ -295,7 +295,7 @@ sh(at("o garnatio copiou a comemoração"), card(type="B.checklist", title="O QU
                                                rows=[["A COMEMORAÇÃO", "COPIOU", True], ["O PULO", "COPIOU", True], ["A SAÍDA PELO TÚNEL", "COPIOU", True], ["20 ANOS NA ELITE", "NÃO COPIOU", False]],
                                                cue={"rowT.0": at("a comemoração", 510), "rowT.1": at("o pulo", 515), "rowT.2": at("até a saída"), "rowT.3": at("só não copiou")}))
 sh(at("ele tem só"), img("garnacho_extra_02.png", .5, .5, 1.1, 1.3))
-sh(at("ainda dá tempo") + .1, img("garnacho_arg_03.jpg", .58, .5, 1.4, 1.6))
+sh(at("ainda dá tempo") + .1, img("garnacho_arg_03.jpg", .3, .6, 1.25, 1.1))
 ov(at("mas dessa vez"), at("e pra você"), type="A.frase", label="DESSA VEZ", text="VAI TER QUE ESCUTAR", cue={"t2": at("vai ter que")})
 sh(at("e pra você"), card(type="B.cta", q1="E PRA VOCÊ?", q2="O GARNACHO AINDA VIRA CRAQUE OU JÁ ERA?", opts=["VIRA", "JÁ ERA"],
                           ticker="COMENTA AÍ: VIRA OU JÁ ERA   •   ", cue={"tPulse": at("comenta aqui"), "tTicker": at("comenta aqui")}))
