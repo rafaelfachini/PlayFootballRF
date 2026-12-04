@@ -140,6 +140,6 @@ Toda janela escolhida ainda passa pela conferência quadro a quadro a cada 0,25 
 
 ### O que falta (vai para a lista complementar)
 - Poucos cortes têm o Musiala em close fora das entrevistas: faltam freeclips dele (highlights curtos, closes, treinos) para cobrir a maior parte do vídeo.
-- Pessoas citadas na narração sem vídeo: Hoeneß e Rummenigge (os momentos em P&B), Kimmich, Olise (4:33, a curtida), Donnarumma (2:23, o choque no jogo contra o PSG), e Bellingham, Pedri e Saka (0:05, a geração dele). Kompany (3:40) já tem os cortes 01_2, 34_1 e 40_1; o diretor-executivo Dreesen (6:29), o 43_1.
+- Pessoas citadas na narração sem vídeo: Hoeneß e Rummenigge (os momentos em P&B), Kimmich, Olise (7:13, a curtida), Donnarumma (2:23, o choque no jogo contra o PSG), e Bellingham, Pedri e Saka (0:05, a geração dele). Kompany (3:40) já tem os cortes 01_2, 34_1 e 40_1; o diretor-executivo Dreesen (6:29), o 43_1.
 - Momentos-chave sem imagem própria: o choque com o Donnarumma (2:23) e a queda no amistoso contra o Leipzig (2:46); deste só a comemoração do gol em 32_1.
 - Copa de Clubes 2025: só closes do Musiala em transmissão (28_1, 🔴). Usar no máximo 2 vezes, 3–4 s cada.
