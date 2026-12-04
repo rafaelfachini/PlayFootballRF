@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Virais de Futebol</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Bebas+Neue&family=Archivo:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE work tool for a football channel: dense, quick to scan
+   IDEA a league table painted on the dark-brown futsal court floor
+   PICTURE the ranking itself: big Anton positions, view bars like court lines
+   COLOUR court brown ground, white lines, black panels, one warm light-brown accent
+   TYPE Anton numbers + Bebas Neue tabs + Archivo text
+   LAYOUT title band with criteria; language tabs; period switch; table of 10 */
+:root{color-scheme:light dark;--bg:light-dark(#f6f2ea,#1d120b);--court:#3a2215;--courtDeep:#24150d;--line:#f6f2ea;--ink:light-dark(#0a0908,#f6f2ea);--mute:light-dark(#5b4a3e,#c9b8a6);--panel:light-dark(#fff,#2a1910);--rule:light-dark(#e3d8ca,#4a3020);--acc:light-dark(#8a5a36,#d29a68);--bar:light-dark(#3a2215,#d29a68)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Archivo,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+.band{padding-block:clamp(24px,3.5vw,48px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+.top{background:var(--court);color:var(--line);position:relative;overflow:hidden;padding-bottom:0}
+.top svg.lines{position:absolute;inset:0;width:100%;height:100%;opacity:.16;pointer-events:none}
+.top .wrap{position:relative}
+h1{font:400 clamp(36px,6vw,64px)/1.02 Anton,Impact,sans-serif;margin:0 0 10px;letter-spacing:.01em;text-wrap:balance}
+.lede{max-width:68ch;margin:0 0 18px;color:#e9dccb}
+.crit{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px;padding:0;list-style:none}
+.crit li{background:var(--courtDeep);border:1px solid #6b4a33;border-radius:6px;padding:4px 10px;font-size:14px;color:#efe4d6}
+.langs{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+.langs button{flex:none;font:400 22px/1 "Bebas Neue",Impact,sans-serif;letter-spacing:.04em;background:transparent;color:#e9dccb;border:0;border-radius:8px 8px 0 0;padding:14px 18px 12px;min-height:48px;cursor:pointer}
+.langs button:hover{background:#4a2d1c}
+.langs button[aria-selected=true]{background:var(--bg);color:var(--ink)}
+.langs button:focus-visible,.periods button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;margin-bottom:18px}
+.periods{display:inline-flex;background:var(--panel);border:1px solid var(--rule);border-radius:10px;padding:4px;gap:4px}
+.periods button{font:400 19px/1 "Bebas Neue",Impact,sans-serif;letter-spacing:.04em;border:0;background:transparent;color:var(--ink);padding:10px 16px;min-height:44px;border-radius:7px;cursor:pointer}
+.periods button[aria-pressed=true]{background:var(--court);color:var(--line)}
+.meta{color:var(--mute);font-size:14px}
+h2{font:400 clamp(26px,3.4vw,36px)/1.05 Anton,Impact,sans-serif;margin:0 0 4px;letter-spacing:.01em}
+ol.rank{list-style:none;margin:0;padding:0;border-top:3px solid var(--ink)}
+ol.rank li{display:grid;grid-template-columns:64px minmax(0,1fr) auto;gap:4px 16px;align-items:center;padding:14px 4px;border-bottom:1px solid var(--rule)}
+.pos{font:400 44px/1 Anton,Impact,sans-serif;color:var(--acc);text-align:center}
+li:first-child .pos{color:var(--ink)}
+.t{font-weight:600;font-size:17px;line-height:1.3;text-decoration:none;overflow-wrap:anywhere}
+.t:hover{text-decoration:underline}
+.sub{display:flex;flex-wrap:wrap;gap:4px 14px;color:var(--mute);font-size:14px;margin-top:4px}
+.sub a{text-decoration:none;font-weight:600;color:var(--ink)}
+.sub a:hover{text-decoration:underline}
+.tag{font:400 15px/1 "Bebas Neue",sans-serif;letter-spacing:.06em;border:1px solid var(--rule);border-radius:4px;padding:3px 6px 1px}
+.track{grid-column:2;height:6px;background:var(--rule);border-radius:3px;margin-top:8px;overflow:hidden}
+.track i{display:block;height:100%;background:var(--bar);border-radius:3px}
+.v{grid-row:1/span 2;grid-column:3;text-align:right;white-space:nowrap}
+.v b{display:block;font:400 clamp(24px,3vw,32px)/1 Anton,Impact,sans-serif;font-variant-numeric:tabular-nums}
+.v span{font-size:13px;color:var(--mute)}
+.empty{padding:28px 4px;border-bottom:1px solid var(--rule);color:var(--mute)}
+details{margin-top:28px;color:var(--mute);font-size:14px}
+summary{cursor:pointer;font-weight:600;color:var(--ink);min-height:44px;display:flex;align-items:center}
+details ul{margin:6px 0 0;padding-left:20px}
+@media(max-width:600px){ol.rank li{grid-template-columns:40px minmax(0,1fr);padding:12px 0}.pos{font-size:30px}.v{grid-row:auto;grid-column:2;text-align:left;display:flex;align-items:baseline;gap:8px}.v b{display:inline}.track{grid-column:2}.langs button{padding:12px 12px 10px;font-size:20px}}
+@media(prefers-reduced-motion:no-preference){.track i{transition:width .5s ease}}
+</style>
+</head>
+<body>
+<header class="band top">
+  <svg class="lines" viewBox="0 0 1200 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g fill="none" stroke="#f6f2ea" stroke-width="4"><rect x="20" y="20" width="1160" height="360"/><line x1="600" y1="20" x2="600" y2="380"/><circle cx="600" cy="200" r="70"/><path d="M20 90 a110 110 0 0 1 0 220M1180 90 a110 110 0 0 0 0 220"/></g></svg>
+  <div class="wrap">
+    <h1>Os vídeos de futebol que mais viralizaram em canais pequenos</h1>
+    <p class="lede" id="lede">Os 10 vídeos mais vistos por idioma em cada período, do mais visto para o menos visto.</p>
+    <ul class="crit">
+      <li>Canal com menos de 7.000 inscritos</li>
+      <li>Mais de 150 mil views</li>
+      <li>Sem highlights de jogadores nem melhores momentos</li>
+      <li>Sem canais que postam mais de 1 vídeo por dia</li>
+    </ul>
+    <div class="langs" role="tablist" id="langs"></div>
+  </div>
+</header>
+<main class="band">
+  <div class="wrap">
+    <div class="bar">
+      <div>
+        <h2 id="ttl"></h2>
+        <div class="meta" id="meta"></div>
+      </div>
+      <div class="periods" id="periods"></div>
+    </div>
+    <ol class="rank" id="rank"></ol>
+    <details>
+      <summary>Como a lista foi feita</summary>
+      <ul id="how"></ul>
+    </details>
+  </div>
+</main>
+<script>
+{
+const DATA=/*DATA*/null;
+const LANGS=[["pt","Português"],["en","Inglês"],["es","Espanhol"],["it","Italiano"],["fr","Francês"]];
+const PER=[["semana","Semana","nos últimos 7 dias"],["3dias","3 dias","nos últimos 3 dias"],["24h","24 horas","nas últimas 24 horas"]];
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const nf=new Intl.NumberFormat("pt-BR");
+const short=n=>n>=1e6?(n/1e6).toLocaleString("pt-BR",{maximumFractionDigits:1})+" mi":n>=1e3?Math.round(n/1e3)+" mil":String(n);
+const ago=h=>h<1?"há menos de 1 h":h<48?`há ${Math.round(h)} h`:`há ${Math.round(h/24)} dias`;
+const dur=s=>{s=+s||0;const h=Math.floor(s/3600),m=Math.floor(s%3600/60),x=s%60;return (h?h+":"+String(m).padStart(2,"0"):m)+":"+String(x).padStart(2,"0")};
+let lang="pt",per="semana";
+const read=()=>{const m=(location.hash.slice(1)).match(/^(pt|en|es|it|fr)-(semana|3dias|24h)$/);if(m){lang=m[1];per=m[2]}};
+const langsEl=document.getElementById("langs"),perEl=document.getElementById("periods");
+function render(){
+  langsEl.innerHTML=LANGS.map(([k,n])=>`<button role="tab" id="tab-${k}" aria-selected="${k===lang}" data-l="${k}">${n}</button>`).join("");
+  perEl.innerHTML=PER.map(([k,n])=>`<button id="per-${k}" aria-pressed="${k===per}" data-p="${k}">${n}</button>`).join("");
+  const L=LANGS.find(x=>x[0]===lang)[1],P=PER.find(x=>x[0]===per);
+  document.getElementById("ttl").textContent=`${L}: os 10 mais vistos ${P[2]}`;
+  const gen=new Date(DATA.generated);
+  document.getElementById("meta").textContent="Dados coletados em "+gen.toLocaleString("pt-BR",{dateStyle:"long",timeStyle:"short"});
+  const rows=(DATA.lists[lang]||{})[per]||[];
+  const max=rows.length?rows[0].v:1;
+  document.getElementById("rank").innerHTML=rows.length?rows.map((r,i)=>{
+    const url="https://www.youtube.com/"+(r.short?"shorts/":"watch?v=")+encodeURIComponent(r.id);
+    const ch="https://www.youtube.com/"+(r.h?encodeURIComponent(r.h).replace(/^%40/,"@"):"channel/"+encodeURIComponent(r.cid));
+    return `<li><div class="pos">${i+1}</div><div><a class="t" href="${esc(url)}" target="_blank" rel="noopener">${esc(r.t)}</a>
+      <div class="sub"><a href="${esc(ch)}" target="_blank" rel="noopener">${esc(r.c)}</a><span>${esc(nf.format(r.s))} inscritos</span><span>${esc(ago(r.age))}</span><span class="tag">${r.short?"Short":esc(dur(r.d))}</span>${r.live?'<span class="tag">Live</span>':""}</div></div>
+      <div class="v"><b>${esc(short(r.v))}</b><span>${esc(nf.format(r.v))} views</span></div>
+      <div class="track"><i style="width:${Math.max(2,Math.round(r.v/max*100))}%"></i></div></li>`}).join("")
+    :`<li class="empty">Nenhum vídeo passou nos critérios neste período.</li>`;
+  const ex=Object.entries(DATA.excl||{}).map(([k,n])=>`${esc(k)}: ${nf.format(n)}`).join(" · ");
+  document.getElementById("how").innerHTML=[
+    "Fonte: YouTube Data API (views, inscritos e data de publicação) a partir de buscas por termos de futebol em cada idioma, em vídeos longos e Shorts.",
+    "Idioma do vídeo pelo idioma declarado no YouTube; quando não há, pela detecção do título e da descrição.",
+    "Período pela data de publicação; ranking pelas views totais no momento da coleta.",
+    "Frequência de postagem: canais com mais de 7 envios nos últimos 7 dias ficaram de fora.",
+    "Vídeos descartados pelos filtros: "+(ex||"nenhum")+"."
+  ].map(t=>`<li>${t}</li>`).join("");
+}
+langsEl.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;lang=b.dataset.l;history.replaceState(null,"","#"+lang+"-"+per);render();document.getElementById("tab-"+lang).focus()});
+perEl.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;per=b.dataset.p;history.replaceState(null,"","#"+lang+"-"+per);render();document.getElementById("per-"+per).focus()});
+langsEl.addEventListener("keydown",e=>{if(e.key!=="ArrowRight"&&e.key!=="ArrowLeft")return;const i=LANGS.findIndex(x=>x[0]===lang);lang=LANGS[(i+(e.key==="ArrowRight"?1:4))%5][0];history.replaceState(null,"","#"+lang+"-"+per);render();document.getElementById("tab-"+lang).focus()});
+addEventListener("hashchange",()=>{read();render()});
+read();render();
+}
+</script>
+</body>
+</html>

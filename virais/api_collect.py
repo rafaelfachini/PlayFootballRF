@@ -1,0 +1,92 @@
+"""Coleta via YouTube Data API v3. Chave: header X-Goog-Api-Key injetado pelo proxy, ou env YOUTUBE_API_KEY."""
+import os, sys, json, time, datetime as dt, requests, re
+from langdetect import detect, DetectorFactory
+DetectorFactory.seed = 0
+API = 'https://www.googleapis.com/youtube/v3/'
+KEY = os.environ.get('YOUTUBE_API_KEY')
+S = requests.Session()
+units = 0
+def call(ep, cost=1, **p):
+    global units
+    if KEY: p['key'] = KEY
+    for att in range(4):
+        r = S.get(API + ep, params=p, timeout=30)
+        if r.status_code == 200:
+            units += cost; return r.json()
+        if r.status_code in (500, 503): time.sleep(2 + att * 2); continue
+        raise SystemExit(f'{ep} HTTP {r.status_code}: {r.text[:400]}')
+NOW = dt.datetime.now(dt.timezone.utc)
+WEEK = NOW - dt.timedelta(days=7)
+def iso(t): return t.strftime('%Y-%m-%dT%H:%M:%SZ')
+LANGS = {
+ 'pt': ('BR', ['futebol', 'flamengo', 'palmeiras', 'corinthians', 'são paulo', 'vasco', 'neymar', 'futebol brasileiro', 'várzea futebol', 'futsal', 'desafio futebol']),
+ 'en': ('GB', ['football', 'soccer', 'premier league', 'messi', 'ronaldo', 'football challenge', 'arsenal', 'manchester united', 'liverpool', 'chelsea', 'sunday league']),
+ 'es': ('ES', ['fútbol', 'futbol', 'real madrid', 'barcelona', 'messi', 'liga mx', 'boca juniors', 'river plate', 'futbol argentino', 'reto futbol', 'futbol mexicano']),
+ 'it': ('IT', ['calcio', 'serie a', 'juventus', 'inter', 'milan', 'napoli', 'roma', 'calciatore', 'sfida calcio', 'tifosi', 'calcetto']),
+ 'fr': ('FR', ['football', 'foot', 'ligue 1', 'psg', 'om marseille', 'mbappé', 'équipe de france', 'footballeur', 'défi foot', 'foot amateur', 'supporters foot']),
+}
+def main(raw_path, out_path, do_search=True):
+    ids = set()
+    hits = {}
+    if raw_path and os.path.exists(raw_path):
+        raw = json.load(open(raw_path))
+        for k, v in raw.items():
+            if (v.get('views') or 0) >= 120000: ids.add(k); hits[k] = v.get('hits', [])
+    if do_search:
+        for lang, (reg, qs) in LANGS.items():
+            for q in qs:
+                for after, tag in ((WEEK, 'w'), (NOW - dt.timedelta(days=1), 'd')):
+                    if tag == 'd' and q not in qs[:3]: continue
+                    d = call('search', 100, part='id', q=q, type='video', order='viewCount', maxResults=50,
+                             publishedAfter=iso(after), relevanceLanguage=lang, regionCode=reg)
+                    for it in d.get('items', []):
+                        vid = it['id']['videoId']; ids.add(vid); hits.setdefault(vid, []).append([lang, q, 'api_' + tag])
+            print('search', lang, len(ids), 'units', units, flush=True)
+    vids = {}
+    L = sorted(ids)
+    for i in range(0, len(L), 50):
+        d = call('videos', 1, part='snippet,statistics,contentDetails,liveStreamingDetails', id=','.join(L[i:i+50]), maxResults=50)
+        for it in d.get('items', []):
+            sn = it['snippet']; st = it.get('statistics', {})
+            pub = dt.datetime.fromisoformat(sn['publishedAt'].replace('Z', '+00:00'))
+            if pub < WEEK: continue
+            v = int(st.get('viewCount', 0))
+            if v < 150000: continue
+            vids[it['id']] = {'id': it['id'], 'title': sn['title'], 'desc': sn.get('description', '')[:600], 'channel': sn['channelTitle'],
+                'channel_id': sn['channelId'], 'published': sn['publishedAt'], 'views': v, 'likes': int(st.get('likeCount', 0) or 0),
+                'comments': int(st.get('commentCount', 0) or 0), 'duration': it['contentDetails']['duration'],
+                'category': sn.get('categoryId'), 'audio_lang': sn.get('defaultAudioLanguage'), 'meta_lang': sn.get('defaultLanguage'),
+                'tags': sn.get('tags', [])[:20], 'live': 'liveStreamingDetails' in it, 'live_now': sn.get('liveBroadcastContent'),
+                'thumb': (sn.get('thumbnails', {}).get('medium') or sn.get('thumbnails', {}).get('default', {})).get('url'),
+                'hits': hits.get(it['id'], [])}
+    print('videos >=150k this week:', len(vids), 'units', units, flush=True)
+    chans = {}
+    C = sorted({v['channel_id'] for v in vids.values()})
+    for i in range(0, len(C), 50):
+        d = call('channels', 1, part='snippet,statistics,contentDetails', id=','.join(C[i:i+50]), maxResults=50)
+        for it in d.get('items', []):
+            st = it['statistics']
+            chans[it['id']] = {'subs': None if st.get('hiddenSubscriberCount') else int(st.get('subscriberCount', 0)),
+                'videos_total': int(st.get('videoCount', 0)), 'uploads': it['contentDetails']['relatedPlaylists']['uploads'],
+                'handle': it['snippet'].get('customUrl'), 'country': it['snippet'].get('country'),
+                'avatar': it['snippet']['thumbnails'].get('default', {}).get('url')}
+    small = [c for c, x in chans.items() if x['subs'] is not None and x['subs'] < 7000]
+    for c in small:
+        d = call('playlistItems', 1, part='contentDetails', playlistId=chans[c]['uploads'], maxResults=50)
+        ts = [dt.datetime.fromisoformat(it['contentDetails']['videoPublishedAt'].replace('Z', '+00:00'))
+              for it in d.get('items', []) if it['contentDetails'].get('videoPublishedAt')]
+        chans[c]['uploads_7d'] = sum(1 for t in ts if t >= WEEK)
+    out = []
+    for v in vids.values():
+        ch = chans.get(v['channel_id'])
+        if not ch or ch['subs'] is None or ch['subs'] >= 7000: continue
+        v.update({k: ch.get(k) for k in ('subs', 'uploads_7d', 'handle', 'country', 'avatar', 'videos_total')})
+        lang = (v['audio_lang'] or v['meta_lang'] or '').split('-')[0].lower()
+        try: det = detect(v['title'] + ' ' + v['desc'][:200])
+        except Exception: det = ''
+        v['lang_meta'] = lang; v['lang_detect'] = det
+        out.append(v)
+    json.dump({'generated': iso(NOW), 'units': units, 'videos': out}, open(out_path, 'w'), ensure_ascii=False, indent=1)
+    print('small-channel videos:', len(out), 'units used', units)
+if __name__ == '__main__':
+    main(sys.argv[1], sys.argv[2], '--no-search' not in sys.argv)
