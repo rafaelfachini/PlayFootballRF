@@ -11,13 +11,34 @@ no cabeçalho `X-Goog-Api-Key`.
 
 ```bash
 pip install -q requests langdetect
-python3 virais/api_collect.py virais/dados/candidatos_2026-12-04.json /tmp/api.json
-python3 virais/build_page.py /tmp/api.json virais/index.html
 ```
+
+```bash
+python3 virais/collect.py /tmp/raw.json
+```
+
+```bash
+python3 virais/api_collect.py /tmp/raw.json /tmp/api.json
+```
+
+```bash
+python3 virais/build_page.py /tmp/api.json virais/index.html virais/dados/revisao_AAAA-MM-DD.json
+```
+
+Se o `langdetect` não compilar, rode antes `pip install --ignore-installed setuptools wheel`.
 
 - `collect.py` / `ytsearch.py`: busca inicial no YouTube (500 buscas por termos de futebol nos 5 idiomas,
   vídeos longos e Shorts). Resultado já salvo em `dados/candidatos_2026-12-04.json` (vídeos com 120 mil+ views).
 - `api_collect.py`: confere pela API views, inscritos, data de publicação e frequência de postagem, e faz
   buscas extras por idioma (~7 mil unidades da cota diária de 10 mil).
 - `build_page.py` + `template.html`: aplica os filtros e gera a página (`build_page.py dados.json saida.html [bloqueio.json]`,
-  onde `bloqueio.json` é uma lista de IDs descartados na revisão manual).
+  onde `bloqueio.json` é uma lista de IDs descartados na revisão manual, ou `{"bloqueio": {id: motivo}, "idioma": {id: "en"}}`).
+- `collect.py --extra`: segunda rodada de buscas em italiano e francês.
+
+## Coleta de 4 de dezembro de 2026
+
+- `dados/api_2026-12-04.json`: dados da API (busca principal + rodada extra), 247 vídeos de canais com menos de 7 mil inscritos.
+- `dados/revisao_2026-12-04.json`: revisão manual pelas miniaturas (47 vídeos descartados com o motivo, 5 idiomas corrigidos).
+- Cota usada: ~7.400 unidades.
+- Italiano e francês quase não têm vídeos que passem: os canais pequenos que viralizaram nesses idiomas postam mais de
+  1 vídeo por dia (125 vídeos saíram por esse critério, somando todos os idiomas). A página mostra quantos passaram.

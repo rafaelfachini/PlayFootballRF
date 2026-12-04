@@ -111,10 +111,10 @@ function render(){
   langsEl.innerHTML=LANGS.map(([k,n])=>`<button role="tab" id="tab-${k}" aria-selected="${k===lang}" data-l="${k}">${n}</button>`).join("");
   perEl.innerHTML=PER.map(([k,n])=>`<button id="per-${k}" aria-pressed="${k===per}" data-p="${k}">${n}</button>`).join("");
   const L=LANGS.find(x=>x[0]===lang)[1],P=PER.find(x=>x[0]===per);
-  document.getElementById("ttl").textContent=`${L}: os 10 mais vistos ${P[2]}`;
-  const gen=new Date(DATA.generated);
-  document.getElementById("meta").textContent="Dados coletados em "+gen.toLocaleString("pt-BR",{dateStyle:"long",timeStyle:"short"});
   const rows=(DATA.lists[lang]||{})[per]||[];
+  document.getElementById("ttl").textContent=rows.length>=10?`${L}: os 10 mais vistos ${P[2]}`:rows.length>1?`${L}: os ${rows.length} vídeos que passaram ${P[2]}`:rows.length?`${L}: o único vídeo que passou ${P[2]}`:`${L}: nenhum vídeo ${P[2]}`;
+  const gen=new Date(DATA.generated);
+  document.getElementById("meta").textContent="Dados coletados em "+gen.toLocaleString("pt-BR",{dateStyle:"long",timeStyle:"short"})+(rows.length&&rows.length<10?" · poucos vídeos de canais pequenos passaram nos critérios neste período":"");
   const max=rows.length?rows[0].v:1;
   document.getElementById("rank").innerHTML=rows.length?rows.map((r,i)=>{
     const url="https://www.youtube.com/"+(r.short?"shorts/":"watch?v=")+encodeURIComponent(r.id);
@@ -130,6 +130,7 @@ function render(){
     "Idioma do vídeo pelo idioma declarado no YouTube; quando não há, pela detecção do título e da descrição.",
     "Período pela data de publicação; ranking pelas views totais no momento da coleta.",
     "Frequência de postagem: canais com mais de 7 envios nos últimos 7 dias ficaram de fora.",
+    "Revisão manual pelas miniaturas: saíram vídeos que não são de futebol, lances de transmissão, edits de jogador e jogos de videogame.",
     "Vídeos descartados pelos filtros: "+(ex||"nenhum")+"."
   ].map(t=>`<li>${t}</li>`).join("");
 }

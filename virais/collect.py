@@ -15,6 +15,12 @@ Q = {
  'it': (('it','IT'), ['calcio','serie a','juventus','inter','milan','napoli','roma','lazio','atalanta','fiorentina','calciatore','tifosi','calcio divertente','sfida calcio','nazionale italiana','gol pazzesco','portiere','calcio storie','calcetto','champions league italia','fantacalcio','allenatore','derby','calcio meme','calcio balilla']),
  'fr': (('fr','FR'), ['football','foot','ligue 1','psg','om marseille','mbappé','équipe de france','ol lyon','losc','rc lens','footballeur','supporters','foot drôle','défi foot','but incroyable','gardien','foot amateur','city stade','football africain','ligue des champions','foot histoire','dembélé','monaco','nice ogc','foot meme']),
 }
+# Segunda rodada (--extra): mais termos em italiano e francês, onde a primeira busca achou poucos canais pequenos.
+EXTRA = {
+ 'it': (('it','IT'), ['calcio shorts','serie a shorts','tifosi juve','tifosi inter','tifosi milan','tifosi napoli','curva sud','stadio','calcio dilettanti','terza categoria','calcio femminile','pallone','allenamento calcio','skills calcio','sfida rigori','traversa challenge','calcio scherzi','calciatori interviste','mercato calcio','calcio news','conte napoli','spalletti juventus','chivu inter','allegri milan','gasperini roma','italia mondiali','scommesse calcio','calcio anni 90','leggende calcio','commentatore calcio']),
+ 'fr': (('fr','FR'), ['foot shorts','ligue 1 shorts','supporters psg','supporters om','ultras','stade vélodrome','parc des princes','foot de quartier','five foot','foot féminin','entraînement foot','skills foot','défi penalty','crossbar challenge','blague foot','interview footballeur','mercato foot','actu foot','luis enrique psg','de zerbi om','deschamps','zidane','équipe de france coupe du monde','algérie foot','maroc foot','sénégal foot','côte d\'ivoire foot','foot belgique','foot suisse','légendes du foot']),
+}
+if '--extra' in sys.argv: Q = EXTRA
 jobs=[]
 for lang,((hl,gl),qs) in Q.items():
     for q in qs:
