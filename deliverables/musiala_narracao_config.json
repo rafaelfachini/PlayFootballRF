@@ -1,18 +1,11 @@
 {
- "nota": "Narração do Musiala (voz real do Rafa, não ElevenLabs). Pausas comuns de 0,3 s; 12 pausas longas (tensão/dúvida, intervalos de anúncio) pedidas pelo Rafa. Sem pausa longa depois de 'com um menino doente no meio', depois da pergunta do CTA e antes do 'Fui' (regra do vídeo do Garnacho: na dúvida, ritmo normal). pausa_depois = pausa desejada - 0,18 s (o montador deixa 0,12 s antes e 0,06 s depois de cada corte). O início pula um estalo antes de 2,72 s.",
+ "nota": "Narração do Musiala (voz real do Rafa, não ElevenLabs). Pausas comuns de 0,3 s; 10 pausas longas e 1 média (0,9 s) (tensão/dúvida, intervalos de anúncio) pedidas pelo Rafa. Sem pausa longa depois de '…o que vai acontecer com ele' (o Rafa achou longa demais), depois de 'com um menino doente no meio', depois da pergunta do CTA e antes do 'Fui' (regra do vídeo do Garnacho: na dúvida, ritmo normal). pausa_depois = pausa desejada - 0,18 s (o montador deixa 0,12 s antes e 0,06 s depois de cada corte). O início pula um estalo antes de 2,72 s.",
  "pausa": 0.3,
  "final": 1.0,
  "segmentos": [
   {
    "arquivo": "audio/musiala.mp3",
    "de": 2.72,
-   "ate": 30.92,
-   "pausa_depois": 1.32,
-   "nota": "pausa longa 1.5 s: …o que vai acontecer com ele (dúvida)"
-  },
-  {
-   "arquivo": "audio/musiala.mp3",
-   "de": 31.35,
    "ate": 90.83,
    "pausa_depois": 1.32,
    "nota": "pausa longa 1.5 s: …voltar um ano e meio no tempo (tensão)"
@@ -56,8 +49,8 @@
    "arquivo": "audio/musiala.mp3",
    "de": 265.2,
    "ate": 305.63,
-   "pausa_depois": 1.32,
-   "nota": "pausa longa 1.5 s: …fora até 2027 (tensão)"
+   "pausa_depois": 0.72,
+   "nota": "pausa 0,9 s (o Rafa pediu um pouco menor): …fora até 2027 (tensão)"
   },
   {
    "arquivo": "audio/musiala.mp3",
@@ -91,6 +84,19 @@
    "arquivo": "audio/musiala.mp3",
    "de": 473.94,
    "ate": null
+  }
+ ],
+ "correcoes": [
+  {
+   "arquivo": "audio/musiala.mp3",
+   "de": 87.22,
+   "ate": 87.56,
+   "banda": [
+    3500,
+    10000
+   ],
+   "ganho_db": -10,
+   "nota": "'aqui' em 1:23 (antes da correção): chiado agudo de 3,5 a 9 kHz no 'qui', já presente na gravação original (não é corte)"
   }
  ]
 }

@@ -1,16 +1,10 @@
 {
- "duracao": 493.89,
+ "duracao": 492.09,
  "velocidade": 1.0,
  "segmentos": [
   {
    "arquivo": "audio/musiala.mp3",
    "de": 2.65,
-   "ate": 31.05,
-   "pausa_depois": 1.32
-  },
-  {
-   "arquivo": "audio/musiala.mp3",
-   "de": 31.28,
    "ate": 90.98,
    "pausa_depois": 1.32
   },
@@ -48,7 +42,7 @@
    "arquivo": "audio/musiala.mp3",
    "de": 265.13,
    "ate": 305.7,
-   "pausa_depois": 1.32
+   "pausa_depois": 0.72
   },
   {
    "arquivo": "audio/musiala.mp3",

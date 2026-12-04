@@ -10,7 +10,10 @@ config.json:
   "segmentos": [
     {"arquivo": "audio/rafa_v2/parte_01.mp3", "de": 0, "ate": 34.04, "pausa_depois": 0.3},
     ...
-  ]
+  ],
+  "correcoes": [                     # opcional: baixa uma faixa de frequência num trecho curto do arquivo de origem
+    {"arquivo": "audio/x.mp3", "de": 87.22, "ate": 87.56, "banda": [3500, 10000], "ganho_db": -10}
+  ]                                  # (ex.: chiado agudo numa sílaba); tempos do arquivo de origem, rampa de 20 ms nas pontas
 }
 "de"/"ate" são aproximados (início da primeira palavra / início da palavra seguinte, pelo Whisper; "ate": null = até o fim).
 Cada corte é ajustado para o silêncio mais próximo, para não cortar sílaba. Grava <saida>.json com os cortes reais.
@@ -43,12 +46,27 @@ def silences(a, thr_db=-62, min_len=0.08):
     return res
 
 
+def corrige(a, f, correcoes):
+    """Atenua a banda pedida dentro de [de, ate] (filtro por FFT no trecho, com rampas de 20 ms), sem mexer no tempo."""
+    a = a.copy()
+    for c in correcoes:
+        if c["arquivo"] != f: continue
+        pad = 0.05; i0 = max(0, int((c["de"] - pad) * SR)); i1 = min(len(a), int((c["ate"] + pad) * SR))
+        x = a[i0:i1]; X = np.fft.rfft(x); fr = np.fft.rfftfreq(len(x), 1 / SR)
+        lo, hi = c["banda"]; m = np.clip(np.minimum((fr - lo * 0.85) / (lo * 0.15), (hi * 1.15 - fr) / (hi * 0.15)), 0, 1)
+        band = np.fft.irfft(X * m, len(x))
+        env = np.zeros(len(x)); r = int(0.02 * SR); j0 = int(pad * SR); j1 = len(x) - int(pad * SR)
+        env[j0:j1] = 1; env[j0 - r:j0] = np.linspace(0, 1, r); env[j1:j1 + r] = np.linspace(1, 0, r)
+        a[i0:i1] = x - band * env * (1 - 10 ** (c["ganho_db"] / 20))
+    return a
+
+
 cache = {}
 pieces, log = [], []
 for k, s in enumerate(cfg["segmentos"]):
     f = s["arquivo"]
     if f not in cache:
-        a = load(f); cache[f] = (a, silences(a))
+        a = corrige(load(f), f, cfg.get("correcoes", [])); cache[f] = (a, silences(a))
     a, sil = cache[f]; dur = len(a) / SR
     # início: fim do silêncio que termina perto de "de" (ou começo do arquivo)
     de = s.get("de") or 0.0
