@@ -157,7 +157,9 @@ Deixa seu like, se inscreve no canal e ative o sininho pra não perder os próxi
 | Maguire | Maguáier |
 | Mason Mount | Mêison Máunt |
 | De Ketelaere | De Quetelare |
-| Tottenham | Tóterram |
+| Tottenham | Tottenham (sem mudar a grafia) |
+| Leicester | Leicistêr |
+| City (Manchester City) | Síri |
 | Puskás | Púscas |
 
 **Pausas para anúncio** (momentos de tensão, 1,2 a 2,5 s, conforme o CLAUDE.md):
