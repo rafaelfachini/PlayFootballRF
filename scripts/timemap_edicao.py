@@ -5,7 +5,7 @@ uso: python3 scripts/timemap_edicao.py <config.json> <saida.mp3> <timemap.json>
 Refaz os mesmos cortes do montar_edicao.py (lê <saida.mp3>.json com os cortes reais de cada segmento e repete o
 encurtamento das pausas internas) e grava os trechos mantidos: {"orig": [a, b], "edit": [c, d]}.
 Serve para levar para a narração nova tempos que já foram conferidos no áudio original (ex.: momentos em P&B).
-Use to_edit(x) de scripts/timemap.py, que lê transcripts/timemap.json, ou a função abaixo.
+Gravar em transcripts/timemap.json para usar to_edit(x) de scripts/timemap.py.
 """
 import sys, json, os
 sys.argv, _args = sys.argv[:1], sys.argv[1:]

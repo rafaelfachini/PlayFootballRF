@@ -1,5 +1,9 @@
 # O caso Musiala — plano de edição
 
+> **Desatualizado (dezembro de 2026):** os tempos abaixo são da narração antiga (8:03). A narração foi refeita
+> (`audio/musiala_narracao.mp3`, 8:13,9) e a edição segue agora o modelo do Garnacho (`MODELO_EDICAO.md`): este plano será
+> substituído por `scripts/edl_musiala.py`. Os tempos novos dos P&B e das pausas estão em `diferencas_roteiro_audio.md`.
+
 **Duração:** 8:03 (483,4 s): pausas de ~0,3 s e pausas maiores para anúncio (abaixo) · 1920×1080 · 30 fps · cortes a cada 2–4 s · legendas amarelas com borda preta.
 **Regra deste vídeo:** o **Musiala aparece em quase todas as cenas**. Fotos de outras pessoas só quando a fala cita alguém (Hoeness, Rummenigge, Kompany, Kimmich, Völler, Dreesen). Estádio e cidade, só como ponte curta.
 **Metas:** YouTube ≈ 75% (≈ 350 s), fotos/prints ≈ 15% (≈ 70 s), motion graphics ≈ 10% (≈ 46 s). Cards de citação e datas entram **por cima** do vídeo do Musiala. Em tela cheia ficam só geração, números, checklist, diagnóstico, "o outro lado" e CTA.
