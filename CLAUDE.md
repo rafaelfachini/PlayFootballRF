@@ -69,10 +69,18 @@
   dentro de retângulos e faixas.
 
 ## Áudio
-- Encurtar as pausas da narração para ~0,3 s, deixando o vídeo dinâmico, mas manter as pausas dramáticas pedidas
-  (ex.: depois de uma pergunta como "Será que virou?" e antes do "Fui!" final, ~1 s a mais).
+- Narração gerada no ElevenLabs com a voz clonada do Rafa: seguir `REGRAS_VOZ.md` (configuração, escolha da versão
+  comparando com a voz real e as regras de pronúncia do Rafa). A narração é enviada ao Rafa antes da edição.
+- Encurtar as pausas da narração para ~0,3 s, deixando o vídeo dinâmico. Pausa longa só nos momentos que o Rafa considera
+  dramáticos ou pede; no vídeo do Garnacho ele vetou pausa longa depois de "perguntou por ele", depois de "Então, ele destruiu a
+  própria carreira?" e antes do "Então é isso. Fui!": nesses pontos, ritmo normal. Na dúvida, ritmo normal.
+- **Nunca cortar o fim das palavras:** o "s" final decai devagar (até ~-55 dB) antes do silêncio real (~-75 dB). Cortes e
+  encurtamento de pausas usam limiar de -62 dB, com crossfade, nunca silêncio digital emendado a seco
+  (`scripts/montar_edicao.py`). Conferir depois que não há corte seco no fim de fala.
+- **Não acelerar a voz com time-stretch** (rubberband/atempo): mesmo 2,5% deixou o timbre diferente, robótico e com estalos.
+  Para deixar a narração mais rápida, encurtar as pausas (`pausa`/`pausa_depois` no config de `scripts/montar_edicao.py`).
 - Deixar 1 s de silêncio depois da última fala; a música termina com fade-out de 4 s.
-- Tratar a voz (passa-alta, redução de ruído leve, de-esser, EQ de presença, compressão e limitador) e mixar a música em
+- Tratar a voz (passa-alta, de-esser, EQ de presença, compressão e limitador; **sem redução de ruído** em áudio gerado por IA) e mixar a música em
   ducking abaixo da voz; loudness final -14 LUFS.
 
 ## Revisão antes de entregar
@@ -80,3 +88,36 @@
   só aparecem assim). Não usar vídeo de agência de notícias nem gravação de tela de transmissão (placar/bug de TV na tela).
 - Antes de aprovar, gerar folha de contato de todas as cenas (início, meio e fim de cada uma) e conferir cada item destas
   regras e do roteiro (cards pedidos, imagens sugeridas, proporções 75/15/10, regras FIFA/guerra). Só entregar depois disso.
+
+## Regras acrescentadas no vídeo do Garnacho
+- **Vídeos e imagens predominantemente do jogador:** clipes e fotos de outras pessoas (Cristiano, técnicos, companheiros) e de
+  estádios só quando a fala cita alguém, como apoio curto de no máximo 2 a 3 s. No resto do tempo o jogador fica na tela com
+  card por cima. As fotos do Commons também são, na maioria, do jogador.
+- **Direitos autorais (ver `deliverables/direitos_autorais.md`):** priorizar vídeo de torcedor (arquibancada, beira de campo), entrevistas
+  e treinos sem logo, fotos do Commons e prints. Transmissão de jogo só em 2 ou 3 lances-chave por vídeo (2–3 s por uso, câmera lenta, sem áudio original, recorte do logo e card por cima); canal oficial só sem logo na tela. "No copyright"/"scenepack"
+  de jogo é imagem de transmissão: no máximo 3–4 s por uso, transformada, e no máximo 2 usos por fonte. Reupload marcado como
+  Creative Commons não vale. Subir primeiro como não listado e esperar a verificação de direitos autorais do YouTube Studio.
+
+## Regras acrescentadas na revisão do vídeo do Garnacho (dezembro de 2026)
+- **Highlights de no máximo 4 s por uso** (freeclip, scenepack ou transmissão). Vídeo de jogador = predominância de freeclips de
+  highlights, entrevistas e closes dele desde o primeiro segundo (a abertura já começa com ele, de preferência em campo).
+- **Fotos: no máximo 5% do vídeo.** Quando a fala cita alguém (Cristiano, técnicos, companheiros, jornalistas), mostrar essa pessoa
+  em vídeo (entrevista, coletiva, canal próprio, por exemplo o UR · Cristiano). A pessoa citada só aparece quando o nome dela é falado.
+- **Torcida filmada de longe:** evitar (o jogador precisa ser reconhecível). Vídeo de beira de campo pode, mas em minoria.
+- **Sem repetir vídeo nem imagem** no mesmo vídeo, sempre que der.
+- **Cards sem número de camisa** (nada de "17", "18" no bloco do nome) e sem siglas soltas ("NOV", "CHE", "TV"): no bloco marrom vai o
+  ano ou fica sem bloco.
+- **Idade em card próprio:** quando a fala diz a idade ("com 16 anos"), um card sobreposto mostra só "16 ANOS" (e, se pedido, uma linha
+  embaixo, como "ESTREIA" ou "EMPRESTADO AO ASTON VILLA"), entrando junto com a fala. Mesmo modelo em todas as idades.
+- **Capítulos:** todos com o mesmo card (Placar, "CAPÍTULO N" centralizado no painel), com pelo menos ~4 s na tela; o capítulo começa
+  na frase que abre o assunto (ex.: "Final da Liga Europa" abre o capítulo da final).
+- **Placares de jogo:** compactos, sobrepostos no canto inferior esquerdo do vídeo, com o título (competição e data) colado em cima do
+  placar e os nomes dos times bem distribuídos no retângulo.
+- **Listas e checklists de pessoas:** sobrepostas na parte de baixo da tela, por cima dos vídeos das pessoas, sem título quando a
+  narração já diz o que é. Cards de lista em tela cheia só quando o Rafa pedir (ex.: "SEGUNDO O THE SUN:" no topo).
+- **Citações (A.frase):** rótulo + frase entre aspas; o texto fica pelo menos 1 s depois do fim da fala.
+- **Instagram e redes sociais:** print do post ou comentário real, com zoom no comentário e efeito de marca-texto passando da esquerda
+  para a direita no ritmo da fala; o resto do print escurece. Por cima, só a frase-chave em A.frase. Textos de sites seguem como estão.
+- **Textos centralizados** dentro de cada retângulo ou área reservada (conferir em still ampliado) e **parados**: nenhuma letra pode
+  tremer ou deslizar depois de entrar (posições inteiras, sem escala animada no texto, sem grão por cima de texto pequeno).
+- O narrador pede animação "menor e sobreposta" quando o card é só um dado: preferir sobreposição a tela cheia nesses casos.
