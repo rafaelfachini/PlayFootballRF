@@ -500,7 +500,7 @@
   "id": "dhw31ZzyZg4",
   "start": 301,
   "end": 334,
-  "desc": "bastidores do Bayern: Kimmich (6) em campo e o diretor-executivo Dreesen discursando (FC Bayern; logo)",
+  "desc": "bastidores do Bayern em Paris: aquecimento, pré-jogo e lances de PSG x Bayern (FC Bayern; logo). O Dreesen não aparece nesses trechos: ver o 43",
   "file": "footage/cuts/41_1.mp4"
  },
  {
@@ -509,7 +509,7 @@
   "id": "dhw31ZzyZg4",
   "start": 456,
   "end": 489,
-  "desc": "bastidores do Bayern: Kimmich (6) em campo e o diretor-executivo Dreesen discursando (FC Bayern; logo)",
+  "desc": "bastidores do Bayern em Paris: aquecimento, pré-jogo e lances de PSG x Bayern (FC Bayern; logo). O Dreesen não aparece nesses trechos: ver o 43",
   "file": "footage/cuts/41_2.mp4"
  },
  {
@@ -520,5 +520,14 @@
   "end": 78,
   "desc": "torcida do Bayern à noite na Allianz (reserva)",
   "file": "footage/cuts/42_1.mp4"
+ },
+ {
+  "n": 43,
+  "k": 1,
+  "id": "xp7uFoeNDsk",
+  "start": 120,
+  "end": 153,
+  "desc": "o diretor-executivo Jan-Christian Dreesen em close, falando ao microfone no PresseClub München, julho de 2026 (BR24Sport; marca pequena \"BR24 Sport\" no canto superior esquerdo: zoom leve)",
+  "file": "footage/cuts/43_1.mp4"
  }
 ]

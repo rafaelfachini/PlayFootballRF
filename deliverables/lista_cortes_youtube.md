@@ -47,8 +47,9 @@ Legenda: **TV** = imagem de transmissão (máx. 3 a 5 s por uso, em câmera lent
 38. https://youtu.be/Byd4pOQxIrU?t=245 — 4:05–4:30 — Südkurve lotada na Allianz, 2026 (apoio)
 39. https://youtu.be/O6VMSryUTGs?t=35 — 0:35–1:00 | 1:25–1:50 — estádio do Lille à noite, Lille x Bayern 2026/27 (apoio)
 40. https://youtu.be/FKtARIaXYbo?t=910 — 15:10–15:35 — Kompany na coletiva antes do jogo contra o Lille (FC Bayern)
-41. https://youtu.be/dhw31ZzyZg4?t=305 — 5:05–5:30 | 7:40–8:05 — bastidores do Bayern: Kimmich (6) em campo e o diretor-executivo Dreesen discursando (FC Bayern; logo)
+41. https://youtu.be/dhw31ZzyZg4?t=305 — 5:05–5:30 | 7:40–8:05 — bastidores do Bayern em Paris: aquecimento, pré-jogo e lances de PSG x Bayern (FC Bayern; logo). O Dreesen não aparece nesses trechos: ver o 43
 42. https://youtu.be/J2M5ib5p2ec?t=0 — 0:00–1:14 — torcida do Bayern à noite na Allianz (reserva)
+43. https://youtu.be/xp7uFoeNDsk?t=124 — 2:04–2:29 — o diretor-executivo Jan-Christian Dreesen em close, falando ao microfone no PresseClub München, julho de 2026 (BR24Sport; marca pequena "BR24 Sport" no canto superior esquerdo: zoom leve)
 
 ## Prints para capturar (não são vídeos)
 Salvar em `images/` com estes nomes (PNG, tela cheia, sem barra do navegador):

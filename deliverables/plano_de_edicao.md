@@ -130,7 +130,7 @@ As pausas maiores ficam nos momentos de tensão e dúvida. A imagem **nunca para
 | 369,1–371,1 | "O outro lado." | **MG B** "O OUTRO LADO" (cor quente volta) |
 | 371,1–373,5 | saúde acima de tudo | [06] Musiala no treino, cor quente |
 | 373,9–381,1 | comunicado conjunto, apoio total | IMG `print_comunicado_bayern` → [01 ~2:09] + "APOIO TOTAL" |
-| 381,7–386,9 | diretor-executivo: contrato de pé | [41 ~7:53] Dreesen discursando + crachá "DIRETOR-EXECUTIVO" → [23] |
+| 381,7–386,9 | diretor-executivo: contrato de pé | [43] Dreesen em close falando ao microfone (zoom leve para esconder a marca BR24 Sport) + crachá "DIRETOR-EXECUTIVO" → [23] |
 | 386,9–395,8 | sintomas depois da renovação | **MG A** linha do tempo "FEV 2025 RENOVA → ABR 2025 1os SINTOMAS" → [24 ~1:33] |
 
 ## Bloco 8 — O vestiário (395,9–443,9)
