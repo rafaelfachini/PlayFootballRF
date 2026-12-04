@@ -53,7 +53,7 @@ WATERMARK_CROP = {"21_1": (0.08, 0.13, 0.92, 0.97), "22_1": (0.08, 0.12, 0.92, 0
                   "05_1": (0.0, 0.0, 0.92, 0.92), "19_1": (0.12, 0.12, 0.88, 0.88), "14_1": (0.08, 0.08, 0.92, 0.92),
                   "15_1": (0.1, 0.1, 0.9, 0.9), "16_1": (0.1, 0.1, 0.9, 0.9), "03_1": (0.06, 0.06, 0.94, 0.94), "09_1": (.06, .06, .94, .94), "12_1": (.04, .04, .96, .96),
                   # revisão 3 (conferir nos cantos ampliados quando os cortes chegarem)
-                  "27_1": _C, "29_1": _C, "30_1": (.14, .12, .86, .84), "31_1": (.30, .19, .96, .85), "32_1": (.05, 0, .95, .9), "33_1": (.24, .12, 1, .88), "35_1": _C, "36_1": _C,
+                  "27_1": _C, "29_1": _C, "30_1": (.19, .19, .81, .81), "31_1": (.30, .19, .96, .85), "32_1": (.05, 0, .95, .9), "33_1": (.24, .12, 1, .88), "35_1": _C, "36_1": _C,
                   "40_1": (.1, .06, .9, .86), "40_2": (.1, .06, .9, .86), "42_1": (0, .2, .8, 1), "46_1": (.12, .14, .86, .88), "47_1": (0, .14, .86, 1),
                   "48_1": (.17, .05, .83, .71), "50_1": _TR, "51_1": _TR, "55_1": _TR, "57_1": _TR, "58_1": (.06, .04, .86, .84), "66_1": _TL,
                   "60_1": _BL, "63_1": _BL, "68_1": _C, "69_1": _C, "70_1": _C, "71_1": _C, "72_1": _TR, "73_1": _BL, "74_1": _TL, "75_1": _C, "77_1": _C, "64_1": _TL, "65_1": _TR, "67_1": _TL, "39_1": (.06, .06, .94, .94)}
@@ -224,7 +224,7 @@ ov(at("e esse ele não copiou"), at("sem o cristiano"), type="A.frase", label="E
 # ---------------- BLOCO 4 — O HERÓI DE OLD TRAFFORD ----------------
 sh(at("sem o cristiano"), card(type="B.title", num="CAPÍTULO 2", name="O HERÓI", sub="DE OLD TRAFFORD", nameSize=280))
 g(at("um ano depois"))
-sh(at("acerta uma bicicleta") - .1, clip("22_2", 8.9, .8))                  # a bicicleta, câmera principal (🔴 uso 2 de 3)
+sh(at("acerta uma bicicleta") - .1, clip("22_2", 6.6, .8, crop=(.22, .05, .82, .65)))  # a bicicleta, câmera principal com zoom na área (🔴 uso 2 de 3)
 sh(at("corre para a torcida") + .2, clip("22_1", 31.0, .85))                # comemorando com a torcida, close (🔴 uso 3 de 3)
 sh(at("o gol ganhou"), card(type="B.title", num="PRÊMIO DA FIFA", name="PUSKÁS", sub="O GOL MAIS BONITO DO ANO", nameSize=300))
 g(at("só que no mês seguinte"))

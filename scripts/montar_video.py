@@ -269,7 +269,7 @@ def render(s):
         vf = []
         cd = cropdet(f, ss, need); w, h = wh(f)
         if cd: vf.append("crop=%d:%d:%d:%d" % cd); w, h = cd[0], cd[1]
-        wm = edl.WATERMARK_CROP.get(s["cut"])
+        wm = s.get("crop") or edl.WATERMARK_CROP.get(s["cut"])  # crop por cena (zoom num lance) tem prioridade
         if wm:
             vf.append(f"crop=iw*{wm[2] - wm[0]:.3f}:ih*{wm[3] - wm[1]:.3f}:iw*{wm[0]:.3f}:ih*{wm[1]:.3f}"); w, h = w * (wm[2] - wm[0]), h * (wm[3] - wm[1])
         if slow != 1: vf.append(f"setpts=PTS/{slow},framerate=fps={FPS}")
