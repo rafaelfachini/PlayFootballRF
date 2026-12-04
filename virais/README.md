@@ -1,6 +1,6 @@
 # Vídeos virais de futebol em canais pequenos
 
-Página com os 30 vídeos de futebol mais vistos por idioma (pt, en, es, it, fr) na semana, nos últimos 3 dias
+Página com os 50 vídeos de futebol mais vistos por idioma (pt, en, es, it, fr) na semana, nos últimos 3 dias
 e nas últimas 24 horas. Critérios: canal com menos de 10.000 inscritos, vídeo com mais de 120 mil views, sem
 highlights de jogadores nem melhores momentos, sem Shorts. Canais que postam mais de 1 vídeo por dia são aceitos.
 Os limites ficam no topo de `api_collect.py` (`MIN_VIEWS`, `MAX_SUBS`) e de `build_page.py` (`TOP`, `MAX_UPLOADS_7D`).
@@ -59,5 +59,5 @@ Se o `langdetect` não compilar, rode antes `pip install --ignore-installed setu
 - `dados/candidatos_temas_2026-12-04.json`: busca por tema (4.878 buscas; vídeos com 60 mil+ views na busca).
 - `dados/revisao_2026-12-04.json`: revisão manual pelas miniaturas (motivo de cada descarte e idiomas corrigidos).
 - Cota usada: ~9.300 unidades (as buscas no site do YouTube não gastam cota; só a conferência pela API).
-- Semana: português 30, espanhol 30, inglês 11, francês 2, italiano 0. Em inglês, quase tudo que viraliza em canal pequeno
+- Semana: português 32, espanhol 31, inglês 11, francês 2, italiano 0. Em inglês, quase tudo que viraliza em canal pequeno
   são lives de simulação, ASMR e outros assuntos; em italiano e francês a busca devolve quase só conteúdo de outros idiomas.

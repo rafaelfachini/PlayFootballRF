@@ -13,7 +13,7 @@
    PICTURE the ranking itself: big Anton positions, view bars like court lines
    COLOUR court brown ground, white lines, black panels, one warm light-brown accent
    TYPE Anton numbers + Bebas Neue tabs + Archivo text
-   LAYOUT title band with criteria; language tabs; period switch; table of 30 */
+   LAYOUT title band with criteria; language tabs; period switch; table of 50 */
 :root{color-scheme:light dark;--bg:light-dark(#f6f2ea,#1d120b);--court:#3a2215;--courtDeep:#24150d;--line:#f6f2ea;--ink:light-dark(#0a0908,#f6f2ea);--mute:light-dark(#5b4a3e,#c9b8a6);--panel:light-dark(#fff,#2a1910);--rule:light-dark(#e3d8ca,#4a3020);--acc:light-dark(#8a5a36,#d29a68);--bar:light-dark(#3a2215,#d29a68)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
@@ -68,7 +68,7 @@ details ul{margin:6px 0 0;padding-left:20px}
   <svg class="lines" viewBox="0 0 1200 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g fill="none" stroke="#f6f2ea" stroke-width="4"><rect x="20" y="20" width="1160" height="360"/><line x1="600" y1="20" x2="600" y2="380"/><circle cx="600" cy="200" r="70"/><path d="M20 90 a110 110 0 0 1 0 220M1180 90 a110 110 0 0 0 0 220"/></g></svg>
   <div class="wrap">
     <h1>Os vídeos de futebol que mais viralizaram em canais pequenos</h1>
-    <p class="lede" id="lede">Os 30 vídeos mais vistos por idioma em cada período, do mais visto para o menos visto.</p>
+    <p class="lede" id="lede">Os 50 vídeos mais vistos por idioma em cada período, do mais visto para o menos visto.</p>
     <ul class="crit">
       <li>Canal com menos de 10.000 inscritos</li>
       <li>Mais de 120 mil views</li>
@@ -112,9 +112,9 @@ function render(){
   perEl.innerHTML=PER.map(([k,n])=>`<button id="per-${k}" aria-pressed="${k===per}" data-p="${k}">${n}</button>`).join("");
   const L=LANGS.find(x=>x[0]===lang)[1],P=PER.find(x=>x[0]===per);
   const rows=(DATA.lists[lang]||{})[per]||[];
-  document.getElementById("ttl").textContent=rows.length>=30?`${L}: os 30 mais vistos ${P[2]}`:rows.length>1?`${L}: os ${rows.length} vídeos que passaram ${P[2]}`:rows.length?`${L}: o único vídeo que passou ${P[2]}`:`${L}: nenhum vídeo ${P[2]}`;
+  document.getElementById("ttl").textContent=rows.length>=50?`${L}: os 50 mais vistos ${P[2]}`:rows.length>1?`${L}: os ${rows.length} vídeos que passaram ${P[2]}`:rows.length?`${L}: o único vídeo que passou ${P[2]}`:`${L}: nenhum vídeo ${P[2]}`;
   const gen=new Date(DATA.generated);
-  document.getElementById("meta").textContent="Dados coletados em "+gen.toLocaleString("pt-BR",{dateStyle:"long",timeStyle:"short"})+(rows.length&&rows.length<30?" · poucos vídeos de canais pequenos passaram nos critérios neste período":"");
+  document.getElementById("meta").textContent="Dados coletados em "+gen.toLocaleString("pt-BR",{dateStyle:"long",timeStyle:"short"})+(rows.length&&rows.length<50?" · poucos vídeos de canais pequenos passaram nos critérios neste período":"");
   const max=rows.length?rows[0].v:1;
   document.getElementById("rank").innerHTML=rows.length?rows.map((r,i)=>{
     const url="https://www.youtube.com/"+(r.short?"shorts/":"watch?v=")+encodeURIComponent(r.id);
