@@ -1,0 +1,310 @@
+"""Monta o vídeo a partir de um EDL (scripts/edl_<nome>.py), da narração pronta, dos cortes, das fotos e dos cards.
+
+uso: python3 scripts/montar_video.py scripts/edl_garnacho.py <saida.mp4> [--music arquivo.mp3] [--final] [--sheet-only]
+  --final       codificação final (mais lenta e com mais qualidade); sem ele, sai uma prévia rápida em 1080p
+  --music       trilha da Biblioteca de Áudio do YouTube (vai em ducking sob a voz, fade-out de 4 s)
+  --sheet-only  não renderiza nada: só confere as regras e lista as cenas
+
+Regras do CLAUDE.md aplicadas aqui: janela sem corte interno em cada clipe (detecção de cena), cena mínima de 2 s,
+nenhum trecho repetido em menos de 60 s, recorte de logo/placar, sem bordas pretas (fundo desfocado para fonte
+vertical), Ken Burns em toda foto, cards com movimento até o fim, voz tratada sem redução de ruído, -14 LUFS.
+Grava também <saida>_folha_*.jpg (início, meio e fim de cada cena, já com os cards) e <saida>_relatorio.md.
+"""
+import sys, os, json, hashlib, subprocess, importlib.util
+import numpy as np
+from concurrent.futures import ThreadPoolExecutor
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); os.chdir(ROOT)
+args = sys.argv[1:]
+spec = importlib.util.spec_from_file_location("edl", args[0]); edl = importlib.util.module_from_spec(spec); spec.loader.exec_module(edl)
+OUT = args[1]
+FINAL = "--final" in args; SHEET_ONLY = "--sheet-only" in args
+MUSIC = args[args.index("--music") + 1] if "--music" in args else None
+FPS, SR, Wd, Hd = 30, 48000, 1920, 1080
+B = "build/" + os.path.splitext(os.path.basename(OUT))[0]; os.makedirs(f"{B}/shots", exist_ok=True); os.makedirs("build/cards", exist_ok=True)
+ENC = ["-c:v", "libx264", "-preset", "medium" if FINAL else "veryfast", "-crf", "17" if FINAL else "21", "-pix_fmt", "yuv420p", "-an"]
+
+
+def sh(*a):
+    r = subprocess.run(a, capture_output=True, text=True)
+    if r.returncode: raise SystemExit(" ".join(map(str, a))[:600] + "\n" + r.stderr[-2000:])
+    return r.stdout
+
+
+def dur_of(f): return float(sh("ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", f))
+
+
+_wh = {}
+def wh(f):
+    if f not in _wh:
+        w, h = sh("ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=width,height", "-of", "csv=p=0", f).strip().split(",")[:2]
+        _wh[f] = (int(w), int(h))
+    return _wh[f]
+
+
+TOTAL = dur_of(edl.AUDIO)
+fr = lambda t: int(round(t * FPS))
+# ---------- shots (início e fim em quadros inteiros: a soma bate com a narração) ----------
+S = sorted(edl.S, key=lambda x: x[0])
+shots = []
+for i, (t, x) in enumerate(S):
+    f0 = 0 if i == 0 else fr(t); f1 = fr(S[i + 1][0]) if i + 1 < len(S) else fr(TOTAL)
+    shots.append(dict(i=i, t=f0 / FPS, end=f1 / FPS, n=f1 - f0, dur=(f1 - f0) / FPS, **x))
+warn = []
+
+
+def label(s): return s.get("cut") or s.get("f") or s["p"]["type"]
+
+
+# ---------- cards ----------
+def card_params(p, t0, t1):
+    p = json.loads(json.dumps(p)); p["dur"] = round(t1 - t0, 3)
+    for k, v in (p.pop("cue", None) or {}).items():
+        rel = round(max(0.05, v - t0), 3)
+        if "." in k:
+            key, idx = k.split("."); lst = p.setdefault(key, []); idx = int(idx)
+            lst.extend([None] * (idx + 1 - len(lst))); lst[idx] = rel
+        else: p[k] = rel
+    return p
+
+
+jobs = []
+for s in shots:
+    if s["k"] == "card":
+        s["params"] = card_params(s["p"], s["t"], s["end"]); jobs.append((s["params"], False))
+for o in edl.OVER:
+    o["params"] = card_params(o["p"], o["t0"], o["t1"]); jobs.append((o["params"], True))
+SRC = open("mg/cards.html").read() + open("mg/common.js").read()
+
+
+def card_file(p, alpha):
+    h = hashlib.md5((json.dumps(p, sort_keys=True, ensure_ascii=False) + SRC).encode()).hexdigest()[:16]
+    return f"build/cards/{h}.{'mov' if alpha else 'mp4'}"
+
+
+def render_card(job):
+    p, alpha = job; out = card_file(p, alpha)
+    if os.path.exists(out): return "cache"
+    a = ["node", "scripts/render_mg.js", "mg/cards.html", out + ".tmp." + ("mov" if alpha else "mp4"), str(FPS), "--hash", json.dumps(p, ensure_ascii=False)]
+    if alpha: a.append("--alpha")
+    sh(*a); os.replace(a[3], out); return "ok"
+
+
+# ---------- clip windows ----------
+_sc = {}
+def scenes(f):
+    if f not in _sc:
+        r = subprocess.run(["ffmpeg", "-i", f, "-vf", "select='gt(scene,0.2)',showinfo", "-f", "null", "-"], capture_output=True, text=True)
+        _sc[f] = [float(l.split("pts_time:")[1].split()[0]) for l in r.stderr.splitlines() if "pts_time:" in l]
+    return _sc[f]
+
+
+used = {}  # clip -> [(a, b, t)]
+def pick(s):
+    cut = s["cut"]; f = f"footage/cuts/{cut}.mp4"; s["file"] = f
+    need = s["dur"] * s["slow"]; D = dur_of(f) - 0.1; sc = scenes(f); bad = edl.EXCLUDE.get(cut, [])
+    ok = lambda x: x >= 0 and x + need <= D and not any(x - .04 < c < x + need + .04 for c in sc) and not any(x < b1 and b0 < x + need for b0, b1 in bad)
+    fresh = lambda x: not any(x < b and a < x + need and abs(s["t"] - t) < 60 for a, b, t in used.get(cut, []))
+    for want in (True, False):
+        for d in np.arange(0, 40, .1):
+            for x in (s["ss"] + d, s["ss"] - d):
+                if ok(x) and (fresh(x) or not want):
+                    if not fresh(x): warn.append(f"REPETIÇÃO {cut}@{x:.1f} em {s['t']:.1f}s (usado há menos de 60 s)")
+                    if abs(x - s["ss"]) > 1.5: warn.append(f"{cut}: janela pedida {s['ss']} -> {x:.1f} (corte interno ou fim do arquivo) em {s['t']:.1f}s")
+                    used.setdefault(cut, []).append((x, x + need, s["t"])); return round(x, 2)
+    warn.append(f"SEM JANELA LIMPA {cut} ({need:.1f}s) em {s['t']:.1f}s"); return s["ss"]
+
+
+for s in shots:
+    if s["k"] == "clip": s["ss0"] = pick(s)
+
+
+def cropdet(f, ss, d):
+    r = subprocess.run(["ffmpeg", "-ss", f"{ss:.2f}", "-i", f, "-t", f"{min(d, 4):.2f}", "-vf", "cropdetect=limit=24:round=2:reset=0", "-f", "null", "-"], capture_output=True, text=True)
+    c = [l.split("crop=")[-1].strip() for l in r.stderr.splitlines() if "crop=" in l]
+    if not c: return None
+    w, h, x, y = map(int, c[-1].split(":")); W0, H0 = wh(f)
+    return (w, h, x, y) if w > 0 and h > 0 and (w < W0 - 16 or h < H0 - 16) else None
+
+
+# ---------- rule checks ----------
+def checks():
+    rep = []
+    for s in shots:
+        if s["dur"] < 2 - 1e-6: rep.append(f"CENA CURTA {s['t']:.1f}s {label(s)} {s['dur']:.2f}s")
+    # same photo (any crop) within 60 s
+    last = {}
+    for s in shots:
+        if s["k"] == "img":
+            if s["f"] in last and s["t"] - last[s["f"]] < 60: rep.append(f"FOTO REPETIDA {s['f']} em {s['t']:.1f}s (há {s['t'] - last[s['f']]:.0f}s)")
+            last[s["f"]] = s["end"]
+    # copyright limits
+    uses = {}
+    for s in shots:
+        if s["k"] == "clip" and s["cut"] in edl.SOURCE:
+            src = edl.SOURCE[s["cut"]]; uses.setdefault(src, []).append(s)
+    for src, ss in uses.items():
+        tier = edl.TIER[src]; lim = 3.1 if tier == "red" else 4.3
+        if len(ss) > 2: rep.append(f"FONTE {tier} {src} usada {len(ss)}x (máx. 2)")
+        for s in ss:
+            if s["dur"] > lim: rep.append(f"FONTE {tier} {src} {s['dur']:.1f}s em {s['t']:.1f}s (máx. {lim:.0f}s)")
+    # support imagery (not the player) max ~3 s
+    for s in shots:
+        if (s.get("f") in edl.SUPPORT or s.get("cut") in edl.SUPPORT) and s["dur"] > 3.3 and s.get("cut") not in ("17_1", "18_1", "20_1", "01_1", "01_2"):
+            rep.append(f"APOIO LONGO {label(s)} {s['dur']:.1f}s em {s['t']:.1f}s")
+    # A/B alternation: never 3 of the same model in a row
+    seq = sorted([(s["t"], s["p"]["type"][0]) for s in shots if s["k"] == "card"] + [(o["t0"], o["p"]["type"][0]) for o in edl.OVER])
+    for i in range(2, len(seq)):
+        if seq[i][1] == seq[i - 1][1] == seq[i - 2][1]: rep.append(f"MODELO {seq[i][1]} 3x SEGUIDAS em {seq[i][0]:.1f}s")
+    return rep, seq
+
+
+rep, seq = checks()
+tot = {"clip": 0, "img": 0, "card": 0}
+for s in shots: tot[s["k"]] += s["dur"]
+ovt = sum(o["t1"] - o["t0"] for o in edl.OVER)
+garn = sum(s["dur"] for s in shots if (s["k"] == "img" and s["f"].startswith("garnacho")) or (s["k"] == "clip" and s["cut"] not in edl.SUPPORT and s["cut"] not in ("06_1", "07_1", "08_1")))
+summary = [f"duração {TOTAL:.1f}s, {len(shots)} cenas, {len(edl.OVER)} sobreposições",
+           "composição: " + ", ".join(f"{k} {v:.0f}s ({100 * v / TOTAL:.0f}%)" for k, v in tot.items()) + f"; sobreposições {ovt:.0f}s",
+           f"Garnacho na tela (fotos e clipes dele): {garn:.0f}s ({100 * garn / TOTAL:.0f}%), mais os cards por cima",
+           "sequência de modelos: " + "".join(m for _, m in seq)]
+print("\n".join(summary)); print("\n".join(rep + warn) or "regras: ok")
+if SHEET_ONLY:
+    for s in shots: print(f"{s['t']:7.2f} {s['dur']:5.2f} {s['k']:4s} {label(s)} {s.get('ss0', '')}")
+    sys.exit(0)
+
+with ThreadPoolExecutor(4) as ex:
+    for r in ex.map(render_card, jobs): pass
+print("cards ok", flush=True)
+
+
+# ---------- render shots ----------
+def esc(t): return t.replace("\\", "\\\\").replace(":", "\\:").replace("'", "’")
+
+
+def render(s):
+    out = f"{B}/shots/{s['i']:03d}.mp4"; n = s["n"]
+    key = hashlib.md5(json.dumps({k: v for k, v in s.items() if k not in ("i",)}, sort_keys=True, default=str).encode() + str(FINAL).encode()).hexdigest()
+    if os.path.exists(out) and os.path.exists(out + ".key") and open(out + ".key").read() == key: return s
+    if s["k"] == "card":
+        sh("ffmpeg", "-y", "-v", "error", "-i", card_file(s["params"], False), "-vf", f"fps={FPS},tpad=stop_mode=clone:stop_duration=2,setsar=1", "-frames:v", str(n), *ENC, out)
+    elif s["k"] == "img":
+        f = f"images/{s['f']}"; W0, H0 = wh(f)
+        z0, z1 = s["z0"], s["z1"]; fx, fy = s["fx"], s["fy"]; px, py = s.get("px", fx), s.get("py", fy)
+        U = 3  # zoompan on a 3x canvas: sub-pixel smooth motion
+        if s.get("fit") == "blur":
+            # vertical photo: whole photo over a blurred, darkened copy of itself; slow zoom on the composite
+            pre = (f"split[a][b];[a]scale={Wd}:{Hd}:force_original_aspect_ratio=increase,crop={Wd}:{Hd},boxblur=40:4,eq=brightness=-0.18[bg];"
+                   f"[b]scale=-2:{Hd}[fg];[bg][fg]overlay=(W-w)/2:0,scale={Wd * U}:{Hd * U}")
+            fx = fy = px = py = .5
+        else:
+            pre = f"scale={Wd * U}:{Hd * U}:force_original_aspect_ratio=increase,crop={Wd * U}:{Hd * U}"
+        zz = f"({z0}+({z1}-{z0})*on/{n})"
+        cx = f"(({fx})+(({px})-({fx}))*on/{n})*iw"; cy = f"(({fy})+(({py})-({fy}))*on/{n})*ih"
+        xe = f"max(0,min(iw-iw/zoom,{cx}-iw/zoom/2))"; ye = f"max(0,min(ih-ih/zoom,{cy}-ih/zoom/2))"
+        vf = f"{pre},zoompan=z='{zz}':x='{xe}':y='{ye}':d={n}:s={Wd}x{Hd}:fps={FPS},setsar=1"
+        sh("ffmpeg", "-y", "-v", "error", "-loop", "1", "-i", f, "-filter_complex", vf, "-frames:v", str(n), *ENC, out)
+    else:
+        f, ss, slow = s["file"], s["ss0"], s["slow"]; need = s["dur"] * slow
+        vf = []
+        cd = cropdet(f, ss, need); w, h = wh(f)
+        if cd: vf.append("crop=%d:%d:%d:%d" % cd); w, h = cd[0], cd[1]
+        wm = edl.WATERMARK_CROP.get(s["cut"])
+        if wm:
+            vf.append(f"crop=iw*{wm[2] - wm[0]:.3f}:ih*{wm[3] - wm[1]:.3f}:iw*{wm[0]:.3f}:ih*{wm[1]:.3f}"); w, h = w * (wm[2] - wm[0]), h * (wm[3] - wm[1])
+        if slow != 1: vf.append(f"setpts=PTS/{slow},framerate=fps={FPS}")
+        else: vf.append(f"fps={FPS}")
+        if w / h < 1.6:
+            vf.append(f"split[a][b];[a]scale={Wd}:{Hd}:force_original_aspect_ratio=increase,crop={Wd}:{Hd},boxblur=40:4,eq=brightness=-0.18[bg];"
+                      f"[b]scale=-2:{Hd}[fg];[bg][fg]overlay=(W-w)/2:0")
+        else:
+            vf.append(f"scale={Wd}:{Hd}:force_original_aspect_ratio=increase,crop={Wd}:{Hd}")
+        vf.append("setsar=1")
+        sh("ffmpeg", "-y", "-v", "error", "-ss", f"{ss:.3f}", "-t", f"{need + 0.3:.3f}", "-i", f, "-filter_complex", ",".join(vf),
+           "-frames:v", str(n), *ENC, out)
+    got = int(sh("ffprobe", "-v", "error", "-count_frames", "-select_streams", "v:0", "-show_entries", "stream=nb_read_frames", "-of", "csv=p=0", out))
+    if got != n:  # pad with slow last frames? no: a frozen frame is forbidden; stretch the shot instead
+        tmp = out + ".fix.mp4"
+        sh("ffmpeg", "-y", "-v", "error", "-i", out, "-vf", f"setpts=PTS*{n / max(got, 1):.5f},fps={FPS}", "-frames:v", str(n), *ENC, tmp); os.replace(tmp, out)
+        if abs(got - n) > 2: warn.append(f"cena {s['i']} ({label(s)}): {got} quadros em vez de {n}, esticada")
+    open(out + ".key", "w").write(key)
+    return s
+
+
+with ThreadPoolExecutor(3) as ex:
+    for s in ex.map(render, shots): print(f"{s['i']:03d} {s['t']:7.2f} {s['dur']:5.2f} {s['k']:4s} {label(s)}", flush=True)
+
+with open(f"{B}/list.txt", "w") as fl:
+    for s in shots: fl.write(f"file 'shots/{s['i']:03d}.mp4'\n")
+base = f"{B}/base.mp4"
+sh("ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", f"{B}/list.txt", "-c", "copy", base)
+
+# ---------- overlays, in batches (one ffmpeg pass per batch keeps memory low) ----------
+cur = base
+ovs = sorted(edl.OVER, key=lambda o: o["t0"])
+for b in range(0, len(ovs), 10):
+    ins, fl, last = ["-i", cur], [], "0:v"
+    for k, o in enumerate(ovs[b:b + 10]):
+        t0 = fr(o["t0"]) / FPS
+        ins += ["-itsoffset", f"{t0:.4f}", "-i", card_file(o["params"], True)]
+        fl.append(f"[{k + 1}:v]format=rgba[o{k}];[{last}][o{k}]overlay=eof_action=pass:format=auto[v{k}]"); last = f"v{k}"
+    nxt = f"{B}/ov_{b // 10}.mp4"
+    sh("ffmpeg", "-y", "-v", "error", *ins, "-filter_complex", ";".join(fl), "-map", f"[{last}]", *ENC, nxt); cur = nxt
+video = cur
+
+# ---------- audio ----------
+nar = f"{B}/voz.wav"
+# voz gerada por IA: passa-alta, EQ (tira embolado, presença e ar), de-esser, compressão e limitador. SEM redução de ruído.
+VOICE = ("highpass=f=80,equalizer=f=250:t=q:w=1.2:g=-2,equalizer=f=3200:t=q:w=1.0:g=2,equalizer=f=9500:t=q:w=0.8:g=1.2,"
+         "deesser=i=0.35:m=0.5:f=0.5,acompressor=threshold=-20dB:ratio=2.5:attack=8:release=120:makeup=2,alimiter=limit=0.93:level=false")
+sh("ffmpeg", "-y", "-v", "error", "-i", edl.AUDIO, "-af", VOICE, "-ar", str(SR), "-ac", "2", nar)
+# batida grave nas pausas longas (sub sintetizado, decaimento de 1,2 s)
+n = int(TOTAL * SR); hits = np.zeros(n, np.float32)
+tt = np.arange(int(1.4 * SR)) / SR
+boom = (np.sin(2 * np.pi * (52 * tt - 18 * tt ** 2)) * np.exp(-tt * 3.2) * np.minimum(1, tt / 0.004)).astype(np.float32) * 0.5
+for p in edl.PAUSES:
+    i0 = int((p + 0.08) * SR); seg = boom[: max(0, min(len(boom), n - i0))]; hits[i0:i0 + len(seg)] += seg
+hw = f"{B}/batidas.wav"
+sh("ffmpeg", "-y", "-v", "error", "-f", "f32le", "-ar", str(SR), "-ac", "1", "-i", "-", hw) if False else None
+import wave
+with wave.open(hw, "wb") as w:
+    w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes((np.clip(hits, -1, 1) * 32767).astype(np.int16).tobytes())
+ins = ["-i", video, "-i", nar, "-i", hw]
+fl = "[2:a]aresample=48000,pan=stereo|c0=c0|c1=c0,volume=0.8[hit];"
+if MUSIC:
+    ins += ["-stream_loop", "-1", "-i", MUSIC]
+    fl += (f"[3:a]aresample={SR},atrim=0:{TOTAL:.3f},afade=t=in:d=1,afade=t=out:st={TOTAL - 4:.3f}:d=4,volume=0.22[mus];"
+           f"[1:a]asplit[n1][n2];[mus][n1]sidechaincompress=threshold=0.02:ratio=8:attack=15:release=400[duck];"
+           f"[n2][duck][hit]amix=inputs=3:duration=first:normalize=0,loudnorm=I=-14:TP=-1.0:LRA=9[a]")
+else:
+    fl += f"[1:a][hit]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-14:TP=-1.0:LRA=9[a]"
+sh("ffmpeg", "-y", "-v", "error", *ins, "-filter_complex", fl, "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k",
+   "-ar", str(SR), "-t", f"{TOTAL:.3f}", "-movflags", "+faststart", OUT)
+
+# ---------- contact sheet (from the finished video, overlays included) ----------
+from PIL import Image, ImageDraw, ImageFont
+fnt = ImageFont.truetype("mg/fonts/BebasNeue-Regular.ttf", 24)
+os.makedirs(f"{B}/sheet", exist_ok=True)
+rows = []
+for s in shots:
+    ims = []
+    for k, rel in enumerate((0.04, 0.5, 0.96)):
+        o = f"{B}/sheet/{s['i']:03d}_{k}.jpg"; tt = s["t"] + rel * s["dur"]
+        sh("ffmpeg", "-y", "-v", "error", "-ss", f"{tt:.3f}", "-i", OUT, "-frames:v", "1", "-vf", "scale=320:180", o); ims.append(o)
+    rows.append((s, ims))
+per = 24; base_out = os.path.splitext(OUT)[0]
+for b in range(0, len(rows), per):
+    ch = rows[b:b + per]; R = (len(ch) + 1) // 2
+    Sh = Image.new("RGB", (2 * 1240, R * 214), (22, 22, 22)); d = ImageDraw.Draw(Sh)
+    for j, (s, ims) in enumerate(ch):
+        x0 = (j % 2) * 1240; y0 = (j // 2) * 214
+        for k, o in enumerate(ims): Sh.paste(Image.open(o), (x0 + 230 + k * 330, y0 + 26))
+        d.text((x0 + 6, y0 + 4), f"{s['i']:03d}  {int(s['t'] // 60)}:{s['t'] % 60:05.2f}  {s['dur']:.1f}s", font=fnt, fill=(255, 210, 0))
+        d.text((x0 + 6, y0 + 40), s["k"], font=fnt, fill=(255, 255, 255))
+        d.text((x0 + 6, y0 + 70), label(s)[:20], font=fnt, fill=(210, 210, 210))
+    Sh.save(f"{base_out}_folha_{b // per + 1}.jpg", quality=80)
+rep, seq = checks()
+with open(f"{base_out}_relatorio.md", "w") as f:
+    f.write("# Relatório da montagem\n\n" + "\n".join(f"- {x}" for x in summary) + "\n\n## Avisos\n" + ("\n".join(f"- {x}" for x in rep + warn) or "- nenhum") + "\n\n## Cenas\n")
+    for s in shots: f.write(f"- {int(s['t'] // 60)}:{s['t'] % 60:05.2f} ({s['dur']:.1f}s) {s['k']} {label(s)}" + (f" @ {s['ss0']}s x{s['slow']}" if s["k"] == "clip" else "") + "\n")
+print("OUT", OUT); print("\n".join(rep + warn) or "regras: ok")
