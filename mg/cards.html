@@ -92,7 +92,7 @@ const A = {
     ctx.fillStyle = C.white; ctx.fillRect(nw, y, w * kb, 70);
     ctx.save(); ctx.beginPath(); ctx.rect(nw, y - 150, w * kb, 220); ctx.clip();
     maskUp(P.name, nw + 40, y - 30, prog(t, .45, .95), { size: 110, ls: 4 });
-    if (P.sub) txt(P.sub, nw + 40, y + 52, { size: 46, font: 'Bebas Neue', ls: 8, color: C.black, alpha: E.out(prog(t, .7, 1)) });
+    if (P.sub) txtMid(P.sub, nw + w / 2, y + 35, { size: 46, font: 'Bebas Neue', ls: 8, color: C.black, align: 'center', alpha: E.out(prog(t, .7, 1)) });
     ctx.restore(); ctx.restore();
   },
   money(t, dur) {
@@ -155,8 +155,10 @@ const A = {
         ctx.fillStyle = 'rgba(10,9,8,.9)'; ctx.fillRect(x, y, rw * k, rh);
         ctx.fillStyle = m === 'ok' ? C.white : C.brownLight; ctx.fillRect(x, y, 12, rh * k);
         ctx.save(); ctx.beginPath(); ctx.rect(x, y, rw * k, rh); ctx.clip();
-        const oa = { size: 54, font: 'Bebas Neue', ls: 5 }; txtMid(a, x + 40, y + rh / 2, { ...oa, align: 'left', color: C.offwhite });
-        txtMid(b, x + 50 + measure(a, oa), y + rh / 2, { size: 74, align: 'left' });
+        // rótulo e valor na mesma fonte e no mesmo tamanho, separados por dois pontos ("GOLEIROS RESERVAS: 2")
+        const oa = fit(`${a}: ${b}`, rw - 180, { size: 58, font: 'Bebas Neue', ls: 5 }), la = `${a}: `;
+        txtMid(la, x + 40, y + rh / 2, { ...oa, align: 'left', color: C.offwhite });
+        txtMid(String(b), x + 40 + measure(la, oa), y + rh / 2, { ...oa, align: 'left', color: C.white });
         ctx.restore();
         if (m) mark(m, x + rw - 60, y + rh / 2, 54, E.out(prog(t, t0 + .35, t0 + .75)), C.white, 10);
       });
@@ -169,8 +171,9 @@ const A = {
       ctx.fillStyle = C.black; ctx.fillRect(150, y, 1180 * k, 120);
       ctx.fillStyle = m === 'ok' ? C.white : C.brownLight; ctx.fillRect(150, y, 14, 120 * k);
       ctx.save(); ctx.beginPath(); ctx.rect(150, y, 1180 * k, 120); ctx.clip();
-      txt(a, 200, y + 84, { size: 64, font: 'Bebas Neue', ls: 6, color: C.offwhite });
-      txt(b, 200 + measure(a, { size: 64, font: 'Bebas Neue', ls: 6 }) + 30, y + 92, { size: 90 });
+      const oa = fit(`${a}: ${b}`, 960, { size: 76, font: 'Bebas Neue', ls: 6 }), la = `${a}: `;
+      txtMid(la, 200, y + 60, { ...oa, align: 'left', color: C.offwhite });
+      txtMid(String(b), 200 + measure(la, oa), y + 60, { ...oa, align: 'left', color: C.white });
       ctx.restore();
       if (m) mark(m, 1260, y + 60, 70, E.out(prog(t, t0 + .4, t0 + .8)), C.white, 12);
     });
@@ -210,7 +213,7 @@ const A = {
       const oS = fit(P.sub, W - 400, { size: 52, font: 'Bebas Neue', ls: 8 }), sw = Math.max(bw, Math.round(measure(P.sub, oS) + 80)), ks = E.out5(prog(t, .45, .9));
       ctx.fillStyle = C.black; ctx.fillRect(x, y + bh, sw * ks, 84);
       ctx.save(); ctx.beginPath(); ctx.rect(x, y + bh, sw * ks, 84); ctx.clip();
-      txtMid(P.sub, x + 40, y + bh + 42, { ...oS, align: 'left', color: C.white }); ctx.restore();
+      txtMid(P.sub, x + sw / 2, y + bh + 42, { ...oS, align: 'center', color: C.white }); ctx.restore();
     }
   },
   // "deixa seu hype" button with the cursor clicking it
@@ -440,9 +443,13 @@ const B = {
   },
   checklist(t, dur) {
     if (OV) {  // one panel per item across the bottom of the frame, over footage
-      const n = P.rows.length, gap = 18, x0 = 90, pw = Math.floor((W - 180 - gap * (n - 1)) / n), ph = 170, y = H - 70 - ph;
+      const n = P.rows.length, gap = 18, x0 = 90, ph = 170, fill = !!P.fill;
+      // fill: um quadro por painel do split (largura W/n, divisória branca de 6 px), os das pontas encostados nos cantos do vídeo
+      const sw = W / n, ins = 3 + 10, y = fill ? H - ph - 8 : H - 70 - ph;
       P.rows.forEach(([name, st, ok], i) => {
-        const x = x0 + i * (pw + gap), t0 = P.rowT ? P.rowT[i] : .3 + i * .5, k = prog(t, t0, t0 + .35); if (k <= 0) return;
+        const x = fill ? Math.round(i * sw + (i > 0 ? ins : 8)) : x0 + i * (Math.floor((W - 180 - gap * (n - 1)) / n) + gap);
+        const pw = fill ? Math.round((i + 1) * sw - (i < n - 1 ? ins : 8)) - x : Math.floor((W - 180 - gap * (n - 1)) / n);
+        const t0 = P.rowT ? P.rowT[i] : .3 + i * .5, k = prog(t, t0, t0 + .35); if (k <= 0) return;
         ctx.save(); ctx.globalAlpha = E.out(k);
         ctx.fillStyle = ctx.createPattern(woodB, 'repeat'); ctx.fillRect(x - 8, y - 8, pw + 16, ph + 16);
         ctx.fillStyle = 'rgba(10,9,8,.92)'; ctx.fillRect(x, y, pw, ph);

@@ -121,3 +121,20 @@
 - **Textos centralizados** dentro de cada retângulo ou área reservada (conferir em still ampliado) e **parados**: nenhuma letra pode
   tremer ou deslizar depois de entrar (posições inteiras, sem escala animada no texto, sem grão por cima de texto pequeno).
 - O narrador pede animação "menor e sobreposta" quando o card é só um dado: preferir sobreposição a tela cheia nesses casos.
+
+## Regras acrescentadas na aprovação do vídeo do Garnacho (dezembro de 2026)
+- **Modelo de produção:** seguir `MODELO_EDICAO.md` (narração → transcrição → pesquisa → lista de cortes → conferência dos cortes
+  baixados → EDL → checagem → prévia → correções → 1080p). O vídeo do Garnacho (`scripts/edl_garnacho.py`) é o exemplo aprovado.
+- **Um vídeo por cena:** nenhum clipe pode mostrar dois vídeos ou fragmentos de menos de 1 s (scenepacks escondem cortes que a
+  detecção de cena não pega). Conferir quadro a quadro a cada 0,25 s, principalmente na abertura. Se sobrar um fragmento, esticar o
+  trecho anterior (câmera lenta leve) para cobrir o espaço dele.
+- **O lance tem que ser do jogador e o lance citado tem que aparecer** ("acerta uma bicicleta" mostra a bicicleta acontecendo).
+- **A.status:** cada linha no formato "RÓTULO: VALOR" ("GOLEIROS RESERVAS: 2", "GARNACHO: FORA"), com rótulo e valor na mesma
+  fonte e no mesmo tamanho.
+- **Linhas de apoio dos cards** (a linha embaixo do nome no A.lower, a linha embaixo da idade no A.age) ficam centralizadas na faixa
+  reservada para elas.
+- **Nomes sobre um split de vídeos:** um quadro por painel, encaixado na largura do vídeo daquela pessoa e sem invadir o painel
+  vizinho; os quadros das pontas encostam nos cantos do vídeo (`B.checklist` com `fill=True`).
+- **Correções depois de aprovar o ritmo:** não mudar a posição de nada. Um clipe substituído entra com exatamente a mesma duração e
+  um trecho cortado é compensado pelo clipe anterior ou pelo seguinte, para que narração, imagens e cards continuem no mesmo lugar.
+- **Prévias** em baixa resolução (540p ou 720p, conforme o Rafa pedir); a versão corrigida final vai em 1080p.

@@ -53,7 +53,7 @@ WATERMARK_CROP = {"21_1": (0.08, 0.13, 0.92, 0.97), "22_1": (0.08, 0.12, 0.92, 0
                   "05_1": (0.0, 0.0, 0.92, 0.92), "19_1": (0.12, 0.12, 0.88, 0.88), "14_1": (0.08, 0.08, 0.92, 0.92),
                   "15_1": (0.1, 0.1, 0.9, 0.9), "16_1": (0.1, 0.1, 0.9, 0.9), "03_1": (0.06, 0.06, 0.94, 0.94), "09_1": (.06, .06, .94, .94), "12_1": (.04, .04, .96, .96),
                   # revisão 3 (conferir nos cantos ampliados quando os cortes chegarem)
-                  "27_1": _C, "29_1": _C, "30_1": _C, "31_1": (.14, .12, .86, .84), "32_1": (.05, 0, .95, .9), "33_1": (.24, .12, 1, .88), "35_1": _C, "36_1": _C,
+                  "27_1": _C, "29_1": _C, "30_1": (.14, .12, .86, .84), "31_1": (.30, .19, .96, .85), "32_1": (.05, 0, .95, .9), "33_1": (.24, .12, 1, .88), "35_1": _C, "36_1": _C,
                   "40_1": (.1, .06, .9, .86), "40_2": (.1, .06, .9, .86), "42_1": (0, .2, .8, 1), "46_1": (.12, .14, .86, .88), "47_1": (0, .14, .86, 1),
                   "48_1": (.17, .05, .83, .71), "50_1": _TR, "51_1": _TR, "55_1": _TR, "57_1": _TR, "58_1": (.06, .04, .86, .84), "66_1": _TL,
                   "60_1": _BL, "63_1": _BL, "68_1": _C, "69_1": _C, "70_1": _C, "71_1": _C, "72_1": _TR, "73_1": _BL, "74_1": _TL, "75_1": _C, "77_1": _C, "64_1": _TL, "65_1": _TR, "67_1": _TL, "39_1": (.06, .06, .94, .94)}
@@ -90,6 +90,8 @@ TIER["cpaCxrfi7zk"] = "green"  # 74_1: filmado da arquibancada por torcedor (nã
 for c in ["02_1", "02_2", "02_3", "43_1", "44_1", "45_1", "76_1"] + [f"{i}_1" for i in range(48, 68)]: TIER[SOURCE[c]] = "interview"
 # não são highlight de jogo (treino, comemoração da Copa América): passam de 4 s, mas seguem com 2 usos por fonte
 INTERVIEW = {"42_1", "46_1", "47_1"}
+# o gol de bicicleta é o lance-chave do vídeo: teaser (0:18), o gol (2:38) e a comemoração (2:41)
+SOURCE_MAX = {"7nstavtGBdA": 3}
 SUPPORT = {"17_1", "18_1", "20_1", "01_1", "01_2", "argentina_copa2024_01.jpg", "amorim_utd_01.png"}
 
 
@@ -146,17 +148,17 @@ def g(t, slow=1.0, era="utd"):
 
 
 # ---------------- BLOCO 1 — O BANCO VAZIO ----------------
-gx(0.0, "30_1")                                                            # já começa com o Garnacho em campo
+gs(0.0, "30_1", 11.4)                                                      # já começa com o Garnacho em campo (só a cena da camisa 49)
 sh(at("o técnico relaciona"), clip("66_1", 20))                            # Emery na coletiva
 sh(at("dois goleiros") + 1.1, clip("37_1", 2.7, .8))                        # Garnacho entrando pelo Villa (close)
 ov(at("dois goleiros"), at("mesmo com uma cadeira") - .2, type="A.status", rows=[["GOLEIROS RESERVAS", "2", ""], ["CADEIRA VAZIA", "1", "x"]],
    cue={"rowT.0": at("dois goleiros"), "rowT.1": at("cadeira vazia")})
 g(at("mesmo com uma cadeira"))
-g(at("mesmo com uma cadeira") + 2.7)
+gs(at("mesmo com uma cadeira") + 2.7, "26_1", 52.25, .78)                 # só o lance (sem os fragmentos de comemoração antes e depois)
 ov(at("40 milhões") - .2, at("esse ponta"), type="B.mini", head="CUSTOU CERCA DE", n=40, label="MILHÕES DE LIBRAS")
 g(at("esse ponta"))
 sh(at("o gol mais bonito") - .35, clip("22_2", 20.45, .5))                  # bicicleta, ângulo de cima (🔴 uso 1 de 2)
-gx(at("o nome dele"), "27_1")                                              # de costas "GARNACHO"
+gs(at("o nome dele"), "27_1", 6.2)                                         # close do Garnacho em Old Trafford
 ov(at("alejandro"), at("alejandro") + 3.6, type="A.lower", name="ALEJANDRO GARNACHO", sub="PONTA • 22 ANOS")
 sh(at("ele talvez"), clip("46_1", 9.2))                                    # seleção argentina treinando, Messi na frente
 gx(at("uma coisa que no país"), "04_1")                                    # com o Cristiano (🟡 uso 1 de 2)
@@ -209,7 +211,7 @@ sh(at("quando perguntam"), clip("48_1", 120))
 sh(at("dalô"), split(("55_1", 40, at("dalô")), ("56_1", 30, at("lisandro")), ("58_1", 8, at("kazemiro")), ("27_1", 8, at("o garnatio não está"))))
 ov(at("dalô"), at("dias depois o united"), type="B.checklist",
    rows=[["DALOT", "ELOGIADO", True], ["LISANDRO", "ELOGIADO", True], ["CASEMIRO", "ELOGIADO", True], ["GARNACHO", "FORA DA LISTA", False]],
-   cue={"rowT.0": at("dalô"), "rowT.1": at("lisandro"), "rowT.2": at("kazemiro"), "rowT.3": at("o garnatio não está")})
+   fill=True, cue={"rowT.0": at("dalô"), "rowT.1": at("lisandro"), "rowT.2": at("kazemiro"), "rowT.3": at("o garnatio não está")})
 sh(at("dias depois o united"), clip("49_1", 300))
 g(at("19 dias depois"))
 ov(at("19 dias depois"), at("o garnatio continua") - .2, type="B.mini", n=19, label="DIAS", square=True, side="l")
@@ -222,8 +224,8 @@ ov(at("e esse ele não copiou"), at("sem o cristiano"), type="A.frase", label="E
 # ---------------- BLOCO 4 — O HERÓI DE OLD TRAFFORD ----------------
 sh(at("sem o cristiano"), card(type="B.title", num="CAPÍTULO 2", name="O HERÓI", sub="DE OLD TRAFFORD", nameSize=280))
 g(at("um ano depois"))
-sh(at("acerta uma bicicleta") - .1, clip("28_1", .3, .7))                   # a bicicleta, câmera atrás
-sh(at("corre para a torcida") + .2, clip("22_2", 13, .8))                   # o pulo na comemoração (🔴 uso 2 de 2)
+sh(at("acerta uma bicicleta") - .1, clip("22_2", 8.9, .8))                  # a bicicleta, câmera principal (🔴 uso 2 de 3)
+sh(at("corre para a torcida") + .2, clip("22_1", 31.0, .85))                # comemorando com a torcida, close (🔴 uso 3 de 3)
 sh(at("o gol ganhou"), card(type="B.title", num="PRÊMIO DA FIFA", name="PUSKÁS", sub="O GOL MAIS BONITO DO ANO", nameSize=300))
 g(at("só que no mês seguinte"))
 g(at("aparece a palavra") + .4)

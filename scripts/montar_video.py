@@ -163,7 +163,8 @@ def checks():
     for src, ss in uses.items():
         tier = edl.TIER[src]; lim = 3.1 if tier == "red" else 4.3
         if tier not in ("red", "yellow"): continue  # entrevistas e coletivas: sem limite de usos nem de duração
-        if len(ss) > 2: rep.append(f"FONTE {tier} {src} usada {len(ss)}x (máx. 2)")
+        mx = getattr(edl, "SOURCE_MAX", {}).get(src, 2)
+        if len(ss) > mx: rep.append(f"FONTE {tier} {src} usada {len(ss)}x (máx. {mx})")
         for s in ss:
             if s["dur"] > lim and s["cut"] not in getattr(edl, "INTERVIEW", set()): rep.append(f"FONTE {tier} {src} {s['dur']:.1f}s em {s['t']:.1f}s (máx. {lim:.0f}s)")
     # photos: at most 5% of the video
