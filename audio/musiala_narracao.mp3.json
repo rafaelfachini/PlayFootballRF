@@ -1,0 +1,84 @@
+{
+ "duracao": 493.89,
+ "velocidade": 1.0,
+ "segmentos": [
+  {
+   "arquivo": "audio/musiala.mp3",
+   "de": 2.65,
+   "ate": 31.05,
+   "pausa_depois": 1.32
+  },
+  {
+   "arquivo": "audio/musiala.mp3",
+   "de": 31.28,
+   "ate": 90.98,
+   "pausa_depois": 1.32
+  },
+  {
+   "arquivo": "audio/musiala.mp3",
+   "de": 91.35,
+   "ate": 157.29,
+   "pausa_depois": 1.62
+  },
+  {
+   "arquivo": "audio/musiala.mp3",
+   "de": 157.93,
+   "ate": 168.84,
+   "pausa_depois": 1.62
+  },
+  {
+   "arquivo": "audio/musiala.mp3",
+   "de": 169.27,
+   "ate": 196.28,
+   "pausa_depois": 1.82
+  },
+  {
+   "arquivo": "audio/musiala.mp3",
+   "de": 196.52,
+   "ate": 240.0,
+   "pausa_depois": 1.32
+  },
+  {
+   "arquivo": "audio/musiala.mp3",
+   "de": 240.13,
+   "ate": 264.9,
+   "pausa_depois": 1.82
+  },
+  {
+   "arquivo": "audio/musiala.mp3",
+   "de": 265.13,
+   "ate": 305.7,
+   "pausa_depois": 1.32
+  },
+  {
+   "arquivo": "audio/musiala.mp3",
+   "de": 306.21,
+   "ate": 310.76,
+   "pausa_depois": 2.32
+  },
+  {
+   "arquivo": "audio/musiala.mp3",
+   "de": 311.72,
+   "ate": 377.33,
+   "pausa_depois": 1.82
+  },
+  {
+   "arquivo": "audio/musiala.mp3",
+   "de": 377.96,
+   "ate": 427.59,
+   "pausa_depois": 1.32
+  },
+  {
+   "arquivo": "audio/musiala.mp3",
+   "de": 427.99,
+   "ate": 473.45,
+   "pausa_depois": 1.82
+  },
+  {
+   "arquivo": "audio/musiala.mp3",
+   "de": 473.85,
+   "ate": 496.18,
+   "pausa_depois": 1.0
+  }
+ ]
+}
