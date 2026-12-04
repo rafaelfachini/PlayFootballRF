@@ -3,6 +3,7 @@
 Writes images/<prefix>_NN.jpg and appends author/licence to images/credits.jsonl (for the video description)."""
 import os, subprocess, sys, time
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); os.chdir(ROOT)
+os.makedirs("images", exist_ok=True)
 Q = [("Jude Bellingham Real Madrid", 1, "bellingham"), ("Florian Wirtz", 1, "wirtz"), ("Bukayo Saka Arsenal", 1, "saka"),
      ("Uli Hoeneß FC Bayern", 2, "hoeness"), ("Karl-Heinz Rummenigge", 2, "rummenigge"), ("Vincent Kompany Bayern", 1, "kompany"),
      ("Joshua Kimmich Bayern", 1, "kimmich"), ("Michael Olise Bayern", 1, "olise"), ("Rudi Völler", 1, "voeller"),
