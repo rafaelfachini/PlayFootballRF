@@ -1,8 +1,9 @@
 # Vídeos virais de futebol em canais pequenos
 
-Página com os 10 vídeos de futebol mais vistos por idioma (pt, en, es, it, fr) na semana, nos últimos 3 dias
-e nas últimas 24 horas. Critérios: canal com menos de 7.000 inscritos, vídeo com mais de 150 mil views, sem
-highlights de jogadores nem melhores momentos, sem canais que postam mais de 1 vídeo por dia, sem Shorts.
+Página com os 30 vídeos de futebol mais vistos por idioma (pt, en, es, it, fr) na semana, nos últimos 3 dias
+e nas últimas 24 horas. Critérios: canal com menos de 10.000 inscritos, vídeo com mais de 120 mil views, sem
+highlights de jogadores nem melhores momentos, sem Shorts. Canais que postam mais de 1 vídeo por dia são aceitos.
+Os limites ficam no topo de `api_collect.py` (`MIN_VIEWS`, `MAX_SUBS`) e de `build_page.py` (`TOP`, `MAX_UPLOADS_7D`).
 
 ## Como rodar (precisa da chave da YouTube Data API)
 
@@ -18,7 +19,7 @@ python3 virais/collect.py /tmp/raw.json
 ```
 
 ```bash
-python3 virais/api_collect.py /tmp/raw.json /tmp/api.json
+python3 virais/api_collect.py /tmp/raw.json,/tmp/raw2.json /tmp/api.json
 ```
 
 ```bash
@@ -34,14 +35,16 @@ Se o `langdetect` não compilar, rode antes `pip install --ignore-installed setu
 - `build_page.py` + `template.html`: aplica os filtros e gera a página (`build_page.py dados.json saida.html [bloqueio.json]`,
   onde `bloqueio.json` é uma lista de IDs descartados na revisão manual, ou `{"bloqueio": {id: motivo}, "idioma": {id: "en"}}`).
 - `collect.py --extra`: segunda rodada de buscas em italiano e francês.
-- `collect.py --longos`: rodada só de vídeos longos nos 5 idiomas (react, podcast, notícias de clube, vlog…).
+- `collect.py --longos` e `--longos2`: rodadas só de vídeos longos nos 5 idiomas (react, podcast, notícias de clube, vlog, live…).
+- `api_collect.py` aceita vários arquivos separados por vírgula, inclusive uma saída anterior dele mesmo (reaproveita os IDs).
 - Shorts: `api_collect.py` marca `short` (até 3 min e vertical, pela miniatura `oardefault` ou pela nitidez da `hqdefault`);
   `api_collect.py dados.json saida.json --shorts-only` refaz a marcação num arquivo já coletado, sem gastar cota.
 
 ## Coleta de 4 de dezembro de 2026
 
-- `dados/api_2026-12-04.json`: dados da API (busca principal + rodadas extra e longos), 281 vídeos de canais com menos de 7 mil inscritos.
-- `dados/revisao_2026-12-04.json`: revisão manual pelas miniaturas (54 vídeos descartados com o motivo, 5 idiomas corrigidos).
-- Cota usada: ~7.400 unidades.
-- Sem Shorts, sobram poucos vídeos: 192 dos 281 eram Shorts. Os vídeos longos de canais pequenos que passam de 150 mil views
-  na semana são raros (português 7, espanhol 7, inglês 2, francês 2, italiano 0). A página mostra quantos passaram.
+- `dados/api_2026-12-04.json`: dados da API (busca principal + rodadas extra, longos e longos2), 405 vídeos de canais com
+  menos de 10 mil inscritos e mais de 120 mil views.
+- `dados/revisao_2026-12-04.json`: revisão manual pelas miniaturas (motivo de cada descarte e idiomas corrigidos).
+- Cota usada: ~8.100 unidades.
+- Mesmo com os critérios ampliados, nenhuma lista chega a 30: 263 dos 405 vídeos eram Shorts, e muitos dos longos são lives de
+  simulação (Messi vs Ronaldo, corrida de bolinhas), outros esportes ou assuntos. A página mostra quantos passaram.

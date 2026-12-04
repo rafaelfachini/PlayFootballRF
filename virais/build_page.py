@@ -8,6 +8,8 @@ for v in data['videos']:
     if v['id'] in lang_fix: v['lang_override'] = lang_fix[v['id']]
 NOW = dt.datetime.fromisoformat(data['generated'].replace('Z', '+00:00'))
 LANGS = ['pt', 'en', 'es', 'it', 'fr']
+TOP = 30            # vídeos por período e idioma
+MAX_UPLOADS_7D = None  # None = aceita canais que postam mais de 1 vídeo por dia (antes: 7)
 EXC = {
  'highlights, melhores momentos ou transmissão de jogo': r'highlight|melhores momentos|resumen|resumo do jogo|sintesi|r[ée]sum[ée] du match|best moments|extended highlights|all goals|todos os gols|todos los goles|tutti i gol|tous les buts|gols do jogo|goles del partido|melhores lances|mejores jugadas|best of\b|skills? (and|&) goals|goals? (and|&) skills|dribles|jogadas de|compilation|compila[cç][aã]o|recopilaci[oó]n|\bvs\.?\b.*\b\d+\s*[-x]\s*\d+',
  'futebol americano': r'\bnfl\b|college football|\bcfb\b|touchdown|quarterback|futebol americano|f[úu]tbol americano|football am[ée]ricain|football americano|super bowl',
@@ -18,7 +20,7 @@ def excluded(v):
     for name, rx in EXC.items():
         if re.search(rx, t): return name
     if v.get('short'): return 'Short'
-    if (v.get('uploads_7d') or 0) > 7: return 'canal posta mais de 1 vídeo/dia'
+    if MAX_UPLOADS_7D is not None and (v.get('uploads_7d') or 0) > MAX_UPLOADS_7D: return 'canal posta mais de 1 vídeo/dia'
     if v['id'] in block: return block[v['id']]
     return None
 def lang_of(v):
@@ -49,7 +51,7 @@ lists = {}
 for L in LANGS:
     lists[L] = {}
     for key, hrs in (('semana', 168), ('3dias', 72), ('24h', 24)):
-        sel = sorted([k for k in kept if k['lang'] == L and k['age'] <= hrs], key=lambda k: -k['v'])[:10]
+        sel = sorted([k for k in kept if k['lang'] == L and k['age'] <= hrs], key=lambda k: -k['v'])[:TOP]
         lists[L][key] = sel
 payload = json.dumps({'generated': data['generated'], 'lists': lists, 'excl': excl}, ensure_ascii=False)
 tpl = open(sys.path[0] + '/template.html').read()
