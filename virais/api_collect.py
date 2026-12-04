@@ -97,7 +97,7 @@ def main(raw_path, out_path, do_search=True):
                 'handle': it['snippet'].get('customUrl'), 'country': it['snippet'].get('country'),
                 'avatar': it['snippet']['thumbnails'].get('default', {}).get('url')}
     small = [c for c, x in chans.items() if x['subs'] is not None and x['subs'] < MAX_SUBS]
-    for c in small:
+    for c in (small if '--sem-envios' not in sys.argv else []):  # --sem-envios: não conta envios (economiza cota)
         d = call('playlistItems', 1, part='contentDetails', playlistId=chans[c]['uploads'], maxResults=50)
         ts = [dt.datetime.fromisoformat(it['contentDetails']['videoPublishedAt'].replace('Z', '+00:00'))
               for it in d.get('items', []) if it['contentDetails'].get('videoPublishedAt')]

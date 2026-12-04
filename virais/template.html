@@ -126,10 +126,10 @@ function render(){
     :`<li class="empty">Nenhum vídeo passou nos critérios neste período.</li>`;
   const ex=Object.entries(DATA.excl||{}).map(([k,n])=>`${esc(k)}: ${nf.format(n)}`).join(" · ");
   document.getElementById("how").innerHTML=[
-    "Fonte: YouTube Data API (views, inscritos e data de publicação) a partir de buscas por termos de futebol em cada idioma.",
+    "Fonte: YouTube Data API (views, inscritos e data de publicação) a partir de buscas em cada idioma: termos gerais e, principalmente, buscas por tema (nomes de jogadores, técnicos e clubes, formatos como \"a história de\" e os assuntos da semana), já filtradas para vídeos longos.",
     "Idioma do vídeo pelo idioma declarado no YouTube; quando não há, pela detecção do título e da descrição.",
     "Shorts ficaram de fora: vídeo de até 3 minutos em formato vertical (pela miniatura).",
-    "Período pela data de publicação; ranking pelas views totais no momento da coleta.",
+    "Período pela data de publicação (a semana são as 168 horas antes da coleta); ranking pelas views totais no momento da coleta.",
     "Revisão manual pelas miniaturas: saíram vídeos que não são de futebol, lances de transmissão, edits de jogador e jogos de videogame.",
     "Vídeos descartados pelos filtros: "+(ex||"nenhum")+"."
   ].map(t=>`<li>${t}</li>`).join("");
