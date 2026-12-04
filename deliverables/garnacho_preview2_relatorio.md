@@ -1,0 +1,172 @@
+# Relatório da montagem
+
+- duração 552.3s, 147 cenas, 45 sobreposições
+- composição: clip 411s (74%), img 15s (3%), card 114s (21%), split 5s (1%), insta 8s (1%); sobreposições 192s
+- Garnacho na tela (fotos e clipes dele): 395s (72%), mais os cards por cima
+- sequência de modelos: ABAABAAABAABBABBABBABAAAAABAAABBBABAABBAAABAABAAABAABAABBAABABAA
+- FALTA BAIXAR (59): 24_1, 25_1, 26_1, 27_1, 28_1, 29_1, 30_1, 31_1, 32_1, 33_1, 34_1, 35_1, 36_1, 37_1, 38_1, 39_1, 40_1, 40_2, 41_1, 42_1, 43_1, 44_1, 45_1, 46_1, 47_1, 48_1, 49_1, 50_1, 51_1, 52_1, 53_1, 54_1, 55_1, 56_1, 57_1, 59_1, 60_1, 61_1, 62_1, 63_1, 64_1, 65_1, 66_1, 67_1, 68_1, 69_1, 70_1, 71_1, 72_1, 73_1, 74_1, 75_1, 76_1, 77_1, amorim_utd_01.jpg, argentina_copa2024_01.jpg, espanha_copa2026_01.jpg, print_comentario_vini.png, print_foto_messi.png
+
+## Avisos
+- MODELO A 3x SEGUIDAS em 65.9s
+- MODELO A 3x SEGUIDAS em 207.1s
+- MODELO A 3x SEGUIDAS em 219.6s
+- MODELO A 3x SEGUIDAS em 232.4s
+- MODELO A 3x SEGUIDAS em 277.6s
+- MODELO B 3x SEGUIDAS em 306.7s
+- MODELO A 3x SEGUIDAS em 381.8s
+- MODELO A 3x SEGUIDAS em 436.7s
+- 10_2: janela pedida 4.0 -> 2.0 (corte interno ou fim do arquivo) em 95.0s
+- 10_2: janela pedida 12.4 -> 9.9 (corte interno ou fim do arquivo) em 144.6s
+- 13_1: janela pedida 5.6 -> 2.8 (corte interno ou fim do arquivo) em 148.0s
+- 04_1: janela pedida 12.4 -> 3.9 (corte interno ou fim do arquivo) em 252.9s
+- 02_1: janela pedida 7.0 -> 10.7 (corte interno ou fim do arquivo) em 461.2s
+- 02_3: janela pedida 6 -> 11.9 (corte interno ou fim do arquivo) em 524.2s
+
+## Cenas
+- 0:00.00 (3.1s) clip 30_1 @ 10.8s x1.0
+- 0:03.07 (2.5s) clip 66_1 @ 20s x1.0
+- 0:05.57 (3.7s) clip 37_1 @ 5s x1.0
+- 0:09.23 (2.7s) clip 29_1 @ 10.0s x1.0
+- 0:11.93 (3.9s) clip 26_1 @ 49.8s x1.0
+- 0:15.80 (2.5s) clip 24_1 @ 1.8s x1.0
+- 0:18.33 (2.7s) clip 22_2 @ 20.45s x0.5
+- 0:21.03 (2.5s) clip 27_1 @ 9.8s x1.0
+- 0:23.57 (4.6s) clip 46_1 @ 10s x1.0
+- 0:28.17 (3.9s) clip 04_1 @ 4.0s x1.0
+- 0:32.03 (2.6s) clip 37_1 @ 9s x1.0
+- 0:34.67 (2.2s) clip 32_1 @ 11.2s x1.0
+- 0:36.90 (2.1s) clip 35_1 @ 5.6s x1.0
+- 0:39.03 (2.1s) clip 36_1 @ 3.2s x1.0
+- 0:41.10 (2.7s) clip 52_1 @ 0.3s x1.0
+- 0:43.80 (3.3s) clip 13_1 @ 1.8s x0.85
+- 0:47.07 (3.8s) card B.title
+- 0:50.87 (3.2s) clip 31_1 @ 4.8s x1.0
+- 0:54.03 (2.5s) clip 33_1 @ 2.2s x1.0
+- 0:56.57 (2.8s) clip 25_1 @ 2.0s x1.0
+- 0:59.40 (2.1s) clip 54_1 @ 6s x1.0
+- 1:01.50 (4.4s) clip 05_1 @ 3.0s x1.0
+- 1:05.87 (4.3s) clip 03_1 @ 1.0s x1.0
+- 1:10.13 (2.0s) clip 49_1 @ 30s x1.0
+- 1:12.13 (3.9s) clip 31_1 @ 14.9s x1.0
+- 1:16.00 (2.6s) clip 71_1 @ 1.6s x1.0
+- 1:18.57 (3.1s) clip 21_1 @ 0.1s x0.75
+- 1:21.67 (3.6s) clip 34_1 @ 3.2s x1.0
+- 1:25.23 (3.2s) clip 24_1 @ 5.6s x1.0
+- 1:28.47 (2.1s) clip 72_1 @ 2.2s x1.0
+- 1:30.57 (4.4s) clip 59_1 @ 10s x1.0
+- 1:35.00 (3.7s) clip 10_2 @ 2.0s x1.0
+- 1:38.73 (5.2s) clip 49_1 @ 120s x1.0
+- 1:43.93 (4.7s) clip 48_1 @ 10s x1.0
+- 1:48.67 (3.2s) clip 50_1 @ 10s x1.0
+- 1:51.83 (3.9s) clip 51_1 @ 20s x1.0
+- 1:55.73 (5.0s) clip 53_1 @ 6s x1.0
+- 2:00.70 (5.1s) clip 48_1 @ 120s x1.0
+- 2:05.83 (5.2s) split split 55_1+56_1+57_1+27_1
+- 2:11.00 (4.0s) clip 49_1 @ 300s x1.0
+- 2:15.00 (3.7s) clip 68_1 @ 5.2s x1.0
+- 2:18.70 (2.1s) clip 52_1 @ 2.2s x1.0
+- 2:20.77 (3.8s) clip 34_1 @ 9.9s x1.0
+- 2:24.57 (3.4s) clip 10_2 @ 9.9s x1.0
+- 2:27.97 (3.1s) clip 13_1 @ 2.8s x0.6
+- 2:31.03 (5.4s) card B.title
+- 2:36.47 (2.1s) clip 69_1 @ 8.8s x1.0
+- 2:38.57 (2.6s) clip 28_1 @ 0.3s x0.7
+- 2:41.20 (3.0s) clip 22_2 @ 13.0s x0.8
+- 2:44.23 (4.3s) card B.title
+- 2:48.57 (2.6s) clip 70_1 @ 13.2s x1.0
+- 2:51.17 (2.3s) clip 73_1 @ 12.6s x1.0
+- 2:53.47 (2.6s) clip 67_1 @ 10s x1.0
+- 2:56.07 (5.1s) clip 38_1 @ 8s x1.0
+- 3:01.17 (2.7s) clip 39_1 @ 25s x1.0
+- 3:03.90 (2.6s) clip 23_1 @ 15.2s x0.8
+- 3:06.53 (2.9s) clip 39_1 @ 8s x0.7
+- 3:09.47 (3.1s) clip 23_1 @ 30.0s x0.8
+- 3:12.57 (3.8s) clip 77_1 @ 10.0s x1.0
+- 3:16.33 (3.1s) clip 54_1 @ 20s x1.0
+- 3:19.43 (3.0s) clip 47_1 @ 8s x1.0
+- 3:22.47 (4.6s) clip 46_1 @ 40s x1.0
+- 3:27.07 (5.1s) card A.vs
+- 3:32.17 (3.2s) clip 47_1 @ 30s x1.0
+- 3:35.40 (4.2s) clip 42_1 @ 50s x1.0
+- 3:39.63 (4.5s) clip 64_1 @ 10s x1.0
+- 3:44.13 (3.9s) clip 25_1 @ 6.2s x1.0
+- 3:48.03 (7.6s) insta insta print_comentario_vini.png
+- 3:55.67 (2.5s) clip 29_1 @ 31.0s x1.0
+- 3:58.17 (2.0s) img argentina_copa2024_01.jpg
+- 4:00.20 (5.6s) clip 42_1 @ 10s x1.0
+- 4:05.83 (4.5s) img print_foto_messi.png
+- 4:10.33 (2.6s) clip 30_1 @ 33.5s x1.0
+- 4:12.93 (3.9s) clip 04_1 @ 3.9s x1.0
+- 4:16.87 (5.1s) card B.title
+- 4:21.93 (2.3s) clip 26_1 @ 154.4s x1.0
+- 4:24.27 (4.4s) clip 14_1 @ 0.3s x1.0
+- 4:28.70 (4.4s) clip 60_1 @ 20s x1.0
+- 4:33.10 (2.3s) clip 32_1 @ 34.7s x1.0
+- 4:35.40 (2.2s) clip 35_1 @ 17.4s x1.0
+- 4:37.60 (2.1s) img amorim_utd_01.jpg
+- 4:39.70 (5.5s) clip 61_1 @ 10s x1.0
+- 4:45.17 (2.4s) clip 36_1 @ 9.9s x1.0
+- 4:47.57 (2.8s) clip 33_1 @ 6.8s x1.0
+- 4:50.33 (2.0s) clip 15_1 @ 1.5s x1.0
+- 4:52.37 (7.4s) clip 41_1 @ 30s x1.0
+- 4:59.73 (4.1s) clip 17_1 @ 0.2s x1.0
+- 5:03.87 (2.9s) clip 53_1 @ 18s x1.0
+- 5:06.73 (4.9s) card B.checklist
+- 5:11.67 (3.7s) clip 62_1 @ 30s x1.0
+- 5:15.37 (2.1s) clip 68_1 @ 16.1s x1.0
+- 5:17.43 (8.4s) card B.checklist
+- 5:25.80 (3.9s) clip 69_1 @ 27.3s x1.0
+- 5:29.67 (2.3s) clip 74_1 @ 34s x0.7
+- 5:31.93 (2.3s) clip 70_1 @ 40.9s x1.0
+- 5:34.23 (6.7s) clip 57_1 @ 60s x1.0
+- 5:40.97 (2.4s) clip 73_1 @ 39.1s x0.7
+- 5:43.37 (5.2s) card B.title
+- 5:48.57 (2.5s) clip 18_1 @ 3.0s x1.0
+- 5:51.10 (2.9s) clip 77_1 @ 31.0s x1.0
+- 5:54.03 (3.4s) clip 40_1 @ 4s x1.0
+- 5:57.47 (3.7s) clip 40_2 @ 4s x1.0
+- 6:01.20 (5.6s) clip 76_1 @ 8s x1.0
+- 6:06.77 (2.2s) clip 27_1 @ 30.4s x1.0
+- 6:08.97 (2.2s) clip 18_1 @ 20.0s x1.0
+- 6:11.20 (5.3s) clip 61_1 @ 90s x1.0
+- 6:16.53 (3.0s) clip 76_1 @ 6s x1.0
+- 6:19.57 (2.2s) clip 16_1 @ 3.0s x1.0
+- 6:21.77 (5.0s) card A.vs
+- 6:26.73 (2.7s) clip 75_1 @ 2.4s x1.0
+- 6:29.43 (2.5s) clip 44_1 @ 12s x1.0
+- 6:31.97 (2.4s) clip 75_1 @ 7.4s x1.0
+- 6:34.37 (2.4s) clip 45_1 @ 20s x1.0
+- 6:36.77 (2.6s) clip 43_1 @ 10s x1.0
+- 6:39.33 (5.9s) clip 65_1 @ 20s x1.0
+- 6:45.23 (5.2s) clip 19_1 @ 14.5s x1.0
+- 6:50.43 (6.8s) card B.counter
+- 6:57.20 (4.8s) clip 44_1 @ 8s x1.0
+- 7:02.03 (2.9s) clip 63_1 @ 20s x1.0
+- 7:04.97 (8.5s) card A.vs
+- 7:13.43 (7.3s) clip 43_1 @ 30s x1.0
+- 7:20.73 (4.3s) clip 19_1 @ 4.0s x1.0
+- 7:25.03 (5.8s) card A.status
+- 7:30.83 (2.9s) clip 20_1 @ 0.0s x0.8
+- 7:33.73 (3.9s) clip 45_1 @ 57s x1.0
+- 7:37.63 (3.6s) img espanha_copa2026_01.jpg
+- 7:41.20 (4.2s) clip 02_1 @ 10.7s x0.9
+- 7:45.43 (5.2s) card B.vs
+- 7:50.63 (2.1s) clip 01_1 @ 22.1s x1.0
+- 7:52.77 (2.9s) card A.status
+- 7:55.67 (2.3s) img emery_01.jpg
+- 7:58.00 (3.1s) clip 02_1 @ 27.8s x0.9
+- 8:01.07 (7.1s) card B.checklist
+- 8:08.20 (3.6s) clip 02_2 @ 6.0s x1.0
+- 8:11.77 (4.9s) card B.title
+- 8:16.70 (2.9s) clip 44_1 @ 20s x0.8
+- 8:19.63 (10.0s) card A.vs
+- 8:29.67 (5.1s) clip 51_1 @ 150s x1.0
+- 8:34.73 (9.4s) card B.checklist
+- 8:44.17 (2.8s) clip 02_3 @ 11.9s x1.0
+- 8:46.93 (2.7s) clip 45_1 @ 150s x1.0
+- 8:49.67 (2.9s) clip 43_1 @ 47s x1.0
+- 8:52.53 (5.8s) card B.cta
+- 8:58.33 (5.5s) clip 43_1 @ 70s x1.0
+- 9:03.87 (3.1s) clip 44_1 @ 40s x1.0
+- 9:07.00 (2.8s) clip 45_1 @ 60s x1.0
+- 9:09.83 (2.5s) clip 01_2 @ 19.0s x0.8
