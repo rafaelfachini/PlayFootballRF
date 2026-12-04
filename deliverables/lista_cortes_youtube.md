@@ -57,3 +57,89 @@ Salvar em `images/` com estes nomes (PNG, tela cheia, sem barra do navegador):
 - `print_comunicado_bayern.png`: comunicado conjunto do FC Bayern e da agência do Musiala (fim de novembro de 2026), no site do clube
 - `print_olise_curtida.png`: a publicação "o Bayern tem de respeitar Musiala" com a curtida do Olise
 - Opcionais: `print_sky_rummenigge.png` (manchete da Sky), `print_stern.png` (matéria da Stern sobre o bônus), `print_fifpro.png` (nota da FIFPro)
+
+## Conferência dos cortes baixados (dezembro de 2026)
+
+Feita pelas regras do vídeo do Garnacho (`MODELO_EDICAO.md`, item 4): folha de contato de cada corte (um quadro a cada 2 s,
+ou 3 s nos cortes acima de 70 s), detecção de cena, os 4 cantos ampliados e conferência de quem aparece de fato.
+**Os tempos abaixo são do arquivo baixado** (`footage/cuts/NN_k.mp4`, que já tem 4 s de folga antes do trecho), não do vídeo do YouTube.
+Recortes no formato (x0, y0, x1, y1), em fração do quadro; `_TR` = (0,.12,.88,1) tira o canto superior direito e `_TL` = (.12,.12,1,1) o esquerdo.
+Toda janela escolhida ainda passa pela conferência quadro a quadro a cada 0,25 s antes de entrar na EDL.
+
+### Reprovados
+- **02_1**: transmissão quase só em plano aberto, sem janela de 2 s com o Musiala.
+- **08_1**: 480x360, 4:3 com bordas pretas.
+- **12_1**: filmado de longe, ninguém é reconhecível; título e placar embutidos e marca de canal.
+- **17_1, 17_2**: treino de longe, o Musiala não é identificável; o 17_2 tem cronômetro grande na tela.
+- **22_2**: tour com visitantes, não corresponde à fala.
+- **29_1**: transmissão DAZN de Bayern x Boca sem o Musiala reconhecível (só 0–3 s de drone do estádio, como apoio).
+- **33_1**: o futevôlei é do Choupo-Moting e do Davies, não do Musiala.
+- **30_1, 42_1**: torcida filmada de longe, tremida e em baixa qualidade (só reserva extrema).
+- **27_1, 27_2, 36_1, 41_2**: quase nada aproveitável (sem o Musiala, logo da DAZN, nomes ou textos embutidos); ficam só os trechos de apoio listados abaixo.
+
+### Janelas boas, recortes e exclusões por corte
+- **01_1** (FCB comeback story, 🟡, logo FCB canto sup dir a partir de 6s -> _TR): 0-5.9 Musiala na bike conversando com fisio | 6-9.6 close rosto (entrevista) | 9.6-12.4 esteira | 14.7-18.1 agachamento com salto | 18.1-20.6 piscina | 23.4-26.2 entrevista ao ar livre | 26.2-29.4 flexões. EXCLUIR 20.6-23.4 (Olise) 29.4-33 (vestiário Kane)
+- **01_2**: 3.1-7.0 Kompany coletiva | 7.0-15.0 Musiala treinando (primeiro plano vermelho desfocado) | 15.0-19.4 perfil no escuro | 19.4-21.7 entrevista ar livre. EXCLUIR 21.7-29.5 (montagem rápida + texto "Comeback against RB Leipzig")
+- **01_3**: 0-11.5 comemoração em Leipzig com Olise/Davies (camisa MUSIALA 10) | 11.5-14.2 close rosto | 23.4-26 close rosto | 26-33 agradecendo torcida. EXCLUIR 20-21.2 (cortes rápidos)
+- **02_1** (TV 🔴, marca "MC" verde à direita a ~36% da altura -> recorte (0,.08,.84,.92)): quase tudo plano aberto de jogo. Só 0-0.6 / 8-9.2 closes curtos. REPROVADO (sem janela de 2 s útil)
+- **02_2** (TV 🔴, "MC"): 19.0-22.2 Musiala sorrindo close | 25.2-30.0 cumprimenta Davies na substituição | 30.0-36.9 saindo de campo | 36.9-38 aplaudindo
+- **03_1** (DFB, 🟡, placar "PUNKTE" nos 2 cantos de cima -> recorte (.07,.14,.93,1)): Musiala e Wirtz no desafio de chute: 0-5.6 | 16.1-21.9 | 26.9-30.7 close dos dois | 30.7-38
+- **04_1** (FCB best of 2024, lances 🟡 máx 4 s, logo FCB sup dir -> _TR; cortes de cena a cada ~5 s, usar só entre cortes): closes bons 6-9 (Musiala gritando) | 60-62 (com Kimmich) | 126-131 (rindo com Müller) | 198-200 | 225-227 (sorriso). Dribles: 90-95, 99-110, 180-188. EXCLUIR 17-21 (título "JAMAL MUSIALA BEST OF") e 248-257 (tela final)
+- **05_1** (FCB todos os gols, lances 🟡 máx 4 s; logo FCB sup dir + "Bundesliga" inf dir -> recorte (0,.06,.88,.94)): closes 9-11 (Musiala novinho sorrindo, 2020) | 51-53 (camisa 42 aplaudindo) | 60-62 (de costas MUSIALA 42) | 66-68 (comemorando) | 99-103 (com Lewandowski). EXCLUIR 87.7-90.2 (placar "BAY 2-0 BAR" no canto)
+- **06_1** (FCB volta ao treino, 🟡 treino, logo sup dir -> _TR): Musiala de gorro. 26.4-31.9 | 54-59.7 (close correndo) | 61.6-64 | 90-96 (sorrindo com companheiro) | 117-122 | 183-195 (passe com preparador). A detecção não pega todo corte (planos parecidos): conferir a 0,25 s. EXCLUIR 59.8-61.6 (cortes rápidos) e 205-209 (tela final)
+- **07_1** (drone Allianz ao entardecer, 🟢 apoio): 0-44 contínuo, limpo (apoio máx ~3 s)
+- **08_1**: REPROVADO (480x360, 4:3 com bordas pretas, vídeo antigo da construção da Allianz)
+- **09_1** (FCB 2021/22 em Barcelona, logo sup dir -> _TR): 0-8.4 aquecimento no hotel, Musiala rindo em 2-6 | 19.2-22.6 Musiala no gramado ao lado do Pavard | 22.6-28.2 dribles (lance 🟡 máx 4 s). EXCLUIR 8.4-12 (texto "FC BARCELONA - FC BAYERN 14/09/21")
+- **09_2** (FCB, logo sup dir -> _TR): 0-7.9 gol do Musiala contra o Mainz (lance 🟡 máx 4 s) | 7.9-11.1 comemoração | 16.5-22.0 Musiala jovem dando entrevista, sorrindo (microfone FCB) — entrevista. EXCLUIR 22-29.3 (Nagelsmann)
+- **09_3** (FCB em Villarreal): 3.6-6.8 Musiala perfilado (close, ao lado do Upamecano). Resto plano aberto. EXCLUIR 6.8-32.4
+- **10_1** (Lazio 1x4, transmissão 🔴, logo sup dir): 17.5-20.2 Musiala perfilado com Süle | 45-50 gol do Musiala (replay sem placar) | 147-153 comemoração de joelhos. EXCLUIR 20.2-44 e 51-101 (placar "LAZ x BAY" no canto sup esq), 144-147 (retrato recortado parado), 108-221 (entrevistas Goretzka/Neuer)
+- **11_1** (EFL Kids Cup 2014 em Wembley, Musiala criança camisa 16; logo "EFL" no alto à esquerda do centro -> recorte (.075,.15,.925,1)): 12-17 close do menino | 36-40 comemorando (16) | 60-62 | 81-86 close | 99-101 | 108-110 apontando | 117-125 closes | 129-133 abraço do time. EXCLUIR 0-0.7 (nome na tela) e 5.8-7.6 (escalação). Detecção pega pouco: conferir a 0,25 s
+- **12_1**: REPROVADO (vídeo amador de longe, não dá para reconhecer Musiala nem Olise; título 0-5 e texto "PSG 0-2 Chelsea FC" 84-86; marca "ChelC CFC" à direita)
+- **13_1** (DFB preparação para a Copa, cor escura): 24-33 Musiala de colete no treino (conferir cortes a 0,25 s). Resto: grupo de longe e outros jogadores
+- **13_2** (DFB): 15.8-28.7 ônibus "DEUTSCHLAND" com torcedores (apoio) | 28.7-33 Rudi Völler cumprimentando e com torcedores (serve para "Wohler"/Völler, 7:19). Musiala não aparece. EXCLUIR 0-15.8 (torcedores com outros jogadores)
+- **14_1** (abertura da Euro 2024 na Allianz, torcedor na arquibancada, 🟢 apoio, 720p): 0-40 contínuo; telão sem texto legível
+- **15_1** (UEFA, gols da Euro, 🔴; "UEFA.tv" sup dir -> _TR): 32.7-37.3 Musiala comemorando com Gündogan (close) | 51-53.8 de costas MUSIALA 10 comemorando. Resto plano aberto
+- **16_1** (FCB embaixadinhas com Davies, treino): plano médio/aberto, Musiala pequeno e difícil de distinguir. Só 0-15.6 e 129-135 (dribles mais perto) se a identidade for confirmada na conferência a 0,25 s. Fraco
+- **17_1**: REPROVADO (treino em grupo de longe, Musiala não é identificável)
+- **17_2**: REPROVADO (cobranças de longe; números de cronômetro grandes "03" / "00:52" no quadro em 8-20 s; Musiala não identificável)
+- **18_1** (drone Allianz, 🟢 apoio): 0-31.8 branca ao pôr do sol | 31.8-51.4 vermelha | 51.4-54.5 letreiro "Allianz Arena" de perto | 55-60.8 vermelha de longe
+- **19_1** (FCB KidsClub, entrevista, logo sup dir -> _TR): Musiala respondendo crianças, close: 1.8-7.3 | 14.4-16.1 | 18.3-21.6 | 24.6-25.8 (curto). Planos com o mediador: 0-1.8, 16.1-18.3, 21.6-24.6. EXCLUIR 7.3-14.4 e 25.8-33 (só crianças)
+- **19_2** (KidsClub): 12.4-17.4 Musiala close respondendo | 26.0-29.3 chegando à Allianz com fone (com Upamecano? atrás) | 29.3-31.5 close. EXCLUIR 6.9-12.4 (lance de jogo e outro jogador), 0-6.9 e 17.4-24.1 (crianças)
+- **20_1** (FCB "Quem sou eu?" no carro com Davies, à noite; sem logo): 0-3.0 Musiala falando | 6.8-12.1 Musiala pensando com Davies | 12.1-16.7 lateral | 16.7-24.0 Musiala rindo | 24.0-29.6 | 29.6-33 os dois rindo. Tudo aproveitável (entrevista/bastidor)
+- **21_1** (DFB entrevista em estúdio, sem logo de canal): 6.4-11.3 close Musiala | 22.6-27.7 close Musiala sorrindo | planos com a entrevistadora 0-4.9, 16.6-22.6 (evitar: a entrevistadora fala para a câmera)
+- **21_2** (DFB): 5.0-10.8 close Musiala | 12.6-16.8 close sorrindo (escudo da DFB atrás) | planos abertos 0-5, 16.8-25.4, 29.9-33
+- **21_3** (DFB): 7.8-11.8 close Musiala (letreiro adidas atrás) | 28.3-31.9 close Musiala. Resto plano aberto/entrevistadora
+- **22_1** (tour da Allianz, torcedor, 🟢 apoio): 12-26 arquibancada vazia e gramado (contínuo). EXCLUIR 0-12 (gente de costas no corredor) e 27-33 (texto "Main Arena")
+- **22_2**: REPROVADO (tour com visitantes de máscara e criança, não serve para a fala)
+- **23_1** (FCB filme da renovação até 2030, logo sup dir -> _TR): 14-26.4 mãos no piano e camisa "2030 MUSIALA" | 22-26.4 Musiala e o irmão de costas (camisa 42) | 31.8-35 close dos olhos | 35-40.2 xadrez (Musiala) | 40.2-44.8 na arquibancada com a camisa 2030 | 46-53.6 no gramado de braços cruzados. EXCLUIR 0-14 (escuro, logo do clube parado), 26.4-31 (cortes rápidos: assinando o contrato, curto) e 53.6-58 (tela final com o escudo)
+- **24_1** (FCB bastidores da renovação): 0-3.0 Musiala de perto no gramado da Allianz | 4.7-6 de costas | 16-18.9 de braços cruzados | 18.9-26.5 segurando a camisa 2030 | 26.5-32.7 fotos com a família. EXCLUIR 6-16 (estádio apagando, escuro)
+- **24_2** (FCB bastidores, piano): 2.1-9.3 mãos/close sorrindo ao piano | 9.3-22.8 Musiala ao piano (de smoking) | 22.8-26.7 | 26.7-32.4 posando e acenando. Tudo aproveitável
+- **25_1** (autoestrada alemã, 🟢 apoio): 0-33 contínuo; marca pequena "WANDERLUST TRAVEL VIDEOS" no canto inf esq -> recorte (.08,0,1,.92)
+- **26_1** (DFB coletiva do Musiala, entrevista): 0-7.4 | 12-33 Musiala falando (plano fixo). EXCLUIR 7.4-12 (jornalistas)
+- **26_2** (DFB coletiva): 0-25.3 Musiala falando (plano fixo). EXCLUIR 25.3-33 (sala e jornalistas)
+- **27_1** (DAZN, bastidores do Bayern em Miami; logo DAZN sup dir -> _TR): sem Musiala (Gnabry). Só 11.1-15.9 estádio vazio em Miami (apoio Copa de Clubes)
+- **27_2** (DAZN): 5.9-10.2 Kompany dando entrevista à DAZN (microfone DAZN aparece) | 14.1-18.6 aquecimento. EXCLUIR 18.6-28.4 (cortes rápidos). Sem Musiala
+- **28_1** (DAZN, Copa de Clubes 2025, 3 gols contra o Auckland, 🔴; placar sup esq + "DAZN.com" sup dir -> recorte (.06,.12,.94,1)): 15-23.7 Musiala sorrindo (close) | 58.7-67.8 comemorando com Tah/Upamecano | 78-84.7 com Müller e Gnabry | 100.3-102.7 close | 126-128.9 de costas MUSIALA 42. EXCLUIR 0-3 (gráfico "PITCH CONTROL")
+- **29_1** (DAZN, Bayern x Boca, Copa de Clubes; placar sup esq + DAZN sup dir): Musiala não aparece de forma reconhecível (Kane, Kimmich, Olise). Só 0-3 Hard Rock Stadium à noite (drone, sem logo) como apoio. REJEITAR o resto
+- **30_1** (568x320, torcedor na Allianz, Champions): imagem fraca, tremida, longe; Musiala irreconhecível. Só apoio de ambiente 0-11 / 20-24, de preferência nem usar
+- **31_1** (1280x720, entrevista flash UEFA, selo "Media" sup dir pequeno -> _TR): Musiala falando 0-60 inteiro, plano fixo sem cortes. 🟡 (entrevista oficial)
+- **32_1** (MagentaSport, Telekom Cup 2026 Bayern 3x1 Leipzig, 🔴; placar sup esq + MAGENTA SPORT sup dir + "TELEKOM CUP 2026" inf dir -> recorte (.06,.13,.88,.87)): 56.6-61.6 Musiala de costas (10 MUSIALA) batendo a mão com o 36 depois do gol = o lance da fala (máx. 4 s). Resto é jogo aberto sem Musiala reconhecível
+- **33_1** (FC Bayern, futevôlei no treino, selo do clube sup dir -> _TR): quem aparece é o Choupo-Moting (2.3-21.2) e Davies/Tel (33.1-38). Musiala só pequeno ao fundo em 0-2.3 (menos de 2 s). REJEITAR (não é ele)
+- **34_1** (FC Bayern, coletiva Kompany + Eberl + assessor, selo sup dir -> _TR): 0-2.8 e 28.4-33 close do Kompany. Plano aberto 2.8-28.4 tem faixa branca embaixo (22%) -> só com recorte (.11,0,.89,.78)
+- **35_1** (FC Bayern, treino de novembro de 2026, selo sup dir -> _TR): Kane, Kimmich, Goretzka e companhia aquecendo; sem Musiala (lesionado). Apoio "o Bayern seguiu sem ele": 0-12.5, 12.5-20.6, 20.6-31.8 (planos limpos)
+- **36_1** (torcedor, carros saindo da Säbener): nomes embutidos em vermelho ("Kimmich", "Serge Gnabry", "Mathys Tel", "Guerrero") em 8-12, 14-16, 18-22, 24-28 -> EXCLUIR. Só 0-7.8 (torcedores no portão, carro chegando). Sem Musiala
+- **37_1** (FC Bayern, Kane chegando ao CT em 2023, câmera na mão, selo sup dir -> _TR): Musiala só no fim, 207.8-222 (abraça o Kane na porta, mochila nas costas). Apoio: 42-51 Müller, 100.5-104 Tuchel abraçando o Kane. EXCLUIR 2.1-4.4 (transição rosa). O resto é o Kane com outros jogadores
+- **38_1** (torcedor, Südkurve na Allianz, 🟢): 0-8.7 plano aberto com bandeiras | 8.7-20 bandeiras de perto | 20-33 Südkurve inteira. Torcida (apoio curto)
+- **39_1** (torcedor, estádio do Lille à noite, 🟢): 0-15.6 plano aberto (escuro) | 24.2-33 gramado com o logo da Champions. EXCLUIR 15.6-24.2 (câmera balançando, cortes curtos 20.9/21.9)
+- **39_2** (torcedor, mesmo jogo): 1.2-11.9 e 11.9-18.3 com bandeiras | 28.7-33 telão. Apoio; não usar junto com o 39_1 (mesmo plano)
+- **40_1** (FC Bayern, coletiva do Kompany antes do Lille, fundo da Champions, selo sup dir -> _TR): 0-33 inteiro, plano fixo, sem cortes. 🟡
+- **41_1** (FC Bayern, bastidores PSG x Bayern, selo sup dir -> _TR): 3.7-6.4 aquecimento no Parc des Princes (plano aberto) | 6.4-12.2 escudo do Bayern sendo levado ao gramado | 25.7-29.3 times entrando | 29.3-33 Bayern perfilado com as crianças. EXCLUIR 16.5-25.7 (fogos e sinalizadores: risco de piscada, vídeo com tema de convulsão) e 0-3.7 (fragmentos curtos). Musiala não reconhecível
+- **41_2** (FC Bayern, lances de PSG x Bayern, selo sup dir): textos embutidos ("OUSMANE DEMBÉLÉ 5-2", "GOAL", "DAYOT UPAMECANO 5-3") em 13.2-18.3 e 25.4-32 -> EXCLUIR. Restam 0-5.9 estádio à noite e 5.9-12.8 jogo aberto. Sem Musiala
+- **42_1** (torcedor, câmera olho de peixe na Allianz, jogo antigo): muito tremido, rostos de torcedores em primeiro plano, refletores estourados. Só 0-6 e 42-45 (plano do estádio) como reserva; de preferência não usar
+- **43_1** (BR24Sport, Dreesen no PresseClub; marca pequena sup esq -> _TL): 0-33 inteiro, close fixo, sem cortes. 🟡
+
+### O que falta (vai para a lista complementar)
+- Poucos cortes têm o Musiala em close fora das entrevistas: faltam freeclips dele (highlights curtos, closes, treinos) para cobrir a maior parte do vídeo.
+- Pessoas citadas na narração sem vídeo: Hoeneß e Rummenigge (os momentos em P&B), Kimmich, Olise (4:33, a curtida), Donnarumma (2:23, o choque no jogo contra o PSG), e Bellingham, Pedri e Saka (0:05, a geração dele). Kompany (3:40) já tem os cortes 01_2, 34_1 e 40_1; o diretor-executivo Dreesen (6:29), o 43_1.
+- Momentos-chave sem imagem própria: o choque com o Donnarumma (2:23) e a queda no amistoso contra o Leipzig (2:46); deste só a comemoração do gol em 32_1.
+- Copa de Clubes 2025: só closes do Musiala em transmissão (28_1, 🔴). Usar no máximo 2 vezes, 3–4 s cada.
