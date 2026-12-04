@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-04T09:47:39Z",
- "units": 7402,
+ "units": 7515,
  "videos": [
   {
    "id": "-DBSf770cjw",
@@ -34,7 +34,8 @@
    "avatar": "https://yt3.ggpht.com/74znC1xMmuXv640WPjD_A36-3Lxf7tgKeO0isASugC1pv107NV72oxbyJyELB2tNvzgtvdxtTKY=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 96,
    "lang_meta": "es",
-   "lang_detect": "es"
+   "lang_detect": "es",
+   "short": true
   },
   {
    "id": "-Rh7hS5QqMY",
@@ -103,7 +104,8 @@
    "avatar": "https://yt3.ggpht.com/Ae3sPvaItfgDH1uB_degr5NgsxHEg73vdMPsiNEqwuihWCGj0u-ivAi2r1D8Ln8Wh5apw1ap6A=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 8,
    "lang_meta": "en",
-   "lang_detect": "en"
+   "lang_detect": "en",
+   "short": true
   },
   {
    "id": "-gQtHlkZuKU",
@@ -137,7 +139,8 @@
    "avatar": "https://yt3.ggpht.com/bVmr9m2mC7q9Hy1m0T1HibIJYGJa4BrZlCIbQIqCiN_MqV4KwjRfvLeei6W02VBqTdIYjeyaYw=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 8,
    "lang_meta": "en",
-   "lang_detect": "en"
+   "lang_detect": "en",
+   "short": true
   },
   {
    "id": "023DHStvxNE",
@@ -171,7 +174,8 @@
    "avatar": "https://yt3.ggpht.com/jhEbNyN5pOH8J-1jo_fLGDWVjer70H41pSXCitPgvfOLpfz8iwiNPTLCoiqQ5VKk_iPdVUu0ng=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 50,
    "lang_meta": "es",
-   "lang_detect": "it"
+   "lang_detect": "it",
+   "short": true
   },
   {
    "id": "06NwHVwPZ5M",
@@ -227,7 +231,8 @@
    "avatar": "https://yt3.ggpht.com/1yCDnSybomRRSG7Bfl59kRTOEYbbZltNmClrRF0O-w5XyHprcvLWykkk9pOHoDpDCfQWR9dsFg=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 234,
    "lang_meta": "en",
-   "lang_detect": "en"
+   "lang_detect": "en",
+   "short": true
   },
   {
    "id": "0RKXWY8CI44",
@@ -271,7 +276,8 @@
    "avatar": "https://yt3.ggpht.com/8OJHjwi8u4o63MtegAVw5o1kJNkTYYf1jQsGy18nVvMGHiSZQwEjxjt9TauCJMs6LfgqZpIQRg=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 197,
    "lang_meta": "pt",
-   "lang_detect": "ca"
+   "lang_detect": "ca",
+   "short": true
   },
   {
    "id": "1-92DZbf_Z4",
@@ -338,7 +344,8 @@
    "avatar": "https://yt3.ggpht.com/3U-R9yAkFsggoYG4UcfGnECdIgXW2s8QMVo4XkPQb9w5QMjbX26-wCJY13kWC3Ez3OThuHDARQ=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 58,
    "lang_meta": "es",
-   "lang_detect": "es"
+   "lang_detect": "es",
+   "short": true
   },
   {
    "id": "1DsPnMCVSHo",
@@ -372,7 +379,8 @@
    "avatar": "https://yt3.ggpht.com/pfSa7TeGB1NEn1GGP9lX5v-LE_GxKVqbIu75XPd6WZZI--F6p3ivt4KiOza9FpGewrt-ZWqCtQ=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 31,
    "lang_meta": "fr",
-   "lang_detect": "fr"
+   "lang_detect": "fr",
+   "short": true
   },
   {
    "id": "1M2BXm6RDVI",
@@ -441,7 +449,8 @@
    "avatar": "https://yt3.ggpht.com/RpeUPTf6W1LJ8zzNwLZ7VgNzDdE0-pFYPo8zTHbxBWPdL9nW4VXa4PEP6mry2hQIbrLqgIYlAQ=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 35,
    "lang_meta": "it",
-   "lang_detect": "it"
+   "lang_detect": "it",
+   "short": true
   },
   {
    "id": "1zhU_gGVIrA",
@@ -475,7 +484,8 @@
    "avatar": "https://yt3.ggpht.com/iYf5D4dto3L7Lykc5J3tTeo6anLGVkIDka9qBtUdNtYXSR4A7pLJW5I0IFApRdb4uDNXPFcecg=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 338,
    "lang_meta": "id",
-   "lang_detect": "it"
+   "lang_detect": "it",
+   "short": true
   },
   {
    "id": "2JKGJ3LQTzc",
@@ -514,7 +524,8 @@
    "avatar": "https://yt3.ggpht.com/p_RPS0ToGPC9XG_PDZdyjTjlh127iGM02xhcx_JcVNIjqMaGEy0hkSBNJhQGLoaDPyhutQqOeQ=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 710,
    "lang_meta": "en",
-   "lang_detect": "en"
+   "lang_detect": "en",
+   "short": true
   },
   {
    "id": "2OQwbSgzCjc",
@@ -548,7 +559,8 @@
    "avatar": "https://yt3.ggpht.com/ytc/AIdro_nG4SbiRinF1vfW-o9Rnw5llJVk7TkcI6fsy_QOXjoibee1KSsh76gul9To0U7W2NWuBQ=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 57,
    "lang_meta": "en",
-   "lang_detect": "en"
+   "lang_detect": "en",
+   "short": true
   },
   {
    "id": "2i-y_MA6RRM",
@@ -582,7 +594,8 @@
    "avatar": "https://yt3.ggpht.com/NmzWG96sFRgDHzcuYPJ8bVQEICllkua57ly-nwabXR1q7Vc-e-u_LN2BsxCQFyOij4csx7eNTk8=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 36,
    "lang_meta": "en",
-   "lang_detect": "en"
+   "lang_detect": "en",
+   "short": true
   },
   {
    "id": "3bk69laZTc8",
@@ -616,7 +629,8 @@
    "avatar": "https://yt3.ggpht.com/yp-mCo4tS120crk3ypkCZnrSG3ymyJthCV5TtGitnFkwq4FnzoNPsogDu7M1SfQxZkrI3TT5=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 40,
    "lang_meta": "tr",
-   "lang_detect": "tr"
+   "lang_detect": "tr",
+   "short": true
   },
   {
    "id": "3k9rzg0jsj4",
@@ -650,7 +664,8 @@
    "avatar": "https://yt3.ggpht.com/xL49j5atGN6ei3BqXKQu2NFYGFTWlflGcM5AYGfNp9ojDNTx3jK5fj_sgwux1f3B7lPerOcPIg=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 272,
    "lang_meta": "en",
-   "lang_detect": "en"
+   "lang_detect": "en",
+   "short": true
   },
   {
    "id": "3m4w9Qqj4qM",
@@ -704,7 +719,8 @@
    "avatar": "https://yt3.ggpht.com/3kdg1olSnXov-Czfa1zew_exyZjTyO5R5jdxGEXw3MuBXAZsskHn4LnCnQdhiJAVnfPJMp_GOw=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 72,
    "lang_meta": "en",
-   "lang_detect": "en"
+   "lang_detect": "en",
+   "short": true
   },
   {
    "id": "3zmSDjhwWvE",
@@ -752,7 +768,8 @@
    "avatar": "https://yt3.ggpht.com/fY3yvXr1JoZvgDmwj2xtzlTco4NpJCVZa3bOoNy03L_XPYFfkveKzu-c_KKSMYP73luRSL19Kg=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 375,
    "lang_meta": "pt",
-   "lang_detect": "pt"
+   "lang_detect": "pt",
+   "short": true
   },
   {
    "id": "43BRRx94gBg",
@@ -786,7 +803,8 @@
    "avatar": "https://yt3.ggpht.com/nWrC_pNHjHSnF8MHmZ0-S9LBFHGuRUUsDAcTYLNx94G2W-WhxgERZ4uKJfCOeSKVHuQJ4jWyMQ=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 113,
    "lang_meta": "fr",
-   "lang_detect": "fr"
+   "lang_detect": "fr",
+   "short": true
   },
   {
    "id": "4BG3oE2lPwk",
@@ -820,7 +838,8 @@
    "avatar": "https://yt3.ggpht.com/isuNwPGKu1y5mo_yuiB87CcGSyevrscHQvE9mAZnAritO3546FR88Cat8dZxx5of1MPaaiaNUQ=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 46,
    "lang_meta": "es",
-   "lang_detect": "es"
+   "lang_detect": "es",
+   "short": true
   },
   {
    "id": "4Fpe55vaizs",
@@ -854,7 +873,8 @@
    "avatar": "https://yt3.ggpht.com/z-RtRYwSJTwnmmCcaqf0A1Xud8t68DiO6oyhg2p_I52nB1u80onbhHEPtvsZAvt2N24-3TjfOg=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 45,
    "lang_meta": "pt",
-   "lang_detect": "pt"
+   "lang_detect": "pt",
+   "short": true
   },
   {
    "id": "4gM1KxfHMQc",
@@ -905,7 +925,8 @@
    "avatar": "https://yt3.ggpht.com/-vJQSXjh9oaLzzPnNXwmk__JsRwQaSuJMlvC0i7wlNYODo7nvuIlXuySe9QRWjc_wnIsP8-LWA=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 6,
    "lang_meta": "id",
-   "lang_detect": "id"
+   "lang_detect": "id",
+   "short": true
   },
   {
    "id": "5_05Hv3Fj00",
@@ -956,7 +977,8 @@
    "avatar": "https://yt3.ggpht.com/z0-mlHGIgyCOQ3fkTWEdupBodZ-8hxn073jDm2sS3D635kCKwhsA8fWM_kn98zJl0-lt5ZTXOt4=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 15,
    "lang_meta": "it",
-   "lang_detect": "it"
+   "lang_detect": "it",
+   "short": true
   },
   {
    "id": "69TazaryOq8",
@@ -1040,7 +1062,8 @@
    "avatar": "https://yt3.ggpht.com/ZIOaifN8raIAzhdkbfVlEq-yTocAosMin9OXDVvPVhpx4QrrSaU4vkaMAa1cz7HlywMIjv40_w=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 10,
    "lang_meta": "es",
-   "lang_detect": "es"
+   "lang_detect": "es",
+   "short": false
   },
   {
    "id": "6DrE8dWnUns",
@@ -1074,7 +1097,8 @@
    "avatar": "https://yt3.ggpht.com/HOhmXrnwtzNvAUshrOgjoZ4Q9Gn8sUq4e63nIFJ9K0HCldxL-a37HOdyk7L_M6U3r3rmHyDieg=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 6,
    "lang_meta": "pt",
-   "lang_detect": "pt"
+   "lang_detect": "pt",
+   "short": true
   },
   {
    "id": "6QAttP83-IM",
@@ -1129,7 +1153,8 @@
    "avatar": "https://yt3.ggpht.com/U8jis9FjsP75NS8hkbGBt73hlJGX95W0edo9NqjMKV6_W7GQdyYwiOpHx09vUUQvufq1fkdSCZ4=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 43,
    "lang_meta": "es",
-   "lang_detect": "es"
+   "lang_detect": "es",
+   "short": false
   },
   {
    "id": "6sRHeIZXBGM",
@@ -1177,7 +1202,8 @@
    "avatar": "https://yt3.ggpht.com/IRnLaAeXO3nnqW9utX1c6CGj8CLor6Ru81NBudp_PZ0ZKqrvtCKXGAsYXMhQI9kYHa3er__Tfzc=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 36,
    "lang_meta": "en",
-   "lang_detect": "en"
+   "lang_detect": "en",
+   "short": true
   },
   {
    "id": "7PVntvg8Tmg",
@@ -1223,7 +1249,8 @@
    "avatar": "https://yt3.ggpht.com/1yCDnSybomRRSG7Bfl59kRTOEYbbZltNmClrRF0O-w5XyHprcvLWykkk9pOHoDpDCfQWR9dsFg=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 234,
    "lang_meta": "en",
-   "lang_detect": "en"
+   "lang_detect": "en",
+   "short": true
   },
   {
    "id": "7Zih-Tjinsk",
@@ -1257,7 +1284,8 @@
    "avatar": "https://yt3.ggpht.com/3pcr7SOrViU7qmx-WRAubAHeqGSBGWhFPUTdWjJZWbHH6J7yHzGT4WCLX4_HEdgEaQreJOYclA=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 588,
    "lang_meta": "es",
-   "lang_detect": "ca"
+   "lang_detect": "ca",
+   "short": true
   },
   {
    "id": "7bQqEe_KVro",
@@ -1291,7 +1319,8 @@
    "avatar": "https://yt3.ggpht.com/9LBLigOtixUEIUGru_KGQrR-OD3SFvbOl7ou1B5wrDZf2DpWCDUQTM9nWVbGBVFX8-MbNTfqNg=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 47,
    "lang_meta": "en",
-   "lang_detect": "en"
+   "lang_detect": "en",
+   "short": true
   },
   {
    "id": "7sjIFhkCGNs",
@@ -1325,7 +1354,8 @@
    "avatar": "https://yt3.ggpht.com/GuqVorPbHb5OXD-Ceq-WMgDxCDjKJ46fUwm7KLVg4pAw-ZBk6uvqEfy9Bd9IGlG9iA1CUm4BJts=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 392,
    "lang_meta": "en",
-   "lang_detect": "en"
+   "lang_detect": "en",
+   "short": true
   },
   {
    "id": "8SCEjGxDBF4",
@@ -1375,7 +1405,8 @@
    "avatar": "https://yt3.ggpht.com/GulkeeR1-2aUhPsort78fuhOZhrakTBjn0Rn97qpL1NmwmjjCTqnzQgfKbccaW1h2ZIsE3WeVg=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 66,
    "lang_meta": "es",
-   "lang_detect": "it"
+   "lang_detect": "it",
+   "short": true
   },
   {
    "id": "8XCmcHrSGos",
@@ -1429,7 +1460,8 @@
    "avatar": "https://yt3.ggpht.com/eMa5ke21dgA-Sh9PyVOgn_Bfsq3Zx5LDIZyHG3vQAlrsPvWJh6GEX2cRjsTYGI1NGDvbWVWN5w=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 38,
    "lang_meta": "en",
-   "lang_detect": "en"
+   "lang_detect": "en",
+   "short": false
   },
   {
    "id": "8b2Kj7HnpVM",
@@ -1463,7 +1495,8 @@
    "avatar": "https://yt3.ggpht.com/qthd4i1cB63oi9-wSqRQukeNrlap92Q3SnooftVVBLvOzd-muSTaRExZgAOFstMPIRsR1w238w=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 21,
    "lang_meta": "it",
-   "lang_detect": "it"
+   "lang_detect": "it",
+   "short": true
   },
   {
    "id": "92AsLewVPTI",
@@ -1497,7 +1530,8 @@
    "avatar": "https://yt3.ggpht.com/wh-KHnJ-vWVDFs_dfbiS27SgGNEETA393p_6HSCyD-l1Lb96lmYWl0IKgJCh_VhctiBkznghMQ=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 39,
    "lang_meta": "en",
-   "lang_detect": "en"
+   "lang_detect": "en",
+   "short": true
   },
   {
    "id": "9FmrbCE9Elo",
@@ -1551,7 +1585,8 @@
    "avatar": "https://yt3.ggpht.com/m0Pr4rfn4pSVDkVUt5M-ymvXx4IaCgqMA1m7cy4OmhCFAYjOFJpAKReh8IeYUFxEVNLlqIwH=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 24,
    "lang_meta": "pt",
-   "lang_detect": "pt"
+   "lang_detect": "pt",
+   "short": false
   },
   {
    "id": "9QSsTNi3B3M",
@@ -1605,7 +1640,8 @@
    "avatar": "https://yt3.ggpht.com/OVFvpOweXD43nb7fLi-KRvPM3kzHVPnTXlFoGC5MKThcQI9G2yl8qgZYFWbNsvTTnv_X_Kv6Qw=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 31,
    "lang_meta": "en",
-   "lang_detect": "en"
+   "lang_detect": "en",
+   "short": true
   },
   {
    "id": "9ZBRPJ7HSWQ",
@@ -1639,7 +1675,8 @@
    "avatar": "https://yt3.ggpht.com/2MyRvWtZy0VwkLTEIDBkPH9S73-afEmx035KmD6uSWEAzpmYmMUzjrnYBtUWeADZE-iD-Qh3Wg=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 139,
    "lang_meta": "fr",
-   "lang_detect": "fr"
+   "lang_detect": "fr",
+   "short": false
   },
   {
    "id": "9k6GPWIipJU",
@@ -1673,7 +1710,8 @@
    "avatar": "https://yt3.ggpht.com/zahvH9fO_kSKiTtrBonfA8OhGD2Qus93nlHhC8at-zIPdZb0kQbzLMkj3GzqhUCK6TrF69_7vQ=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 13,
    "lang_meta": "en",
-   "lang_detect": "en"
+   "lang_detect": "en",
+   "short": true
   },
   {
    "id": "9swISo5FGA0",
@@ -1728,7 +1766,8 @@
    "avatar": "https://yt3.ggpht.com/w08wWTxZXXSzwvQUw7606wsG7MceBRL4I8eE8YPRwKlaXv23_yNCzkSPrkOgOjOKaSnZtj1z=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 9,
    "lang_meta": "es",
-   "lang_detect": "es"
+   "lang_detect": "es",
+   "short": false
   },
   {
    "id": "9uwEvlrxoeE",
@@ -1762,7 +1801,8 @@
    "avatar": "https://yt3.ggpht.com/yTIswrpwh1osKt1hspxkaMOFahUcPZaDgi7AfWY2S_IgwhkPLtwW1sDM3YN8WKdGl-KjUX9Rkq4=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 40,
    "lang_meta": "en",
-   "lang_detect": "pt"
+   "lang_detect": "pt",
+   "short": false
   },
   {
    "id": "A5DXY6cS1po",
@@ -1816,7 +1856,8 @@
    "avatar": "https://yt3.ggpht.com/_AZm2V0O39_hNZqwBLYLqDVc7HjtCWT4Z_UUGUE38pOg0lfBQg8SivwClFBr6HXJi6NiBakhWoc=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 53,
    "lang_meta": "tr",
-   "lang_detect": "tr"
+   "lang_detect": "tr",
+   "short": true
   },
   {
    "id": "AK6B4UcwwPI",
@@ -1855,7 +1896,8 @@
    "avatar": "https://yt3.ggpht.com/RkfVvWu5yrTVBZJ7x3_sNN_SzfJfnIk7yB6JVonewxr_zUOi6YwFOo4kRlG5QYRYY03CrrQghg=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 10,
    "lang_meta": "fr",
-   "lang_detect": "de"
+   "lang_detect": "de",
+   "short": false
   },
   {
    "id": "AMLH5UAoe8Y",
@@ -1889,7 +1931,8 @@
    "avatar": "https://yt3.ggpht.com/x0IE2bmT8I9IkSf9v4hDcNgDCjAqCi-c5mC8FImG0JYzajN1ZPXocohSJbU97VXz8Mlcq4B1=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 128,
    "lang_meta": "id",
-   "lang_detect": "id"
+   "lang_detect": "id",
+   "short": true
   },
   {
    "id": "ASE_tGhsWIw",
@@ -1958,7 +2001,8 @@
    "avatar": "https://yt3.ggpht.com/RURkziqMbvvtMm3fCQ0OX0M-rQf2dlLgRizu_sP5I5hB70mpYvrWRzups-wnlHUG-TqJTStI=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 129,
    "lang_meta": "it",
-   "lang_detect": "it"
+   "lang_detect": "it",
+   "short": true
   },
   {
    "id": "AjCliau9_zs",
@@ -1992,7 +2036,8 @@
    "avatar": "https://yt3.ggpht.com/8iK2U08tk34h-g93qYN8reCVX-7TeruBP-FyIiX6QruOV-qDQnyH2vsnKcmjFm8KotFNQ7Xn=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 17,
    "lang_meta": "es",
-   "lang_detect": "es"
+   "lang_detect": "es",
+   "short": true
   },
   {
    "id": "AzQy1c8I8Qs",
@@ -2026,7 +2071,8 @@
    "avatar": "https://yt3.ggpht.com/gaWdzC9irjBOEAo5WTfQ1PMaeUHsq-SvdUL5de2aTge2GpmEVDKQ4kVC0sIwhnXFUzJFL0YE=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 5,
    "lang_meta": "en",
-   "lang_detect": "en"
+   "lang_detect": "en",
+   "short": true
   },
   {
    "id": "B9G2tDQ789I",
@@ -2065,7 +2111,8 @@
    "avatar": "https://yt3.ggpht.com/Xx3A9ctnnf7NhmkqhXsKRdsn9IL5QzqTrhMulGuRelG648zk4maLtXdsEyQPujfAKtENmfW0=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 41,
    "lang_meta": "pt",
-   "lang_detect": "pt"
+   "lang_detect": "pt",
+   "short": true
   },
   {
    "id": "BIir3LNQRPU",
@@ -2099,7 +2146,8 @@
    "avatar": "https://yt3.ggpht.com/IfQpCBCSFm2nt3Ts1UWzIxHdNRd_4qmTi4bufnbn5YkVS8ZQr3y43XjTA8f36eaYOJQQadT03Q=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 8,
    "lang_meta": "en",
-   "lang_detect": "en"
+   "lang_detect": "en",
+   "short": true
   },
   {
    "id": "Bg-LqQYeraA",
@@ -2133,7 +2181,8 @@
    "avatar": "https://yt3.ggpht.com/e6ACVTXkr6gfIA9c-tjVF0CastNJXcZWRKuUtNx4kyPBqXPTQMsEUaxsBBhHsro2h6BL2GcL=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 56,
    "lang_meta": "pt",
-   "lang_detect": "en"
+   "lang_detect": "en",
+   "short": true
   },
   {
    "id": "CXPmQdiL_rU",
@@ -2268,7 +2317,8 @@
    "avatar": "https://yt3.ggpht.com/1yCDnSybomRRSG7Bfl59kRTOEYbbZltNmClrRF0O-w5XyHprcvLWykkk9pOHoDpDCfQWR9dsFg=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 234,
    "lang_meta": "en",
-   "lang_detect": "en"
+   "lang_detect": "en",
+   "short": true
   },
   {
    "id": "CizN_9IzkPM",
@@ -2317,7 +2367,8 @@
    "avatar": "https://yt3.ggpht.com/3_drVLBasXK-AqBOaNwNUCMaOkRSR1nCR3m2kQ5PJt5jbw54X-wUMzV-Slh0igSGnfU84e8kgw=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 333,
    "lang_meta": "pt",
-   "lang_detect": "pt"
+   "lang_detect": "pt",
+   "short": true
   },
   {
    "id": "D4W21_ai6-g",
@@ -2351,7 +2402,8 @@
    "avatar": "https://yt3.ggpht.com/BNLPAXXOhsW7RqLXI0V1UBU5umzKOIdfPmCSeiA2i7aOOZM5jGCvogKq7ib3teJsrKdqn_1d7Q=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 31,
    "lang_meta": "es",
-   "lang_detect": "en"
+   "lang_detect": "en",
+   "short": true
   },
   {
    "id": "E5Na2D21N9c",
@@ -2385,7 +2437,8 @@
    "avatar": "https://yt3.ggpht.com/RuJ8xIb5PnwU0ia9W9Iuk_GvK72pc_twC-O24bPVd3DLmV86Ydzxz-CWo0GSl0SmHt3lpyNO3w=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 18,
    "lang_meta": "en",
-   "lang_detect": "en"
+   "lang_detect": "en",
+   "short": true
   },
   {
    "id": "EVFOaZMlddQ",
@@ -2419,7 +2472,8 @@
    "avatar": "https://yt3.ggpht.com/s-HL0EgO1YaBbMhPicZnvmCUUuL4dOod3DyGGubjR52C_fjHOcpxrTZocf1QLIdEH3jQzpAy=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 591,
    "lang_meta": "es",
-   "lang_detect": "es"
+   "lang_detect": "es",
+   "short": false
   },
   {
    "id": "EjfJITwqqRk",
@@ -2453,7 +2507,8 @@
    "avatar": "https://yt3.ggpht.com/PLDepNB_QHT-ByY2fREclVBYYsri5r6hgCAD2uV9-bXAV3eidu5h46K1dXYkgtQ6mQF49OmSfw=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 29,
    "lang_meta": "en",
-   "lang_detect": "en"
+   "lang_detect": "en",
+   "short": true
   },
   {
    "id": "EzknB2gwLqY",
@@ -2508,7 +2563,8 @@
    "avatar": "https://yt3.ggpht.com/UoYZUFbP9PkWBDa99pPdktAv9mQeL519ZDYcug83kJTZW0omHO1e9PVbkQ9gyz3RYU2btNKuvw=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 28,
    "lang_meta": "it",
-   "lang_detect": "it"
+   "lang_detect": "it",
+   "short": true
   },
   {
    "id": "FDHs5Onikws",
@@ -2542,7 +2598,8 @@
    "avatar": "https://yt3.ggpht.com/U4OngCV0knI4wE81DK_6lN2uABBc0W_zC2ccwacdbjEQZLdd0HkWUJtRbufSoTsfnbDHu18e9lw=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 331,
    "lang_meta": "tr",
-   "lang_detect": "tr"
+   "lang_detect": "tr",
+   "short": true
   },
   {
    "id": "FEozHz4zEls",
@@ -2596,7 +2653,8 @@
    "avatar": "https://yt3.ggpht.com/_1bzp7HxAsE8pWrJTbWbkotDVPVf5qF1aM9lxxgDlhcVHDmy3qtNRIVlLnuBmfrjEJctXIyA=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 15,
    "lang_meta": "pt",
-   "lang_detect": "pt"
+   "lang_detect": "pt",
+   "short": true
   },
   {
    "id": "FOFZ4WUx0UM",
@@ -2635,7 +2693,8 @@
    "avatar": "https://yt3.ggpht.com/_MkHIRIhuCgRUs2YWEQ3FjN-VxtzDj22DJRiTiYJqhXjjxMZtnQQWO7KSbmmAS1RNYNXdRjT=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 93,
    "lang_meta": "es",
-   "lang_detect": "en"
+   "lang_detect": "en",
+   "short": false
   },
   {
    "id": "FQ4WtHtR6vU",
@@ -2674,7 +2733,8 @@
    "avatar": "https://yt3.ggpht.com/ZE38EqyZsMOcvlBdD1wmDTRmBsnZMnnE8qc2aHjYQBMOwIZI6utbm2PdIbgXD2h4MZQW2CLYtg=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 33,
    "lang_meta": "en",
-   "lang_detect": "en"
+   "lang_detect": "en",
+   "short": true
   },
   {
    "id": "FYzt-AOfwIo",
@@ -2733,7 +2793,8 @@
    "avatar": "https://yt3.ggpht.com/K4ft8OYvL7sSibLUL4i39zSJxRUz6b4E8aqTjnp7EkrdEhHLh1IkkDDj3R-V8ayq5l7mnhzKAGc=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 99,
    "lang_meta": "es",
-   "lang_detect": "es"
+   "lang_detect": "es",
+   "short": true
   },
   {
    "id": "FZxvEsQEAbM",
@@ -2767,7 +2828,8 @@
    "avatar": "https://yt3.ggpht.com/TSiAawKWamfckSjbFHSSCWJ0-f3KxTknZS3wIAGdKo0skMkUsyaorAd1v0R6hkY8UziJq0_xog=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 7,
    "lang_meta": "es",
-   "lang_detect": "ca"
+   "lang_detect": "ca",
+   "short": true
   },
   {
    "id": "F_OScZNBaf0",
@@ -2847,7 +2909,8 @@
    "avatar": "https://yt3.ggpht.com/GsqyQ7npeHxBe6yd0eYGIO0-iUGa5tzpTsQieUph6l-2lrt9qzFIzY89g-MC1NJAOHD7jfxJhw=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 74,
    "lang_meta": "es",
-   "lang_detect": "pt"
+   "lang_detect": "pt",
+   "short": false
   },
   {
    "id": "FwsJn7f_V6g",
@@ -2881,7 +2944,8 @@
    "avatar": "https://yt3.ggpht.com/HsfKDRFpakAq-6ny4IdV5MJjR3w9QantwA-_2DRlwulDJe6c3wEGQ60fvbFxSqp1NISPnMqiVg=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 36,
    "lang_meta": "en",
-   "lang_detect": "sv"
+   "lang_detect": "sv",
+   "short": true
   },
   {
    "id": "GTtbxJujiog",
@@ -2915,7 +2979,8 @@
    "avatar": "https://yt3.ggpht.com/HT4giKpAhe7vPs8rRg58L73_4Xqx8-tAjTbWLC0Nf6_u-U2hPH6df2UnIuEhUJmxi3-odrdLkg=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 22,
    "lang_meta": "it",
-   "lang_detect": "it"
+   "lang_detect": "it",
+   "short": true
   },
   {
    "id": "GW9rtEvErbk",
@@ -2949,7 +3014,8 @@
    "avatar": "https://yt3.ggpht.com/O1BPeqkRqoPYEbVLZtcQuFhjj_tuUa_M1RbY82CwmOTPx_nZtNrZjWM7fyDdopKHadmJ6F_aAg=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 245,
    "lang_meta": "fr",
-   "lang_detect": "fr"
+   "lang_detect": "fr",
+   "short": true
   },
   {
    "id": "GgoVjHuzLjs",
@@ -3004,7 +3070,8 @@
    "avatar": "https://yt3.ggpht.com/dJkeCr_ymO1zy5vhPEClgy0polRJpULGL9df3EqRN6G5V06YeoLxWCkOVJypJyqOseFMvoRTCQ=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 10,
    "lang_meta": "pt",
-   "lang_detect": "pt"
+   "lang_detect": "pt",
+   "short": true
   },
   {
    "id": "GjkgdFtJ0Lg",
@@ -3038,7 +3105,8 @@
    "avatar": "https://yt3.ggpht.com/R-rPKAO6LZookttKO5IV6tD4MvQm1UoQbJIgDXPNKKJJ4vj0XjUeN5vyW3VS2nEwJn4QEFbOHrU=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 866,
    "lang_meta": "pt",
-   "lang_detect": "pt"
+   "lang_detect": "pt",
+   "short": true
   },
   {
    "id": "GpkXjKhbI8o",
@@ -3102,7 +3170,8 @@
    "avatar": "https://yt3.ggpht.com/fkZA3ioT1ZDYzuZYmcQ4j2SLy4xIhPxAP0QZ4gpJxSM5Ml0bf4nVmSHmY-PBfs1Xvwu-n4XAMw=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 36,
    "lang_meta": "en",
-   "lang_detect": "en"
+   "lang_detect": "en",
+   "short": true
   },
   {
    "id": "GxCXNpZhGdA",
@@ -3136,7 +3205,8 @@
    "avatar": "https://yt3.ggpht.com/m28ioqqhTJ4u8bsuot9ez8Y2B0G9zZWhuV_FK2yLhIpC-HxOenxxxEnSmSi4YqBspYkD27uB1w=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 6,
    "lang_meta": "en",
-   "lang_detect": "en"
+   "lang_detect": "en",
+   "short": true
   },
   {
    "id": "GyWX-GbzdvI",
@@ -3195,7 +3265,8 @@
    "avatar": "https://yt3.ggpht.com/PfOedyradObL1cZmxs7I6Rzn5nlAsReETuWnCIXmAW-h_nNYTjxXgNdJPG8nBF2AQ1qo3_1yzS0=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 17,
    "lang_meta": "pt",
-   "lang_detect": "pt"
+   "lang_detect": "pt",
+   "short": false
   },
   {
    "id": "I-DdlGqxXng",
@@ -3229,7 +3300,8 @@
    "avatar": "https://yt3.ggpht.com/-llK4fRmgnvdDR3-l9ITuZNUUuaX9nhY_v575ThCweAeuan-Me_1CD26Ufm2r3LM_K8LQgwU2A=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 37,
    "lang_meta": "pt",
-   "lang_detect": "pt"
+   "lang_detect": "pt",
+   "short": false
   },
   {
    "id": "INfSzsqmDWM",
@@ -3292,7 +3364,8 @@
    "avatar": "https://yt3.ggpht.com/mZlScuB5U4ILL12iRSYrjfBDl2kDozmMWVRiH887BAJUB9jeJbGuGtIzbF1v1rGkz_K3XoP2HBU=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 13,
    "lang_meta": "en",
-   "lang_detect": "en"
+   "lang_detect": "en",
+   "short": true
   },
   {
    "id": "IZN3zLbyALc",
@@ -3326,7 +3399,8 @@
    "avatar": "https://yt3.ggpht.com/1kc1AB5QdKr-LEVUbyfP0hC0QJUaOY1m4_8MIChK0W8SD_0C3Ljjn9jJUP7suQOb_boID7HgQjI=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 133,
    "lang_meta": "id",
-   "lang_detect": "id"
+   "lang_detect": "id",
+   "short": true
   },
   {
    "id": "IcWckgFvkqo",
@@ -3360,7 +3434,8 @@
    "avatar": "https://yt3.ggpht.com/ZE38EqyZsMOcvlBdD1wmDTRmBsnZMnnE8qc2aHjYQBMOwIZI6utbm2PdIbgXD2h4MZQW2CLYtg=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 33,
    "lang_meta": "en",
-   "lang_detect": "en"
+   "lang_detect": "en",
+   "short": true
   },
   {
    "id": "JffGlOHhMMQ",
@@ -3404,7 +3479,8 @@
    "avatar": "https://yt3.ggpht.com/4pn8sOsz2ZNna5l2oOt4IRdCKItiOIJeedycVbT5Qspg5V6QdiHzTSxJPLwaQyAAz9iciK27_A=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 41,
    "lang_meta": "hi",
-   "lang_detect": "en"
+   "lang_detect": "en",
+   "short": true
   },
   {
    "id": "JohthwHiFcs",
@@ -3459,7 +3535,8 @@
    "avatar": "https://yt3.ggpht.com/UzLm1F7ikhrJ1AIWz-ptVDOUjQG8iJby7X7NA-t0WN7NOajtyv8-EM3WsiJIWFuQkBgduikl5Q=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 242,
    "lang_meta": "tr",
-   "lang_detect": "tr"
+   "lang_detect": "tr",
+   "short": true
   },
   {
    "id": "KQHEOD1JgA8",
@@ -3503,7 +3580,8 @@
    "avatar": "https://yt3.ggpht.com/UujjOOmVBLUCyDk7vFtNlVAi7sEr7RHljQOgZUceV7VR5kVIfO858pNcgzEykLFp-Xk2nmp8=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 19,
    "lang_meta": "es",
-   "lang_detect": "es"
+   "lang_detect": "es",
+   "short": true
   },
   {
    "id": "KcknomfQbzo",
@@ -3557,7 +3635,8 @@
    "avatar": "https://yt3.ggpht.com/yTIswrpwh1osKt1hspxkaMOFahUcPZaDgi7AfWY2S_IgwhkPLtwW1sDM3YN8WKdGl-KjUX9Rkq4=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 40,
    "lang_meta": "en",
-   "lang_detect": "pt"
+   "lang_detect": "pt",
+   "short": false
   },
   {
    "id": "KhllGrXd8mk",
@@ -3596,7 +3675,8 @@
    "avatar": "https://yt3.ggpht.com/xg4Yvk3jKF7DAvoSCHoGxC9zhOsFPFMdRlA9rN8ROueHRU1u2UHo-4cQ3-Pf3lLrZos4yrc10zs=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 1,
    "lang_meta": "en",
-   "lang_detect": "es"
+   "lang_detect": "es",
+   "short": true
   },
   {
    "id": "KoEO9koYKOU",
@@ -3651,7 +3731,8 @@
    "avatar": "https://yt3.ggpht.com/3gLZhOfJPGQ4wdcxDXVI6jqj291LrSR0tNG24gRr2swDp-NuoIs99Qm_dB1Tbfx2oOI_pR6kQQ=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 102,
    "lang_meta": "pt",
-   "lang_detect": "pt"
+   "lang_detect": "pt",
+   "short": false
   },
   {
    "id": "KsfSdbmwvxA",
@@ -3690,7 +3771,8 @@
    "avatar": "https://yt3.ggpht.com/_FhJju-iAkiMXh_HWa8AN0HGDpvqJsQk-Q6ydsapr3ZGxWPWDfm0Rki-YRwh7-d0JAvOuuo_fg=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 12,
    "lang_meta": "id",
-   "lang_detect": "en"
+   "lang_detect": "en",
+   "short": false
   },
   {
    "id": "L7uWtZd27y8",
@@ -3774,7 +3856,8 @@
    "avatar": "https://yt3.ggpht.com/hVvvfu6X3a9v8IilCQxrH8a61zDc8iumlfRpqDeCkhgsTRGxOKFuFMnk3N-0ZyJdU6ipuFdE=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 35,
    "lang_meta": "es",
-   "lang_detect": "en"
+   "lang_detect": "en",
+   "short": true
   },
   {
    "id": "LAIVN61ZDZM",
@@ -3808,7 +3891,8 @@
    "avatar": "https://yt3.ggpht.com/ytc/AIdro_m8gFRGe1d0b0pfNFJw2TSHXEQNhH5dptEeAh93Z3IQ4Q=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 16,
    "lang_meta": "en",
-   "lang_detect": "en"
+   "lang_detect": "en",
+   "short": true
   },
   {
    "id": "LAXgzmuzf18",
@@ -3861,7 +3945,8 @@
    "avatar": "https://yt3.ggpht.com/aAGnBop3vWbjKaRPUlHaWZHjpDjffk49A1YgWgYy8o0S9d0-IUfdMLAoDLpynqudij6ZyXchMug=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 16,
    "lang_meta": "pt",
-   "lang_detect": "pt"
+   "lang_detect": "pt",
+   "short": false
   },
   {
    "id": "LD1-QMlQqdM",
@@ -3915,7 +4000,8 @@
    "avatar": "https://yt3.ggpht.com/RkfVvWu5yrTVBZJ7x3_sNN_SzfJfnIk7yB6JVonewxr_zUOi6YwFOo4kRlG5QYRYY03CrrQghg=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 10,
    "lang_meta": "fr",
-   "lang_detect": "en"
+   "lang_detect": "en",
+   "short": false
   },
   {
    "id": "LOClAxLlXSE",
@@ -3949,7 +4035,8 @@
    "avatar": "https://yt3.ggpht.com/PfOedyradObL1cZmxs7I6Rzn5nlAsReETuWnCIXmAW-h_nNYTjxXgNdJPG8nBF2AQ1qo3_1yzS0=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 17,
    "lang_meta": "pt",
-   "lang_detect": "pt"
+   "lang_detect": "pt",
+   "short": false
   },
   {
    "id": "LORP4Nhkkcs",
@@ -4004,7 +4091,8 @@
    "avatar": "https://yt3.ggpht.com/LzJuKLybUSGg9KPBQizA5_cjrPIbMpICZNlMdoXRWCP_FxNZ8eS0E-tIslGiCzkdj2wbxgmBDxE=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 12,
    "lang_meta": "en",
-   "lang_detect": "en"
+   "lang_detect": "en",
+   "short": true
   },
   {
    "id": "LYhOXAVwzNw",
@@ -4038,7 +4126,8 @@
    "avatar": "https://yt3.ggpht.com/yTIswrpwh1osKt1hspxkaMOFahUcPZaDgi7AfWY2S_IgwhkPLtwW1sDM3YN8WKdGl-KjUX9Rkq4=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 40,
    "lang_meta": "en",
-   "lang_detect": "pt"
+   "lang_detect": "pt",
+   "short": false
   },
   {
    "id": "LevmsK9ESoE",
@@ -4097,7 +4186,8 @@
    "avatar": "https://yt3.ggpht.com/5NL4vhioYKM6mp5u85Qhefhgh7ktp4UWlJawiScCxWOpOTLZ_TJZ4OIa9NitoIpNhH8wHnbuJEQ=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 407,
    "lang_meta": "es",
-   "lang_detect": "es"
+   "lang_detect": "es",
+   "short": true
   },
   {
    "id": "McGCwxto_Qw",
@@ -4138,7 +4228,8 @@
    "avatar": "https://yt3.ggpht.com/adtsRBXwGbDrAah-iEYa_ZhWayDbCtplMjYcknN36LMm8ed3hDRH-sQS9gQEksNdAQgVZQWB5-M=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 42,
    "lang_meta": "en",
-   "lang_detect": "en"
+   "lang_detect": "en",
+   "short": true
   },
   {
    "id": "N8KdOT7fecc",
@@ -4193,7 +4284,8 @@
    "avatar": "https://yt3.ggpht.com/DKH_UdrTpCfgunXTOqEQTdEN-lvcg5dkiBsx-dh5ykelFtIrS2GRdLkPfrxuKL1idyMI4Ei_9w=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 112,
    "lang_meta": "hi",
-   "lang_detect": "en"
+   "lang_detect": "en",
+   "short": false
   },
   {
    "id": "NF-Fq4ycjh0",
@@ -4243,7 +4335,8 @@
    "avatar": "https://yt3.ggpht.com/q2WWGsZD7jofSMSTljdzIE89j4DIfx4888xl3uN_f59zLKPXo7aTzk9nF0hzou2kVCXebyY6=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 173,
    "lang_meta": "pt",
-   "lang_detect": "pt"
+   "lang_detect": "pt",
+   "short": false
   },
   {
    "id": "NIhIcZdZ10A",
@@ -4298,7 +4391,8 @@
    "avatar": "https://yt3.ggpht.com/Hyv-QRP4yrEz0FOZYfW2Dve8f9BXQG0DmGsST5dVTYmMGLbV9ZYDQdl8uV9rGUAjG1LG4DxGGwE=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 13,
    "lang_meta": "es",
-   "lang_detect": "es"
+   "lang_detect": "es",
+   "short": false
   },
   {
    "id": "NUQhMBT4XQM",
@@ -4345,7 +4439,8 @@
    "avatar": "https://yt3.ggpht.com/gf-SUubDV6aJnhaS--6QEGya_3qKSR6n6_eNE8EFeKoLVmN_PB97BuoK88Ooe_rGuHBn8NEHtw=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 352,
    "lang_meta": "pt",
-   "lang_detect": "pt"
+   "lang_detect": "pt",
+   "short": true
   },
   {
    "id": "Na99G-g-8h8",
@@ -4379,7 +4474,8 @@
    "avatar": "https://yt3.ggpht.com/KJvtR7C_cpzaUUSvYL191cVtR53TCw6AsVC66wrFEMIw0nuFsd-l55n4Z5TzCBJ7dwTm6sA3Qw=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 254,
    "lang_meta": "pt",
-   "lang_detect": "pt"
+   "lang_detect": "pt",
+   "short": true
   },
   {
    "id": "NxHWEFBO1Lk",
@@ -4458,7 +4554,8 @@
    "avatar": "https://yt3.ggpht.com/pDoCZRjmcMKyssl49RBFqoY-nZ2fbXLTGl40wcW74sIbfI4FcrPB0_rxVw3tQsUG_V45H0mq=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 252,
    "lang_meta": "es",
-   "lang_detect": "es"
+   "lang_detect": "es",
+   "short": true
   },
   {
    "id": "O_jm2ytch4E",
@@ -4492,7 +4589,8 @@
    "avatar": "https://yt3.ggpht.com/8h4BmEG5RXhljgXkkcrzRqRqI7AYjUDKpDk-LJWUr_2jJbEzCFj1SOD5FLmM7YEw83X-gSnn1Cg=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 56,
    "lang_meta": "es",
-   "lang_detect": "es"
+   "lang_detect": "es",
+   "short": true
   },
   {
    "id": "OqQS5_TFAE0",
@@ -4536,7 +4634,8 @@
    "avatar": "https://yt3.ggpht.com/zj45enaKje7Ke7tK-ACntXQKx6o7q-LEPLHrkDrlz-pNJs2DFgNVAWbmN2ggQwUEjiyjK2lvmw=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 91,
    "lang_meta": "pt",
-   "lang_detect": "pt"
+   "lang_detect": "pt",
+   "short": true
   },
   {
    "id": "P-lqpnte6HE",
@@ -4581,7 +4680,8 @@
    "avatar": "https://yt3.ggpht.com/adtsRBXwGbDrAah-iEYa_ZhWayDbCtplMjYcknN36LMm8ed3hDRH-sQS9gQEksNdAQgVZQWB5-M=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 42,
    "lang_meta": "pt",
-   "lang_detect": "en"
+   "lang_detect": "en",
+   "short": true
   },
   {
    "id": "PESYLvFSlvI",
@@ -4615,7 +4715,8 @@
    "avatar": "https://yt3.ggpht.com/n07Bw-WNeoHEGrjKZZfG6Ar8_YZDo1ohgP9HXdAU6OJgzsYBrLEEp68lJfK2HlcePrxx8x2clXk=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 24,
    "lang_meta": "id",
-   "lang_detect": "en"
+   "lang_detect": "en",
+   "short": true
   },
   {
    "id": "PX_EgWuxZrU",
@@ -4649,7 +4750,8 @@
    "avatar": "https://yt3.ggpht.com/SgEu2VclkF-PgP97sPdN513oaUlzbpqTaUPhUmwJOrXoC5yhBgknSPu3pxnGr8qgJ4bQRCJw0w=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 9,
    "lang_meta": "en",
-   "lang_detect": "en"
+   "lang_detect": "en",
+   "short": true
   },
   {
    "id": "QazxJyIZ5HQ",
@@ -4739,7 +4841,8 @@
    "avatar": "https://yt3.ggpht.com/s1-uS2lrhjbKDe2yTj7m1cl8pk7KJnIgp1njoa0OszO6QgD0rRBZbb-7cbm57dZYaTDGwUc6lA=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 68,
    "lang_meta": "en",
-   "lang_detect": "en"
+   "lang_detect": "en",
+   "short": true
   },
   {
    "id": "QoRR7WcYLto",
@@ -4773,7 +4876,8 @@
    "avatar": "https://yt3.ggpht.com/4ZDSg21X0g1pSXVpA7OJFenTaEAnttejeZxE_YswXapbk8zY02pdtgCl6CjHCEkq96SyWgfr0ZQ=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 99,
    "lang_meta": "tr",
-   "lang_detect": "tr"
+   "lang_detect": "tr",
+   "short": true
   },
   {
    "id": "R63An90da_M",
@@ -4878,7 +4982,8 @@
    "avatar": "https://yt3.ggpht.com/Lx2rEP-I2jkOncDhh3yVT7jUM7pXJmi33eQpABb0dyRA_49_Mlaitl9Ulu7qsViI8SVuzTxITR0=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 96,
    "lang_meta": "en",
-   "lang_detect": "en"
+   "lang_detect": "en",
+   "short": true
   },
   {
    "id": "RXcwVqIxb_4",
@@ -4912,7 +5017,8 @@
    "avatar": "https://yt3.ggpht.com/XWPPe3BKFPEKAN_zU8b2JOUQ7u-yxLE6zOWUy2K6DWijLUqU4Bx5LetqjGlYBTmLKLhFyQwfWgs=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 8,
    "lang_meta": "fr",
-   "lang_detect": "en"
+   "lang_detect": "en",
+   "short": true
   },
   {
    "id": "S20RoBXsnJc",
@@ -4951,7 +5057,8 @@
    "avatar": "https://yt3.ggpht.com/ytc/AIdro_lLanP9P909h8I-3vNRnc0DAkkIZ-2G11LzJMqepuo3uWf_xQ0NFbk7x0sUSxzoyDss0g=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 23,
    "lang_meta": "en",
-   "lang_detect": "en"
+   "lang_detect": "en",
+   "short": true
   },
   {
    "id": "SM4dSjEixnE",
@@ -5038,7 +5145,8 @@
    "avatar": "https://yt3.ggpht.com/OGd2zBjnHYjUTNVl9muwTpTstx6eqP2bYph56m19j2FCg410A3C6Cvjwg03GALokcyzrz7571w=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 56,
    "lang_meta": "en",
-   "lang_detect": "es"
+   "lang_detect": "es",
+   "short": true
   },
   {
    "id": "So3jrllM0YI",
@@ -5086,7 +5194,8 @@
    "avatar": "https://yt3.ggpht.com/kxtfW_LoxVfsi7r7bOfOkfbrvDhkkSxB7wD6esecS14VPbhyhurbi1psiO7ObeJDQR0H2Lw97g=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 84,
    "lang_meta": "pt",
-   "lang_detect": "pt"
+   "lang_detect": "pt",
+   "short": true
   },
   {
    "id": "TAARBiSI8pA",
@@ -5240,7 +5349,8 @@
    "avatar": "https://yt3.ggpht.com/uR0XpkltFuGkoICeucYldqc_XcOka1N82g-VM-EXEmo8sGyyjgXMHEgNhuWvSS9-pq8MbAPZHw=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 64,
    "lang_meta": "en",
-   "lang_detect": "en"
+   "lang_detect": "en",
+   "short": true
   },
   {
    "id": "TUYOxYNx4uI",
@@ -5279,7 +5389,8 @@
    "avatar": "https://yt3.ggpht.com/qyCoqOaYfHaAvxkz8X1HTqiG5mnoFcztCgU2B1970lZRvfYC6rvH7qtuo0P5Ml3y1yTkPFd8jw=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 39,
    "lang_meta": "pt",
-   "lang_detect": "pt"
+   "lang_detect": "pt",
+   "short": true
   },
   {
    "id": "TV_2lDui0-k",
@@ -5313,7 +5424,8 @@
    "avatar": "https://yt3.ggpht.com/xsdani_Ut3WdHQTfDEvt8O66vuR6XuBR-CGh23Di-qyVj7I2JVCZ5hfl5c8pazZ_Rx773mVhVio=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 29,
    "lang_meta": "en",
-   "lang_detect": "af"
+   "lang_detect": "af",
+   "short": true
   },
   {
    "id": "TXbkleJSKTc",
@@ -5368,7 +5480,8 @@
    "avatar": "https://yt3.ggpht.com/Ln8nD3W5SOnS8EjQzjuFmly26iosAaQvIN115DLhcUbcGWNZhgJnxdnWM76V80dhyI-tli3aSQ=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 126,
    "lang_meta": "en",
-   "lang_detect": "en"
+   "lang_detect": "en",
+   "short": false
   },
   {
    "id": "Ta_YerK07t0",
@@ -5407,7 +5520,8 @@
    "avatar": "https://yt3.ggpht.com/df--SEP5T_uWmyiA4YPxQDXGvORjNL5SdW888WKOXKzkHvWK_nHgFW6GD6Dynj3ziH21oF49yA=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 222,
    "lang_meta": "en",
-   "lang_detect": "en"
+   "lang_detect": "en",
+   "short": false
   },
   {
    "id": "TeutonqETPU",
@@ -5441,7 +5555,8 @@
    "avatar": "https://yt3.ggpht.com/zTtQA0oEAs3ub-vL13I_WRtLS_AxtGHBnUEiV5AyUlQU4Oktk6GcoAa0LodK6Gb7Dt2MLnCXQQ=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 57,
    "lang_meta": "en",
-   "lang_detect": "en"
+   "lang_detect": "en",
+   "short": true
   },
   {
    "id": "TuoODqrtk1M",
@@ -5485,7 +5600,8 @@
    "avatar": "https://yt3.ggpht.com/e9a4_dnhf7sFgFWAzgPnLAZWY7MPLQ3dYWVYXqQ8DaZX_AQrLvvgyDvxhu9tdDs1hFSpt5EqMJ4=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 93,
    "lang_meta": "en",
-   "lang_detect": "en"
+   "lang_detect": "en",
+   "short": true
   },
   {
    "id": "U5S9hTiYMOQ",
@@ -5550,7 +5666,8 @@
    "avatar": "https://yt3.ggpht.com/uIbxaBqVxquIjNljX4Ig4yRFaLH2VVj0VgoWkhZXmST8xFcQ5TU_qHFOYKjw9nmNYmnuVULe=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 188,
    "lang_meta": "en",
-   "lang_detect": "en"
+   "lang_detect": "en",
+   "short": true
   },
   {
    "id": "UTaebtP9kEo",
@@ -5599,7 +5716,8 @@
    "avatar": "https://yt3.ggpht.com/-llK4fRmgnvdDR3-l9ITuZNUUuaX9nhY_v575ThCweAeuan-Me_1CD26Ufm2r3LM_K8LQgwU2A=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 37,
    "lang_meta": "pt",
-   "lang_detect": "pt"
+   "lang_detect": "pt",
+   "short": false
   },
   {
    "id": "UXA3YldkBzM",
@@ -5633,7 +5751,8 @@
    "avatar": "https://yt3.ggpht.com/x1pbUFQzWDmQhAoN0a_3dulBHUsaLwMNfNISVXpi5qFUdpOlTXkHlifgXIJ_2EgJEmJINQEtpQ=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 422,
    "lang_meta": "en",
-   "lang_detect": "en"
+   "lang_detect": "en",
+   "short": false
   },
   {
    "id": "VAM5N0aVQBU",
@@ -5672,7 +5791,8 @@
    "avatar": "https://yt3.ggpht.com/p_RPS0ToGPC9XG_PDZdyjTjlh127iGM02xhcx_JcVNIjqMaGEy0hkSBNJhQGLoaDPyhutQqOeQ=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 710,
    "lang_meta": "en",
-   "lang_detect": "en"
+   "lang_detect": "en",
+   "short": true
   },
   {
    "id": "VefGrz_AkHs",
@@ -5706,7 +5826,8 @@
    "avatar": "https://yt3.ggpht.com/uy3C25sPeIpEqghzwbY-9GSeDN9-meokJKjrf8hYTGy8_1WHobJhhbhVWUHAT5EJiKYur3XooQ=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 31,
    "lang_meta": "en",
-   "lang_detect": "de"
+   "lang_detect": "de",
+   "short": true
   },
   {
    "id": "WFVFqmbjYRk",
@@ -5765,7 +5886,8 @@
    "avatar": "https://yt3.ggpht.com/Du8Y1EMLF1oYXlI33ATC7mHy2OxcCjkVIn4LUtXBObwSjwVX7OdvX3HB5WmAd13Uj4OPUm1hSg=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 19,
    "lang_meta": "es",
-   "lang_detect": "es"
+   "lang_detect": "es",
+   "short": true
   },
   {
    "id": "WWldO4_c3QI",
@@ -5799,7 +5921,8 @@
    "avatar": "https://yt3.ggpht.com/TVGRI26ltENvZyE0KKswlsAS1I1YlL9z-iv7z00R9SREacoGWhNpxu4g_mwIV6Y_MCY0HB1pGJ8=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 54,
    "lang_meta": "en",
-   "lang_detect": "en"
+   "lang_detect": "en",
+   "short": true
   },
   {
    "id": "WaAvHx4NZ_8",
@@ -5843,7 +5966,8 @@
    "avatar": "https://yt3.ggpht.com/OALIn7g8oxIxuCBjj3-V59UUNAN53taHvWMTJW9KHgr5lWoFZcquAJpGMEXm1mJa2y97pZu8oOY=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 2,
    "lang_meta": "es",
-   "lang_detect": "es"
+   "lang_detect": "es",
+   "short": false
   },
   {
    "id": "Wh5zgJRTcO4",
@@ -5877,7 +6001,8 @@
    "avatar": "https://yt3.ggpht.com/5b54zn0w14sCH97lC0GWWRrExPnyO4He77_dAxjF5G0_sUmWMqzgFkX1-HBy0fyod7evgqV6Ow=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 29,
    "lang_meta": "pt",
-   "lang_detect": "pt"
+   "lang_detect": "pt",
+   "short": true
   },
   {
    "id": "X5SkAHOc920",
@@ -5956,7 +6081,8 @@
    "avatar": "https://yt3.ggpht.com/cqOTNhWf8Yyb6F6O5VAJLD2Qc24m1RAa2WArxOOgCpWlkCrvET_sagypYD7Ocwws6NLW4DUf=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 61,
    "lang_meta": "en",
-   "lang_detect": "it"
+   "lang_detect": "it",
+   "short": true
   },
   {
    "id": "YKvzQO_ImX8",
@@ -5990,7 +6116,8 @@
    "avatar": "https://yt3.ggpht.com/3jzg93LtVBX2fAW_eDoOvnz33AEuZePpVV24Dyh4eXofji3kA5au2Do5g0frjskyD02PsYFP1Q=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 1053,
    "lang_meta": "it",
-   "lang_detect": "it"
+   "lang_detect": "it",
+   "short": true
   },
   {
    "id": "YLAWU6CNh2E",
@@ -6029,7 +6156,8 @@
    "avatar": "https://yt3.ggpht.com/Sl8SAz8rkjHpLkKXBtxAdL-LG65rvVMftK1BuUOFanjUyL4QI9abwmXWy7ZtLST2JriT2ZV4IQ=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 496,
    "lang_meta": "es",
-   "lang_detect": "es"
+   "lang_detect": "es",
+   "short": false
   },
   {
    "id": "YTmgk9GX0K0",
@@ -6084,7 +6212,8 @@
    "avatar": "https://yt3.ggpht.com/R2pAT55c8PbNiEY7HWczlSz35xFT8FCzBI72qps0UI6WHXW-MAKmYB-nz8IHs-Mq-G4Dn8egmW4=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 41,
    "lang_meta": "en",
-   "lang_detect": "en"
+   "lang_detect": "en",
+   "short": true
   },
   {
    "id": "YWGQew5229g",
@@ -6128,7 +6257,8 @@
    "avatar": "https://yt3.ggpht.com/VsReDVnzcSanhAELUHqlhsqt-tbBuy_JnyTATiFDC8wD5nxA2Zp6YDlqt29_RPre_ZzP5FeK=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 77,
    "lang_meta": "pt",
-   "lang_detect": "pt"
+   "lang_detect": "pt",
+   "short": true
   },
   {
    "id": "YeOyvob6Z2o",
@@ -6162,7 +6292,8 @@
    "avatar": "https://yt3.ggpht.com/yTIswrpwh1osKt1hspxkaMOFahUcPZaDgi7AfWY2S_IgwhkPLtwW1sDM3YN8WKdGl-KjUX9Rkq4=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 40,
    "lang_meta": "en",
-   "lang_detect": "pt"
+   "lang_detect": "pt",
+   "short": false
   },
   {
    "id": "YtnTVIvREl4",
@@ -6246,7 +6377,8 @@
    "avatar": "https://yt3.ggpht.com/T8PP20OTWR6TkVPnFOTeFmP1Ek4dN5xn07j9EXQwHR0eaHFaEA8QyMW1hKSMkc4PAHmWE6p-=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 61,
    "lang_meta": "it",
-   "lang_detect": "it"
+   "lang_detect": "it",
+   "short": true
   },
   {
    "id": "ZH57HMvBr3I",
@@ -6291,7 +6423,8 @@
    "avatar": "https://yt3.ggpht.com/nOcy-D5E9m1L0sn_VBow031lxTCHuPXMcdaCzB5-pjgXsIPLMtqK8DfQVEm14ZEVG-VMdF3CWA=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 37,
    "lang_meta": "it",
-   "lang_detect": "it"
+   "lang_detect": "it",
+   "short": true
   },
   {
    "id": "ZbnyuuilpTs",
@@ -6346,7 +6479,8 @@
    "avatar": "https://yt3.ggpht.com/mZlScuB5U4ILL12iRSYrjfBDl2kDozmMWVRiH887BAJUB9jeJbGuGtIzbF1v1rGkz_K3XoP2HBU=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 13,
    "lang_meta": "en",
-   "lang_detect": "en"
+   "lang_detect": "en",
+   "short": true
   },
   {
    "id": "ZboK63i5ji4",
@@ -6385,7 +6519,8 @@
    "avatar": "https://yt3.ggpht.com/FWNbsrU6RhpsQHhyZTjlCNZbYc1LER79vjoh5x78FnfQdIZrHUOQHOa-LZB69KEI33FZNnIOSCw=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 15,
    "lang_meta": "pt",
-   "lang_detect": "pt"
+   "lang_detect": "pt",
+   "short": true
   },
   {
    "id": "Zeg5TIy57Wg",
@@ -6431,7 +6566,8 @@
    "avatar": "https://yt3.ggpht.com/Xm24ABZEubgveA0iYluMksjXI6hSCIcG-I-QFZUeNvCIQdi6GWnaLrLw0ueHQq_OBEkdR09RRA=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 11,
    "lang_meta": "en",
-   "lang_detect": "en"
+   "lang_detect": "en",
+   "short": true
   },
   {
    "id": "ZooeJrbD28U",
@@ -6470,7 +6606,8 @@
    "avatar": "https://yt3.ggpht.com/iQrEYqB7qaknbg35nAPf9yHYoXJyc-x-5nEdd9bUWh5DzjXGxVjjSMk6cy55sSeMexcqJE-LOIM=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 449,
    "lang_meta": "en",
-   "lang_detect": "en"
+   "lang_detect": "en",
+   "short": true
   },
   {
    "id": "Zvpp3C5NYi4",
@@ -6504,7 +6641,8 @@
    "avatar": "https://yt3.ggpht.com/qNd272TsIiRNs05eIOrE_P1L6SgboeaRjQ8VL0GAf3Thh92orjqejbEhsNmjtbvMqSZDoNfAVg=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 242,
    "lang_meta": "id",
-   "lang_detect": "id"
+   "lang_detect": "id",
+   "short": true
   },
   {
    "id": "_YsD38OGfNM",
@@ -6538,7 +6676,8 @@
    "avatar": "https://yt3.ggpht.com/-e7hOpmn5tC22ElCg1gvit0OAj2zpY9wr0k_mWOgIwOqkNtHfACXamBHlRwRuQzbefESa-5K0Q=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 552,
    "lang_meta": "vi",
-   "lang_detect": "it"
+   "lang_detect": "it",
+   "short": true
   },
   {
    "id": "_fDIXRr0_PE",
@@ -6572,7 +6711,8 @@
    "avatar": "https://yt3.ggpht.com/wYpRH26VlC0ZPX1W1JL4yjZF2Zyv50PNf_ZmstX1P9SGfoOR1uzcxfYDyerQBZg6CwunQOHegxY=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 442,
    "lang_meta": "pt",
-   "lang_detect": "pt"
+   "lang_detect": "pt",
+   "short": true
   },
   {
    "id": "a3B8PoEzlV0",
@@ -6606,7 +6746,8 @@
    "avatar": "https://yt3.ggpht.com/CJtZdGEFcSPdih0sK7hGMPJ7AwHkra0OUBnyUmGP9f82Utqu-khYp-VGuadjPg_rQgVxL0tw=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 19,
    "lang_meta": "en",
-   "lang_detect": "en"
+   "lang_detect": "en",
+   "short": true
   },
   {
    "id": "aB0CbsWv1YE",
@@ -6640,7 +6781,8 @@
    "avatar": "https://yt3.ggpht.com/HYn5mDkgtpqFtwWlAFIFr8yssgaGN5ys8VxQxwvrbLAuN2lVCODdRnO7w9fMxGh1oZ7-5Drd=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 84,
    "lang_meta": "es",
-   "lang_detect": "es"
+   "lang_detect": "es",
+   "short": false
   },
   {
    "id": "ahCQT11fSes",
@@ -6679,7 +6821,8 @@
    "avatar": "https://yt3.ggpht.com/xFkY0tzDbRcjMoz-b1h7VhGX0ZoMYiWl2m5v7qHPKdCRwkvW2P7iuZtqK6ln2rJLw1-F1nVW95E=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 139,
    "lang_meta": "pt",
-   "lang_detect": "pt"
+   "lang_detect": "pt",
+   "short": true
   },
   {
    "id": "b6Hg3d00KzQ",
@@ -6713,7 +6856,8 @@
    "avatar": "https://yt3.ggpht.com/DgeZz-X1P0HJxUJBZBxXDIgH0mPjNqiRAIXFPWDGBKow-U_FPHjHQlLWQCDLflW1ZDvSU565UwU=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 1123,
    "lang_meta": "es",
-   "lang_detect": "es"
+   "lang_detect": "es",
+   "short": true
   },
   {
    "id": "bE3OdsJO7JY",
@@ -6771,7 +6915,8 @@
    "avatar": "https://yt3.ggpht.com/OGd2zBjnHYjUTNVl9muwTpTstx6eqP2bYph56m19j2FCg410A3C6Cvjwg03GALokcyzrz7571w=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 56,
    "lang_meta": "pt",
-   "lang_detect": "pt"
+   "lang_detect": "pt",
+   "short": true
   },
   {
    "id": "bH78qfpbi74",
@@ -6830,7 +6975,8 @@
    "avatar": "https://yt3.ggpht.com/rjcNrsauUuQSoOTMThy2zScMkeJQwEAEg2K8lbYZzD3KcGSEf_DAoiwckIbxgy1po0w1_aQQ=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 167,
    "lang_meta": "en",
-   "lang_detect": "en"
+   "lang_detect": "en",
+   "short": true
   },
   {
    "id": "bfh0t_b1PCs",
@@ -6864,7 +7010,8 @@
    "avatar": "https://yt3.ggpht.com/7cXVThDkgZ8Zdx3cfT97ibMQia-AOuf9_pu2PX8rncehJJ8ZdkoU7ApltCUD5e5bw442-nZMNw=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 219,
    "lang_meta": "en",
-   "lang_detect": "en"
+   "lang_detect": "en",
+   "short": true
   },
   {
    "id": "bz6WEaechUg",
@@ -6898,7 +7045,8 @@
    "avatar": "https://yt3.ggpht.com/R5lvaX0adiied-yn5n0VjxhGo39RfmOPbMRSIUgXrZTfRUrYn9CasdL1Jm24fUpkOY_VTE3ctw=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 20,
    "lang_meta": "en",
-   "lang_detect": "en"
+   "lang_detect": "en",
+   "short": true
   },
   {
    "id": "c6PrS66UR3I",
@@ -6937,7 +7085,8 @@
    "avatar": "https://yt3.ggpht.com/A7GwlGSpfVfFhC-S0SiUsKJUcQdjethJvQnAkPH7EqeI5gpd-ZRwy39QTHhgB_R1qO0WUiz8ew=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 43,
    "lang_meta": "en",
-   "lang_detect": "en"
+   "lang_detect": "en",
+   "short": false
   },
   {
    "id": "cJRTFQ5Z4bc",
@@ -6971,7 +7120,8 @@
    "avatar": "https://yt3.ggpht.com/SaepyyLqwPfJ-11kzTuvzjy5uFWGCJ1VlD7Ie3Nj4Udnp2AprBxQeS2x8gZ6jwl1MPRhSSPpqA=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 40,
    "lang_meta": "en",
-   "lang_detect": "en"
+   "lang_detect": "en",
+   "short": true
   },
   {
    "id": "cUdX7KBT6Ps",
@@ -7035,7 +7185,8 @@
    "avatar": "https://yt3.ggpht.com/JRgqOPLmDqXR-6mfrjNAZj1wRVrZv_D0RkvC4SxPz7mtusYgq5gnyD3nBcW9Tq7FZ7aOMtNFMw=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 258,
    "lang_meta": "pt",
-   "lang_detect": "pt"
+   "lang_detect": "pt",
+   "short": true
   },
   {
    "id": "cVmLf0yJfhA",
@@ -7069,7 +7220,8 @@
    "avatar": "https://yt3.ggpht.com/ZE38EqyZsMOcvlBdD1wmDTRmBsnZMnnE8qc2aHjYQBMOwIZI6utbm2PdIbgXD2h4MZQW2CLYtg=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 33,
    "lang_meta": "en",
-   "lang_detect": "en"
+   "lang_detect": "en",
+   "short": true
   },
   {
    "id": "ca6snxySKX0",
@@ -7118,7 +7270,8 @@
    "avatar": "https://yt3.ggpht.com/cSlrAJFbyjqTJPiSk3-YPnF7-j6zklk7EZVWuqco7bB4GBXeAgcDOrqqM2wqNVmgnYeMrW12D9c=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 55,
    "lang_meta": "en",
-   "lang_detect": "en"
+   "lang_detect": "en",
+   "short": true
   },
   {
    "id": "dTXa06Rud-I",
@@ -7152,7 +7305,8 @@
    "avatar": "https://yt3.ggpht.com/2fMAmtBDKL0j9XwjUb0wrDCZsoS-WFsYC5I08u8AGEONeSnveYFxFJ8uUt_2VsEaHL2zD-NHjw=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 239,
    "lang_meta": "pt",
-   "lang_detect": "pt"
+   "lang_detect": "pt",
+   "short": true
   },
   {
    "id": "doLkBfv8nKY",
@@ -7212,7 +7366,8 @@
    "avatar": "https://yt3.ggpht.com/MkETbU-S0NENWEWWAXZwChj0X0cba4Q2wPwlEBXtlXPdhiXZ6_o_yXNC01dGOGWP7Aw1DEjIsQ=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 340,
    "lang_meta": "en",
-   "lang_detect": "en"
+   "lang_detect": "en",
+   "short": false
   },
   {
    "id": "dozW8yZ3Ae4",
@@ -7271,7 +7426,8 @@
    "avatar": "https://yt3.ggpht.com/4PT7dyFFlvMeoxsqsuhSaBSf7mzVxva2IIJdTefm9X7LO8GxBjNMFC9JR9Vw-ZztykFmI1LsQw=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 49,
    "lang_meta": "hi",
-   "lang_detect": "en"
+   "lang_detect": "en",
+   "short": true
   },
   {
    "id": "e499L3ZXY6Q",
@@ -7305,7 +7461,8 @@
    "avatar": "https://yt3.ggpht.com/pdJb-lvx1ATzbVGMcA2vAFudhZTKiath1pwneeNzHE_zG5RxCfeFzFkkdrQbVwnpPeaJP-f9=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 64,
    "lang_meta": "en",
-   "lang_detect": "en"
+   "lang_detect": "en",
+   "short": false
   },
   {
    "id": "e4aA2AmgjDk",
@@ -7344,7 +7501,8 @@
    "avatar": "https://yt3.ggpht.com/UdveQXbHVb2tKB5eGzeC02SjxUAVWRNmSCueww-brgKEAEtSes-KzFjNNrqMOV3wjeTdndOw=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 354,
    "lang_meta": "fr",
-   "lang_detect": "fr"
+   "lang_detect": "fr",
+   "short": true
   },
   {
    "id": "eJFOcU-1Oo8",
@@ -7378,7 +7536,8 @@
    "avatar": "https://yt3.ggpht.com/sES9k5eZzMKgYlgW2z4SieUf7_k29kuqq-JlbmBsLwnqzBVERZzXAih44_M0txaZfh8os54-=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 61,
    "lang_meta": "en",
-   "lang_detect": "en"
+   "lang_detect": "en",
+   "short": true
   },
   {
    "id": "eX8G9R8nlxk",
@@ -7419,7 +7578,8 @@
    "avatar": "https://yt3.ggpht.com/HgMrqoUe3RJaZIOb5Ncdzb8U6lUT2Sz9sYBiOpIBvLrx4aBrQfHutcXGN0Y96sdFgd0xUb46u7M=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 3,
    "lang_meta": "fr",
-   "lang_detect": "fr"
+   "lang_detect": "fr",
+   "short": false
   },
   {
    "id": "fFOvDELCSCg",
@@ -7463,7 +7623,8 @@
    "avatar": "https://yt3.ggpht.com/nmHlvW198yCFaQff3zna1U5kBFS1VUGcrbQCpqOOTsERNBlaI2Al7NvvXMLpKdD-wqIa-n6V=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 56,
    "lang_meta": "ar",
-   "lang_detect": "ar"
+   "lang_detect": "ar",
+   "short": true
   },
   {
    "id": "fHVpdVgKhKo",
@@ -7497,7 +7658,8 @@
    "avatar": "https://yt3.ggpht.com/viK5ScGwJvHfLxJHimqgIU6V9Fv3YdO3CXtIvEll_2ZIhuPp_bAIlABlxymU_j5nPwCickLG=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 155,
    "lang_meta": "en",
-   "lang_detect": "en"
+   "lang_detect": "en",
+   "short": true
   },
   {
    "id": "fJQ8e5e-PCM",
@@ -7531,7 +7693,8 @@
    "avatar": "https://yt3.ggpht.com/3vkcQqCIX1Q5xdljpdlVFHMkqhkbXsei10cxq0rXgU8hZIgaY-NI3JER0AYHrbm6VIiGcOQ5=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 151,
    "lang_meta": "en",
-   "lang_detect": "en"
+   "lang_detect": "en",
+   "short": true
   },
   {
    "id": "fc_Wo_iCQn8",
@@ -7565,7 +7728,8 @@
    "avatar": "https://yt3.ggpht.com/4n9M-Jn7SJ4QTn4SGn1DZ5kktrbHFqTjwPoTWlGNj0mKBOSlAd48d7kTGoDx6p9tWW7cMQvp=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 1064,
    "lang_meta": "es",
-   "lang_detect": "es"
+   "lang_detect": "es",
+   "short": true
   },
   {
    "id": "fwbN8sscs20",
@@ -7599,7 +7763,8 @@
    "avatar": "https://yt3.ggpht.com/OVFvpOweXD43nb7fLi-KRvPM3kzHVPnTXlFoGC5MKThcQI9G2yl8qgZYFWbNsvTTnv_X_Kv6Qw=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 31,
    "lang_meta": "en",
-   "lang_detect": "en"
+   "lang_detect": "en",
+   "short": true
   },
   {
    "id": "gAi-OMXxvNQ",
@@ -7643,7 +7808,8 @@
    "avatar": "https://yt3.ggpht.com/ljr0Sz3iFoiO5gqYVow7fAolyOhixYLB6Pn8VBwUvehhL1O47nMVD_qfuwiGVjK-kRUCPlN41Q=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 98,
    "lang_meta": "it",
-   "lang_detect": "it"
+   "lang_detect": "it",
+   "short": true
   },
   {
    "id": "gBF3-JcV-Oo",
@@ -7690,7 +7856,8 @@
    "avatar": "https://yt3.ggpht.com/1Gx66pYBhKlfd0FPUpRL03G5VfAkVPpPcTZWj_WfeALwxdZRytd8KZM6jahJPDyyAPz1pp9P=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 59,
    "lang_meta": "en",
-   "lang_detect": "en"
+   "lang_detect": "en",
+   "short": true
   },
   {
    "id": "gPYMmDiI0Hc",
@@ -7724,7 +7891,8 @@
    "avatar": "https://yt3.ggpht.com/yTIswrpwh1osKt1hspxkaMOFahUcPZaDgi7AfWY2S_IgwhkPLtwW1sDM3YN8WKdGl-KjUX9Rkq4=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 40,
    "lang_meta": "en",
-   "lang_detect": "pt"
+   "lang_detect": "pt",
+   "short": false
   },
   {
    "id": "gg-JYu5Ii5c",
@@ -7758,7 +7926,8 @@
    "avatar": "https://yt3.ggpht.com/e8ooDinA0REZnFt7uT11YBV7xndW6W-Guy0FqIniRLSGU0oAr0TIzeRLFaD9tqz-xa6RRy2q9A=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 35,
    "lang_meta": "en",
-   "lang_detect": "en"
+   "lang_detect": "en",
+   "short": true
   },
   {
    "id": "h7s0B5BQg0U",
@@ -7797,7 +7966,8 @@
    "avatar": "https://yt3.ggpht.com/hVvvfu6X3a9v8IilCQxrH8a61zDc8iumlfRpqDeCkhgsTRGxOKFuFMnk3N-0ZyJdU6ipuFdE=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 35,
    "lang_meta": "en",
-   "lang_detect": "en"
+   "lang_detect": "en",
+   "short": true
   },
   {
    "id": "hLQ8sh-zeHw",
@@ -7856,7 +8026,8 @@
    "avatar": "https://yt3.ggpht.com/TClNneet7pxtAWyc2B7ztKvvDll0Z7NDvFzhAGyY3F-lEomHrcNtPtphEepcHyKmf17-iWdlww=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 47,
    "lang_meta": "en",
-   "lang_detect": "en"
+   "lang_detect": "en",
+   "short": true
   },
   {
    "id": "hdz1FS7uMJY",
@@ -7924,7 +8095,8 @@
    "avatar": "https://yt3.ggpht.com/br22BN317-g91LOgGNp3PSaRMlaqDds1grdbRG-BbuBmOknGU0kHwWFK6sEJxPArjyhvIymV=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 219,
    "lang_meta": "en",
-   "lang_detect": "en"
+   "lang_detect": "en",
+   "short": true
   },
   {
    "id": "hiOEu82sYhc",
@@ -7958,7 +8130,8 @@
    "avatar": "https://yt3.ggpht.com/zI4e34RySyKPATR_G7eDLlddpDia-xBJ6Hf4n1TgXmb_Tf7Cjbs69eB_ROuhnRtgZKwr-bkcdg=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 33,
    "lang_meta": "en",
-   "lang_detect": "en"
+   "lang_detect": "en",
+   "short": true
   },
   {
    "id": "iRuekibCB2c",
@@ -8012,7 +8185,8 @@
    "avatar": "https://yt3.ggpht.com/mZlScuB5U4ILL12iRSYrjfBDl2kDozmMWVRiH887BAJUB9jeJbGuGtIzbF1v1rGkz_K3XoP2HBU=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 13,
    "lang_meta": "en",
-   "lang_detect": "en"
+   "lang_detect": "en",
+   "short": true
   },
   {
    "id": "iSUzdOQUeSk",
@@ -8046,7 +8220,8 @@
    "avatar": "https://yt3.ggpht.com/bg9Dtb9vQOKJj8lSSKhVh75kCmRpeGl9jfPtkxpuhvIZDHFdWihXsanrsXS32dI4epWhUhhb=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 80,
    "lang_meta": "en",
-   "lang_detect": "en"
+   "lang_detect": "en",
+   "short": false
   },
   {
    "id": "jNeyp7g0mdc",
@@ -8080,7 +8255,8 @@
    "avatar": "https://yt3.ggpht.com/fkZA3ioT1ZDYzuZYmcQ4j2SLy4xIhPxAP0QZ4gpJxSM5Ml0bf4nVmSHmY-PBfs1Xvwu-n4XAMw=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 36,
    "lang_meta": "en",
-   "lang_detect": "en"
+   "lang_detect": "en",
+   "short": true
   },
   {
    "id": "jUw8T3AhTsA",
@@ -8125,7 +8301,8 @@
    "avatar": "https://yt3.ggpht.com/0-GX2r8BDvVOhF9xWqG5hIMKJ8_Ipe0g_G9_7oOS7qD5gLYWmAjh6hVIIwEE7z7v32RKaBak=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 10,
    "lang_meta": "en",
-   "lang_detect": "ca"
+   "lang_detect": "ca",
+   "short": true
   },
   {
    "id": "k4ABZFpgpdk",
@@ -8159,7 +8336,8 @@
    "avatar": "https://yt3.ggpht.com/zI4e34RySyKPATR_G7eDLlddpDia-xBJ6Hf4n1TgXmb_Tf7Cjbs69eB_ROuhnRtgZKwr-bkcdg=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 33,
    "lang_meta": "en",
-   "lang_detect": "en"
+   "lang_detect": "en",
+   "short": true
   },
   {
    "id": "kKpqWgrXSDI",
@@ -8193,7 +8371,8 @@
    "avatar": "https://yt3.ggpht.com/YBV1eCfBz9-5HKdvdNBH_8PPscJpLfpDfZhlcivywicZwnjFpHgDgNMcvlkMQsKqGHzz2MnOgjk=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 74,
    "lang_meta": "en",
-   "lang_detect": "en"
+   "lang_detect": "en",
+   "short": true
   },
   {
    "id": "kYHcZZm75z4",
@@ -8227,7 +8406,8 @@
    "avatar": "https://yt3.ggpht.com/U4OngCV0knI4wE81DK_6lN2uABBc0W_zC2ccwacdbjEQZLdd0HkWUJtRbufSoTsfnbDHu18e9lw=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 331,
    "lang_meta": "tr",
-   "lang_detect": "tr"
+   "lang_detect": "tr",
+   "short": true
   },
   {
    "id": "khJPWYtmLG4",
@@ -8282,7 +8462,8 @@
    "avatar": "https://yt3.ggpht.com/qIPdbxchXgwoJFUtqphcNCPkFhL5aj1zvXOjCK9p_FLQ4tvl6FhOwn4J7sfcjgIyh98jLf-tEaE=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 10,
    "lang_meta": "ar",
-   "lang_detect": "ar"
+   "lang_detect": "ar",
+   "short": false
   },
   {
    "id": "kuyH3oJo5O8",
@@ -8331,7 +8512,8 @@
    "avatar": "https://yt3.ggpht.com/e9a4_dnhf7sFgFWAzgPnLAZWY7MPLQ3dYWVYXqQ8DaZX_AQrLvvgyDvxhu9tdDs1hFSpt5EqMJ4=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 93,
    "lang_meta": "fr",
-   "lang_detect": "fr"
+   "lang_detect": "fr",
+   "short": true
   },
   {
    "id": "kziuvwKLOkc",
@@ -8386,7 +8568,8 @@
    "avatar": "https://yt3.ggpht.com/ZF0JaJxhi9EqrcanAfSkbksp_O3znsyJx3BtnMvOeV9i7pZBC-VdJ9-F_B1kwqI3wUEiVPCkFXE=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 88,
    "lang_meta": "en",
-   "lang_detect": "en"
+   "lang_detect": "en",
+   "short": true
   },
   {
    "id": "l2BEZrk0Mec",
@@ -8420,7 +8603,8 @@
    "avatar": "https://yt3.ggpht.com/HVj5YwZEmNHu-zYvO93IFXy8us5XTeMF4WiWGXoNio6A7FgaB2PpUVwEOQRdQAg4dG_3TC84fg=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 36,
    "lang_meta": "es",
-   "lang_detect": "et"
+   "lang_detect": "et",
+   "short": true
   },
   {
    "id": "l9x31F3yiEg",
@@ -8534,7 +8718,8 @@
    "avatar": "https://yt3.ggpht.com/YH8aB6aeo_Y-I5i_w6i-D9iQ4WkpBdRBiMJSpB-bNx7MLZgQsvz-671Gss1GsnTZY2XxOpzE=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 13,
    "lang_meta": "es",
-   "lang_detect": "es"
+   "lang_detect": "es",
+   "short": false
   },
   {
    "id": "lD6qFfPyJiA",
@@ -8589,7 +8774,8 @@
    "avatar": "https://yt3.ggpht.com/mvdyICLfcu3avF3QqLXHPGSOW9qKFzd_Ag1v6g1cEbU7ysNN5ffK0T2ldG4hkARYz49BtIRzp0k=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 65,
    "lang_meta": "pt",
-   "lang_detect": "pt"
+   "lang_detect": "pt",
+   "short": false
   },
   {
    "id": "lHubYuZLsoc",
@@ -8623,7 +8809,8 @@
    "avatar": "https://yt3.ggpht.com/sFG6jPJ3IMLmpyEe5oqVDzu8bX2HYDCQ70im3pQWnM4qcAIBFdIfCDsvjNDqchUqHUNCJ-vS9NE=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 286,
    "lang_meta": "zh",
-   "lang_detect": "af"
+   "lang_detect": "af",
+   "short": true
   },
   {
    "id": "laxjh587_BA",
@@ -8657,7 +8844,8 @@
    "avatar": "https://yt3.ggpht.com/3vkcQqCIX1Q5xdljpdlVFHMkqhkbXsei10cxq0rXgU8hZIgaY-NI3JER0AYHrbm6VIiGcOQ5=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 151,
    "lang_meta": "en",
-   "lang_detect": "en"
+   "lang_detect": "en",
+   "short": true
   },
   {
    "id": "llCCSjLVqJw",
@@ -8691,7 +8879,8 @@
    "avatar": "https://yt3.ggpht.com/RkfVvWu5yrTVBZJ7x3_sNN_SzfJfnIk7yB6JVonewxr_zUOi6YwFOo4kRlG5QYRYY03CrrQghg=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 10,
    "lang_meta": "fr",
-   "lang_detect": "en"
+   "lang_detect": "en",
+   "short": true
   },
   {
    "id": "lra0snDGRuM",
@@ -8725,7 +8914,8 @@
    "avatar": "https://yt3.ggpht.com/V3xDCBDJRucmdIHDuFOG0xsJnmPKz48s5TBNayYfY2fdYcXVtM1UcENZp9H91r3mNduk0ujsV4M=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 12,
    "lang_meta": "en",
-   "lang_detect": "en"
+   "lang_detect": "en",
+   "short": true
   },
   {
    "id": "lxiKl8xDsmE",
@@ -8759,7 +8949,8 @@
    "avatar": "https://yt3.ggpht.com/AD0_JhZtMerofdDDaE15Xi3COEZggclMduQ5VbEBp0WKDpi_WWiNEg1Pr7Brq-xcqNZ4UOUCVw=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 104,
    "lang_meta": "fr",
-   "lang_detect": "fr"
+   "lang_detect": "fr",
+   "short": true
   },
   {
    "id": "n06uduWCveM",
@@ -8793,7 +8984,8 @@
    "avatar": "https://yt3.ggpht.com/z90uc3dma9JTQPh8ZyfZT5zpy4bu0k7fUvs-yDD-xzF3S4QyrOvilefKlJ6WmpFj2ZrEVEqvaQ=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 9,
    "lang_meta": "es",
-   "lang_detect": "es"
+   "lang_detect": "es",
+   "short": true
   },
   {
    "id": "n4AHi0U6knA",
@@ -8827,7 +9019,8 @@
    "avatar": "https://yt3.ggpht.com/SVbaCe2hXc7psIAzpV0Ii4SkyGJSOpGo16Un7DCuxHxuSiqJSQChlbOp9IkU9O55LT2Mv1Ku=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 22,
    "lang_meta": "es",
-   "lang_detect": "ca"
+   "lang_detect": "ca",
+   "short": true
   },
   {
    "id": "n4yuhOPDaoY",
@@ -8861,7 +9054,8 @@
    "avatar": "https://yt3.ggpht.com/WALe1tPMP5Sfyl1YYcrhyaJ8-5r0Nk6klTK4DyRJBTqA0Cl0ifPPSXs8oCWWCDKuQQm-tCID=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 70,
    "lang_meta": "en",
-   "lang_detect": "en"
+   "lang_detect": "en",
+   "short": false
   },
   {
    "id": "n6BtzAAraIY",
@@ -8895,7 +9089,8 @@
    "avatar": "https://yt3.ggpht.com/ZE38EqyZsMOcvlBdD1wmDTRmBsnZMnnE8qc2aHjYQBMOwIZI6utbm2PdIbgXD2h4MZQW2CLYtg=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 33,
    "lang_meta": "en",
-   "lang_detect": "en"
+   "lang_detect": "en",
+   "short": true
   },
   {
    "id": "nMLAl-fyJM8",
@@ -8929,7 +9124,8 @@
    "avatar": "https://yt3.ggpht.com/ZqqA5iFE4YoywiroPRz_9jOz5P0pleWz4ACFkhR1yDLhZnFPNt6BnAjEg5aWQJr3a43Gz2mIyss=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 42,
    "lang_meta": "pt",
-   "lang_detect": "pt"
+   "lang_detect": "pt",
+   "short": true
   },
   {
    "id": "naIA1fJ0wuI",
@@ -8968,7 +9164,8 @@
    "avatar": "https://yt3.ggpht.com/h-NS08MINk2Z_gCAHXhmihJSUPk7M7sq2yE2ZGUEjmhxKzqiBRvx_oa-UmqYGFsbKg7cR9gxJg=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 268,
    "lang_meta": "pt",
-   "lang_detect": "pt"
+   "lang_detect": "pt",
+   "short": false
   },
   {
    "id": "neIOqDgcqt0",
@@ -9012,7 +9209,8 @@
    "avatar": "https://yt3.ggpht.com/xEfHKdRDfhzBirW0jA6iq9tSP4o6Osnd7i_tNJFtBj_40_RqvM5tpexVxn5RKzo91_jXq4-_yd4=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 59,
    "lang_meta": "en",
-   "lang_detect": "en"
+   "lang_detect": "en",
+   "short": true
   },
   {
    "id": "oeryhGlpr6w",
@@ -9046,7 +9244,8 @@
    "avatar": "https://yt3.ggpht.com/XT6I61Wn6ItHorHB15TdRrVX2VQE2t49qE7HSRKMJkeTGDPP3PHxfBGk-YVtAb0Fh1pl9G_n=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 172,
    "lang_meta": "en",
-   "lang_detect": "pt"
+   "lang_detect": "pt",
+   "short": true
   },
   {
    "id": "p6lqr1VwW6Q",
@@ -9101,7 +9300,8 @@
    "avatar": "https://yt3.ggpht.com/vr1ztMYuwdZrYv6sX-DbbEhTrWDBm6tBHdvNylStlU7Hr3Kg2DEp52Kq7O0dNBoWK7456oMnQA=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 112,
    "lang_meta": "en",
-   "lang_detect": "en"
+   "lang_detect": "en",
+   "short": true
   },
   {
    "id": "pTntWtnQJd0",
@@ -9135,7 +9335,8 @@
    "avatar": "https://yt3.ggpht.com/mTqMd3sCVtxsy7g2lX_BpKfSwjfUZRZu76FOS67gs6w5G0N6zS6PtG2eDdCloRnuaXD2kUmAFg=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 195,
    "lang_meta": "en",
-   "lang_detect": "en"
+   "lang_detect": "en",
+   "short": true
   },
   {
    "id": "pWj2vKz0h9A",
@@ -9184,7 +9385,8 @@
    "avatar": "https://yt3.ggpht.com/coL5dMUSzVKddKo9EeJqssG6JvZZfCxmSO8prLeS2gXl1cWDMM0Cw1uTkKkBjrLk-Tk56Xs-_3k=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 26,
    "lang_meta": "en",
-   "lang_detect": "en"
+   "lang_detect": "en",
+   "short": false
   },
   {
    "id": "pxDOVdfoqiU",
@@ -9218,7 +9420,8 @@
    "avatar": "https://yt3.ggpht.com/no2DtI7y4fjxC7qSNlgtXZEwEISDgYArklIWK7pguscjrQVwzzszJxLqwq-omywNjozCxoqo=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 460,
    "lang_meta": "fr",
-   "lang_detect": "fr"
+   "lang_detect": "fr",
+   "short": true
   },
   {
    "id": "q0uR5kcG5Ao",
@@ -9252,7 +9455,8 @@
    "avatar": "https://yt3.ggpht.com/xI0bSvmIWQSB9Y-MMz1d0kD-IFZyJnMIXke1D3dbak38Aombu9nJhLrS3exuTyfVottu9iTi=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 34,
    "lang_meta": "id",
-   "lang_detect": "id"
+   "lang_detect": "id",
+   "short": true
   },
   {
    "id": "qKrqmdtaRF0",
@@ -9332,7 +9536,8 @@
    "avatar": "https://yt3.ggpht.com/1yCDnSybomRRSG7Bfl59kRTOEYbbZltNmClrRF0O-w5XyHprcvLWykkk9pOHoDpDCfQWR9dsFg=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 234,
    "lang_meta": "en",
-   "lang_detect": "en"
+   "lang_detect": "en",
+   "short": true
   },
   {
    "id": "rFOXB640pLs",
@@ -9377,7 +9582,8 @@
    "avatar": "https://yt3.ggpht.com/6ajS5Qy9ul6k87l11cCmuRxiYXSYYc85HCSU2zmhgDI1xsznynQ_Vst25gLWkqMVxL4zbMQzOA=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 73,
    "lang_meta": "en",
-   "lang_detect": "en"
+   "lang_detect": "en",
+   "short": true
   },
   {
    "id": "rIxe6EQ7R6g",
@@ -9411,7 +9617,8 @@
    "avatar": "https://yt3.ggpht.com/7k1JsiIkd3JHpULJIynFGLGW8rh5l1CJZoyzyAiUHRxREFvnJpoIAjmyvxFTO9D--3V-mKbf7As=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 119,
    "lang_meta": "en",
-   "lang_detect": "en"
+   "lang_detect": "en",
+   "short": true
   },
   {
    "id": "rqxQp8mumgM",
@@ -9445,7 +9652,8 @@
    "avatar": "https://yt3.ggpht.com/zQFrPMpmZuIkSYAH96zG679CD0vvRUC7wV1wTqEcez8eRcaaaT_DBpSqffkFkek2Np0ReradwA=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 28,
    "lang_meta": "pt",
-   "lang_detect": "pt"
+   "lang_detect": "pt",
+   "short": false
   },
   {
    "id": "ruZsp8tB1_s",
@@ -9479,7 +9687,8 @@
    "avatar": "https://yt3.ggpht.com/z58Q24Bu_jPg9Ihzfhkh98UgW2Seh6yQjMQTytM4EzObCPZx_773Q9lyZuO42JQMEW7z7T5MYKQ=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 40,
    "lang_meta": "pt",
-   "lang_detect": "pt"
+   "lang_detect": "pt",
+   "short": true
   },
   {
    "id": "s5Fb0HvZVJc",
@@ -9534,7 +9743,8 @@
    "avatar": "https://yt3.ggpht.com/KeFy9xKymsvSx9l1w9xwEcd6kdzWeBYZw4jtc9zE7tNc8nO9hxUHNUEtGrbsksMuN-czb0Cy6kk=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 14,
    "lang_meta": "pt",
-   "lang_detect": "pt"
+   "lang_detect": "pt",
+   "short": false
   },
   {
    "id": "sy3ULJYdPC4",
@@ -9618,7 +9828,8 @@
    "avatar": "https://yt3.ggpht.com/hVvvfu6X3a9v8IilCQxrH8a61zDc8iumlfRpqDeCkhgsTRGxOKFuFMnk3N-0ZyJdU6ipuFdE=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 35,
    "lang_meta": "en",
-   "lang_detect": "en"
+   "lang_detect": "en",
+   "short": true
   },
   {
    "id": "taFpI4LWqCM",
@@ -9673,7 +9884,8 @@
    "avatar": "https://yt3.ggpht.com/kW7tBNujv8S9IsvUPu1ZKR_oHqUs9V5hWHOEBYFoGWJ2knCjY01O-mWHJIJRoOdF2sC0tgPUng=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 41,
    "lang_meta": "tr",
-   "lang_detect": "tr"
+   "lang_detect": "tr",
+   "short": true
   },
   {
    "id": "tjL3j_fCOOE",
@@ -9707,7 +9919,8 @@
    "avatar": "https://yt3.ggpht.com/g8IaHqiS4-YbbyFoVDFo5Kx8qSbCz1seALQU72HtIPaNMRKZckobGf8ss8f2Ov5vjM-FeyvaN7g=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 220,
    "lang_meta": "en",
-   "lang_detect": "en"
+   "lang_detect": "en",
+   "short": false
   },
   {
    "id": "tkTXKFsmFh8",
@@ -9755,7 +9968,8 @@
    "avatar": "https://yt3.ggpht.com/8EttkgDUj7G3kwfyvQh6GdpvKWW35VlYnufQ6J0pBD2mn2psuxTxWh6lNKZq4yooj1XzfOM7exI=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 38,
    "lang_meta": "en",
-   "lang_detect": "fr"
+   "lang_detect": "fr",
+   "short": true
   },
   {
    "id": "u4m-QRZKONk",
@@ -9810,7 +10024,8 @@
    "avatar": "https://yt3.ggpht.com/kKZTSUHM12h1gM4FVMwsjA8WeA9bYe2Egt4ehi5L6INXzLkL27XYTIFArxmhDa0ZSFqtLKvVyg=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 16,
    "lang_meta": "en",
-   "lang_detect": "en"
+   "lang_detect": "en",
+   "short": false
   },
   {
    "id": "uFqVwL4PuMU",
@@ -9849,7 +10064,8 @@
    "avatar": "https://yt3.ggpht.com/rjcNrsauUuQSoOTMThy2zScMkeJQwEAEg2K8lbYZzD3KcGSEf_DAoiwckIbxgy1po0w1_aQQ=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 167,
    "lang_meta": "en",
-   "lang_detect": "en"
+   "lang_detect": "en",
+   "short": true
   },
   {
    "id": "uYPnqzwRrGs",
@@ -9888,7 +10104,8 @@
    "avatar": "https://yt3.ggpht.com/aIjZWW8EY3QoTsGF1S5cO1Q-20DEWTJJ8Z6gHxaJe_hpmkLYatEqh4XfgM5kCjkWMaa1cTS2=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 92,
    "lang_meta": "it",
-   "lang_detect": "it"
+   "lang_detect": "it",
+   "short": true
   },
   {
    "id": "ueEfhcuYghw",
@@ -9922,7 +10139,8 @@
    "avatar": "https://yt3.ggpht.com/BI-qHYlPBink9XLVVJ5HjMYfT65wExuc7zRgvU78O_j0uzDld7iGOkFjb-qJQ6QVSPZnN-41dQ0=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 74,
    "lang_meta": "id",
-   "lang_detect": "en"
+   "lang_detect": "en",
+   "short": true
   },
   {
    "id": "ufat3JqoQPQ",
@@ -9977,7 +10195,8 @@
    "avatar": "https://yt3.ggpht.com/s8XlbZZSh2DzyAmVX8gRccDL12LzeLpiaLqoYZL3A2f0yEtZpL1hv69OzP03AN0TERnzl9CiHhA=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 27,
    "lang_meta": "en",
-   "lang_detect": "en"
+   "lang_detect": "en",
+   "short": true
   },
   {
    "id": "us-XqGX8H9Y",
@@ -10011,7 +10230,8 @@
    "avatar": "https://yt3.ggpht.com/ytc/AIdro_m8gFRGe1d0b0pfNFJw2TSHXEQNhH5dptEeAh93Z3IQ4Q=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 16,
    "lang_meta": "en",
-   "lang_detect": "en"
+   "lang_detect": "en",
+   "short": true
   },
   {
    "id": "vAuxlTWPHGE",
@@ -10066,7 +10286,8 @@
    "avatar": "https://yt3.ggpht.com/w7sHChMLrgiiNPyKVX_thAs-ELhBbaPkVOK00bTPjWnRvYnxJazNa3_MmW4MBfl3yas0KHZ1Eu0=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 8,
    "lang_meta": "en",
-   "lang_detect": "en"
+   "lang_detect": "en",
+   "short": true
   },
   {
    "id": "vBgjdoMWq20",
@@ -10100,7 +10321,8 @@
    "avatar": "https://yt3.ggpht.com/MwVFPoxUzAL0gn22t9yMw38DSUbre9TiZnyklgaVIQHzi7r6Pz1rRImsSYY6LMQCi0VEBt5LtQ=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 36,
    "lang_meta": "fr",
-   "lang_detect": "fr"
+   "lang_detect": "fr",
+   "short": true
   },
   {
    "id": "vGhwDBFCLxY",
@@ -10134,7 +10356,8 @@
    "avatar": "https://yt3.ggpht.com/2bI9Oad6yIh83BMxgQYmQPa0bU3_oKC8SPZAgFksj0stbf7mUqYWsmKfepqsPMdCJEqKbOA9=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 171,
    "lang_meta": "pt",
-   "lang_detect": "pt"
+   "lang_detect": "pt",
+   "short": true
   },
   {
    "id": "ve0DA_wydg0",
@@ -10208,7 +10431,8 @@
    "avatar": "https://yt3.ggpht.com/4x2ZV8C71eZXdqGEMqJ75Ab9tvasqNSssSzKJf97kQ1vGsTwq4XjokJJd624Mk0h_5iv6cjZ=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 723,
    "lang_meta": "en",
-   "lang_detect": "en"
+   "lang_detect": "en",
+   "short": true
   },
   {
    "id": "vk2oJKc83X8",
@@ -10263,7 +10487,8 @@
    "avatar": "https://yt3.ggpht.com/RZ0iHGeyBcNO6H4xeYJrhcnTrjdcvg1DfElx88MkUu1LkKrn48L_gwYevs6bjAR9s_61j1UGxfk=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 13,
    "lang_meta": "es",
-   "lang_detect": "es"
+   "lang_detect": "es",
+   "short": true
   },
   {
    "id": "wU4bkiuSwWQ",
@@ -10311,7 +10536,8 @@
    "avatar": "https://yt3.ggpht.com/adtsRBXwGbDrAah-iEYa_ZhWayDbCtplMjYcknN36LMm8ed3hDRH-sQS9gQEksNdAQgVZQWB5-M=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 42,
    "lang_meta": "ar",
-   "lang_detect": "en"
+   "lang_detect": "en",
+   "short": true
   },
   {
    "id": "weeX383j9WM",
@@ -10381,7 +10607,8 @@
    "avatar": "https://yt3.ggpht.com/HFNo2S804C4DzhorNn5O9Zhz8eBAvIEA8-LkZb8dpT6bzN6YALYJnl6OoOoy-LxJ0X1CUEMj9Lc=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 65,
    "lang_meta": "pt",
-   "lang_detect": "pt"
+   "lang_detect": "pt",
+   "short": false
   },
   {
    "id": "wtUcHcfPlyk",
@@ -10460,7 +10687,8 @@
    "avatar": "https://yt3.ggpht.com/IMrx7Tc4j_YbgnYeaq4hph-5BNog5DkV8oWqqMVV8wIRcABJFYLMGixDI-vJzaqzoCxcfL40c_Q=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 17,
    "lang_meta": "es",
-   "lang_detect": "ca"
+   "lang_detect": "ca",
+   "short": true
   },
   {
    "id": "wxgZdS939k4",
@@ -10494,7 +10722,8 @@
    "avatar": "https://yt3.ggpht.com/mRromDzUQ_7ZvHY1db_OatHJ0vXHuBNIqbPHwjLmVZNm_8nI35H4kPANl8QWESy00uifpxeKMg=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 51,
    "lang_meta": "pt",
-   "lang_detect": "pt"
+   "lang_detect": "pt",
+   "short": true
   },
   {
    "id": "xaoFlQRM0kQ",
@@ -10528,7 +10757,8 @@
    "avatar": "https://yt3.ggpht.com/IfQpCBCSFm2nt3Ts1UWzIxHdNRd_4qmTi4bufnbn5YkVS8ZQr3y43XjTA8f36eaYOJQQadT03Q=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 8,
    "lang_meta": "en",
-   "lang_detect": "en"
+   "lang_detect": "en",
+   "short": true
   },
   {
    "id": "yBTFJn_SPrs",
@@ -10562,7 +10792,8 @@
    "avatar": "https://yt3.ggpht.com/eDzHdsbWAjj1Sn9EHbsP3xKzYzo2cW0IQsZKaNJmJj0bbzQMnxSwmEZc0u_oYlGm0e03YtzfJA=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 86,
    "lang_meta": "en",
-   "lang_detect": "en"
+   "lang_detect": "en",
+   "short": true
   },
   {
    "id": "yIYKPrW4CEI",
@@ -10596,7 +10827,8 @@
    "avatar": "https://yt3.ggpht.com/_92AzACipnBD9kjNePisjDXcndpeUyW4wzlY0QTMl4_xc-vIWQ4cz7ny3bSuyOlfSPsxb1UJ=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 10,
    "lang_meta": "en",
-   "lang_detect": "en"
+   "lang_detect": "en",
+   "short": true
   },
   {
    "id": "yNYOLNFQygw",
@@ -10700,7 +10932,8 @@
    "avatar": "https://yt3.ggpht.com/y7ggtJ9Zp_oN-_8VAs1ZP_76_0_d3s70dRMBXguawZDwtEYW5Uy0VZHYPOiu6KeHnfmBARvhwrw=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 140,
    "lang_meta": "it",
-   "lang_detect": "en"
+   "lang_detect": "en",
+   "short": true
   },
   {
    "id": "yfavrOXCmiI",
@@ -10755,7 +10988,8 @@
    "avatar": "https://yt3.ggpht.com/7N-q18NIJ8wbZvoROiH0KF58bSnlG_gNsiIS0Mh3h6oflOdnpF5b-oUG7GBghfTmOcKBztsM=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 43,
    "lang_meta": "en",
-   "lang_detect": "en"
+   "lang_detect": "en",
+   "short": true
   },
   {
    "id": "ymSf4CYweAM",
@@ -10794,7 +11028,8 @@
    "avatar": "https://yt3.ggpht.com/nb05DV6jhGOh5WxTkhdhunza0iurFIV3qVLXjIuPsZ1JlklwkfiETEK38O9Rmci6B6hUH7sOqQ=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 44,
    "lang_meta": "en",
-   "lang_detect": "es"
+   "lang_detect": "es",
+   "short": true
   },
   {
    "id": "ysJGkVnTUcM",
@@ -10858,7 +11093,8 @@
    "avatar": "https://yt3.ggpht.com/l5qX2L38X0Fldj4dla5K9v-ehiQuc9B8Sy5QgUAeavQb4n9zWMdE2bplBAuLIkIPXSXJjyycng=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 62,
    "lang_meta": "pt",
-   "lang_detect": "pt"
+   "lang_detect": "pt",
+   "short": true
   },
   {
    "id": "zJUtYrmVp0U",
@@ -10913,7 +11149,8 @@
    "avatar": "https://yt3.ggpht.com/xF5Z5TEhqQLwfZYZM1eRgk4bFBVXiq143HbYxfR2fEGUaSrJo96lz-OGns0c-CX2KBZxfn6YM20=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 86,
    "lang_meta": "pt",
-   "lang_detect": "pt"
+   "lang_detect": "pt",
+   "short": false
   },
   {
    "id": "zYb92SEYf0I",
@@ -10947,7 +11184,8 @@
    "avatar": "https://yt3.ggpht.com/HsfKDRFpakAq-6ny4IdV5MJjR3w9QantwA-_2DRlwulDJe6c3wEGQ60fvbFxSqp1NISPnMqiVg=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 36,
    "lang_meta": "en",
-   "lang_detect": "en"
+   "lang_detect": "en",
+   "short": true
   },
   {
    "id": "zkdJjQlvJ8M",
@@ -10991,7 +11229,8 @@
    "avatar": "https://yt3.ggpht.com/vO7fp3Iyx36Var0NoJN5snAoPmB43rehfAFh82gUksMG2ZUQaApk8Bi2FMmhP9OfZoV__lwO=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 15,
    "lang_meta": "en",
-   "lang_detect": "en"
+   "lang_detect": "en",
+   "short": true
   },
   {
    "id": "zzo_cJXj20g",
@@ -11025,7 +11264,8 @@
    "avatar": "https://yt3.ggpht.com/xexgbxhd8QtRdXXgw34pIh3aIcfOAIFNU_B4oxMYiHlPFGsz2CemiCvfcDtH2c3zIz8tLJ4uLQ=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 48,
    "lang_meta": "en",
-   "lang_detect": "et"
+   "lang_detect": "et",
+   "short": true
   },
   {
    "id": "-E3esOvfW_s",
@@ -11059,7 +11299,8 @@
    "avatar": "https://yt3.ggpht.com/kpiYNjuD98cj9ljeZQgU4MVs0M8uJecy9-FZLBbQ2cTkWUusHwKMRk4zCrhNQbHWeSpUW8NINQ=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 9,
    "lang_meta": "hi",
-   "lang_detect": "en"
+   "lang_detect": "en",
+   "short": true
   },
   {
    "id": "0N8OlzhJZ_g",
@@ -11093,7 +11334,8 @@
    "avatar": "https://yt3.ggpht.com/OkbhmVPph8ynYfm-ejdzc6On1F0eWYrKch-bL3d3HQNpNpxVB-lRIAJp51jmbwtb-QQrYENT=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 309,
    "lang_meta": "ar",
-   "lang_detect": "ar"
+   "lang_detect": "ar",
+   "short": false
   },
   {
    "id": "1bzhFPyELkY",
@@ -11127,7 +11369,8 @@
    "avatar": "https://yt3.ggpht.com/HT4giKpAhe7vPs8rRg58L73_4Xqx8-tAjTbWLC0Nf6_u-U2hPH6df2UnIuEhUJmxi3-odrdLkg=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 22,
    "lang_meta": "it",
-   "lang_detect": "it"
+   "lang_detect": "it",
+   "short": true
   },
   {
    "id": "HXwn45svue4",
@@ -11182,7 +11425,8 @@
    "avatar": "https://yt3.ggpht.com/5LrRGGA6MnUjaYBty8zv-WXJNKexMiZgnix_bid5yWJZiZTZtXUhPpKyTgV7Eo10PYeluGIqqw=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 51,
    "lang_meta": "en",
-   "lang_detect": "en"
+   "lang_detect": "en",
+   "short": false
   },
   {
    "id": "aHP8ZhYR7J8",
@@ -11237,7 +11481,8 @@
    "avatar": "https://yt3.ggpht.com/n7q0otY_nWa4JJaFWnDM7TWDecbPKEwBPphzOMV1VbbpbuRlMTlrSoWn5DNYYNkOEuDux6i-SQ=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 16,
    "lang_meta": "en",
-   "lang_detect": "en"
+   "lang_detect": "en",
+   "short": false
   },
   {
    "id": "jHRDiLMfjgA",
@@ -11296,7 +11541,8 @@
    "avatar": "https://yt3.ggpht.com/QtYVLpfgZu1Me16et2lAA5ySJGBvMxPFkHmfrSFm-xAPsXEDQdBZtyZib6B0txmDq3vfWL40Qg=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 125,
    "lang_meta": "it",
-   "lang_detect": "it"
+   "lang_detect": "it",
+   "short": true
   },
   {
    "id": "nbLNAzKY9jg",
@@ -11330,7 +11576,1591 @@
    "avatar": "https://yt3.ggpht.com/_92AzACipnBD9kjNePisjDXcndpeUyW4wzlY0QTMl4_xc-vIWQ4cz7ny3bSuyOlfSPsxb1UJ=s88-c-k-c0x00ffffff-no-rj",
    "videos_total": 10,
    "lang_meta": "en",
-   "lang_detect": "en"
+   "lang_detect": "en",
+   "short": true
+  },
+  {
+   "id": "-QzFQBEENy8",
+   "title": "SÓ PELÉ e ZICO....",
+   "desc": "Alex fala sobre teus gols na carreira... Em entrevista para o Charla Podcast.\n\n#futebol #gols #podcast",
+   "channel": "Confraria dos Cortes",
+   "channel_id": "UConyskPuE4TW-FpoaMJrEXA",
+   "published": "2026-11-29T20:46:57Z",
+   "views": 410305,
+   "likes": 11767,
+   "comments": 136,
+   "duration": "PT16S",
+   "category": "24",
+   "audio_lang": "pt-BR",
+   "meta_lang": "pt-BR",
+   "tags": [],
+   "live": false,
+   "live_now": "none",
+   "thumb": "https://i.ytimg.com/vi/-QzFQBEENy8/mqdefault.jpg",
+   "hits": [
+    [
+     "pt",
+     "podcast futebol",
+     "long_week"
+    ],
+    [
+     "pt",
+     "podcast futebol",
+     "long_week"
+    ]
+   ],
+   "subs": 5810,
+   "uploads_7d": 7,
+   "handle": "@confradoscortes",
+   "country": null,
+   "avatar": "https://yt3.ggpht.com/Ij0XbaKzfMvrzt4RU9vBO69dYcaOb8zbFS3avy6ULIOXPmrhIAXt9cLEM82M5hUiJCIjhu6g8A=s88-c-k-c0x00ffffff-no-rj",
+   "videos_total": 38,
+   "lang_meta": "pt",
+   "lang_detect": "ca",
+   "short": true
+  },
+  {
+   "id": "2kcNSHghvBo",
+   "title": "F1 Pre Race Press Conference   Abu Dhabi GP, Max Verstappen, Kimi Antonelli, Alex Albon",
+   "desc": "Ahead of the 2026 Abu Dhabi Grand Prix, Max Verstappen, Kimi Antonelli and Alex Albon sit down with the media for the official pre-race drivers' press conference at the Yas Marina Circuit.\n\nJoining the press conference are:\n\n🏎️ Max Verstappen – Red Bull Racing\n🏎️ Kimi Antonelli – Mercedes\n🏎️ Alex Albon – Williams\n\nThe drivers share their thoughts and expectations ahead of the final race of the 2026 Formula 1 season, discussing their teams, performances, rivalries and the challenges of racing under the lights in Abu Dhabi.\n\nWith the season finale just around the corner, all eyes are on what the",
+   "channel": "TwinFormula1",
+   "channel_id": "UCkUoZK7T7ItJ5gkKM4qSp5w",
+   "published": "2026-12-03T16:04:07Z",
+   "views": 204781,
+   "likes": 1442,
+   "comments": 138,
+   "duration": "PT26M15S",
+   "category": "17",
+   "audio_lang": "en-GB",
+   "meta_lang": "en-GB",
+   "tags": [
+    "formula 1",
+    "formula one",
+    "f1 news",
+    "f1 highlights",
+    "f1 analysis",
+    "grand prix",
+    "motorsport news",
+    "f1 clips",
+    "racing news",
+    "twin formula1",
+    "f1",
+    "f1 2026"
+   ],
+   "live": false,
+   "live_now": "none",
+   "thumb": "https://i.ytimg.com/vi/2kcNSHghvBo/mqdefault.jpg",
+   "hits": [
+    [
+     "it",
+     "conferenza stampa",
+     "long_today"
+    ],
+    [
+     "fr",
+     "conférence de presse",
+     "long_week"
+    ],
+    [
+     "fr",
+     "conférence de presse",
+     "long_today"
+    ]
+   ],
+   "subs": 6910,
+   "uploads_7d": 50,
+   "handle": "@twinformula1",
+   "country": "GB",
+   "avatar": "https://yt3.ggpht.com/vJmqdIZUDNhe5dirlh9pAac8gAiFNp_rd_zD9PBv0tAIkE7nVUaPQPjAXnOU9QryM--bzhSuNQ=s88-c-k-c0x00ffffff-no-rj",
+   "videos_total": 592,
+   "lang_meta": "en",
+   "lang_detect": "en",
+   "short": false
+  },
+  {
+   "id": "4E0eaS8Qy40",
+   "title": "Our New College Football Playoff Bracket Predictions (Week 13) | Alabama & Oregon Upsets Cause CHAOS",
+   "desc": "College Football Playoff predictions after Week 13 chaos: Auburn stuns Alabama, Washington beats Oregon in 2OT, and rivalry-week results shake up the CFP Top 25 before championship weekend.                   \nPOLYMARKET US 👉 — DEPOSIT $10, GET $25 (Code: CFX) https://app.polymarket.us/S8ac/CFX\n\n🍻 Welcome to College Football XPRESS (CFX) — CFB at FULL THROTTLE\n\n📺 SUBSCRIBE for national college football takes, wild rants, and real debates:\n👉 https://www.youtube.com/channel/UCL6ihZirdDoGXzZWY-BkV2A?sub_confirmation=1\n\n\n🏈 SHOP CFX GAME DAY GEAR\nTailgating essentials, watch-party gear & college foo",
+   "channel": "College Football Xpress (CFX)",
+   "channel_id": "UCL6ihZirdDoGXzZWY-BkV2A",
+   "published": "2026-11-29T06:12:49Z",
+   "views": 266120,
+   "likes": 1103,
+   "comments": 324,
+   "duration": "PT8M24S",
+   "category": "17",
+   "audio_lang": "en-US",
+   "meta_lang": "en-US",
+   "tags": [
+    "college football",
+    "CFB",
+    "cfb",
+    "college football analysis",
+    "college football news",
+    "college football playoff",
+    "CFP rankings",
+    "CFP rankings predictions",
+    "college football playoff predictions",
+    "CFP Top 25",
+    "CFP bracket",
+    "projected CFP bracket",
+    "Iowa football",
+    "Indiana football",
+    "UCLA football",
+    "Boise State football",
+    "BYU football",
+    "Miami Hurricanes football",
+    "Wake Forest football",
+    "Georgia football"
+   ],
+   "live": false,
+   "live_now": "none",
+   "thumb": "https://i.ytimg.com/vi/4E0eaS8Qy40/mqdefault.jpg",
+   "hits": [
+    [
+     "en",
+     "ranking footballers",
+     "long_week"
+    ]
+   ],
+   "subs": 3890,
+   "uploads_7d": 15,
+   "handle": "@cfbxpress",
+   "country": "US",
+   "avatar": "https://yt3.ggpht.com/t07fjtQkGPoTkBofBf9E1W0_8HGPti3AWCXIYMtGotus5o6yvRuFE26bWQoH7rXUJwXANBE71Q=s88-c-k-c0x00ffffff-no-rj",
+   "videos_total": 571,
+   "lang_meta": "en",
+   "lang_detect": "en",
+   "short": false
+  },
+  {
+   "id": "5sSf0enalTs",
+   "title": "BOMBA NO BOTAFOGO! VAZA ÁUDIO DE EX-PRESIDENTE E GERA POLÊMICA! 😱🚨",
+   "desc": "🚨 BOMBA NOS BASTIDORES DO BOTAFOGO!\n\nUm áudio atribuído a um ex-presidente do Botafogo veio à tona e promete gerar muita discussão entre os torcedores do Glorioso!\n\nConfira o conteúdo e deixe sua opinião nos comentários. O que está acontecendo nos bastidores do Botafogo?\n\nInscreva-se para acompanhar as principais notícias, polêmicas e debates do futebol brasileiro!\n\n#Botafogo #AudioVazado #BotafogoHoje #Glorioso #Fogão #JohnTextor #Futebol #Brasileirão #FutebolBrasileiro #MercadoDaBola #Polêmica #NoticiasDoBotafogo #Shorts #FutebolHoje #BombaNoFutebol #NoticiasDoFutebol",
+   "channel": "FUT TV",
+   "channel_id": "UC1dmbpP4SRackYz88anRuUg",
+   "published": "2026-12-01T21:57:39Z",
+   "views": 245410,
+   "likes": 3928,
+   "comments": 157,
+   "duration": "PT1M56S",
+   "category": "17",
+   "audio_lang": "pt-BR",
+   "meta_lang": "pt-PT",
+   "tags": [
+    "botafogo",
+    "botafogo hoje",
+    "áudio vazado botafogo",
+    "ex presidente do botafogo",
+    "bomba botafogo",
+    "notícias do botafogo",
+    "botafogo últimas notícias",
+    "john textor",
+    "crise no botafogo",
+    "fogão",
+    "glorioso",
+    "botafogo agora",
+    "brasileirão 2026",
+    "futebol brasileiro",
+    "bastidores do botafogo",
+    "polêmica botafogo",
+    "futebol hoje",
+    "notícias do futebol",
+    "shorts futebol",
+    "debate esportivo"
+   ],
+   "live": false,
+   "live_now": "none",
+   "thumb": "https://i.ytimg.com/vi/5sSf0enalTs/mqdefault.jpg",
+   "hits": [
+    [
+     "pt",
+     "notícias do botafogo",
+     "long_week"
+    ],
+    [
+     "pt",
+     "notícias do botafogo",
+     "long_today"
+    ]
+   ],
+   "subs": 3530,
+   "uploads_7d": 43,
+   "handle": "@futtvyoutube",
+   "country": "BR",
+   "avatar": "https://yt3.ggpht.com/W-V4_pKf8ztciPywtWyBvAsd4PChuZ-Tr8KGL-2EUw3EHmPNJR-aLBvi8v6ASbeO34f1FrxZ=s88-c-k-c0x00ffffff-no-rj",
+   "videos_total": 174,
+   "lang_meta": "pt",
+   "lang_detect": "pt",
+   "short": true
+  },
+  {
+   "id": "7EneuvxRKMs",
+   "title": "Reaccionando al Barcelona vs Deportivo | La Liga 26/27 | Jornada 14",
+   "desc": "futbol, deporte, españa",
+   "channel": "Chucho Lov",
+   "channel_id": "UCXo7Umg_lt4JxdHXPG7LoWA",
+   "published": "2026-11-29T18:48:55Z",
+   "views": 469878,
+   "likes": 158,
+   "comments": 0,
+   "duration": "PT2H18M54S",
+   "category": "17",
+   "audio_lang": "es-US",
+   "meta_lang": "es",
+   "tags": [],
+   "live": true,
+   "live_now": "none",
+   "thumb": "https://i.ytimg.com/vi/7EneuvxRKMs/mqdefault.jpg",
+   "hits": [
+    [
+     "es",
+     "reaccionando futbol",
+     "long_week"
+    ]
+   ],
+   "subs": 3230,
+   "uploads_7d": 10,
+   "handle": "@chucho_lov",
+   "country": null,
+   "avatar": "https://yt3.ggpht.com/Sl8SAz8rkjHpLkKXBtxAdL-LG65rvVMftK1BuUOFanjUyL4QI9abwmXWy7ZtLST2JriT2ZV4IQ=s88-c-k-c0x00ffffff-no-rj",
+   "videos_total": 496,
+   "lang_meta": "es",
+   "lang_detect": "es",
+   "short": false
+  },
+  {
+   "id": "7maBCB9JA8k",
+   "title": "El mejor regalo está en Madrid | LEGENDS",
+   "desc": "Descubre LEGENDS, The Home of Football. Esta Navidad, regala fútbol.\nVive la historia del fútbol como nunca antes, en pleno corazón de Madrid.\n🎟️ Entradas: www.legendsmuseo.com\n📍 Puerta del Sol, Madrid\n\n#LEGENDS #TheHomeOfFootball #RegalaFútbol #NavidadEnMadrid #Madrid #Fútbol",
+   "channel": "Museo Legends",
+   "channel_id": "UCUc-11gncFAz2BGlo1SJLrQ",
+   "published": "2026-12-01T15:02:13Z",
+   "views": 300062,
+   "likes": 0,
+   "comments": 0,
+   "duration": "PT15S",
+   "category": "17",
+   "audio_lang": "es",
+   "meta_lang": "es",
+   "tags": [],
+   "live": false,
+   "live_now": "none",
+   "thumb": "https://i.ytimg.com/vi/7maBCB9JA8k/mqdefault.jpg",
+   "hits": [
+    [
+     "es",
+     "historia del futbol",
+     "long_week"
+    ]
+   ],
+   "subs": 87,
+   "uploads_7d": 2,
+   "handle": "@museolegends",
+   "country": "ES",
+   "avatar": "https://yt3.ggpht.com/_M20-8JQDBqvaI01-UBqnN1YzM6ONV8_DLSTepoP-IywIvFDWPRn-LTqwevAd_TYQjnUpRH0GA=s88-c-k-c0x00ffffff-no-rj",
+   "videos_total": 71,
+   "lang_meta": "es",
+   "lang_detect": "es",
+   "short": false
+  },
+  {
+   "id": "9dcNj-mMj3U",
+   "title": "🔥 ¡PARTIDAZO en Rancagua! O'Higgins vs COLO-COLO | Resumen y Goles ⚽🏆",
+   "desc": "🔥 ¡PARTIDAZO en Rancagua! O'Higgins vs COLO-COLO | Resumen y Goles ⚽🏆\n¡Revive todos los goles y las mejores jugadas del emocionante enfrentamiento entre O'Higgins y COLO-COLO por las semifinales de ida de la Copa Chile 2026! ⚽🏆\n\nEl Cacique visitó al Capo de Provincia en el Estadio El Teniente de Rancagua, en un encuentro lleno de emociones y goles, buscando dar el primer paso hacia la gran final de la Copa Chile.\n\nDisfruta de este resumen con los goles, las mejores jugadas y todos los momentos destacados de este apasionante partido del fútbol chileno.\n\n🔥 ¿Qué te pareció el rendimiento de Colo-",
+   "channel": "fútbol chileno al rojo vivo",
+   "channel_id": "UCiW0h8BUyyFGFh8_cuolpaQ",
+   "published": "2026-12-03T00:25:52Z",
+   "views": 203799,
+   "likes": 711,
+   "comments": 48,
+   "duration": "PT14M52S",
+   "category": "17",
+   "audio_lang": "es",
+   "meta_lang": "es",
+   "tags": [
+    "colo colo",
+    "O'Higgins",
+    "O'Higgins de Rancagua",
+    "cacique",
+    "garra blanca",
+    "la u",
+    "uc",
+    "católica",
+    "copa chile",
+    "futbol chileno",
+    "futbol",
+    "goles de colo colo hoy"
+   ],
+   "live": false,
+   "live_now": "none",
+   "thumb": "https://i.ytimg.com/vi/9dcNj-mMj3U/mqdefault.jpg",
+   "hits": [
+    [
+     "es",
+     "futbol chileno",
+     "long_week"
+    ]
+   ],
+   "subs": 1610,
+   "uploads_7d": 5,
+   "handle": "@futbol-chileno-al-rojo-vivo",
+   "country": "CL",
+   "avatar": "https://yt3.ggpht.com/iUMnmGDvWcu7X6xoMmYojOy93e3uZ9lQog7H1nmJGTejinOTfLH_2AlFFi_aTe0F-jS57A2T=s88-c-k-c0x00ffffff-no-rj",
+   "videos_total": 91,
+   "lang_meta": "es",
+   "lang_detect": "es",
+   "short": false
+  },
+  {
+   "id": "AHAtnG0El7I",
+   "title": "JOSÉ RAMÓN YA TIENE a su FAVORITO para ser CAMPEÓN | ¿A quién eligió? ¡SORPRESA en la LIGUILLA!",
+   "desc": "¡JOSÉ RAMÓN FERNÁNDEZ YA TIENE A SU FAVORITO PARA CONQUISTAR EL CAMPEONATO! 🔥 La Liguilla del fútbol mexicano está llegando a su momento más emocionante y, con Chivas, Monterrey, Cruz Azul y Toluca disputando las semifinales, el experimentado periodista ya tendría claro quién es su candidato para levantar el título.\n\nPero ¿a quién eligió? ¿Será el superlíder Chivas de Gabriel Milito? ¿La poderosa Máquina de Cruz Azul? ¿Los Diablos Rojos de Antonio Mohamed o los Rayados de Monterrey?\n\nLas semifinales prometen grandes emociones y las declaraciones de José Ramón podrían generar un debate enorme e",
+   "channel": "LOS MAS GRANDES MX",
+   "channel_id": "UCl6unX24CrfRjPsBqisKlQg",
+   "published": "2026-12-01T19:28:35Z",
+   "views": 265181,
+   "likes": 689,
+   "comments": 92,
+   "duration": "PT24M49S",
+   "category": "17",
+   "audio_lang": "es-419",
+   "meta_lang": "es-419",
+   "tags": [
+    "José Ramón Fernández",
+    "Jose Ramon",
+    "José Ramón favorito",
+    "José Ramón campeón",
+    "favorito al título Liga MX",
+    "quién será campeón",
+    "pronóstico Liga MX",
+    "Chivas",
+    "Cruz Azul",
+    "Toluca",
+    "Monterrey",
+    "semifinales Liga MX",
+    "Liguilla 2026",
+    "Chivas vs Monterrey",
+    "Cruz Azul vs Toluca",
+    "Gabriel Milito",
+    "Antonio Mohamed",
+    "Rayados",
+    "La Máquina",
+    "Diablos Rojos"
+   ],
+   "live": false,
+   "live_now": "none",
+   "thumb": "https://i.ytimg.com/vi/AHAtnG0El7I/mqdefault.jpg",
+   "hits": [
+    [
+     "es",
+     "noticias de chivas",
+     "long_week"
+    ]
+   ],
+   "subs": 2470,
+   "uploads_7d": 11,
+   "handle": "@losmasgrandesmx",
+   "country": "ES",
+   "avatar": "https://yt3.ggpht.com/2GiQAjTFpe3XD2KGpxfpfr6DhvGDAN54FV64Tx4rKoKiGfzvilvQC2SNhzSfSn4svnvvlLRs6is=s88-c-k-c0x00ffffff-no-rj",
+   "videos_total": 77,
+   "lang_meta": "es",
+   "lang_detect": "es",
+   "short": false
+  },
+  {
+   "id": "ANOINEsB3ug",
+   "title": "Fernando Astengo y la verdad del Maracanazo: \"No lo he perdonado\" | Deportistas con Historia",
+   "desc": "En un nuevo capítulo de Deportistas con Historia en Bío Bío TV, conversamos en profundidad con el histórico defensa central Fernando Astengo. \n\nEl \"León\" repasa momentos determinantes de su vida y trayectoria deportiva: los difíciles inicios juveniles en Rangers de Talca —donde incluso debió pasar la noche en un motel tras ser desalojado de su pensión—, el título y los momentos de tensión vividos en Colo Colo tanto de jugador como en su etapa de entrenador, y la herida que dejó el \"Maracanazo\" de 1989 junto a la sanción de la FIFA y su relación actual con Roberto \"Cóndor\" Rojas.\n\nUna conversac",
+   "channel": "Bío Bío Plus",
+   "channel_id": "UCoxaL6nZEJ0GRTdw44lying",
+   "published": "2026-11-27T21:00:03Z",
+   "views": 158857,
+   "likes": 891,
+   "comments": 197,
+   "duration": "PT48M36S",
+   "category": "15",
+   "audio_lang": null,
+   "meta_lang": "es",
+   "tags": [],
+   "live": false,
+   "live_now": "none",
+   "thumb": "https://i.ytimg.com/vi/ANOINEsB3ug/mqdefault.jpg",
+   "hits": [
+    [
+     "es",
+     "historia del futbol",
+     "long_week"
+    ]
+   ],
+   "subs": 2710,
+   "uploads_7d": 10,
+   "handle": "@biobioplus",
+   "country": "CL",
+   "avatar": "https://yt3.ggpht.com/FMWNymJ7-4C_Qv_rRL6pchwEEG6HhkTDX6ynmkchFhvUSDA4gZ6jB0Fc6aTSiGnAiMBGR9nXsUw=s88-c-k-c0x00ffffff-no-rj",
+   "videos_total": 364,
+   "lang_meta": "es",
+   "lang_detect": "es",
+   "short": false
+  },
+  {
+   "id": "BkvrS4GlBH8",
+   "title": "Eden Hazard : Football's Biggest What If....? 💔",
+   "desc": "Eden Hazard was once considered one of the most naturally gifted footballers in the world. Some even believed he could surpass Lionel Messi and Cristiano Ronaldo.\n\nFrom his magical years at Chelsea to his controversial moments with Jose Mourinho, and finally his heartbreaking downfall at Real Madrid, this is the story of Eden Hazard.\n\nThe footballer who made defenders look helpless but whose career never reached the heights everyone expected.\n\nWas Eden Hazard the biggest what-if in football history?\n\n#EdenHazard #FootballStories #ChelseaFC #FootballShorts #RealMadrid\n#edenhazardgoals #usa #uk",
+   "channel": "FootHead",
+   "channel_id": "UCl33fHltMupAUuQI5HAPtxQ",
+   "published": "2026-12-01T19:21:42Z",
+   "views": 471346,
+   "likes": 0,
+   "comments": 67,
+   "duration": "PT2M29S",
+   "category": "17",
+   "audio_lang": "en",
+   "meta_lang": "en",
+   "tags": [
+    "Eden Hazard, Eden Hazard story, Eden Hazard career, Eden Hazard documentary, Eden Hazard highlights, Eden Hazard skills, Eden Hazard Chelsea, Eden Hazard Real Madrid, Eden Hazard downfall, Eden Hazard prime, Eden Hazard best moments, Eden Hazard Mourinho, Jose Mourinho, Chelsea FC, Real Madrid, Messi vs Ronaldo, football stories, football documentary, football shorts, football history, football what if, greatest football talents"
+   ],
+   "live": false,
+   "live_now": "none",
+   "thumb": "https://i.ytimg.com/vi/BkvrS4GlBH8/mqdefault.jpg",
+   "hits": [
+    [
+     "en",
+     "football documentary",
+     "long_week"
+    ],
+    [
+     "en",
+     "football documentary",
+     "long_week"
+    ]
+   ],
+   "subs": 3030,
+   "uploads_7d": 1,
+   "handle": "@foothead7",
+   "country": "US",
+   "avatar": "https://yt3.ggpht.com/SYVHSWMHGDUMp0z4v9dsSVytmkbV-dWonuw2JQtLxLaORIh_0JtILXwHjjncdFyofXs3hlG54Xs=s88-c-k-c0x00ffffff-no-rj",
+   "videos_total": 16,
+   "lang_meta": "en",
+   "lang_detect": "en",
+   "short": true
+  },
+  {
+   "id": "Df9AJYbqkFo",
+   "title": "REGRESO DE AGUA MARINA - 50 AÑOS \"ESTADIO SAN MARCOS\" 2026",
+   "desc": "#regreso #aguamarina #50aniversario #cumbia",
+   "channel": "Jordi Rosas",
+   "channel_id": "UCX1jzN063GqEs6zsw_VzFEg",
+   "published": "2026-11-29T05:47:16Z",
+   "views": 528237,
+   "likes": 5571,
+   "comments": 358,
+   "duration": "PT30M39S",
+   "category": "25",
+   "audio_lang": "es-419",
+   "meta_lang": "es",
+   "tags": [],
+   "live": false,
+   "live_now": "none",
+   "thumb": "https://i.ytimg.com/vi/Df9AJYbqkFo/mqdefault.jpg",
+   "hits": [
+    [
+     "pt",
+     "vlog estádio",
+     "long_week"
+    ]
+   ],
+   "subs": 1290,
+   "uploads_7d": 1,
+   "handle": "@jordirosastv",
+   "country": "PE",
+   "avatar": "https://yt3.ggpht.com/UqjYAKh64JBWjKTlFUtMoull8XIA1LSRBYSLWdI_nVvpMtHr4Q3nSYWIb9QPOQ3c5uxXY9nA=s88-c-k-c0x00ffffff-no-rj",
+   "videos_total": 18,
+   "lang_meta": "es",
+   "lang_detect": "pt",
+   "short": false
+  },
+  {
+   "id": "EKqkjeLu8s8",
+   "title": "Marc Marquez - Pensiun dari MotoGP: Konferensi Pers Sub Indonesia Part 1",
+   "desc": "#MarcMarquez #MotoGP #MotoGP2026 #MM93 #MarcMarquezFans #MotoGPNews #MotoGPIndonesia #JustanGarage #Shorts #Viral",
+   "channel": "Justan Garage",
+   "channel_id": "UCXfly_zpAHLqq-oII0fJNIA",
+   "published": "2026-11-27T14:34:43Z",
+   "views": 263750,
+   "likes": 1365,
+   "comments": 393,
+   "duration": "PT12M24S",
+   "category": "28",
+   "audio_lang": "id",
+   "meta_lang": "id",
+   "tags": [],
+   "live": false,
+   "live_now": "none",
+   "thumb": "https://i.ytimg.com/vi/EKqkjeLu8s8/mqdefault.jpg",
+   "hits": [
+    [
+     "it",
+     "conferenza stampa",
+     "long_week"
+    ],
+    [
+     "fr",
+     "conférence de presse",
+     "long_week"
+    ]
+   ],
+   "subs": 2000,
+   "uploads_7d": 6,
+   "handle": "@justangarage",
+   "country": "ID",
+   "avatar": "https://yt3.ggpht.com/tVrSG-QcCVusAFB67ZE-NTrDFURlXKOIC_3fosqf8OfvHn47EkuOZ1dq3tQoYNtNBbtvLRNvAPM=s88-c-k-c0x00ffffff-no-rj",
+   "videos_total": 239,
+   "lang_meta": "id",
+   "lang_detect": "ca",
+   "short": false
+  },
+  {
+   "id": "JxGfmFuCzMY",
+   "title": "SE MOLESTO! Guillermo Almada RENUNCIA en CONFERENCIA; No SOPORTÓ a la PRENSA y EXPLOTÓ Club América",
+   "desc": "",
+   "channel": "Las Águilas del AMÉRICA",
+   "channel_id": "UC8te1Q26xvwrV6F4pDvLg0Q",
+   "published": "2026-11-29T06:16:26Z",
+   "views": 220989,
+   "likes": 747,
+   "comments": 271,
+   "duration": "PT4M53S",
+   "category": "22",
+   "audio_lang": null,
+   "meta_lang": "es",
+   "tags": [],
+   "live": false,
+   "live_now": "none",
+   "thumb": "https://i.ytimg.com/vi/JxGfmFuCzMY/mqdefault.jpg",
+   "hits": [
+    [
+     "es",
+     "rueda de prensa",
+     "long_week"
+    ]
+   ],
+   "subs": 887,
+   "uploads_7d": 3,
+   "handle": "@lasaguilasdelamerica2026",
+   "country": "MX",
+   "avatar": "https://yt3.ggpht.com/VeQXtf2ravE30zI1K_U-kXFdxqGePDsJBnJoqcEgVvZJi5cKABGJHGtKRD8x4mCxqL3RoRza=s88-c-k-c0x00ffffff-no-rj",
+   "videos_total": 22,
+   "lang_meta": "es",
+   "lang_detect": "es",
+   "short": false
+  },
+  {
+   "id": "K55l3YFzR6A",
+   "title": "DESPEDIDO! América CORRE a Guillermo Almada; SE VA en menos de 24 HORAS | Club América",
+   "desc": "",
+   "channel": "Las Águilas del AMÉRICA",
+   "channel_id": "UC8te1Q26xvwrV6F4pDvLg0Q",
+   "published": "2026-11-30T00:09:15Z",
+   "views": 195357,
+   "likes": 640,
+   "comments": 96,
+   "duration": "PT9M19S",
+   "category": "22",
+   "audio_lang": null,
+   "meta_lang": "es",
+   "tags": [],
+   "live": false,
+   "live_now": "none",
+   "thumb": "https://i.ytimg.com/vi/K55l3YFzR6A/mqdefault.jpg",
+   "hits": [
+    [
+     "es",
+     "noticias del américa",
+     "long_week"
+    ]
+   ],
+   "subs": 887,
+   "uploads_7d": 3,
+   "handle": "@lasaguilasdelamerica2026",
+   "country": "MX",
+   "avatar": "https://yt3.ggpht.com/VeQXtf2ravE30zI1K_U-kXFdxqGePDsJBnJoqcEgVvZJi5cKABGJHGtKRD8x4mCxqL3RoRza=s88-c-k-c0x00ffffff-no-rj",
+   "videos_total": 22,
+   "lang_meta": "es",
+   "lang_detect": "pt",
+   "short": false
+  },
+  {
+   "id": "KiQ6PsCjqJ8",
+   "title": "Football History's Greatest Rivalry!🐐 GOAT Debate – Messi vs Ronaldo!",
+   "desc": "🎮 Welcome to Goal Challenge Live!\n\n🔥 LIVE games, fun challenges, score battles and exciting moments!\n\n⚽ Football & Ronaldo challenges\n🎲 Ludo and other games\n🏆 Fun tasks and live competitions\n\n🔴 Join the LIVE, play along and enjoy the challenge!\n\n👉 Subscribe and become part of the Goal Challenge Live community!",
+   "channel": "Goal Challenge Live",
+   "channel_id": "UChbotwCmoDjZsTXEJpeG_YQ",
+   "published": "2026-11-29T05:06:17Z",
+   "views": 220611,
+   "likes": 965,
+   "comments": 0,
+   "duration": "PT1H12M1S",
+   "category": "20",
+   "audio_lang": "en-US",
+   "meta_lang": "en-US",
+   "tags": [
+    "Goal Challenge Live",
+    "live gaming",
+    "gaming live",
+    "live games",
+    "game challenge",
+    "gaming challenge",
+    "football live",
+    "football challenge",
+    "Ronaldo challenge",
+    "Messi challenge",
+    "Ludo live",
+    "Ludo game",
+    "score battle",
+    "live challenge",
+    "fun games",
+    "gaming stream",
+    "football game",
+    "sports challenge",
+    "live entertainment"
+   ],
+   "live": true,
+   "live_now": "none",
+   "thumb": "https://i.ytimg.com/vi/KiQ6PsCjqJ8/mqdefault.jpg",
+   "hits": [
+    [
+     "en",
+     "football history",
+     "long_week"
+    ],
+    [
+     "en",
+     "football debate",
+     "long_week"
+    ]
+   ],
+   "subs": 4120,
+   "uploads_7d": 33,
+   "handle": "@goalchallengelive",
+   "country": "US",
+   "avatar": "https://yt3.ggpht.com/LW-VuTDU-vKfL31fdG4PKI1FLSxRMJBlYJBDlbVOoElt-VjuRZ8_8j8-MFfPkgsNMDQk6P8mmA=s88-c-k-c0x00ffffff-no-rj",
+   "videos_total": 231,
+   "lang_meta": "en",
+   "lang_detect": "en",
+   "short": false
+  },
+  {
+   "id": "R3XcGLbD_Rk",
+   "title": "British Army Drum Major Doubted Ohio State's Band - Then He Saw the Ramp",
+   "desc": "Twenty minutes before kickoff, a hundred thousand people in Ohio Stadium go quiet. Then a line of drummers walks out of the tunnel without playing a single note, at exactly 180 beats a minute.\n\nA retired British Army drum major who led the massed bands at Trooping the Colour for years flies to Columbus to see his grandson's dream: The Ohio State University Marching Band. He's convinced American drum majors are just showing off. Then he sees the Ramp Entrance.\n\nInside: the Skull Session at St. John Arena, the all-brass band that has had no woodwinds since 1934, the weekly challenges for a spot,",
+   "channel": "Brits In America",
+   "channel_id": "UCeVoqqNvUVH3NUCVWE3D83g",
+   "published": "2026-11-28T16:04:29Z",
+   "views": 167680,
+   "likes": 1699,
+   "comments": 59,
+   "duration": "PT21M25S",
+   "category": "27",
+   "audio_lang": null,
+   "meta_lang": "en",
+   "tags": [
+    "ohio state marching band",
+    "ramp entrance",
+    "ohio state ramp entrance",
+    "tbdbitl",
+    "best damn band in the land",
+    "ohio state drum major",
+    "drum major backbend",
+    "skull session",
+    "script ohio",
+    "ohio stadium",
+    "marching band",
+    "college football traditions",
+    "british drum major",
+    "trooping the colour",
+    "british family in america",
+    "brits react marching band",
+    "ohio state buckeyes",
+    "drumline",
+    "buckeye battle cry",
+    "ohio state band history"
+   ],
+   "live": false,
+   "live_now": "none",
+   "thumb": "https://i.ytimg.com/vi/R3XcGLbD_Rk/mqdefault.jpg",
+   "hits": [
+    [
+     "en",
+     "football history",
+     "long_week"
+    ]
+   ],
+   "subs": 3030,
+   "uploads_7d": 3,
+   "handle": "@britsinamerica",
+   "country": "BE",
+   "avatar": "https://yt3.ggpht.com/zY0xZrHJe4ILJ7rJmHDNKy9XEgxP_6h7bMvHsKrKzd55FMYzKZV1NV48I5q9caqun-C683MlsvE=s88-c-k-c0x00ffffff-no-rj",
+   "videos_total": 16,
+   "lang_meta": "en",
+   "lang_detect": "en",
+   "short": false
+  },
+  {
+   "id": "UWjio46meag",
+   "title": "Michigan Fan REACTION to Ohio State Wining 45-0 lol #collegefootball",
+   "desc": "The Kast is here to discuss and react to the latest action in College Football!\n\nOur Sponsors \n\nUSE CODE “KARTERKAST” AT SEATGEEK FOR $20 OFF YOUR FIRST PURCHASE\nSeatGeek.com\n\nSocial Media\n\nTwitter: @karterkast @karterb8 @connor_sparrow @wilkersonadylan\nTikTok: @karterkast \nInstagram: @karterkast \n\nHosted by: Karter Baughan\nGuests: Connor Sparrow and Dylan Wilkerson\n\n #collegefootball #CFB #football #sports #podcasts \n\nTAGS\n\nCollege football, college football instant reaction, reaction, cfb reaction, college football reactions, \n\nLSU, ole miss, LSU ole miss reaction, ole miss LSU reaction, lan",
+   "channel": "KarterKast",
+   "channel_id": "UC_Vgt0B-fSSpOrfgEZkReIw",
+   "published": "2026-11-29T13:00:25Z",
+   "views": 273352,
+   "likes": 3603,
+   "comments": 2495,
+   "duration": "PT53S",
+   "category": "17",
+   "audio_lang": null,
+   "meta_lang": "en",
+   "tags": [
+    "football",
+    "karterkast",
+    "college football",
+    "cfb",
+    "cfb week 11",
+    "college football preview",
+    "lsu texas",
+    "lsu",
+    "lane kiffin",
+    "arch manning",
+    "texas",
+    "sec",
+    "cfp",
+    "cfp reveal",
+    "cfp reaction",
+    "kyle whittingham",
+    "whit",
+    "whit michigan",
+    "michigan",
+    "ohio state"
+   ],
+   "live": false,
+   "live_now": "none",
+   "thumb": "https://i.ytimg.com/vi/UWjio46meag/mqdefault.jpg",
+   "hits": [
+    [
+     "en",
+     "football reaction",
+     "long_week"
+    ]
+   ],
+   "subs": 2900,
+   "uploads_7d": 20,
+   "handle": "@karterkast4502",
+   "country": "US",
+   "avatar": "https://yt3.ggpht.com/J4V-my7aCJzGDwIaNVczSbyNXpQ31xC7RKic3ktI9HXrYu8A4lGn63hL3ez-fTEsd2PuELqn=s88-c-k-c0x00ffffff-no-rj",
+   "videos_total": 2353,
+   "lang_meta": "en",
+   "lang_detect": "en",
+   "short": true
+  },
+  {
+   "id": "Uwxtgqv4CRY",
+   "title": "CORINTHIANS: ELE VAI DEIXAR SAUDADES, MAS O PRAZO VENCEU! #shorts",
+   "desc": "O prazo venceu e chegou a hora da despedida no Corinthians! Apesar de deixar muitas saudades na Fiel torcida, o ciclo se encerrou no Timão.\n\nO que você achou dessa saída? Deixe sua opinião nos comentários e inscreva-se no Arquibancada 1910 Podcast para acompanhar todas as notícias do Corinthians, bastidores do Parque São Jorge e novidades do mercado da bola do Timão!\n\nHashtags\n#Corinthians #Timão #VaiCorinthians #Shorts #NotíciasDoCorinthians #Arquibancada1910\n\nO canal de corinthianos para corinthianos!",
+   "channel": "Arquibancada 1910 Podcast",
+   "channel_id": "UC50izMsJv7jojOHF5Xiz2qg",
+   "published": "2026-12-01T17:00:29Z",
+   "views": 270765,
+   "likes": 0,
+   "comments": 40,
+   "duration": "PT9S",
+   "category": "17",
+   "audio_lang": "pt",
+   "meta_lang": "pt-PT",
+   "tags": [
+    "CORINTHIANS",
+    "VAI CORINTHIANS",
+    "TIMÃO",
+    "FIEL",
+    "FIEL TORCIDA",
+    "NEOQUIMICA ARENA",
+    "RONALDO FENÔMENO",
+    "MARCELINHO",
+    "1910",
+    "1977",
+    "ARQUIBANCADA",
+    "TORCIDA",
+    "VozdaArquibancadafc",
+    "HOSPÍCIO 1910",
+    "corinthians",
+    "notícias do corinthians",
+    "timão",
+    "vai corinthians",
+    "mercado da bola corinthians",
+    "despedida corinthians"
+   ],
+   "live": false,
+   "live_now": "none",
+   "thumb": "https://i.ytimg.com/vi/Uwxtgqv4CRY/mqdefault.jpg",
+   "hits": [
+    [
+     "pt",
+     "notícias do corinthians",
+     "long_week"
+    ],
+    [
+     "pt",
+     "notícias do corinthians",
+     "long_week"
+    ],
+    [
+     "pt",
+     "notícias do corinthians",
+     "long_today"
+    ]
+   ],
+   "subs": 4780,
+   "uploads_7d": 24,
+   "handle": "@arquibancada1910",
+   "country": "BR",
+   "avatar": "https://yt3.ggpht.com/nO7yRXzmXvKp3haV_lZkwkriYOX41YmRbZ93hOf6JVKg2ITR0KaHtKNXLiL_g1_24Zn1M2i2wQ=s88-c-k-c0x00ffffff-no-rj",
+   "videos_total": 914,
+   "lang_meta": "pt",
+   "lang_detect": "pt",
+   "short": true
+  },
+  {
+   "id": "Va1T5J8yQ0w",
+   "title": "Can You Spot the Fake Player? ⚽🇫🇷🇧🇷🇵🇹 | Football Quiz Challenge! #soccer",
+   "desc": "Think you know football? ⚽🔥\n\nCan you spot the fake player in each country challenge? 🇫🇷🇧🇷🇵🇹\n\nTest your football knowledge, pay attention to every detail, and see if you can get all 3 correct!\n\n🏆 Only true football fans can score 3/3!\n\n👍 Like, Subscribe & Comment your score!\n\n#FootballQuiz #SpotTheFakePlayer #FootballChallenge #SoccerQuiz #FootballFans #GuessThePlayer #FaceRick",
+   "channel": "FaceKick",
+   "channel_id": "UCrbzdtM_NlQD9EbonLlh8eA",
+   "published": "2026-12-03T15:19:05Z",
+   "views": 157954,
+   "likes": 509,
+   "comments": 2,
+   "duration": "PT16S",
+   "category": "24",
+   "audio_lang": "en-US",
+   "meta_lang": "en-US",
+   "tags": [],
+   "live": false,
+   "live_now": "none",
+   "thumb": "https://i.ytimg.com/vi/Va1T5J8yQ0w/mqdefault.jpg",
+   "hits": [
+    [
+     "en",
+     "football quiz",
+     "long_today"
+    ]
+   ],
+   "subs": 2220,
+   "uploads_7d": 13,
+   "handle": "@facekick-t1f",
+   "country": "US",
+   "avatar": "https://yt3.ggpht.com/UOSLgwc-QeIuHxDPLsBThRlnA4oxnWD0pOklpZ8HHLsYEycTuxgM_hWtMA_MRA8s6Wb0QAr93Q=s88-c-k-c0x00ffffff-no-rj",
+   "videos_total": 55,
+   "lang_meta": "en",
+   "lang_detect": "en",
+   "short": true
+  },
+  {
+   "id": "Yb-XnneRK8I",
+   "title": "Theo Von Heard the Greatest Coach Answer Ever 🏈 #shorts",
+   "desc": "Matthew McConaughey told Theo Von the greatest coach answer ever 🏈 \"That ball ain't that heavy.\"\n\nFrom This Past Weekend w/ Theo Von #625 with Matthew McConaughey: https://www.youtube.com/watch?v=JsaZgztcDiM\nFull episode on Theo Von's channel: @TheoVon\n\n#theovon #thispastweekend #podcast #funny #football #shorts",
+   "channel": "World Decoded Daily",
+   "channel_id": "UCDYFSS9RU3YzwIuXZYmAZnQ",
+   "published": "2026-12-01T19:16:07Z",
+   "views": 288083,
+   "likes": 2470,
+   "comments": 90,
+   "duration": "PT28S",
+   "category": "24",
+   "audio_lang": null,
+   "meta_lang": "en",
+   "tags": [],
+   "live": false,
+   "live_now": "none",
+   "thumb": "https://i.ytimg.com/vi/Yb-XnneRK8I/mqdefault.jpg",
+   "hits": [
+    [
+     "en",
+     "football podcast",
+     "long_week"
+    ]
+   ],
+   "subs": 145,
+   "uploads_7d": 32,
+   "handle": "@worlddecodeddaily-i6f",
+   "country": "ZA",
+   "avatar": "https://yt3.ggpht.com/ytc/AIdro_kz3GCqKBtTVcEIOrEeBrkd3zEGWkQEs6C-N1T-fEBGAI6BhyUrrDYcsm2hHsGELpLwLw=s88-c-k-c0x00ffffff-no-rj",
+   "videos_total": 58,
+   "lang_meta": "en",
+   "lang_detect": "en",
+   "short": true
+  },
+  {
+   "id": "aoL-zDVumDU",
+   "title": "This Is Why Man Utd Are A Circus Right Now 😭",
+   "desc": "Man Utd vs Newcastle was not football, it was a full circus and I have compiled every funny moment to prove it.\n\nManchester United fans dragged through another Comedy Night with the circus music on repeat because honestly, even we cannot defend this right now. Watch the chaos, the misses, the defending and the pure drama from Manchester United vs Newcastle United.\n\nFollow Apex Talks Football for daily Manchester United reactions, Premier League watch-alongs, match reactions and raw fan rants with zero filter.\n\n#ManchesterUnited #ManUtd #MUFC #PremierLeague #Newcastle #Football #FootballShorts ",
+   "channel": "Apex Gaming Chaos",
+   "channel_id": "UCqIT-ooKF7DkQAgaGoxsGrQ",
+   "published": "2026-12-03T09:19:40Z",
+   "views": 198509,
+   "likes": 2588,
+   "comments": 232,
+   "duration": "PT45S",
+   "category": "17",
+   "audio_lang": "en",
+   "meta_lang": "en",
+   "tags": [
+    "manchester united vs newcastle",
+    "manchester united highlights",
+    "manchester united reaction",
+    "manchester united",
+    "manchester united fans",
+    "manchester united news",
+    "premier league",
+    "premier league highlights",
+    "newcastle united",
+    "newcastle vs manchester united",
+    "man utd",
+    "man united",
+    "mufc",
+    "manutd",
+    "old trafford",
+    "football shorts",
+    "premier league shorts",
+    "manchester united latest",
+    "manchester united today",
+    "man utd highlights"
+   ],
+   "live": false,
+   "live_now": "none",
+   "thumb": "https://i.ytimg.com/vi/aoL-zDVumDU/mqdefault.jpg",
+   "hits": [
+    [
+     "en",
+     "man united fan reaction",
+     "long_week"
+    ],
+    [
+     "en",
+     "man united fan reaction",
+     "long_week"
+    ],
+    [
+     "en",
+     "newcastle fan reaction",
+     "long_week"
+    ],
+    [
+     "en",
+     "newcastle fan reaction",
+     "long_today"
+    ]
+   ],
+   "subs": 279,
+   "uploads_7d": 21,
+   "handle": "@apex_gaming111",
+   "country": "IN",
+   "avatar": "https://yt3.ggpht.com/R3SFsmEKq45y8AanNkatSeTyxaW8EHHFRgDnTHu3Wu4D4abzsCcQbQ1YXdvliiJdFiDQ6nwT=s88-c-k-c0x00ffffff-no-rj",
+   "videos_total": 420,
+   "lang_meta": "en",
+   "lang_detect": "en",
+   "short": true
+  },
+  {
+   "id": "d84Ky7ro9LA",
+   "title": "Persib 3-1 FC Seoul! Beginilah Suasana di GBLA | Full Matchday Experience",
+   "desc": "Persib menang 3-1 atas FC Seoul sekaligus memastikan posisi juara Grup E AFC Champions League Two 2026/27.\n\nKali ini, kita lihat langsung suasana GBLA dari sudut pandang Bobotoh. Mulai dari hujan deras sebelum kick-off, atmosfer tribun, momen gol hingga selebrasi pemain seusai pertandingan.\n\nBuat yang belum sempat datang ke GBLA, selamat menikmati suasananya! 💙\n\n🎥 4K 60FPS\n📍 Tribun VIP Barat Utara, GBLA\n📅 25 November 2026\n\nTIMESTAMPS\n\n00:10 — On the Road\n00:48 — Arrival at GBLA\n01:55 — Pre-Match & Warm-Up\n04:30 — First Half Kick-off\n04:50 — GOAL! Mariano Peralta (6')\n07:10 — GOAL! FC Seoul (37",
+   "channel": "AFTER 90'",
+   "channel_id": "UCVrh0dtnjH9oTnXvuLoPH_A",
+   "published": "2026-11-27T13:10:58Z",
+   "views": 179081,
+   "likes": 1087,
+   "comments": 71,
+   "duration": "PT21M36S",
+   "category": "17",
+   "audio_lang": "id",
+   "meta_lang": "id",
+   "tags": [
+    "persib",
+    "persib bandung",
+    "persib vs fc seoul",
+    "persib 3-1 fc seoul",
+    "persib vs seoul fc",
+    "persib hari ini",
+    "persib terbaru",
+    "persib acl 2",
+    "persib acl two",
+    "persib juara grup e",
+    "afc champions league two",
+    "acl two 2026",
+    "bobotoh",
+    "gbla",
+    "stadion gbla",
+    "atmosfer gbla",
+    "pov tribun persib",
+    "vlog persib",
+    "persib matchday",
+    "full matchday experience"
+   ],
+   "live": false,
+   "live_now": "none",
+   "thumb": "https://i.ytimg.com/vi/d84Ky7ro9LA/mqdefault.jpg",
+   "hits": [
+    [
+     "en",
+     "stadium vlog",
+     "long_week"
+    ]
+   ],
+   "subs": 6660,
+   "uploads_7d": 1,
+   "handle": "@aftr90",
+   "country": null,
+   "avatar": "https://yt3.ggpht.com/aIN7JZfA4jwT0SaViOIbnCqZYdE_TuebU61I0ltBctqirfXLPY5eA6PPBUj2RuvniuMGhq_15g=s88-c-k-c0x00ffffff-no-rj",
+   "videos_total": 78,
+   "lang_meta": "id",
+   "lang_detect": "id",
+   "short": false
+  },
+  {
+   "id": "eDKErw1IVuY",
+   "title": "✅🚨¡Almeyda ESTALLA de FELICIDAD! | Almada al Borde del LLANTO | Tremendas DECLARACIONES en CONFERENC",
+   "desc": "Las noticias más relevantes y al momento de los PODEROSOS Rayados de Monterrey.\nSuscríbete para que no te pierdas ningún detalle del 5 veces campeón del fútbol mexicano. \nSúmate a Rayados TV y forma parte de está gran comunidad.",
+   "channel": "Rayados TV - Noticias Monterrey",
+   "channel_id": "UCAWOLq5yxBDgvpUWRUio2gA",
+   "published": "2026-11-29T06:29:29Z",
+   "views": 200856,
+   "likes": 483,
+   "comments": 71,
+   "duration": "PT13M1S",
+   "category": "17",
+   "audio_lang": "es-MX",
+   "meta_lang": "es-MX",
+   "tags": [],
+   "live": false,
+   "live_now": "none",
+   "thumb": "https://i.ytimg.com/vi/eDKErw1IVuY/mqdefault.jpg",
+   "hits": [
+    [
+     "es",
+     "rueda de prensa",
+     "long_week"
+    ]
+   ],
+   "subs": 1350,
+   "uploads_7d": 19,
+   "handle": "@rayadostv-noticiasmonterrey",
+   "country": "MX",
+   "avatar": "https://yt3.ggpht.com/4aVNCDXGx9-fWVAY_LUkJzI2MoYebzYIQwMGlYia3NNxtriZjkoXKJC0qddiw73tPzJ0NSoM=s88-c-k-c0x00ffffff-no-rj",
+   "videos_total": 315,
+   "lang_meta": "es",
+   "lang_detect": "es",
+   "short": false
+  },
+  {
+   "id": "fA-qBisA-kg",
+   "title": "“ México, va a ganar el mundial 2030” la selección: #mexico #humor #futbol",
+   "desc": "",
+   "channel": "El robloxiano lagunero ",
+   "channel_id": "UCJnHckWVuIn6HkV_eu2LCOw",
+   "published": "2026-12-02T03:22:27Z",
+   "views": 435291,
+   "likes": 7486,
+   "comments": 377,
+   "duration": "PT21S",
+   "category": "22",
+   "audio_lang": null,
+   "meta_lang": "es",
+   "tags": [],
+   "live": false,
+   "live_now": "none",
+   "thumb": "https://i.ytimg.com/vi/fA-qBisA-kg/mqdefault.jpg",
+   "hits": [
+    [
+     "es",
+     "selección mexicana",
+     "long_week"
+    ],
+    [
+     "es",
+     "selección mexicana",
+     "long_week"
+    ],
+    [
+     "es",
+     "selección mexicana",
+     "long_today"
+    ]
+   ],
+   "subs": 5030,
+   "uploads_7d": 1,
+   "handle": "@iancitoxdoficial",
+   "country": null,
+   "avatar": "https://yt3.ggpht.com/cWz5S8iFpntnBq7QA7VhnOLTrImxPAKmJJUYaGa8ra_sl0qtpSLgV0dvHxgreQsVIEdclyLd=s88-c-k-c0x00ffffff-no-rj",
+   "videos_total": 224,
+   "lang_meta": "es",
+   "lang_detect": "es",
+   "short": true
+  },
+  {
+   "id": "g47FwfZuveI",
+   "title": "Neymar's INSANE Comeback in 2027?!",
+   "desc": "Neymar's INSANE Comeback in 2027?!\n\nNeymar could be making a shocking return to European football in 2027! After years of injuries and setbacks, the Brazilian superstar looks closer than ever to his old self. Could this be the greatest comeback in football?\n\n\nNeymar, Neymar Jr, Neymar comeback, Neymar 2027, Neymar return to Europe, Neymar skills, Neymar Santos, Neymar latest news, Neymar transfer news, football news, soccer news, football comeback, Brazilian football, football shorts\n\n#Neymar #NeymarJr #FootballNews #TransferNews #SoccerShorts #Football",
+   "channel": "SoccerZone ",
+   "channel_id": "UCgnAnDGJ26j0R1PjA848-MA",
+   "published": "2026-11-29T15:17:10Z",
+   "views": 188676,
+   "likes": 6528,
+   "comments": 77,
+   "duration": "PT36S",
+   "category": "24",
+   "audio_lang": "en-US",
+   "meta_lang": "en-US",
+   "tags": [
+    "Neymar",
+    "Neymar jr",
+    "soccer news",
+    "soccer",
+    "football News"
+   ],
+   "live": false,
+   "live_now": "none",
+   "thumb": "https://i.ytimg.com/vi/g47FwfZuveI/mqdefault.jpg",
+   "hits": [
+    [
+     "en",
+     "transfer news",
+     "long_week"
+    ],
+    [
+     "en",
+     "transfer news",
+     "long_week"
+    ],
+    [
+     "en",
+     "transfer news",
+     "long_today"
+    ]
+   ],
+   "subs": 3080,
+   "uploads_7d": 34,
+   "handle": "@soccerzone-21.l",
+   "country": "ID",
+   "avatar": "https://yt3.ggpht.com/is4BkbdS5bb0NgKjGkAqLk11GgoSt1I86GlFDcHLmUyeZDBDh8ZrJI6phYLoZ64poZrRBWBvww=s88-c-k-c0x00ffffff-no-rj",
+   "videos_total": 199,
+   "lang_meta": "en",
+   "lang_detect": "en",
+   "short": true
+  },
+  {
+   "id": "gNHEWi7Z8zo",
+   "title": "\"NUNCA VI O ABEL DESSE JEITO.. TODO MUNDO FICOU EM CHOQUE..\" SITUAÇÃO ABSURDA NO TITULO DO PALMEIRAS",
+   "desc": "O PALMEIRAS É TETRACAMPEÃO DA LIBERTADORES! O Verdão venceu o Estudiantes por 1 a 0 e conquistou mais uma vez a América! A vitória histórica, com gol decisivo de Ramón Sosa, levou a torcida palmeirense à loucura e emocionou jogadores, comissão técnica e diretoria.\n\nNeste vídeo, confira a repercussão do título do Palmeiras na opinião de Galvão Bueno, Craque Neto e Felipe Melo, que analisaram a conquista alviverde. Veja também a emoção de Abel Ferreira após mais um título histórico, a comemoração dos jogadores e a alegria de Leila Pereira com mais uma Libertadores para o Verdão.\n\nO Palmeiras che",
+   "channel": "Plantão do Fut",
+   "channel_id": "UCMmisuupMsRCJbtlsP-pEow",
+   "published": "2026-11-29T02:35:54Z",
+   "views": 262747,
+   "likes": 3334,
+   "comments": 168,
+   "duration": "PT9M41S",
+   "category": "17",
+   "audio_lang": null,
+   "meta_lang": "pt-PT",
+   "tags": [],
+   "live": false,
+   "live_now": "none",
+   "thumb": "https://i.ytimg.com/vi/gNHEWi7Z8zo/mqdefault.jpg",
+   "hits": [
+    [
+     "pt",
+     "história do futebol",
+     "long_week"
+    ]
+   ],
+   "subs": 3970,
+   "uploads_7d": 12,
+   "handle": "@plantaodofut",
+   "country": "BR",
+   "avatar": "https://yt3.ggpht.com/JCOCl0opjQ3Z7_4TPBq2tqTXO4QJrPedr9dWXnb41TqZ53VrphkipU5ZRjk7xmUyc9E-utZT=s88-c-k-c0x00ffffff-no-rj",
+   "videos_total": 90,
+   "lang_meta": "pt",
+   "lang_detect": "pt",
+   "short": false
+  },
+  {
+   "id": "i3yHEfp5LaE",
+   "title": "6 Sisters Made a 50-Foot GIANT MOMO in Their Village! 😱🥟 #ai #aivideo #story #kahani #trending",
+   "desc": "6 Sisters Made a 50-Foot GIANT MOMO in Their Village! 😱🥟 #ai #aivideo #story #kahani #trending \n\n\nInstagram link 🔗 \nhttps://www.instagram.com/_______priyanshu____king?lqvp=eDR6bDNuOHM5bjF0\n\n\n😱 What happens when six sisters decide to make a 50-foot-long GIANT MOMO in their village? Will they actually be able to prepare something this enormous?\n\nGet ready for an exciting and entertaining village story!\n\nSix Punjabi sisters come up with an unbelievable idea — to make a gigantic 50-foot momo! They collect mountains of vegetables, huge sacks of flour, spices and a giant cooking vessel. Together, th",
+   "channel": "Star Toons 2.0",
+   "channel_id": "UCFN3pG3k68mBbspIFoyXGbQ",
+   "published": "2026-12-02T07:30:06Z",
+   "views": 549737,
+   "likes": 1417,
+   "comments": 13,
+   "duration": "PT15M12S",
+   "category": "24",
+   "audio_lang": "hi",
+   "meta_lang": "en",
+   "tags": [],
+   "live": false,
+   "live_now": "none",
+   "thumb": "https://i.ytimg.com/vi/i3yHEfp5LaE/mqdefault.jpg",
+   "hits": [
+    [
+     "fr",
+     "documentaire foot",
+     "long_week"
+    ]
+   ],
+   "subs": 4790,
+   "uploads_7d": 2,
+   "handle": "@startoons_2.0",
+   "country": "IN",
+   "avatar": "https://yt3.ggpht.com/rd6ki4-I8I0ztXZvnpo4vOaWGryxr1pYgPxmjxulWmFfGVNxg0TvD5E_nykrkmSt3nUX1-kU=s88-c-k-c0x00ffffff-no-rj",
+   "videos_total": 43,
+   "lang_meta": "hi",
+   "lang_detect": "en",
+   "short": false
+  },
+  {
+   "id": "r-1ibgJqV4U",
+   "title": "Lo Descubierto en el Río Subterráneo Más Grande del Mundo Cambiará Colombia Por Completo",
+   "desc": "Lo Descubierto en el Río Subterráneo Más Grande del Mundo Cambiará Colombia Por Completo \nLo descubierto en el río subterráneo más grande del mundo está sorprendiendo a investigadores y expertos, y podría cambiar por completo lo que sabemos sobre Colombia\n\nEste impresionante hallazgo arqueológico y natural ha despertado un enorme interés por los misterios que se esconden bajo tierra, revelando secretos que durante siglos permanecieron ocultos a los ojos del mundo\n\nColombia podría albergar uno de los descubrimientos más sorprendentes de su historia\n\nEl río subterráneo más grande del mundo escon",
+   "channel": "Armando Miller",
+   "channel_id": "UC4o6fnvtv1HNPM5SbC2iu2A",
+   "published": "2026-11-29T23:40:42Z",
+   "views": 225590,
+   "likes": 2239,
+   "comments": 107,
+   "duration": "PT26M22S",
+   "category": "27",
+   "audio_lang": "es-419",
+   "meta_lang": "es",
+   "tags": [
+    "Lo Descubierto en el Río Subterráneo Más Grande del Mundo Cambiará Colombia Por Completo",
+    "Cambiará Colombia Por Completo",
+    "Lo Descubierto en el Río Subterráneo Más Grande del Mundo",
+    "Río Subterráneo Más Grande del Mundo",
+    "Colombia Por Completo",
+    "Colombia",
+    "descubrimientos en Colombia",
+    "misterios de Colombia",
+    "hallazgos arqueológicos",
+    "secretos bajo tierra",
+    "ríos subterráneos",
+    "maravillas naturales",
+    "Colombia misteriosa",
+    "misterios arqueológicos",
+    "exploración subterránea",
+    "armando miller"
+   ],
+   "live": false,
+   "live_now": "none",
+   "thumb": "https://i.ytimg.com/vi/r-1ibgJqV4U/mqdefault.jpg",
+   "hits": [
+    [
+     "es",
+     "noticias de river",
+     "long_week"
+    ]
+   ],
+   "subs": 4080,
+   "uploads_7d": 5,
+   "handle": "@armandomiller7",
+   "country": "AR",
+   "avatar": "https://yt3.ggpht.com/Gyqn6ye3TcIEDSpRfij32eDIyi0dZrQrrRcaB9qD3rvQnTmJzoK2jBqOY_Z0wg2Dqwt24lYQvw=s88-c-k-c0x00ffffff-no-rj",
+   "videos_total": 49,
+   "lang_meta": "es",
+   "lang_detect": "es",
+   "short": false
+  },
+  {
+   "id": "rknummky3wc",
+   "title": "ABEL FERREIRA SOLTA O VERBO APÓS O TETRA! ENTREVISTA COLETIVA DO PALMEIRAS CAMPEÃO DA LIBERTADORES",
+   "desc": "ABEL FERREIRA SOLTA O VERBO APÓS O TETRA! ENTREVISTA COLETIVA DO PALMEIRAS CAMPEÃO DA LIBERTADORES\n\n🟢 Abel Ferreira soltou o verbo em entrevista coletiva após o Palmeiras conquistar o tão sonhado TETRA CAMPEONATO da Libertadores! 🏆💚\n\nApós a conquista histórica, Abel Ferreira falou sobre o título, a trajetória do Verdão, os desafios enfrentados e tudo o que representa mais uma Libertadores para a história do Palmeiras. A coletiva do treinador português repercutiu e trouxe declarações que prometem movimentar a torcida palmeirense!\n\nO Palmeiras é TETRACAMPEÃO da Libertadores! Mais uma conquista h",
+   "channel": "Central do PALMEIRAS",
+   "channel_id": "UCTXWnFm-vX8uuRXjCCuo-EA",
+   "published": "2026-11-29T00:01:34Z",
+   "views": 156655,
+   "likes": 2436,
+   "comments": 90,
+   "duration": "PT23M33S",
+   "category": "22",
+   "audio_lang": null,
+   "meta_lang": "pt-PT",
+   "tags": [
+    "palmeiras",
+    "verdao",
+    "noticias palmeiras",
+    "Abel Ferreira",
+    "Abel Ferreira coletiva",
+    "Abel Ferreira soltou o verbo",
+    "entrevista coletiva Abel Ferreira",
+    "Palmeiras tetra campeão da Libertadores",
+    "Palmeiras tetracampeão",
+    "tetra da Libertadores",
+    "Palmeiras campeão da Libertadores",
+    "Libertadores",
+    "Palmeiras hoje",
+    "notícias do Palmeiras",
+    "coletiva Palmeiras",
+    "Abel Ferreira Palmeiras",
+    "Sociedade Esportiva Palmeiras",
+    "campeão da Libertadores",
+    "Palmeiras tetra",
+    "pós jogo Palmeiras"
+   ],
+   "live": false,
+   "live_now": "none",
+   "thumb": "https://i.ytimg.com/vi/rknummky3wc/mqdefault.jpg",
+   "hits": [
+    [
+     "pt",
+     "coletiva técnico",
+     "long_week"
+    ]
+   ],
+   "subs": 4060,
+   "uploads_7d": 4,
+   "handle": "@centraldopalmeirastv",
+   "country": "BR",
+   "avatar": "https://yt3.ggpht.com/Z_l6VO8rDFgmfg5plEB50GGQyOxkPS8EZrrGZOvZs1WHjoY6sIAvefl7zc8n3JIVoW0vPX79JA=s88-c-k-c0x00ffffff-no-rj",
+   "videos_total": 8,
+   "lang_meta": "pt",
+   "lang_detect": "pt",
+   "short": false
+  },
+  {
+   "id": "s27ewi1sQIM",
+   "title": "Ranking best Man city  Moments! 😂⚽️🔥 #football #usa #mancity",
+   "desc": "#football #usa #mancity",
+   "channel": "Pitch Verdict",
+   "channel_id": "UCBTxs__nTFhA3pkQt5imbXg",
+   "published": "2026-12-01T16:00:11Z",
+   "views": 633532,
+   "likes": 17368,
+   "comments": 85,
+   "duration": "PT36S",
+   "category": "17",
+   "audio_lang": "en",
+   "meta_lang": "en",
+   "tags": [],
+   "live": false,
+   "live_now": "none",
+   "thumb": "https://i.ytimg.com/vi/s27ewi1sQIM/mqdefault.jpg",
+   "hits": [
+    [
+     "en",
+     "ranking footballers",
+     "long_week"
+    ]
+   ],
+   "subs": 4360,
+   "uploads_7d": 4,
+   "handle": "@howfootballhappened-1",
+   "country": null,
+   "avatar": "https://yt3.ggpht.com/YBhvhoXRb-1SyDM7KgozDZjRgHmlI3qFnChTteDuHPK7HaKn4C3wUXa0yb59Bts6IBTFa4FlyQ=s88-c-k-c0x00ffffff-no-rj",
+   "videos_total": 10,
+   "lang_meta": "en",
+   "lang_detect": "en",
+   "short": true
+  },
+  {
+   "id": "saSS9cQJ-nY",
+   "title": "Esta Navidad, regala fútbol | LEGENDS",
+   "desc": "El mejor regalo para los amantes del fútbol está en LEGENDS, The Home of Football.\nDescubre la historia del fútbol en una experiencia única en Puerta del Sol, Madrid.\n🎟️ Entradas: www.legendsmuseo.com\n📍 Puerta del Sol, Madrid\n#LEGENDS #TheHomeOfFootball #NavidadEnMadrid #Fútbol",
+   "channel": "Museo Legends",
+   "channel_id": "UCUc-11gncFAz2BGlo1SJLrQ",
+   "published": "2026-12-01T15:02:17Z",
+   "views": 524239,
+   "likes": 0,
+   "comments": 0,
+   "duration": "PT21S",
+   "category": "17",
+   "audio_lang": null,
+   "meta_lang": "es",
+   "tags": [
+    "LEGENDS"
+   ],
+   "live": false,
+   "live_now": "none",
+   "thumb": "https://i.ytimg.com/vi/saSS9cQJ-nY/mqdefault.jpg",
+   "hits": [
+    [
+     "es",
+     "historia del futbol",
+     "long_week"
+    ]
+   ],
+   "subs": 87,
+   "uploads_7d": 2,
+   "handle": "@museolegends",
+   "country": "ES",
+   "avatar": "https://yt3.ggpht.com/_M20-8JQDBqvaI01-UBqnN1YzM6ONV8_DLSTepoP-IywIvFDWPRn-LTqwevAd_TYQjnUpRH0GA=s88-c-k-c0x00ffffff-no-rj",
+   "videos_total": 71,
+   "lang_meta": "es",
+   "lang_detect": "es",
+   "short": false
+  },
+  {
+   "id": "vz-DvWERJHA",
+   "title": "15 NFL Players Who Were Murdered — And What Happened to Their Killers",
+   "desc": "When an NFL player is murdered, does the person who killed him actually pay, and for how long? We follow 15 cases past the funeral and into the courtroom: two trials for Will Smith's killer, a 30-year sentence cut to 10, a city found 75 percent at fault, and a case with no arrest six years later.\n0:00 Intro\n1:17 Will Smith — Two Juries, One Word\n4:52 Darryl Usher — Twenty-Two Minutes on Priority 3\n8:03 Fred Lane — The Sentence Ran Out\n11:29 Shane Curry — Tried as an Adult at Fifteen\n14:59 Steve McNair — The Only Man Who Went to Prison\n18:56 Robert Eddins — One Game, Three Men, Three States\n22:",
+   "channel": "Bleeding Glory",
+   "channel_id": "UCqQqlQGxGkWYs9BghKrFkXw",
+   "published": "2026-11-27T15:09:58Z",
+   "views": 175474,
+   "likes": 1272,
+   "comments": 71,
+   "duration": "PT1H7M14S",
+   "category": "22",
+   "audio_lang": null,
+   "meta_lang": "en",
+   "tags": [
+    "bleeding glory",
+    "nfl players killed",
+    "nfl players murdered",
+    "nfl players who were murdered",
+    "will smith saints",
+    "steve mcnair",
+    "sean taylor",
+    "darrent williams",
+    "joe mcknight",
+    "reche caldwell",
+    "ramos v louisiana",
+    "nfl true crime",
+    "football history",
+    "sports documentary"
+   ],
+   "live": false,
+   "live_now": "none",
+   "thumb": "https://i.ytimg.com/vi/vz-DvWERJHA/mqdefault.jpg",
+   "hits": [
+    [
+     "en",
+     "football documentary",
+     "long_week"
+    ]
+   ],
+   "subs": 1590,
+   "uploads_7d": 7,
+   "handle": "@bleedingglory-yt",
+   "country": "US",
+   "avatar": "https://yt3.ggpht.com/AOqmUMEDOsG1qM21w_nOvqkNXLKDXSNM5_TQEQHIV4IyoZcqou8NSJpaUB_wDz2GVHhwDHSsBtA=s88-c-k-c0x00ffffff-no-rj",
+   "videos_total": 7,
+   "lang_meta": "en",
+   "lang_detect": "en",
+   "short": false
+  },
+  {
+   "id": "xpearrhl4e8",
+   "title": "What if Brazil won against Norway World Cup 2026?",
+   "desc": "idea: ‪@xynlamv \n#football #footballshorts #footballfacts #footballclips #footballedit #footballhighlights #footballvideo #footballcontent #footballworld #footballfans #footballcommunity #footballknowledge #soccer #soccerfacts #socceredit #soccerclips #worldfootball #fifaworld #fifa #uefa #championsleague #laliga #footballskills #footballgoals #footballplayers #footballlegends #futurelegend #bestplayer #nextgen #viralfootball\n#ronaldo #football #footballshorts #fifa #realmadrid #lamineyamal #barcelona \n\n\nFair Use Disclaimer:\nThis video has been created for entertainment and educational purpose",
+   "channel": "Jasmeth",
+   "channel_id": "UCw0zjELA2wGDZtxUqqNbeLg",
+   "published": "2026-12-03T09:32:34Z",
+   "views": 1037326,
+   "likes": 0,
+   "comments": 41,
+   "duration": "PT13S",
+   "category": "22",
+   "audio_lang": "en",
+   "meta_lang": "en",
+   "tags": [],
+   "live": false,
+   "live_now": "none",
+   "thumb": "https://i.ytimg.com/vi/xpearrhl4e8/mqdefault.jpg",
+   "hits": [
+    [
+     "en",
+     "world cup 2026 preview",
+     "long_week"
+    ],
+    [
+     "en",
+     "world cup 2026 preview",
+     "long_week"
+    ],
+    [
+     "en",
+     "world cup 2026 preview",
+     "long_today"
+    ]
+   ],
+   "subs": 3150,
+   "uploads_7d": 10,
+   "handle": "@jasmeth1",
+   "country": "US",
+   "avatar": "https://yt3.ggpht.com/_92AzACipnBD9kjNePisjDXcndpeUyW4wzlY0QTMl4_xc-vIWQ4cz7ny3bSuyOlfSPsxb1UJ=s88-c-k-c0x00ffffff-no-rj",
+   "videos_total": 10,
+   "lang_meta": "en",
+   "lang_detect": "en",
+   "short": true
+  },
+  {
+   "id": "ytUv3H3mi_I",
+   "title": "¡MEXICANOS SOÑABAN CON GOLEAR A ARGENTINA, PERO TERMINARON HUMILLADOS Y ELIMINADOS! EN MUNDIAL SUB17",
+   "desc": "¡La previa estaba que ardía! México llegaba con la ilusión de dar el golpe y eliminar a Argentina en los dieciseisavos de final del Mundial Sub-17. Después de terminar primero en su grupo, los mexicanos tenían grandes expectativas e incluso algunos aficionados y comentaristas confiaban en que su selección podía imponerse a la Albiceleste.\n\nSin embargo, dentro del campo la historia fue completamente diferente. Argentina terminó imponiéndose por un contundente 4-1, aprovechó los errores de México y acabó con el sueño mundialista de los mexicanos.\n\nLa derrota provocó una ola de reacciones entre p",
+   "channel": "Visión Fútbol Total",
+   "channel_id": "UCsenmE3g2eJtPAUZymka3CA",
+   "published": "2026-11-30T20:45:11Z",
+   "views": 256888,
+   "likes": 2666,
+   "comments": 925,
+   "duration": "PT14M27S",
+   "category": "17",
+   "audio_lang": null,
+   "meta_lang": "es",
+   "tags": [
+    "Fútbol",
+    "México Sub 17",
+    "Argentina Sub 17",
+    "México vs Argentina",
+    "Argentina vs México",
+    "Mundial Sub 17",
+    "Argentina elimina a México",
+    "México eliminado",
+    "Argentina golea a México",
+    "goleada 4-1",
+    "derrota de México",
+    "humillación a México",
+    "fútbol mexicano",
+    "prensa mexicana reacciona",
+    "periodistas mexicanos",
+    "reacciones mexicanas",
+    "polémica México Argentina",
+    "Argentina 4 México 1",
+    "fútbol internacional",
+    "reacciones del fútbol"
+   ],
+   "live": false,
+   "live_now": "none",
+   "thumb": "https://i.ytimg.com/vi/ytUv3H3mi_I/mqdefault.jpg",
+   "hits": [
+    [
+     "es",
+     "selección mexicana",
+     "long_week"
+    ],
+    [
+     "es",
+     "selección argentina noticias",
+     "long_week"
+    ]
+   ],
+   "subs": 6090,
+   "uploads_7d": 5,
+   "handle": "@visionfutboltotal",
+   "country": "PE",
+   "avatar": "https://yt3.ggpht.com/eFNJl80CadyVHYVszJIIlb6repmWVz7FTWRk8z4t-h5GBzrIXpA9l5fZcSUXCtuiWEKlAZiNfg=s88-c-k-c0x00ffffff-no-rj",
+   "videos_total": 304,
+   "lang_meta": "es",
+   "lang_detect": "es",
+   "short": false
   }
  ]
 }

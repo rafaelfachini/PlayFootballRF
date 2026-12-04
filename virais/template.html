@@ -74,6 +74,7 @@ details ul{margin:6px 0 0;padding-left:20px}
       <li>Mais de 150 mil views</li>
       <li>Sem highlights de jogadores nem melhores momentos</li>
       <li>Sem canais que postam mais de 1 vídeo por dia</li>
+      <li>Sem Shorts</li>
     </ul>
     <div class="langs" role="tablist" id="langs"></div>
   </div>
@@ -126,8 +127,9 @@ function render(){
     :`<li class="empty">Nenhum vídeo passou nos critérios neste período.</li>`;
   const ex=Object.entries(DATA.excl||{}).map(([k,n])=>`${esc(k)}: ${nf.format(n)}`).join(" · ");
   document.getElementById("how").innerHTML=[
-    "Fonte: YouTube Data API (views, inscritos e data de publicação) a partir de buscas por termos de futebol em cada idioma, em vídeos longos e Shorts.",
+    "Fonte: YouTube Data API (views, inscritos e data de publicação) a partir de buscas por termos de futebol em cada idioma.",
     "Idioma do vídeo pelo idioma declarado no YouTube; quando não há, pela detecção do título e da descrição.",
+    "Shorts ficaram de fora: vídeo de até 3 minutos em formato vertical (pela miniatura).",
     "Período pela data de publicação; ranking pelas views totais no momento da coleta.",
     "Frequência de postagem: canais com mais de 7 envios nos últimos 7 dias ficaram de fora.",
     "Revisão manual pelas miniaturas: saíram vídeos que não são de futebol, lances de transmissão, edits de jogador e jogos de videogame.",

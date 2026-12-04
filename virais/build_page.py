@@ -17,6 +17,7 @@ def excluded(v):
     t = (v['title'] + ' ' + ' '.join(v.get('tags', []))).lower()
     for name, rx in EXC.items():
         if re.search(rx, t): return name
+    if v.get('short'): return 'Short'
     if (v.get('uploads_7d') or 0) > 7: return 'canal posta mais de 1 vídeo/dia'
     if v['id'] in block: return block[v['id']]
     return None

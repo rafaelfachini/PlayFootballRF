@@ -25,6 +25,25 @@ LANGS = {
  'it': ('IT', ['calcio', 'serie a', 'juventus', 'inter', 'milan', 'napoli', 'roma', 'calciatore', 'sfida calcio', 'tifosi', 'calcetto']),
  'fr': ('FR', ['football', 'foot', 'ligue 1', 'psg', 'om marseille', 'mbappé', 'équipe de france', 'footballeur', 'défi foot', 'foot amateur', 'supporters foot']),
 }
+def secs(iso):
+    m = re.match(r'P(?:(\d+)D)?T?(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?', iso or '')
+    d, h, mi, s = (int(x or 0) for x in m.groups()) if m else (0, 0, 0, 0)
+    return d * 86400 + h * 3600 + mi * 60 + s
+def mark_shorts(videos):
+    """Short = até 3 min e vertical. Dois sinais públicos, sem gastar cota:
+    1) muitos Shorts têm a miniatura oardefault.jpg (vídeos horizontais dão 404);
+    2) na hqdefault de um Short a imagem nítida fica numa faixa vertical no centro e as laterais ficam
+       desfocadas ou pretas: nitidez das laterais / nitidez do centro < 0,36 (horizontais ficam acima de 0,4)."""
+    import io
+    from PIL import Image, ImageStat, ImageFilter
+    for v in videos:
+        if secs(v['duration']) > 180: v['short'] = False; continue
+        if S.head(f"https://i.ytimg.com/vi/{v['id']}/oardefault.jpg", timeout=20).status_code == 200:
+            v['short'] = True; continue
+        im = Image.open(io.BytesIO(S.get(f"https://i.ytimg.com/vi/{v['id']}/hqdefault.jpg", timeout=20).content)).convert('L')
+        e = im.filter(ImageFilter.FIND_EDGES)
+        side = (ImageStat.Stat(e.crop((8, 60, 125, 300))).mean[0] + ImageStat.Stat(e.crop((355, 60, 472, 300))).mean[0]) / 2
+        v['short'] = side / (ImageStat.Stat(e.crop((160, 60, 320, 300))).mean[0] + 1e-6) < 0.36
 def main(raw_path, out_path, do_search=True):
     ids = set()
     hits = {}
@@ -86,7 +105,13 @@ def main(raw_path, out_path, do_search=True):
         except Exception: det = ''
         v['lang_meta'] = lang; v['lang_detect'] = det
         out.append(v)
+    mark_shorts(out)
     json.dump({'generated': iso(NOW), 'units': units, 'videos': out}, open(out_path, 'w'), ensure_ascii=False, indent=1)
     print('small-channel videos:', len(out), 'units used', units)
 if __name__ == '__main__':
+    if '--shorts-only' in sys.argv:  # marca Shorts num arquivo já coletado, sem gastar cota
+        d = json.load(open(sys.argv[1]))
+        for v in d['videos']: v.pop('short', None)
+        mark_shorts(d['videos'])
+        json.dump(d, open(sys.argv[2], 'w'), ensure_ascii=False, indent=1); raise SystemExit
     main(sys.argv[1], sys.argv[2], '--no-search' not in sys.argv)

@@ -2,7 +2,7 @@
 
 Página com os 10 vídeos de futebol mais vistos por idioma (pt, en, es, it, fr) na semana, nos últimos 3 dias
 e nas últimas 24 horas. Critérios: canal com menos de 7.000 inscritos, vídeo com mais de 150 mil views, sem
-highlights de jogadores nem melhores momentos, sem canais que postam mais de 1 vídeo por dia.
+highlights de jogadores nem melhores momentos, sem canais que postam mais de 1 vídeo por dia, sem Shorts.
 
 ## Como rodar (precisa da chave da YouTube Data API)
 
@@ -34,11 +34,14 @@ Se o `langdetect` não compilar, rode antes `pip install --ignore-installed setu
 - `build_page.py` + `template.html`: aplica os filtros e gera a página (`build_page.py dados.json saida.html [bloqueio.json]`,
   onde `bloqueio.json` é uma lista de IDs descartados na revisão manual, ou `{"bloqueio": {id: motivo}, "idioma": {id: "en"}}`).
 - `collect.py --extra`: segunda rodada de buscas em italiano e francês.
+- `collect.py --longos`: rodada só de vídeos longos nos 5 idiomas (react, podcast, notícias de clube, vlog…).
+- Shorts: `api_collect.py` marca `short` (até 3 min e vertical, pela miniatura `oardefault` ou pela nitidez da `hqdefault`);
+  `api_collect.py dados.json saida.json --shorts-only` refaz a marcação num arquivo já coletado, sem gastar cota.
 
 ## Coleta de 4 de dezembro de 2026
 
-- `dados/api_2026-12-04.json`: dados da API (busca principal + rodada extra), 247 vídeos de canais com menos de 7 mil inscritos.
-- `dados/revisao_2026-12-04.json`: revisão manual pelas miniaturas (47 vídeos descartados com o motivo, 5 idiomas corrigidos).
+- `dados/api_2026-12-04.json`: dados da API (busca principal + rodadas extra e longos), 281 vídeos de canais com menos de 7 mil inscritos.
+- `dados/revisao_2026-12-04.json`: revisão manual pelas miniaturas (54 vídeos descartados com o motivo, 5 idiomas corrigidos).
 - Cota usada: ~7.400 unidades.
-- Italiano e francês quase não têm vídeos que passem: os canais pequenos que viralizaram nesses idiomas postam mais de
-  1 vídeo por dia (125 vídeos saíram por esse critério, somando todos os idiomas). A página mostra quantos passaram.
+- Sem Shorts, sobram poucos vídeos: 192 dos 281 eram Shorts. Os vídeos longos de canais pequenos que passam de 150 mil views
+  na semana são raros (português 7, espanhol 7, inglês 2, francês 2, italiano 0). A página mostra quantos passaram.
