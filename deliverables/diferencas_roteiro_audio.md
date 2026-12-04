@@ -7,7 +7,7 @@ Comparação feita pela transcrição com tempo por palavra (`transcripts/garnac
 | 0:32 | "E pagou caro por isso." | "E o Garnacho pagou um preço caro." (correção pedida pelo Rafa) | nenhum |
 | 1:13 | "Liga Europa, contra a Real Sociedad." | igual | card do placar Real Sociedad 0 x 1 United |
 | 5:26 | "Pedem, mais de uma vez, que ele pense no time." | "Pede mais de uma vez que ele pense no time." | nenhum |
-| 5:45 | "Final da Liga Europa, contra o Tottenham." | **cortado** (a parte 7 começa em "Se o United ganha…", a pedido do Rafa) | o título do capítulo ("BILBAO • FINAL DA LIGA EUROPA") e o placar Tottenham 1 x 0 United dão o contexto que saiu da fala |
+| 5:43 | "Final da Liga Europa, contra o Tottenham." | **está no áudio** (5:43,4); o Whisper pulou o trecho na transcrição completa, mas a transcrição isolada confirma | o card do capítulo 4 ("FINAL • UNITED X TOTTENHAM • MAIO DE 2025") entra junto com essa frase |
 | 7:27 | "O nome do Garnacho não está." | "O nome do Garnacho não tá." | nenhum |
 | 8:16 | "Então, ele destruiu a própria carreira?" | "E então, ele destruiu a própria carreira?" (versão 06_19 escolhida pelo Rafa) | nenhum |
 | 8:20 | "Ele virou estrela com 18 anos, num United em crise." | "… no United em crise." | nenhum |

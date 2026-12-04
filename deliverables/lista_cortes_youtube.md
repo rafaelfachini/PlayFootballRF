@@ -46,6 +46,78 @@ A ordem segue a do roteiro (bloco entre colchetes). **Apoio curto** = não mostr
 22. https://youtu.be/7nstavtGBdA?t=0 — 0:00–0:30 | 1:40–2:00 — [B4] 🔴 bicicleta contra o Everton (0:00–0:30) e o Garnacho comemorando com a torcida em close (1:49) (canal do Man Utd; escudo pequeno no canto superior direito: recortar). Usar 3 s do chute em câmera lenta e 2 s da comemoração
 23. https://youtu.be/XQERmwj6uNQ?t=0 — 0:00–3:57 — [B4] 🔴 Garnacho na final da Copa da Inglaterra contra o City, câmera só nele: o gol e closes (canal da FA Cup; conferir os cantos). Usar 2–3 s do gol e 2 s de close
 
+## Revisão 3 (dezembro de 2026): mais Garnacho e as pessoas citadas em vídeo
+
+Pedido do Rafa depois da primeira prévia: freeclips, entrevistas e closes do Garnacho predominando desde o começo, no máximo 5% de
+fotos e as pessoas citadas aparecendo em entrevistas. Os cortes 09, 10 (0:00–0:17), 11 e 12 acima ainda não foram baixados e
+continuam valendo. Highlights e scenepacks entram com **no máximo 4 s por uso**. **Recorte** = o montador corta os cantos/a faixa
+indicada (bug de TV, placar, logo de canal ou texto); se não der para esconder, o trecho não é usado.
+
+24. https://youtu.be/0r77NrVZTqU?t=0 — 0:00–0:05 — [todos] 🟡 closes do Garnacho em 4K: continência, de costas com o Cristiano (camisa 49 e 7), comemorando na arquibancada
+25. https://youtu.be/4mcG67hfEXU?t=0 — 0:00–0:06 — [B2/B4] 🟡 Garnacho faz o "siuu" em Old Trafford (4K)
+26. https://youtu.be/iqN5i6ZMRWw?t=0 — 0:00–4:05 — [todos] 🟡 Garnacho comemorando com Mount, Hannibal e Martial na Copa da Liga, closes (sem logo)
+27. https://youtu.be/yRHycKWMdmE?t=0 — 0:00–0:45 — [todos] 🟡 Garnacho de agasalho em Old Trafford, de costas "GARNACHO 17", close (recorte: placar no canto em ~0:33)
+28. https://youtu.be/LBUJeuhPUxo?t=0 — 0:00–0:05 — [B4] 🟡 bicicleta contra o Everton, câmera atrás (só até 0:05; depois vira o Cristiano)
+29. https://youtu.be/2BHceUGqp64?t=0 — 0:00–0:46 — [todos] 🟡 Garnacho comemorando com a camisa, substituição com o Ten Hag e close do Garnacho de agasalho de goleiro (recorte: bug pequeno nos cantos)
+30. https://youtu.be/4p7oYd72Hmg?t=0 — 0:00–0:50 — [todos] 🟡 Garnacho mostrando a camisa 49, substituição com o Ten Hag, close (recorte: placar e logo nos cantos)
+31. https://youtu.be/S-ZYzEUZoRs?t=0 — 0:00–0:20 — [B2] 🟡 Garnacho jovem (49) arrancando e comemorando sem camisa (recorte: placar e logo nos cantos)
+32. https://youtu.be/wVYZVwqeDNw?t=0 — 0:00–0:52 — [todos] 🟡 Garnacho apontando em campo e em entrevistas sorrindo (recorte: texto "full scenepack link" no canto inferior direito)
+33. https://youtu.be/h2uofQjN_zE?t=0 — 0:00–0:07 — [B4/B6] 🟡 Garnacho comemorando entre os fotógrafos (recorte: placar no canto superior esquerdo)
+34. https://youtu.be/an6xpMVCLm0?t=0 — 0:00–0:12 — [B2] 🟡 Garnacho jovem (camisa 2021/22) faz gol e o "siuu" em Old Trafford
+35. https://youtu.be/MxU2ml56fCc?t=0 — 0:00–0:28 — [todos] 🟡 Garnacho comemorando de braços abertos, sem camisa na placa (recorte: placar e logo; pular a faixa de nome em ~0:30–0:40)
+36. https://youtu.be/wWlhS-z5VOI?t=0 — 0:00–0:12 — [B6] 🟡 Garnacho sentado no gramado sorrindo (recorte: placar e logo nos cantos)
+37. https://youtu.be/dtGFyBg2KAw?t=0 — 0:05–0:15 — [B10] 🟡 Garnacho no banco do Aston Villa esperando para entrar (placa de substituição)
+38. https://youtu.be/OA-Ohn0PAcI?t=0 — 0:10–0:50 — [B6] 🟢 Garnacho pulando a placa e comemorando com a torcida, filmado da arquibancada perto da bandeirinha (torcedor)
+39. https://youtu.be/Vpf6UgMmG08?t=0 — 0:00–0:33 — [B4] 🔴 o gol do Garnacho na final da Copa da Inglaterra contra o City e o close dele (canal da FA Cup: no lugar do 23 em "ele abre o placar", que mostrava um chute para fora). Usar 2–3 s do gol em câmera lenta
+40. https://youtu.be/RWVCOQ_vxF8?t=15 — 0:15–0:30 | 0:55–1:10 — [B7] 🟡 final de Bilbao: o Garnacho entrando no segundo tempo (placa) e agachado no gramado no apito final (recorte: texto no canto superior esquerdo e o placar embaixo)
+41. https://youtu.be/V1X2s2BiHXc?t=30 — 0:30–1:50 — [B6] 🟢 United x Ipswich filmado da arquibancada: o Garnacho substituído saindo e indo direto pro túnel (torcedor; conferir que é o jogo certo, 26/02/2025)
+42. https://youtu.be/4H2kKnOYPuA?t=20 — 0:20–1:30 — [B5] 🟡 o vídeo da comemoração da Copa América em que acusaram o Garnacho de ignorar o Messi, e a resposta (recorte: logo "OLD STUFF 1961" no canto superior direito)
+43. https://youtu.be/1ICnRLK4740?t=20 — 0:20–1:50 — [B8/B10] 🟡 entrevista do Garnacho na zona mista pelo Chelsea, close (TNT Sports, sem logo na imagem)
+44. https://youtu.be/RtAi9UsJ9Zw?t=10 — 0:10–1:00 — [B8] 🟡 outra entrevista do Garnacho pelo Chelsea, close (TNT Sports)
+45. https://youtu.be/qexN22FNbz8?t=90 — 1:30–5:30 — [B8/B10] 🟡 coletiva do Garnacho pelo Chelsea na Champions, close sorrindo
+46. https://youtu.be/7Oi7E5spPRU?t=20 — 0:20–1:40 — [B5] 🟡 Garnacho treinando com o Messi na Argentina (recorte: logo "BEANYMAN" no canto superior direito)
+47. https://youtu.be/MUn8eKpfpOM?t=15 — 0:15–0:55 — [B5] 🟡 Messi, Garnacho e Lisandro treinando em Miami antes da Copa América (recorte: logo no canto superior direito)
+48. https://youtu.be/7sdFeqzwMoY?t=60 — 1:00–4:30 — [B3/B10] 🟡 o Cristiano na entrevista ao Piers Morgan, novembro de 2022 (recorte central: tirar a faixa "TalkTV" de baixo e o logo do canto superior direito)
+49. https://youtu.be/-AvTCYYs9t8?t=180 — 3:00–12:00 — [B1/B2/B3] 🟡 entrevista do Cristiano pelo United à Sky Sports (2021), close, sem logo
+50. https://youtu.be/4W6yudcMVfE?t=120 — 2:00–3:40 — [B2] 🟡 primeira entrevista do Cristiano na volta ao United, fundo branco (recorte: escudo no canto superior direito)
+51. https://youtu.be/55U2mLxARC4?t=210 — 3:30–7:00 — [B3/B10] 🟡 o Cristiano no próprio canal (UR · Cristiano), rindo e falando (recorte: logo "UR" no canto superior direito)
+52. https://youtu.be/qkUG5G7Mx4o?t=0 — 0:00–0:05 — [B2/B6] 🟡 Cristiano sério pelo United, close (4K)
+53. https://youtu.be/m1xLo6hbYxU?t=10 — 0:10–0:35 — [B3] 🟡 Cristiano dando entrevista pelo United na Champions
+54. https://youtu.be/xozoXqLXolM?t=0 — 0:00–0:44 — [B2/B4] 🟡 Cristiano jovem pelo United dando entrevista, close
+55. https://youtu.be/pwIIN4oeGzw?t=70 — 1:10–1:50 — [B3] 🟡 entrevista do Dalot, close (recorte: escudo no canto superior direito)
+56. https://youtu.be/HySUP9VhwD4?t=20 — 0:20–2:20 — [B3] 🟡 entrevista do Lisandro Martínez, close
+57. https://youtu.be/9212nxRqB-4?t=120 — 2:00–4:00 — [B3/B6] 🟡 entrevista do Casemiro, close sorrindo (recorte: marca "nicosarante" no canto superior direito)
+58. https://youtu.be/RaNSQfZcZ9U?t=110 — 1:50–2:20 — [B6] 🟡 Casemiro com o elenco do United (recorte: escudo no canto superior direito; pular trechos com legenda)
+59. https://youtu.be/DCXIWtj9x1s?t=10 — 0:10–1:20 — [B2/B6] 🟡 entrevista do Bruno Fernandes à Sky, close
+60. https://youtu.be/VA43HriKq7I?t=40 — 0:40–3:00 — [B6] 🟡 outra entrevista do Bruno Fernandes pelo United (recorte: placar no canto inferior esquerdo)
+61. https://youtu.be/tXceGR7Bpto?t=30 — 0:30–3:00 — [B6/B7] 🟡 coletiva do Rúben Amorim como técnico do United
+62. https://youtu.be/DRPRQmq9_bA?t=120 — 2:00–7:00 — [B6] 🟡 o Amorim falando do jantar que o Garnacho vai pagar depois da saída pelo túnel (coletiva, Sky News)
+63. https://youtu.be/1L_R0MB2W5A?t=30 — 0:30–2:30 — [B8] 🟡 entrevista do Cole Palmer à Sky (recorte: placar no canto inferior esquerdo)
+64. https://youtu.be/XKgt1N146mM?t=15 — 0:15–1:30 — [B5] 🟡 o Di María falando, close (documentário; recorte: texto pequeno no canto superior esquerdo)
+65. https://youtu.be/3LserxF6R6U?t=90 — 1:30–4:00 — [B8] 🟡 coletiva do Enzo Maresca pelo Chelsea (recorte: logo "MIGHTY BLUES" no canto superior direito)
+66. https://youtu.be/zd-v1YO0eQA?t=90 — 1:30–5:00 — [B10] 🟡 coletiva do Unai Emery depois de Galatasaray x Aston Villa
+67. https://youtu.be/ciOfU8f1V-I?t=300 — 5:00–6:00 — [B4] 🟡 Paul Scholes caminhando e conversando (The Overlap; recorte: logo pequeno no canto superior esquerdo) · **apoio curto**
+
+68. https://youtu.be/EqPHFn2clCY?t=0 — 0:00–0:22 — [todos] 🟡 closes do Garnacho pelo United em 4K, olhando para a torcida (recorte: placar no canto superior esquerdo e logo no direito)
+69. https://youtu.be/49Cb5Y3qbBU?t=0 — 0:00–0:40 — [todos] 🟡 scenepack: arrancada com a camisa vermelha, com o Ten Hag na beira do campo e close de camisa verde (recorte: logos e placar nos cantos)
+70. https://youtu.be/EYyCBmu-ccY?t=0 — 0:00–1:02 — [todos] 🟡 closes do Garnacho em câmera lenta (twixtor): camisa verde-limão, de braços erguidos (recorte: bugs nos cantos)
+71. https://youtu.be/6QSBOEyAnQo?t=0 — 0:00–0:05 — [B2] 🟡 close do Garnacho em Real Sociedad x United, com o Cristiano logo atrás (só até 0:04; em 0:05 entra a faixa "49 GARNACHO"; recorte: placar e logo nos cantos)
+72. https://youtu.be/0SGx5LD3LEw?t=0 — 0:00–0:07 — [B2/B6] 🟡 Garnacho e Bruno Fernandes conversando em campo, close (recorte: logo no canto superior direito)
+73. https://youtu.be/2obgeqA1hpU?t=0 — 0:00–0:59 — [todos] 🟡 scenepack: Garnacho chegando ao estádio de fone, torcida do United comemorando e o abraço com o Pellistri (recorte: número da agência no canto inferior esquerdo em ~0:14)
+74. https://youtu.be/cpaCxrfi7zk?t=15 — 0:15–1:30 — [B6] 🔴 o Casemiro gritando com o Garnacho depois de um erro contra o Chelsea (reupload de transmissão: recorte do placar no canto superior esquerdo; usar 2–3 s em câmera lenta)
+75. https://youtu.be/E93xfxbtCKw?t=0 — 0:00–0:08 — [B8] 🟡 Garnacho comemorando com o João Pedro pelo Chelsea (recorte: placar no canto superior esquerdo e logo da ESPN no direito)
+
+76. https://youtu.be/SC1j-r2_f_k?t=10 — 0:10–1:20 — [B7] 🟡 coletiva do Garnacho em Bilbao, no painel da Liga Europa (maio de 2025), close
+77. https://youtu.be/WjUGNU_de3s?t=0 — 0:00–0:46 — [B6/B7] 🟡 freeclips do Garnacho no United em 2024/25: apontando com a 17, abraço com o Mount, close de camisa vermelha (recorte: placar no canto superior esquerdo em ~0:34)
+
+### Fotos e prints desta revisão
+- **Fotos (Wikimedia Commons, `scripts/commons.py`):** Argentina erguendo a taça da Copa América 2024 (`argentina_copa2024_NN`);
+  Espanha campeã da Copa do Mundo 2026 com a taça, **sem políticos na imagem** (`espanha_copa2026_NN`); Rúben Amorim como técnico do
+  United (`amorim_utd_NN`).
+- **Prints (navegador, sem login em conta do Rafa):** `images/print_comentario_vini.png` (o comentário do Garnacho no post do
+  Vini Jr., maio de 2024, com o post e o comentário legíveis; vale print de site de notícia que mostre o comentário inteiro) e
+  `images/print_foto_messi.png` (a foto do Garnacho abraçado com o Messi depois da final da Copa América 2024).
+
 ## Descartados nesta revisão (não baixar)
 - **Marca d'água, bug de TV, legenda ou botão na tela:** `tw2m_HLBh3g`, `yPWHyg0ej24`, `eQ2YNMALzIY`, `uSxjTJ0lAdo`, `R1x8Fhgk-d0`,
   `1u-pffAZHi4`, `WUw2HBxXDk8`, `Khbf986Xt7g`, `NqBLcCeSxcs`, `XpDaVA9nuDI`, `spJ-RMxUhSM`, `QCYvzK2JRJ0`, `VZcvz3MWsq8`,
@@ -82,3 +154,9 @@ por cima, poucos segundos cada:
 - `print_foto_messi.png`: a foto do Garnacho abraçado com o Messi depois da final da Copa América 2024
 - `print_irmao_leoes.png`: o post do irmão do Garnacho na noite da final de Bilbao ("jogado aos leões")
 - Opcionais: `print_the_sun_lideres.png` (matéria do The Sun sobre os líderes do vestiário), `print_daily_mail_rezar.png` (matéria do Daily Mail com o "é melhor rezar"), `print_lista_argentina.png` (lista final da Argentina para a Copa de 2026)
+- **Revisão 3 — marca d'água, texto, reação ou vertical:** `o4GgYe3uaec`, `wvqv80Z9iw8`, `JftIhUzKEfg`, `Yt-7lS_IP90`, `ydKDtKqB26M`,
+  `rHWUENTBsGM`, `i6B8_H2A9js`, `xRvJT8sRnII`, `RZaVKNl0LdI`, `JD78lKCrSsc`, `VFGMISrytgM`, `2Vo4AgfETkA`, `iBwpX0V0-S0`,
+  `9vKg6y0J2dI`, `BgXpnyhKsBg`, `7G5GKV7sXgc`, `K0YvSCdKud4`, `NpApZ8YgDCM`, `jOqcRvDS6es`, `v6S_rMNzPa0`, `NwNnlQRPDQw`,
+  `Q4W3bOnG_2o`, `WmLM3cUC46M`, `cRw090auT4U`, `RBGkY-IJbTw`, `htvMe5y9-UE`, `QVftJWEhfIs`, `mnKASF3KcMY`, `wqVvo-RIprw`,
+  `WhzG4uO5ueU`, `DDiopKeEw2o`, `y4Dx6o6abMY`, `9gtj0BmgZVw`, `qxew5rcz8tk`, `64fP9I9FM4A`, `CTocvJ1soMk`, `RAMegLG-rYo` (PowerDirector),
+  `HLM_pz3nBCw`, `T4JdoRl4Et8`, `T2QpSkeEfjM` (políticos na imagem).

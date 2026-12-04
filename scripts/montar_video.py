@@ -53,7 +53,20 @@ for i, (t, x) in enumerate(S):
 warn = []
 
 
-def label(s): return s.get("cut") or s.get("f") or s["p"]["type"]
+def label(s):
+    if s["k"] == "split": return "split " + "+".join(p["cut"] for p in s["panels"])
+    if s["k"] == "insta": return "insta " + s["img"]
+    return s.get("cut") or s.get("f") or s["p"]["type"]
+
+
+def cut_file(cut): return f"footage/cuts/{cut}.mp4"
+MISSING = []  # (t, what): cuts/images still to download -> rendered as a slate in the preview
+for s_ in shots:
+    for c in ([s_["cut"]] if s_["k"] == "clip" else [p["cut"] for p in s_["panels"]] if s_["k"] == "split" else []):
+        if not os.path.exists(cut_file(c)): MISSING.append((s_["t"], c))
+    if s_["k"] == "img" and not os.path.exists(f"images/{s_['f']}"): MISSING.append((s_["t"], s_["f"]))
+    if s_["k"] == "insta" and not os.path.exists(f"images/{s_['img']}"): MISSING.append((s_["t"], s_["img"]))
+    s_["missing"] = any(abs(t - s_["t"]) < 1e-6 for t, _ in MISSING)
 
 
 # ---------- cards ----------
@@ -101,7 +114,8 @@ def scenes(f):
 
 used = {}  # clip -> [(a, b, t)]
 def pick(s):
-    cut = s["cut"]; f = f"footage/cuts/{cut}.mp4"; s["file"] = f
+    cut = s["cut"]; f = cut_file(cut); s["file"] = f
+    if not os.path.exists(f): return s["ss"]
     need = s["dur"] * s["slow"]; D = dur_of(f) - 0.1; sc = scenes(f); bad = edl.EXCLUDE.get(cut, [])
     ok = lambda x: x >= 0 and x + need <= D and not any(x - .04 < c < x + need + .04 for c in sc) and not any(x < b1 and b0 < x + need for b0, b1 in bad)
     fresh = lambda x: not any(x < b and a < x + need and abs(s["t"] - t) < 60 for a, b, t in used.get(cut, []))
@@ -117,6 +131,9 @@ def pick(s):
 
 for s in shots:
     if s["k"] == "clip": s["ss0"] = pick(s)
+    if s["k"] == "split":
+        for q in s["panels"]:
+            sub = dict(cut=q["cut"], ss=q["ss"], slow=q.get("slow", 1), dur=s["end"] - q["t"], t=q["t"]); q["ss0"] = pick(sub); q["file"] = cut_file(q["cut"])
 
 
 def cropdet(f, ss, d):
@@ -145,9 +162,17 @@ def checks():
             src = edl.SOURCE[s["cut"]]; uses.setdefault(src, []).append(s)
     for src, ss in uses.items():
         tier = edl.TIER[src]; lim = 3.1 if tier == "red" else 4.3
+        if tier not in ("red", "yellow"): continue  # entrevistas e coletivas: sem limite de usos nem de duração
         if len(ss) > 2: rep.append(f"FONTE {tier} {src} usada {len(ss)}x (máx. 2)")
         for s in ss:
-            if s["dur"] > lim: rep.append(f"FONTE {tier} {src} {s['dur']:.1f}s em {s['t']:.1f}s (máx. {lim:.0f}s)")
+            if s["dur"] > lim and s["cut"] not in getattr(edl, "INTERVIEW", set()): rep.append(f"FONTE {tier} {src} {s['dur']:.1f}s em {s['t']:.1f}s (máx. {lim:.0f}s)")
+    # photos: at most 5% of the video
+    imgt = sum(s["dur"] for s in shots if s["k"] in ("img", "insta"))
+    if imgt > 0.05 * TOTAL + 1e-6: rep.append(f"FOTOS {imgt:.0f}s = {100 * imgt / TOTAL:.1f}% do vídeo (máx. 5%)")
+    # highlights (scenepack / broadcast) max 4 s per use
+    for s in shots:
+        if s["k"] == "clip" and edl.TIER.get(edl.SOURCE.get(s["cut"], ""), "") in ("red", "yellow") and s["dur"] > 4.05 and s["cut"] not in getattr(edl, "INTERVIEW", set()):
+            rep.append(f"HIGHLIGHT LONGO {s['cut']} {s['dur']:.1f}s em {s['t']:.1f}s (máx. 4 s)")
     # support imagery (not the player) max ~3 s
     for s in shots:
         if (s.get("f") in edl.SUPPORT or s.get("cut") in edl.SUPPORT) and s["dur"] > 3.3 and s.get("cut") not in ("17_1", "18_1", "20_1", "01_1", "01_2"):
@@ -160,7 +185,7 @@ def checks():
 
 
 rep, seq = checks()
-tot = {"clip": 0, "img": 0, "card": 0}
+tot = {"clip": 0, "img": 0, "card": 0, "split": 0, "insta": 0}
 for s in shots: tot[s["k"]] += s["dur"]
 ovt = sum(o["t1"] - o["t0"] for o in edl.OVER)
 garn = sum(s["dur"] for s in shots if (s["k"] == "img" and s["f"].startswith("garnacho")) or (s["k"] == "clip" and s["cut"] not in edl.SUPPORT and s["cut"] not in ("06_1", "07_1", "08_1")))
@@ -168,6 +193,7 @@ summary = [f"duração {TOTAL:.1f}s, {len(shots)} cenas, {len(edl.OVER)} sobrepo
            "composição: " + ", ".join(f"{k} {v:.0f}s ({100 * v / TOTAL:.0f}%)" for k, v in tot.items()) + f"; sobreposições {ovt:.0f}s",
            f"Garnacho na tela (fotos e clipes dele): {garn:.0f}s ({100 * garn / TOTAL:.0f}%), mais os cards por cima",
            "sequência de modelos: " + "".join(m for _, m in seq)]
+if MISSING: summary.append(f"FALTA BAIXAR ({len(set(c for _, c in MISSING))}): " + ", ".join(sorted(set(c for _, c in MISSING))))
 print("\n".join(summary)); print("\n".join(rep + warn) or "regras: ok")
 if SHEET_ONLY:
     for s in shots: print(f"{s['t']:7.2f} {s['dur']:5.2f} {s['k']:4s} {label(s)} {s.get('ss0', '')}")
@@ -189,7 +215,31 @@ def render(s):
     out = f"{B}/shots/{s['i']:03d}.mp4"; n = s["n"]
     key = hashlib.md5(json.dumps({k: v for k, v in s.items() if k not in ("i",)}, sort_keys=True, default=str).encode() + str(FINAL).encode() + (card_file(s["params"], False).encode() if s["k"] == "card" else b"") + RCODE).hexdigest()
     if os.path.exists(out) and os.path.exists(out + ".key") and open(out + ".key").read() == key: return s
-    if s["k"] == "card":
+    if s.get("missing"):
+        what = esc("FALTA BAIXAR: " + label(s)); fnt = "mg/fonts/BebasNeue-Regular.ttf"
+        sh("ffmpeg", "-y", "-v", "error", "-f", "lavfi", "-i", f"color=c=0x3a2215:s={Wd}x{Hd}:r={FPS}", "-vf",
+           f"drawtext=fontfile={fnt}:text='{what}':fontcolor=0xf6f2ea:fontsize=64:x=(w-tw)/2+20*sin(t):y=(h-th)/2", "-frames:v", str(n), *ENC, out)
+    elif s["k"] == "insta":
+        p = dict(img="../images/" + s["img"], dur=round(s["dur"], 3), box=s["box"], lines=s.get("lines"), tZoom=s.get("tZoom", .3),
+                 tHl=round(max(.1, s["tHl"] - s["t"]), 3), hlDur=s.get("hlDur", 1.8))
+        tmp = out + ".tmp.mp4"; sh("node", "scripts/render_mg.js", "mg/insta.html", tmp, str(FPS), "--hash", json.dumps(p))
+        sh("ffmpeg", "-y", "-v", "error", "-i", tmp, "-vf", f"fps={FPS},tpad=stop_mode=clone:stop_duration=2,setsar=1", "-frames:v", str(n), *ENC, out); os.remove(tmp)
+    elif s["k"] == "split":
+        # vertical panels side by side, each appearing on its cue (the person named in the narration)
+        N = len(s["panels"]); pw = Wd // N; ins = ["-f", "lavfi", "-i", f"color=c=0x24140b:s={Wd}x{Hd}:r={FPS}"]; fl = []; last = "0:v"
+        for j, q in enumerate(s["panels"]):
+            rel = max(0, q["t"] - s["t"]); need = s["end"] - q["t"]
+            ins += ["-ss", f"{q['ss0']:.3f}", "-t", f"{need + .3:.3f}", "-i", q["file"]]
+            ch = []
+            wm = edl.WATERMARK_CROP.get(q["cut"])
+            if wm: ch.append(f"crop=iw*{wm[2] - wm[0]:.3f}:ih*{wm[3] - wm[1]:.3f}:iw*{wm[0]:.3f}:ih*{wm[1]:.3f}")
+            cx = q.get("cx", .5)
+            ch += [f"fps={FPS}", f"scale=-2:{Hd}", f"crop={pw}:{Hd}:max(0\\,min(iw-{pw}\\,iw*{cx}-{pw // 2})):0", "format=rgba",
+                   "fade=t=in:st=0:d=0.25:alpha=1", f"setpts=PTS-STARTPTS+{rel:.3f}/TB"]
+            fl.append(f"[{j + 1}:v]{','.join(ch)}[p{j}];[{last}][p{j}]overlay=x={j * pw}:y=0:eof_action=pass[s{j}]"); last = f"s{j}"
+        fl.append(f"[{last}]drawbox=x=0:y=0:w={Wd}:h={Hd}:color=0x0a0908@0:t=fill" + "".join(f",drawbox=x={j * pw - 3}:y=0:w=6:h={Hd}:color=0xf6f2ea:t=fill" for j in range(1, N)) + ",setsar=1[v]")
+        sh("ffmpeg", "-y", "-v", "error", *ins, "-filter_complex", ";".join(fl), "-map", "[v]", "-frames:v", str(n), *ENC, out)
+    elif s["k"] == "card":
         sh("ffmpeg", "-y", "-v", "error", "-i", card_file(s["params"], False), "-vf", f"fps={FPS},tpad=stop_mode=clone:stop_duration=2,setsar=1", "-frames:v", str(n), *ENC, out)
     elif s["k"] == "img":
         f = f"images/{s['f']}"; W0, H0 = wh(f)

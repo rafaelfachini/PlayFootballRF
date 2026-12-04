@@ -119,6 +119,11 @@ function txtMid(str, x, cy, o = {}) {
   const xx = (o.align || 'center') === 'center' ? x + (o.ls || 0) / 2 : x;
   txt(str, xx, base, { align: 'center', ...o });
 }
+// glyph height above the baseline (real bounds), for vertical centring of text blocks
+function asc(s, o = {}) {
+  ctx.save(); ctx.font = `${o.weight || ''} ${o.size || 80}px ${o.font || 'Anton'}`; ctx.letterSpacing = (o.ls || 0) + 'px';
+  const m = ctx.measureText(s); ctx.restore(); return m.actualBoundingBoxAscent;
+}
 // largest size <= size that fits maxW
 function fit(str, maxW, o = {}) {
   let size = o.size || 80;
@@ -154,8 +159,9 @@ async function boot(scenes) {
     const s = list.find(s => t < s.t0 + s.dur) || list[list.length - 1];
     ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.globalAlpha = 1; ctx.globalCompositeOperation = 'source-over';
     ctx.clearRect(0, 0, W, H);
-    const lt = t - s.t0, z = 1 + 0.035 * lt / s.dur;           // slow continuous push-in: never a static frame
-    ctx.translate(W / 2, H / 2); ctx.scale(z, z); ctx.translate(-W / 2, -H / 2);
+    // no global push-in: scaling the whole frame made every letter resample (and drift) each frame, which reads as
+    // trembling text. Continuous motion lives in the backgrounds (parquet drift, LED board glow); text stays put.
+    const lt = t - s.t0;
     s.draw(lt, s.dur, s);
     ctx.setTransform(1, 0, 0, 1, 0, 0);
     if (window.OVERLAY_FADE) {                                     // overlays fade in/out instead of wiping

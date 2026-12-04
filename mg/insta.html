@@ -1,0 +1,50 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:'Anton';src:url(fonts/Anton-Regular.ttf)}
+@font-face{font-family:'Bebas Neue';src:url(fonts/BebasNeue-Regular.ttf)}
+@font-face{font-family:'Archivo Black';src:url(fonts/ArchivoBlack-Regular.ttf)}
+html,body{margin:0;background:#000}canvas{display:block}
+</style></head><body><canvas id="c"></canvas>
+<script src="common.js"></script>
+<script>
+// Print of a social-media post (real screenshot) with a zoom into the comment and a highlighter sweeping each line.
+// Usage: insta.html#{"img":"../images/print.png","dur":6,"box":[x0,y0,x1,y1],"lines":[[x0,y0,x1,y1],...],"tZoom":.3,"tHl":1.5,"hlDur":2}
+//   box   = region to zoom into (fractions of the image); lines = rectangles to highlight, in reading order (fractions)
+//   tHl / hlDur = when the highlighter starts and how long it takes over all lines (sync with the narration)
+const P = JSON.parse(decodeURIComponent(location.hash.slice(1) || '{}'));
+const im = new Image();
+im.onload = () => {
+  const iw = im.width, ih = im.height, dur = P.dur || 6;
+  const [bx0, by0, bx1, by1] = P.box || [0, 0, 1, 1];
+  // blurred, darkened copy as the background (no black borders)
+  const [bg, g] = mk(W, H); const sc0 = Math.max(W / iw, H / ih);
+  g.filter = 'blur(40px) brightness(.35) saturate(.6)'; g.drawImage(im, (W - iw * sc0) / 2 - 60, (H - ih * sc0) / 2 - 60, iw * sc0 + 120, ih * sc0 + 120);
+  // camera: start with the whole print (contain, 90% of the height), end framed on the box (70% of the width / 60% of the height)
+  const s0 = Math.min(W * .86 / iw, H * .9 / ih);
+  const bw = (bx1 - bx0) * iw, bh = (by1 - by0) * ih, s1 = Math.min(W * .78 / bw, H * .62 / bh);
+  const cx0 = iw / 2, cy0 = ih / 2, cx1 = (bx0 + bx1) / 2 * iw, cy1 = (by0 + by1) / 2 * ih;
+  const lines = P.lines || [[bx0, by0, bx1, by1]], tZ = P.tZoom ?? .3, tH = P.tHl ?? 1.6, hd = P.hlDur ?? 1.8;
+  const lens = lines.map(l => (l[2] - l[0]) * iw), tot = lens.reduce((a, b) => a + b, 0);
+  boot([{ dur, draw: t => {
+    const kz = E.inOut(prog(t, tZ, tZ + 1.3));
+    const s = lerp(s0, s1, kz) * (1 + .025 * t / dur);              // after the zoom keeps a slow push-in on the print
+    const cx = lerp(cx0, cx1, kz), cy = lerp(cy0, cy1, kz);
+    ctx.drawImage(bg, 0, 0);
+    ctx.save(); ctx.translate(W / 2, H / 2); ctx.scale(s, s); ctx.translate(-cx, -cy);
+    ctx.shadowColor = 'rgba(0,0,0,.6)'; ctx.shadowBlur = 40 / s; ctx.drawImage(im, 0, 0); ctx.shadowBlur = 0;
+    // everything outside the comment box dims as the camera arrives
+    const kd = .6 * kz; ctx.fillStyle = `rgba(10,9,8,${kd})`;
+    ctx.beginPath(); ctx.rect(0, 0, iw, ih); ctx.rect(bx0 * iw, by0 * ih, bw, bh); ctx.fill('evenodd');
+    // highlighter: one stroke per line, left to right, in reading order
+    let done = clamp((t - tH) / hd) * tot;
+    ctx.globalCompositeOperation = 'multiply'; ctx.fillStyle = P.color || '#e3b25e';
+    lines.forEach((l, i) => {
+      const w = Math.min(lens[i], Math.max(0, done)); done -= lens[i]; if (w <= 0) return;
+      const x = l[0] * iw, y = l[1] * ih, h = (l[3] - l[1]) * ih, pad = h * .12;
+      ctx.beginPath(); ctx.roundRect(x - pad, y - pad * .5, w + pad * 2, h + pad, h * .18); ctx.fill();
+    });
+    ctx.restore();
+  } }]);
+};
+im.src = P.img;
+</script></body></html>
