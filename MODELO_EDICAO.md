@@ -1,4 +1,4 @@
-# Modelo de produção dos vídeos (feito no vídeo do Garnacho, dezembro de 2026)
+# Modelo de produção dos vídeos (feito no vídeo do Garnacho e revisado no do Musiala, dezembro de 2026)
 
 Este é o passo a passo que levou o vídeo do Garnacho à aprovação. Use-o como modelo nos próximos vídeos.
 As regras de conteúdo e de estilo estão em `CLAUDE.md`, as de voz em `REGRAS_VOZ.md` e as de roteiro em `PADRAO_ROTEIRO.md`.
@@ -21,7 +21,11 @@ O exemplo completo de edição é `scripts/edl_garnacho.py`.
   4. Transmissão só nos 2 ou 3 lances-chave.
 - **Fotos:** Wikimedia Commons (`scripts/commons.py`, `scripts/baixar_fotos.py`), com crédito em `images/credits.jsonl`.
   Fotos sem licença livre ficam em `images/fontes_google.jsonl` e são avisadas ao Rafa. Fotos são no máximo 5% do vídeo.
-- **Prints de redes sociais:** sem login nas contas do Rafa. Cobrir de preto logos de perfis que republicaram o post.
+- **Prints de redes sociais e sites:** sem login nas contas do Rafa. Cobrir de preto logos de perfis que republicaram o post.
+  Texto em outra língua entra traduzido: escrever um `scripts/prints/<nome>_pt.json` (blocos a apagar, fonte, tamanho, cor e o
+  texto traduzido; trecho do marca-texto em `hl`) e rodar `node scripts/traduzir_print.js scripts/prints/<nome>_pt.json
+  images/<nome>_pt.png`, que devolve os retângulos do marca-texto já com as palavras inteiras. Título claro sobre fundo com
+  detalhes: apagar antes com `scripts/prints/limpar_titulo.py` (inpaint). Comparar lado a lado com o original (mesma altura das linhas).
 
 ## 3. Lista de cortes e download
 - Escrever `deliverables/lista_cortes_youtube.md`, uma linha por corte, no formato que `scripts/baixar_cortes.py` lê:
@@ -43,8 +47,11 @@ O exemplo completo de edição é `scripts/edl_garnacho.py`.
 - `at("frase", depois_de, end=False)` acha o tempo da frase na transcrição. Toda cena e todo card começam numa palavra da fala.
 - **Cenas:** `sh(t, clip(corte, ss, slow))`, `img(arquivo, fx, fy, z0, z1, fit="blur")`, `card(type=..., ...)`,
   `split((corte, ss, t), ...)` (painéis lado a lado que entram com o nome de cada pessoa) e
-  `dict(k="insta", img=..., box=..., lines=..., tHl=...)` (print com zoom e marca-texto).
+  `insta(img, box, lines, tHl, hlDur, color=..., dark=True)` (print com zoom e marca-texto; `dark` para página escura, com
+  marca-texto amarelo `#ffd93b`). O marca-texto termina antes do fim da cena.
+- **Câmera lenta forte num trecho curto:** `clip(corte, ss, slow, interp=True)` cria quadros intermediários (minterpolate).
 - **Sobreposições:** `ov(t0, t1, type=..., ...)` (A.lower, A.frase, A.age, A.status, B.scores, B.mini, B.checklist).
+  O A.lower de uma pessoa citada vai do início da imagem dela até a troca de vídeo; card de dado fica pelo menos ~3,5 s.
 - **Freeclips do jogador:**
   - `g(t)` pega a fonte da fila menos usada.
   - `gx(t, corte)` escolhe a fonte (o trecho sai do `_LEN`).
@@ -74,14 +81,18 @@ O exemplo completo de edição é `scripts/edl_garnacho.py`.
 4. O Rafa revisa por minutagem. **Depois que o ritmo foi aprovado, as correções não mexem em nenhum tempo:**
    - um clipe substituído entra com exatamente a mesma duração;
    - um trecho cortado é coberto esticando o clipe anterior ou o seguinte (câmera lenta leve);
-   - conferir com `diff` na lista de cenas que só mudou o `ss` ou a fonte.
+   - antes de renderizar, comparar o início de todas as cenas com a versão anterior (têm que ser iguais) e conferir com `diff`
+     na lista de cenas que só mudou o `ss` ou a fonte;
+   - mandar ao Rafa um arquivo só com os trechos corrigidos (cada um com alguns segundos antes e depois e a minutagem na tela).
 5. Entregar em 1080p; para o upload, usar `--final` (crf 17). Subir como não listado e esperar a verificação de direitos autorais.
 
 ## 7. Cards (mg/cards.html)
 - **Modelo A, "Quadra":** `A.title`, `A.lower` (nome + linha embaixo, centralizada), `A.vs`, `A.status` ("RÓTULO: VALOR", tudo
   na mesma fonte e tamanho), `A.quote`, `A.frase` (rótulo + frase), `A.age` ("16 ANOS" + linha centralizada), `A.hype` e
-  `A.subscribe`.
+  `A.subscribe`; `A.sentence` (a frase inteira em tela cheia, cada linha entrando com a fala, `box` = linha carimbada).
 - **Modelo B, "Placar":** `B.title` (capítulos), `B.counter`, `B.vs`, `B.scores` (placar compacto no canto),
   `B.checklist` (em tela cheia ou sobreposto; com `fill=True`, um quadro por painel do split, com os das pontas nos cantos do
-  vídeo), `B.mini` e `B.cta`.
+  vídeo; `ok=None` mostra "?" no lugar de ✓/✗), `B.mini` (um dado ou uma palavra, em fonte sólida, linhas com espaço igual) e
+  `B.cta`.
+- O vídeo termina com fade-out da imagem no último segundo (o montador faz sozinho).
 - **Teste rápido de um card:** `node scripts/render_mg.js mg/cards.html out.png 30 --alpha --stills 2 --hash '<json>'`.
