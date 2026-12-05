@@ -34,9 +34,17 @@ ENC = ["-c:v", "libx264", "-preset", "medium" if FINAL else "veryfast", "-crf", 
 
 
 def sh(*a):
-    for _ in range(3):  # o decodificador AV1 do ffmpeg às vezes falha ("Assertion pkt failed") com vários processos: repetir
+    for _ in range(3):  # "Assertion pkt failed": vídeo com carimbos de tempo quebrados -> recodificar uma cópia limpa e repetir
         r = subprocess.run(a, capture_output=True, text=True)
         if not (r.returncode and "Assertion" in r.stderr): break
+        a = list(a)
+        for i, x in enumerate(a):
+            if isinstance(x, str) and x.startswith("footage/cuts/") and x.endswith(".mp4") and i and a[i - 1] == "-i":
+                fx = "build/fix/" + os.path.basename(x); os.makedirs("build/fix", exist_ok=True)
+                if not os.path.exists(fx):
+                    subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", x, "-c:v", "libx264", "-preset", "veryfast", "-crf", "14",
+                                    "-pix_fmt", "yuv420p", "-c:a", "copy", fx], capture_output=True)
+                a[i] = fx
     if r.returncode: raise SystemExit(" ".join(map(str, a))[:600] + "\n" + r.stderr[-2000:])
     return r.stdout
 
@@ -69,7 +77,9 @@ def label(s):
     return s.get("cut") or s.get("f") or s["p"]["type"]
 
 
-def cut_file(cut): return f"footage/cuts/{cut}.mp4"
+def cut_file(cut):  # cópia recodificada em build/fix quando o original tem carimbos de tempo quebrados (ffmpeg aborta)
+    fx = f"build/fix/{cut}.mp4"
+    return fx if os.path.exists(fx) else f"footage/cuts/{cut}.mp4"
 MISSING = []  # (t, what): cuts/images still to download -> rendered as a slate in the preview
 for s_ in shots:
     for c in ([s_["cut"]] if s_["k"] == "clip" else [p["cut"] for p in s_["panels"]] if s_["k"] == "split" else []):
