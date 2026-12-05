@@ -6,12 +6,7 @@
 - sequência de modelos: BABAABAABABBABABABABABABAABAABBAABBABAABABABAABAABAABAABBAA
 
 ## Avisos
-- 01_3: janela pedida 11.58 -> 8.9 (corte interno ou fim do arquivo) em 66.1s
-- 56_2: janela pedida 1.0 -> 3.1 (corte interno ou fim do arquivo) em 110.8s
-- 01_2: janela pedida 19.42 -> 17.1 (corte interno ou fim do arquivo) em 190.2s
-- 01_2: janela pedida 15.2 -> 11.0 (corte interno ou fim do arquivo) em 206.9s
-- SEM JANELA LIMPA 84_1 (2.7s) em 295.8s
-- 84_1: janela pedida 36.97 -> 34.9 (corte interno ou fim do arquivo) em 366.8s
+- nenhum
 
 ## Cenas
 - 0:00.00 (2.5s) clip 44_1 @ 8.55s x0.8
@@ -37,7 +32,7 @@
 - 0:56.27 (3.1s) clip 54_1 @ 128.62s x0.78
 - 0:59.33 (2.5s) clip 46_1 @ 64.1s x1.0
 - 1:01.83 (4.2s) clip 21_2 @ 12.75s x0.95
-- 1:06.07 (2.7s) clip 01_3 @ 8.88s x0.96
+- 1:06.07 (2.7s) clip 01_3 @ 11.62s x0.95
 - 1:08.73 (3.0s) clip 19_2 @ 12.6s x1.0
 - 1:11.73 (5.4s) clip 24_2 @ 3.6s x1.0
 - 1:17.17 (3.2s) clip 01_1 @ 9.7s x0.82
@@ -76,11 +71,11 @@
 - 3:02.03 (2.8s) clip 04_1 @ 99.45s x1.0
 - 3:04.80 (3.1s) clip 65_1 @ 26.95s x1.0
 - 3:07.87 (2.4s) clip 24_1 @ 16.2s x0.8
-- 3:10.23 (4.1s) clip 01_2 @ 17.12s x0.55
+- 3:10.23 (4.1s) clip 01_2 @ 19.45s x0.55
 - 3:14.30 (4.4s) insta insta print_instagram_musiala.png
 - 3:18.70 (4.3s) card B.title
 - 3:22.97 (3.9s) clip 57_1 @ 14.0s x1.0
-- 3:26.87 (5.0s) clip 01_2 @ 11.0s x0.8
+- 3:26.87 (5.0s) clip 01_2 @ 15.2s x0.8
 - 3:31.87 (2.6s) clip 56_1 @ 26.3s x1.0
 - 3:34.50 (5.1s) clip 60_2 @ 20.0s x1.0
 - 3:39.60 (2.7s) clip 40_1 @ 3.0s x1.0
@@ -105,7 +100,7 @@
 - 4:45.40 (4.1s) clip 58_1 @ 4.0s x1.0
 - 4:49.53 (3.9s) clip 21_3 @ 28.48s x0.88
 - 4:53.43 (2.4s) clip 54_1 @ 9.2s x1.0
-- 4:55.80 (3.5s) clip 84_1 @ 34.17s x0.78
+- 4:55.80 (3.5s) clip 84_1 @ 34.21s x0.77
 - 4:59.27 (3.7s) clip 01_1 @ 14.8s x0.8
 - 5:02.97 (6.9s) card B.title
 - 5:09.87 (2.1s) clip 31_1 @ 40.0s x1.0
@@ -125,7 +120,7 @@
 - 5:58.87 (2.5s) clip 83_1 @ 194.0s x1.0
 - 6:01.37 (2.8s) clip 57_2 @ 5.0s x1.0
 - 6:04.17 (2.6s) clip 39_1 @ 2.4s x1.0
-- 6:06.77 (2.6s) clip 84_1 @ 34.87s x0.76
+- 6:06.77 (2.6s) clip 84_1 @ 37.01s x0.75
 - 6:09.40 (2.4s) clip 61_1 @ 32.8s x0.9
 - 6:11.77 (3.8s) clip 01_2 @ 11.0s x0.7
 - 6:15.53 (5.2s) card B.title
