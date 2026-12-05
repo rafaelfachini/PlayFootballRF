@@ -1,10 +1,10 @@
-"""Trilha do vídeo: intercala as músicas nas trocas de capítulo e corta seco nos trechos em preto e branco.
+"""Trilha do vídeo: junta as faixas nos trechos definidos no EDL e corta seco nos trechos em preto e branco.
 uso: python3 scripts/trilha_musica.py scripts/edl_<jogador>.py <saida.wav>
 
-O EDL define MUSICA = dict(faixas={nome: (arquivo, fim_util)}, partes=[(inicio, nome), ...]):
-- cada parte começa numa troca de capítulo e toca a faixa a partir de onde ela parou da última vez (sem repetir o começo);
+O EDL define MUSICA = dict(faixas={nome: (arquivo, fim_util)}, partes=[(inicio, nome), ...]) (uma faixa só = uma parte):
+- cada parte toca a faixa a partir de onde ela parou da última vez (sem repetir o começo);
   se a faixa acabar (fim_util = antes do fade/silêncio do final do arquivo), volta ao início com crossfade de 2 s;
-- troca de faixa com crossfade curto (0,5 s) na entrada do capítulo;
+- troca de faixa com crossfade curto (0,5 s);
 - P&B (GRADE "bw" do EDL): a música some seco no início e volta seco quando a cor volta (continua correndo por baixo);
 - todas as faixas no mesmo loudness (-16 LUFS); o volume baixo e o ducking sob a voz ficam no montar_video.py (--music)."""
 import sys, subprocess, importlib.util, numpy as np
