@@ -235,7 +235,7 @@ RCODE = hashlib.md5(open(__file__, "rb").read()).hexdigest().encode()  # código
 
 def render(s):
     out = f"{B}/shots/{s['i']:03d}.mp4"; n = s["n"]
-    key = hashlib.md5(json.dumps({k: v for k, v in s.items() if k not in ("i",)}, sort_keys=True, default=str).encode() + str(FINAL).encode() + (card_file(s["params"], False).encode() if s["k"] == "card" else b"") + RCODE).hexdigest()
+    key = hashlib.md5(json.dumps({k: v for k, v in s.items() if k not in ("i",)}, sort_keys=True, default=str).encode() + str(FINAL).encode() + (card_file(s["params"], False).encode() if s["k"] == "card" else b"") + (open("mg/insta.html", "rb").read() + open(f"images/{s['img']}", "rb").read()[:4096] if s["k"] == "insta" else b"") + RCODE).hexdigest()
     if os.path.exists(out) and os.path.exists(out + ".key") and open(out + ".key").read() == key: return s
     if s.get("missing"):
         what = esc("FALTA BAIXAR: " + label(s)); fnt = "mg/fonts/BebasNeue-Regular.ttf"
@@ -244,6 +244,8 @@ def render(s):
     elif s["k"] == "insta":
         p = dict(img="../images/" + s["img"], dur=round(s["dur"], 3), box=s["box"], lines=s.get("lines"), tZoom=s.get("tZoom", .3),
                  tHl=round(max(.1, s["tHl"] - s["t"]), 3), hlDur=s.get("hlDur", 1.8))
+        for k_ in ("color", "dark"):
+            if s.get(k_): p[k_] = s[k_]
         tmp = out + ".tmp.mp4"; sh("node", "scripts/render_mg.js", "mg/insta.html", tmp, str(FPS), "--hash", json.dumps(p))
         sh("ffmpeg", "-y", "-v", "error", "-i", tmp, "-vf", f"fps={FPS},tpad=stop_mode=clone:stop_duration=2,setsar=1", "-frames:v", str(n), *ENC, out); os.remove(tmp)
     elif s["k"] == "split":
@@ -293,13 +295,16 @@ def render(s):
         wm = s.get("crop") or edl.WATERMARK_CROP.get(s["cut"])  # crop por cena (zoom num lance) tem prioridade
         if wm:
             vf.append(f"crop=iw*{wm[2] - wm[0]:.3f}:ih*{wm[3] - wm[1]:.3f}:iw*{wm[0]:.3f}:ih*{wm[1]:.3f}"); w, h = w * (wm[2] - wm[0]), h * (wm[3] - wm[1])
-        if slow != 1: vf.append(f"setpts=PTS/{slow},framerate=fps={FPS}")
+        interp = slow != 1 and s.get("interp")  # câmera lenta forte num trecho curto: quadros intermediários por movimento (suave)
+        if interp: pass
+        elif slow != 1: vf.append(f"setpts=PTS/{slow},framerate=fps={FPS}")
         else: vf.append(f"fps={FPS}")
         if w / h < 1.6:
             vf.append(f"split[a][b];[a]scale={Wd}:{Hd}:force_original_aspect_ratio=increase,crop={Wd}:{Hd},boxblur=40:4,eq=brightness=-0.18[bg];"
                       f"[b]scale=-2:{Hd}[fg];[bg][fg]overlay=(W-w)/2:0")
         else:
             vf.append(f"scale={Wd}:{Hd}:force_original_aspect_ratio=increase,crop={Wd}:{Hd}")
+        if interp: vf.append(f"setpts=PTS/{slow},minterpolate=fps={FPS}:mi_mode=mci:mc_mode=aobmc:me_mode=bidir:vsbmc=1")
         vf.append("setsar=1")
         sh("ffmpeg", "-y", "-v", "error", "-ss", f"{ss:.3f}", "-t", f"{need + 0.3:.3f}", "-i", f, "-filter_complex", ",".join(vf),
            "-frames:v", str(n), *ENC, out)
@@ -341,6 +346,8 @@ for b in range(0, len(ovs), 10):
         t0 = fr(o["t0"]) / FPS
         ins += ["-itsoffset", f"{t0:.4f}", "-i", card_file(o["params"], True)]
         fl.append(f"[{k + 1}:v]format=rgba[o{k}];[{last}][o{k}]overlay=eof_action=pass:format=auto[v{k}]"); last = f"v{k}"
+    if b + 10 >= len(ovs):  # fim do vídeo: a imagem some num fade-out de 1 s (o áudio já termina com 1 s de silêncio)
+        fl.append(f"[{last}]fade=t=out:st={TOTAL - 1:.3f}:d=1[vend]"); last = "vend"
     nxt = f"{B}/ov_{b // 10}.mp4"
     sh("ffmpeg", "-y", "-v", "error", *ins, "-filter_complex", ";".join(fl), "-map", f"[{last}]", *ENC, nxt); cur = nxt
 video = cur

@@ -185,6 +185,28 @@ const A = {
     const k = E.out5(prog(t, (P.delays||[.4,1.2])[1] + .6, (P.delays||[.4,1.2])[1] + 1.2)); ctx.fillStyle = C.white; ctx.fillRect(W / 2 - 400 * k, 800, 800 * k, 10);
     wipeOutA(t, dur);
   },
+  // a frase inteira em tela cheia: etiqueta no topo e as linhas entrando por máscara, cada uma junto com a fala (lineT);
+  // box = índice da linha carimbada (caixa branca, texto preto). Linhas com o mesmo tamanho, espaçamento igual, bloco centralizado
+  sentence(t, dur) {
+    bgA(t, dur, .3); courtLines(E.inOut(prog(t, 0, 1.6)), W / 2, .3); vignette(.85); wipeInA(t);
+    const tT = P.tTitle ?? .3, ka = E.out(prog(t, tT, tT + .4));
+    if (P.title) { const ot = { size: 62, font: 'Bebas Neue', ls: 16 }, tw = Math.round(measure(P.title, ot) + 80);
+      ctx.globalAlpha = ka; ctx.fillStyle = C.white; ctx.fillRect(W / 2 - tw / 2, 70, tw, 86); ctx.globalAlpha = 1;
+      txtMid(P.title, W / 2, 113, { ...ot, color: C.black, alpha: ka }); }
+    const L = P.lines, o = { size: Math.min(...L.map(l => fit(l, W - 300, { size: 128, ls: 2 }).size)), ls: 2 };
+    const hc = asc('H', o), g = Math.round(hc * .52), padY = Math.round(hc * .3), blk = L.length * hc + (L.length - 1) * g;
+    let y = Math.round((190 + H - 60) / 2 - blk / 2 + hc);
+    L.forEach((l, i) => {
+      const t0 = (P.lineT || [])[i] ?? .5 + i * .6, k = prog(t, t0, t0 + .5);
+      if (i === P.box) { const bw = Math.round(measure(l, o) + 70), kb = E.out5(prog(t, t0, t0 + .35));
+        if (kb > 0) { ctx.fillStyle = C.white; ctx.fillRect(W / 2 - bw / 2, y - hc - padY, bw * kb, hc + padY * 2);
+          ctx.save(); ctx.beginPath(); ctx.rect(W / 2 - bw / 2, y - hc - padY, bw * kb, hc + padY * 2); ctx.clip();
+          txt(l, W / 2 + 1, y, { ...o, align: 'center', color: C.black }); ctx.restore(); } }
+      else maskUp(l, W / 2 + 1, y, k, { ...o, align: 'center', color: i < (P.split ?? 99) ? C.offwhite : C.white, shadow: 'rgba(0,0,0,.6)' });
+      y += hc + g;
+    });
+    wipeOutA(t, dur);
+  },
   // quote band over footage: small label + big line, bottom of the frame (use with overlay:true)
   frase(t, dur) {
     const g = ctx.createLinearGradient(0, H * .5, 0, H); g.addColorStop(0, 'rgba(10,9,8,0)'); g.addColorStop(1, 'rgba(10,9,8,.85)');
@@ -265,7 +287,7 @@ const A = {
 };
 
 /* ============================ MODEL B — PLACAR ============================ */
-const [dotC, dotG] = mk(600, 240);
+const [dotC, dotG] = mk(1200, 480);
 function led(s, x, y, o = {}) {
   const cell = o.cell || 10, size = o.size || 200, k = o.k ?? 1;
   if (cell <= 8) {   // small text: solid font with LED glow (dot matrix is unreadable at this size)
@@ -273,16 +295,30 @@ function led(s, x, y, o = {}) {
                    alpha: clamp(k * 1.5), shadow: 'rgba(255,240,220,.55)', blur: 16, sy: 0 });
     return measure(s, { size: size * .92, font: o.font || 'Anton' });
   }
-  dotG.setTransform(1, 0, 0, 1, 0, 0); dotG.clearRect(0, 0, 600, 240);
+  dotG.setTransform(1, 0, 0, 1, 0, 0); dotG.clearRect(0, 0, 1200, 480);
   dotG.font = `${size / cell}px ${o.font || 'Anton'}`; dotG.letterSpacing = ((o.ls || 0) / cell) + 'px';
-  const w = Math.min(600, Math.ceil(dotG.measureText(s).width) + 2), h = Math.ceil(size / cell * 1.25);
-  dotG.fillStyle = '#fff'; dotG.fillText(s, 1, Math.round(size / cell));
+  const m = /[^\x00-\x7f]/.test(s) ? Math.ceil(size / cell * .4) : 0;   // margem em cima para o acento não ser cortado
+  const w = Math.min(600, Math.ceil(dotG.measureText(s).width) + 2), h = Math.ceil(size / cell * 1.25) + m, base = Math.round(size / cell) + m;
+  dotG.fillStyle = '#fff'; dotG.fillText(s, 1, base);
   const id = dotG.getImageData(0, 0, w, h).data;
-  const ox = o.align === 'center' ? x - w * cell / 2 : o.align === 'right' ? x - w * cell : x, oy = y - size;
+  const ox = o.align === 'center' ? x - w * cell / 2 : o.align === 'right' ? x - w * cell : x, oy = y - size - m * cell;
   const r = rng(99);
+  // acentos (Ã, Ó, Ê, Í...): acima da altura das maiúsculas a matriz grossa vira uma barra reta; ali os pontos têm metade do
+  // tamanho, desenhados de uma cópia do texto com o dobro da resolução, para a forma do acento aparecer
+  const capTop = base - dotG.measureText('H').actualBoundingBoxAscent, accent = m > 0;
   ctx.save(); ctx.shadowColor = 'rgba(255,240,220,.55)'; ctx.shadowBlur = 14; ctx.fillStyle = o.color || C.white;
   for (let j = 0; j < h; j++) for (let i = 0; i < w; i++) {
+    if (accent && j + .5 < capTop - .6) continue;
     if (id[(j * w + i) * 4 + 3] > 110 && (k >= 1 || r() < k * 1.15)) { ctx.beginPath(); ctx.arc(ox + i * cell + cell / 2, oy + j * cell + cell / 2, cell * .38, 0, 7); ctx.fill(); }
+  }
+  if (accent) {
+    const w2 = Math.min(1200, w * 2), h2 = Math.ceil(capTop * 2);
+    dotG.setTransform(1, 0, 0, 1, 0, 0); dotG.clearRect(0, 0, 1200, 480); dotG.setTransform(2, 0, 0, 2, 0, 0);
+    dotG.fillText(s, 1, base); dotG.setTransform(1, 0, 0, 1, 0, 0);
+    const id2 = dotG.getImageData(0, 0, w2, Math.min(480, h2)).data, ww = w2, c2 = cell / 2;
+    for (let j = 0; j < Math.min(480, h2) && j + .5 < (capTop - .6) * 2; j++) for (let i = 0; i < ww; i++) {
+      if (id2[(j * ww + i) * 4 + 3] > 110 && (k >= 1 || r() < k * 1.15)) { ctx.beginPath(); ctx.arc(ox + i * c2 + c2 / 2, oy + j * c2 + c2 / 2, c2 * .42, 0, 7); ctx.fill(); }
+    }
   }
   ctx.restore(); return w * cell;
 }
@@ -459,7 +495,8 @@ const B = {
           const bw = pw - 50, bx = x + 25, by = y + 92, bh = 58;
           ctx.fillStyle = ok ? C.white : 'transparent'; ctx.strokeStyle = C.white; ctx.lineWidth = 4; rrect(bx, by, bw, bh, 8); ok ? ctx.fill() : ctx.stroke();
           const os = fit(st, bw - 100, { size: 40, font: 'Bebas Neue', ls: 3 }), tw = measure(st, os), cx = bx + bw / 2 + 22;
-          mark(ok ? 'ok' : 'x', cx - tw / 2 - 34, by + bh / 2, 30, E.out(ks), ok ? C.black : C.white, 7);
+          if (ok === null) txtMid('?', cx - tw / 2 - 34, by + bh / 2, { size: 46, color: C.white, alpha: E.out(ks) });   // dúvida: ponto de interrogação
+          else mark(ok ? 'ok' : 'x', cx - tw / 2 - 34, by + bh / 2, 30, E.out(ks), ok ? C.black : C.white, 7);
           txtMid(st, cx, by + bh / 2, { ...os, color: ok ? C.black : C.white }); }
         ctx.restore();
       });
@@ -490,14 +527,15 @@ const B = {
     ctx.fillStyle = 'rgba(90,54,34,.3)'; for (let yy = y + 12; yy < y + h - 6; yy += 14) for (let xx = x + 12; xx < x + w - 6; xx += 14) ctx.fillRect(xx, yy, 3, 3);
     // stack head / number (or big word) / label with fixed gaps and centre the stack in the board
     const oH = P.head ? fit(P.head, w - 60, { size: 50, font: 'Bebas Neue', ls: 8 }) : null;
-    const ns = sq ? 190 : 130, bigS = P.n !== undefined ? 0 : Math.min(150, Math.floor(150 * 6 / Math.max(6, P.big.length)));
+    // palavra grande em fonte sólida com brilho: no painel pequeno o LED pontilhado fica ilegível (ARTILHEIRO, CONTRATO...)
+    const ns = sq ? 190 : 130, bigS = P.n !== undefined ? 0 : fit(P.big, w - 90, { size: sq ? 170 : 124 }).size;
     const oL = P.label ? fit(P.label, w - 60, { size: sq ? 96 : 62 }) : null;
-    const hH = oH ? asc('A', oH) : 0, hN = P.n !== undefined ? asc('0', { size: ns }) : asc('A', { size: bigS }) * 1.05, hL = oL ? asc('A', oL) : 0, g = sq ? 34 : 30;
+    const hH = oH ? asc('A', oH) : 0, hN = P.n !== undefined ? asc('0', { size: ns }) : asc('H', { size: bigS }), hL = oL ? asc('A', oL) : 0, g = sq ? 34 : 30;
     const blk = (oH ? hH + g : 0) + hN + (oL ? g + hL : 0); let cy = Math.round(y + h / 2 - blk / 2);
     if (oH) { cy += hH; txt(P.head, x + w / 2 + 4, cy, { ...oH, align: 'center', color: C.offwhite, alpha: E.out(prog(t, .2, .5)), shadow: 'rgba(255,240,220,.4)', blur: 12, sy: 0 }); cy += g; }
     cy += hN;
     if (P.n !== undefined) { if (t > .3) odo(P.n, x + w / 2, cy, ns, prog(t, .3, 1.6), { align: 'center' }); }
-    else led(P.big, x + w / 2, cy, { size: bigS, cell: 8.5, align: 'center', k: prog(t, .3, .9) });
+    else txt(P.big, x + w / 2, cy, { size: bigS, align: 'center', alpha: E.out(prog(t, .3, .7)), shadow: 'rgba(255,240,220,.55)', blur: 18, sy: 0 });
     if (oL) { cy += g + hL; txt(P.label, x + w / 2, cy, { ...oL, align: 'center', alpha: E.out(prog(t, .9, 1.3)), shadow: 'rgba(255,240,220,.45)', blur: 14, sy: 0 }); }
     ctx.restore();
     if (P.sub) { const o = fit(P.sub, w, { size: 46, font: 'Bebas Neue', ls: 6 }), sw = measure(P.sub, o) + 50, ks = E.out5(prog(t, 1.3, 1.8));
@@ -512,7 +550,7 @@ const B = {
     const pick = P.tPulse || 2.6;
     [[(P.opts||['QUEBROU','ESPERTO'])[0], 520], [(P.opts||['QUEBROU','ESPERTO'])[1], 1400]].forEach(([s, x], i) => {
       const k = prog(t, .9 + i * .4, 1.3 + i * .4); panel(x - 380, 430, 760, 330, k);
-      if (k > 0) led(s, x, 680, { size: Math.min(200, Math.floor(200 * 5 / Math.max(5, s.length))), cell: 10, align: 'center', k: prog(t, 1 + i * .4, 1.5 + i * .4) });
+      const oo = fit(s, 620, { size: 190 }); if (k > 0) txt(s, x, Math.round(595 + asc('H', oo) / 2), { ...oo, align: 'center', alpha: E.out(prog(t, 1 + i * .4, 1.4 + i * .4)), shadow: 'rgba(255,240,220,.55)', blur: 20, sy: 0 });  // sólida: o til do NÃO em LED ficava estranho
       const pulse = t > pick + i * .6 ? .5 + .5 * Math.sin((t - pick - i * .6) * 9) : 0;
       if (pulse) { ctx.strokeStyle = `rgba(246,242,234,${pulse})`; ctx.lineWidth = 6; rrect(x - 395, 415, 790, 360, 20); ctx.stroke(); }
     });

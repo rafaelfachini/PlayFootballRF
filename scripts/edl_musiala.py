@@ -98,7 +98,7 @@ def clip(cut, ss, slow=1.0, **o): return dict(k="clip", cut=cut, ss=ss, slow=slo
 def img(f, fx=.5, fy=.5, z0=1.0, z1=1.12, **o): return dict(k="img", f=f, fx=fx, fy=fy, z0=z0, z1=z1, **o)
 def card(**p): return dict(k="card", p=p)
 def split(*panels): return dict(k="split", panels=[dict(cut=c, ss=s, t=t, **(o[0] if o else {})) for c, s, t, *o in panels])
-def insta(f, box, lines, tHl, hlDur=1.8): return dict(k="insta", img=f, box=box, lines=lines, tZoom=.3, tHl=tHl, hlDur=hlDur)
+def insta(f, box, lines, tHl, hlDur=1.8, **o): return dict(k="insta", img=f, box=box, lines=lines, tZoom=.3, tHl=tHl, hlDur=hlDur, **o)
 
 
 S = []    # (início, cena)
@@ -132,7 +132,7 @@ sh(at("chegou ao bayern"), clip("09_1", 2.2))                               # no
 ov(at("16 anos"), at("com 18"), type="A.age", n=16, sub="CHEGA AO BAYERN")
 sh(at("estreou pela seleção"), clip("82_1", 198.5))                         # a estreia, camisa 8 (🔴 3 s)
 ov(at("com 18"), at("na eurocopa") + 2.0, type="A.age", n=18, sub="ESTREIA PELA SELEÇÃO")
-sh(at("na eurocopa"), clip("14_1", 5))                                      # abertura da Euro na Allianz (torcedor, apoio)
+sh(at("na eurocopa"), clip("50_1", 7.2, .39, interp=True))                # o Musiala de costas, camisa 10, comemorando na Euro 2024 (câmera lenta interpolada)
 sh(at("terminou entre"), clip("15_1", 33.0))                                # comemorando com o Gündogan (🔴)
 ov(at("terminou entre"), at("pelo bayern já"), type="B.mini", head="EUROCOPA 2024", big="ARTILHEIRO", label="ENTRE OS MELHORES DO TORNEIO")
 sh(at("pelo bayern já"), clip("09_2", 4.4))                                  # título em Colônia com a torcida
@@ -208,8 +208,9 @@ sh(at("jogadores dos dois") + .14, clip("65_1", 26.95))                         
 sh(at("em volta dele"), clip("24_1", 16.2, .8))                             # braços cruzados, câmera lenta
 sh(at("quatro dias"), clip("01_2", 19.45, .55))                              # entrevista ao ar livre, câmera lenta na pausa
 ov(at("duas quedas"), at("e aí o musiala vai"), type="A.status", rows=[["QUEDAS EM 4 DIAS", "2", ""]], cue={"rowT.0": at("duas quedas")})
-sh(at("e aí o musiala vai"), insta("print_instagram_musiala.png", [.54, .27, .70, .40],
-                                    [[.6115, .31, .679, .3265], [.5635, .3265, .634, .343], [.5635, .343, .65, .36]], at("conta a verdade")))
+# print traduzido (scripts/prints/instagram_musiala_pt.json); o marca-texto termina antes do capítulo
+sh(at("e aí o musiala vai"), insta("print_instagram_musiala_pt.png", [.54, .27, .70, .40],
+                                    [[.6583, .3102, .6871, .3269], [.563, .3269, .6975, .3435], [.563, .3435, .5913, .3602]], at("instagram"), 1.5))
 
 # ---------------- BLOCO 5 — O DIAGNÓSTICO ----------------
 chapter(at("o diagnóstico"), 3, "O DIAGNÓSTICO", "CRISES DE AUSÊNCIA")
@@ -221,7 +222,7 @@ sh(at("disse que ele está"), clip("60_2", 20.0))                            # r
 ov(at("tratável"), at("o técnico"), type="B.checklist", rows=[["TRATÁVEL", "SIM", True], ["OTIMISTA", "SIM", True], ["RISCO EXTRA", "NENHUM", True]],
    cue={"rowT.0": at("tratável"), "rowT.1": at("otimista"), "rowT.2": at("nenhum risco")})
 sh(at("o técnico"), clip("40_1", 3))                                        # Kompany na coletiva
-ov(at("company"), at("as quedas"), type="A.lower", name="VINCENT KOMPANY", sub="TÉCNICO DO BAYERN")
+ov(at("o técnico"), at("as quedas"), type="A.lower", name="VINCENT KOMPANY", sub="TÉCNICO DO BAYERN")   # entra com a imagem dele (pedido do Rafa)
 sh(at("as quedas"), clip("06_1", 26.6))                                     # treino
 sh(at("que causou"), clip("19_1", 2.0))                                     # close respondendo
 ov(at("mudança"), at("parecia", end=True), type="A.frase", label="KOMPANY:", text="MUDANÇA NO TRATAMENTO", cue={"t2": at("mudança") + .1})
@@ -274,11 +275,11 @@ sh(at("aqueles valores"), clip("31_1", 50))                                 # en
 ov(at("aqueles valores"), at("viáveis", end=True) + 1.0, type="A.frase", label="RUMMENIGGE, NA SKY:", text="“ESSES VALORES JÁ NÃO SÃO VIÁVEIS”",
    cue={"t2": at("aqueles valores") + .1})
 sh(at("a ideia era"), clip("26_1", 25))                                     # coletiva
-ov(at("reduzir"), at("repara"), type="B.mini", head="A IDEIA:", big="REDUZIR", label="O SALÁRIO DELE")
+ov(at("reduzir"), at("repara") + 2.0, type="B.mini", head="A IDEIA:", big="REDUZIR", label="O SALÁRIO DELE")   # +2 s (pedido do Rafa)
 sh(at("repara"), clip("60_1", 9.15, .9))                                    # podcast, sério
 sh(at("com uma doença"), clip("57_1", 9.0))                                   # de terno, sério
-sh(at("na televisão"), split(("69_2", 20, at("na televisão")), ("71_1", 10, at("pelos próprios"))))  # os dois dirigentes
-ov(at("repara"), at("e mais na mesma"), type="A.frase", label="REPARA:", text="SALÁRIO DISCUTIDO NA TV", cue={"t2": at("salário discutido")})
+sh(at("na televisão"), split(("69_2", 20, at("na televisão"), dict(cx=.6)), ("71_1", 10, at("pelos próprios"), dict(cx=.625))))  # os dois dirigentes, rosto no centro do painel
+ov(at("repara") + 2.0, at("e mais na mesma"), type="A.frase", label="REPARA:", text="SALÁRIO DISCUTIDO NA TV", cue={"t2": at("salário discutido")})
 sh(at("e mais na mesma"), clip("23_1", 35.2))                               # xadrez, cor fria
 ov(at("e mais na mesma"), at("a imprensa inglesa"), type="B.mini", head="NA MESMA SEMANA", big="CRISE", label="MAIS UMA")
 sh(at("a imprensa inglesa"), clip("49_1", 52.05, .96))                            # entrevista da seleção
@@ -298,7 +299,8 @@ ov(at("diretor executivo"), at("que o contrato"), type="A.lower", name="JAN-CHRI
 sh(at("que o contrato"), clip("24_1", 22.5))                                # camisa 2030
 ov(at("até 2030", 390), at("o comunicado também"), type="B.mini", head="CONTRATO ATÉ", big="2030", label="CONTINUA DE PÉ")
 sh(at("o comunicado também"), insta("print_comunicado_bayern.png", [.19, .71, .80, .83],
-                                    [[.276, .752, .79, .777], [.203, .782, .303, .807]], at("os sintomas começaram"), 2.2))
+                                    [[.2597, .7574, .7882, .7759], [.2042, .7869, .3181, .8054]], at("os sintomas começaram"), 2.2,
+                                    color="#ffd93b", dark=True))   # de "Jamal" até "ausência", palavras inteiras; amarelo no fundo escuro
 sh(at("ou seja"), clip("24_1", 27.0))                                       # fotos com a família na renovação
 
 # ---------------- BLOCO 8 — O VESTIÁRIO ----------------
@@ -313,7 +315,7 @@ sh(at("classificou"), clip("73_2", 13))                                     # Ki
 sh(at("e disse que esse"), clip("57_1", 28.0, .8))                          # de terno, câmera lenta na pausa
 ov(at("inaceitável"), at("portas fechadas", end=True) + 1.0, type="B.mini", head="KIMMICH:", big="INACEITÁVEL")
 sh(at("a fifpro"), clip("26_1", 3))                                         # coletiva
-sh(at("acusou"), insta("print_fifpro.png", [.17, .40, .82, .57], [[.184, .505, .575, .531]], at("campanha coordenada")))
+sh(at("acusou"), insta("print_fifpro_pt.png", [.17, .40, .82, .555], [[.3448, .5083, .562, .5287]], at("campanha coordenada"), 1.3))   # traduzido (scripts/prints/fifpro_pt.json)
 sh(at("o olize"), clip("75_1", 214))                                        # Olise
 sh(at("que dizia"), insta("print_olise_curtida_limpo.png", [.30, .50, .47, .645],
                           [[.326, .533, .452, .549], [.326, .549, .452, .565], [.31, .617, .40, .633]], at("o bayer tem que"), 1.6))
@@ -327,12 +329,15 @@ sh(at("harry kane", 440), clip("37_1", 208.0))                              # o 
 ov(at("a gente apoia"), at("tem uma frase"), type="A.frase", label="HARRY KANE:", text="“A GENTE APOIA ELE 100%”")
 
 # ---------------- BLOCO 9 — A FRASE ----------------
-sh(at("tem uma frase"), card(type="A.vs", title="A FRASE QUE RESUME O CASO", ltop="NÃO ESTÁ ERRADO", lbig="FAZER CONTAS", lsub="O BAYERN PODE FAZER",
-                             rtop="O ERRO", rbig="EM PÚBLICO", rsub="COM UM MENINO DOENTE NO MEIO", stamp="",
-                             cue={"tTitle": at("tem uma frase"), "tL": at("o bayer não"), "tR": at("o erro foi")}))
+# a frase inteira escrita, cada trecho entrando junto com a fala (pedido do Rafa)
+sh(at("tem uma frase"), card(type="A.sentence", title="A FRASE QUE RESUME O CASO", box=3, split=2,
+                             lines=["“O BAYERN NÃO TÁ ERRADO", "EM FAZER CONTAS.", "O ERRO FOI FAZER AS CONTAS", "EM PÚBLICO,", "COM UM MENINO DOENTE NO MEIO.”"],
+                             cue={"tTitle": at("tem uma frase"), "lineT.0": at("o bayer não"), "lineT.1": at("em fazer contas"), "lineT.2": at("o erro foi"),
+                                  "lineT.3": at("em público", 455), "lineT.4": at("com um menino")}))
 sh(at("o talento"), clip("46_1", 45.05, .85))                               # drible de perto
 sh(at("o corpo deixa"), clip("52_1", 7.5, .7))                              # o lance de perto, câmera lenta na pausa
-ov(at("o talento"), at("e pra você"), type="B.mini", head="O TALENTO CONTINUA ALI", big="?", label="MAS O CORPO DEIXA?")
+ov(at("o talento"), at("e pra você"), type="B.checklist", rows=[["O TALENTO", "CONTINUA ALI", True], ["O CORPO", "DEIXA?", None]],
+   cue={"rowT.0": at("talento", 460), "rowT.1": at("o corpo deixa")})
 sh(at("e pra você"), card(type="B.cta", q1="E PRA VOCÊ?", q2="O MUSIALA AINDA PODE VOLTAR A JOGAR COMO ANTES?", opts=["SIM", "NÃO"],
                           ticker="RESPONDE AÍ: SIM OU NÃO   •   ", cue={"tPulse": at("responde"), "tTicker": at("responde")}))
 sh(at("também deixa"), clip("20_1", 16.8, .6))                                  # rindo com o Davies
