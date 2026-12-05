@@ -136,7 +136,9 @@ used = {}  # clip -> [(a, b, t)]
 def pick(s):
     cut = s["cut"]; f = cut_file(cut); s["file"] = f
     if not os.path.exists(f): return s["ss"]
-    need = s["dur"] * s["slow"]; D = dur_of(f) - 0.1; sc = scenes(f); bad = edl.EXCLUDE.get(cut, [])
+    need = s["dur"] * s["slow"]; D = dur_of(f) - 0.1; bad = edl.EXCLUDE.get(cut, [])
+    # falsos cortes (câmera rápida) conferidos quadro a quadro: SCENE_IGNORE = {corte: [(a, b), ...]} no EDL
+    sc = [c for c in scenes(f) if not any(a < c < b for a, b in getattr(edl, "SCENE_IGNORE", {}).get(cut, []))]
     ok = lambda x: x >= 0 and x + need <= D and not any(x - .04 < c < x + need + .04 for c in sc) and not any(x < b1 and b0 < x + need for b0, b1 in bad)
     fresh = lambda x: not any(x < b and a < x + need and abs(s["t"] - t) < 60 for a, b, t in used.get(cut, []))
     for want in (True, False):

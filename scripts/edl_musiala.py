@@ -75,6 +75,9 @@ EXCLUDE = {
     "75_1": [(0, 23), (43.2, 44.8), (140, 161), (306, 999)], "82_1": [(0, 197.9), (206.6, 999)],
     "83_1": [(0, 9.6), (84, 133.7), (142.6, 193.2), (211, 999)], "84_1": [(0, 34), (39, 99)]}
 
+# falsos cortes da detecção de cena (câmera rápida), conferidos a 0,1 s: dentro destes intervalos é uma tomada só
+SCENE_IGNORE = {"50_1": [(7.2, 8.4)]}
+
 # fonte (vídeo do YouTube) de cada corte, lida do manifest; risco: red = transmissão, yellow = freeclip/lances (máx. 4 s e
 # 2 usos por fonte), green = torcedor/drone, interview = entrevistas, coletivas e bastidores (sem limite)
 _man = json.load(open(os.path.join(ROOT, "footage/cuts/manifest.json")))
@@ -132,7 +135,7 @@ sh(at("chegou ao bayern"), clip("09_1", 2.2))                               # no
 ov(at("16 anos"), at("com 18"), type="A.age", n=16, sub="CHEGA AO BAYERN")
 sh(at("estreou pela seleção"), clip("82_1", 198.5))                         # a estreia, camisa 8 (🔴 3 s)
 ov(at("com 18"), at("na eurocopa") + 2.0, type="A.age", n=18, sub="ESTREIA PELA SELEÇÃO")
-sh(at("na eurocopa"), clip("50_1", 7.2, .39, interp=True))                # o Musiala de costas, camisa 10, comemorando na Euro 2024 (câmera lenta interpolada)
+sh(at("na eurocopa"), clip("50_1", 7.18, .39, interp=True))                # o Musiala de costas, camisa 10, comemorando na Euro 2024 (câmera lenta interpolada)
 sh(at("terminou entre"), clip("15_1", 33.0))                                # comemorando com o Gündogan (🔴)
 ov(at("terminou entre"), at("pelo bayern já"), type="B.mini", head="EUROCOPA 2024", big="ARTILHEIRO", label="ENTRE OS MELHORES DO TORNEIO")
 sh(at("pelo bayern já"), clip("09_2", 4.4))                                  # título em Colônia com a torcida
