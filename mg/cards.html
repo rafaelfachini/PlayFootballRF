@@ -554,7 +554,8 @@ const B = {
       const pulse = t > pick + i * .6 ? .5 + .5 * Math.sin((t - pick - i * .6) * 9) : 0;
       if (pulse) { ctx.strokeStyle = `rgba(246,242,234,${pulse})`; ctx.lineWidth = 6; rrect(x - 395, 415, 790, 360, 20); ctx.stroke(); }
     });
-    led('X', W / 2, 660, { size: 140, cell: 9, align: 'center', k: prog(t, 1.6, 1.9) });
+    { const kx = E.out(prog(t, 1.6, 1.9));  // X sólido (em LED ficava estranho), com o centro na mesma altura do centro de SIM e NÃO
+      if (kx > 0) txtMid('X', W / 2, 595, { size: 150, alpha: kx, shadow: 'rgba(255,240,220,.55)', blur: 20, sy: 0 }); }
     ticker(P.ticker || 'COMENTA AÍ: QUEBROU OU ESPERTO   •   ', t, P.tTicker || 1.8, 870);
     flashOut(t, dur);
   },

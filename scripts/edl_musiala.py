@@ -45,6 +45,17 @@ GRADE = [(251.45, 253.99, "bw"), (311.96, 316.31, "bw"), (324.33, 328.17, "bw"),
          (at("o musiala cai"), at("e aí o musiala vai"), "cold"),
          (at("veio mais uma crise"), at("ele treinou"), "cold"),
          (at("e mais na mesma semana"), at("a imprensa inglesa"), "cold")]
+# trilha (scripts/trilha_musica.py): troca de música em cada capítulo; Duty Calls nos polêmicos, Defying Gravity nos tensos;
+# cada faixa continua de onde parou; corte seco nos trechos P&B. fim_util = antes do fade/silêncio final do arquivo
+MUSICA = dict(faixas={"great_pig": ("audio/musica/the_great_pig_in_the_sty.mp3", 121.0),
+                      "duty_calls": ("audio/musica/duty_calls.mp3", 92.0),
+                      "defying_gravity": ("audio/musica/defying_gravity.mp3", 209.0)},
+              partes=[(0, "great_pig"),                          # abertura + cap. 1 O GAROTO
+                      (at("fevereiro de 2025"), "defying_gravity"),  # cap. 2 OS SINAIS (tenso)
+                      (at("o diagnóstico"), "great_pig"),         # cap. 3 O DIAGNÓSTICO
+                      (at("agora pensa"), "duty_calls"),          # cap. 4 AS CONTAS (polêmico)
+                      (at("é aqui que"), "defying_gravity"),      # cap. 5 FICA SOMBRIO (tenso)
+                      (at("o outro lado"), "duty_calls")])        # cap. 6 O OUTRO LADO (polêmico)
 
 # recortes contra logo/placar/texto (x0, y0, x1, y1; mesma proporção nos dois eixos = sem distorção)
 _TR, _TL, _BR, _BL, _C = (0, .12, .88, 1), (.12, .12, 1, 1), (0, 0, .88, .88), (.12, 0, 1, .88), (.1, .1, .9, .9)
@@ -284,7 +295,7 @@ sh(at("com uma doença"), clip("57_1", 9.0))                                   #
 sh(at("na televisão"), split(("69_2", 20, at("na televisão"), dict(cx=.6)), ("71_1", 10, at("pelos próprios"), dict(cx=.625))))  # os dois dirigentes, rosto no centro do painel
 ov(at("repara") + 2.0, at("e mais na mesma"), type="A.frase", label="REPARA:", text="SALÁRIO DISCUTIDO NA TV", cue={"t2": at("salário discutido")})
 sh(at("e mais na mesma"), clip("23_1", 35.2))                               # xadrez, cor fria
-ov(at("e mais na mesma"), at("a imprensa inglesa"), type="B.mini", head="NA MESMA SEMANA", big="CRISE", label="MAIS UMA")
+ov(at("e mais na mesma"), at("a imprensa inglesa"), type="B.mini", head="NA MESMA SEMANA:", big="MAIS UMA CRISE")
 sh(at("a imprensa inglesa"), clip("49_1", 52.05, .96))                            # entrevista da seleção
 sh(at("que o bayer estuda"), clip("83_1", 194.0, iv=True))                  # de boné, entrevista
 ov(at("noticiar"), at("vendê", end=True) + 1.2, type="A.frase", label="IMPRENSA INGLESA:", text="BAYERN ESTUDA VENDÊ-LO")
@@ -316,7 +327,7 @@ ov(at("disse que o clube"), at("pessoa", end=True) + 1.0, type="A.frase", label=
    cue={"t2": at("mas não maior")})
 sh(at("classificou"), clip("73_2", 13))                                     # Kimmich, close
 sh(at("e disse que esse"), clip("57_1", 28.0, .8))                          # de terno, câmera lenta na pausa
-ov(at("inaceitável"), at("portas fechadas", end=True) + 1.0, type="B.mini", head="KIMMICH:", big="INACEITÁVEL")
+ov(at("inaceitável"), at("portas fechadas", end=True) + 1.0, type="A.frase", label="KIMMICH:", text="“INACEITÁVEL. ISSO SE TRATA A PORTAS FECHADAS”")
 sh(at("a fifpro"), clip("26_1", 3))                                         # coletiva
 sh(at("acusou"), insta("print_fifpro_pt.png", [.17, .40, .82, .555], [[.3448, .5083, .562, .5287]], at("campanha coordenada"), 1.3))   # traduzido (scripts/prints/fifpro_pt.json)
 sh(at("o olize"), clip("75_1", 214))                                        # Olise
@@ -326,7 +337,7 @@ ov(at("o bayer tem que"), at("wohler") + .4, type="A.frase", text="“O BAYERN T
 sh(at("wohler"), clip("76_1", 3))                                           # Rudi Völler na coletiva
 ov(at("wohler"), at("saiu em defesa") + .4, type="A.lower", name="RUDI VÖLLER", sub="DIRETOR DA SELEÇÃO ALEMÃ")
 sh(at("em defesa"), clip("21_2", 7.0))                                      # close (seleção)
-ov(at("pediu calma"), at("e logo depois"), type="B.mini", head="VÖLLER:", big="CALMA", label="ELE ESTÁ JOGANDO")
+ov(at("pediu calma"), at("jogando", 440, end=True) + 1.0, type="A.frase", label="VÖLLER:", text="“CALMA. ELE ESTÁ JOGANDO”")
 sh(at("e logo depois"), clip("01_3", 23.5))                                 # close
 sh(at("harry kane", 440), clip("37_1", 208.0))                              # o abraço no Kane
 ov(at("a gente apoia"), at("tem uma frase"), type="A.frase", label="HARRY KANE:", text="“A GENTE APOIA ELE 100%”")
