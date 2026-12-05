@@ -1,6 +1,6 @@
 """Monta o vídeo a partir de um EDL (scripts/edl_<nome>.py), da narração pronta, dos cortes, das fotos e dos cards.
 
-uso: python3 scripts/montar_video.py scripts/edl_garnacho.py <saida.mp4> [--music arquivo.mp3] [--final] [--sheet-only]
+uso: python3 scripts/montar_video.py scripts/edl_<jogador>.py <saida.mp4> [--music arquivo.mp3] [--final] [--sheet-only]
   --final       codificação final (mais lenta e com mais qualidade); sem ele, sai uma prévia rápida em 1080p
   --music       trilha da Biblioteca de Áudio do YouTube (vai em ducking sob a voz, fade-out de 4 s)
   --sheet-only  não renderiza nada: só confere as regras e lista as cenas
@@ -9,6 +9,14 @@ Regras do CLAUDE.md aplicadas aqui: janela sem corte interno em cada clipe (dete
 nenhum trecho repetido em menos de 60 s, recorte de logo/placar, sem bordas pretas (fundo desfocado para fonte
 vertical), Ken Burns em toda foto, cards com movimento até o fim, voz tratada sem redução de ruído, -14 LUFS.
 Grava também <saida>_folha_*.jpg (início, meio e fim de cada cena, já com os cards) e <saida>_relatorio.md.
+
+Opcionais no EDL:
+  GRADE = [(t0, t1, "bw" | "cold"), ...]  preto e branco (piada dos nomes) ou cor fria e dessaturada (cenas sensíveis), por
+                                          intervalo de tempo, aplicados antes dos cards (os cards ficam em cor)
+  PLAYER = ("Musiala", "musiala")         nome do jogador e prefixo das fotos dele (resumo da composição)
+  NOT_PLAYER = {...}                      cortes que não mostram o jogador (pessoas citadas, estádios), além de SUPPORT
+  SUPPORT_LONG_OK = {...}                 apoios que podem passar de ~3 s
+  clip(..., iv=True)                      cena de entrevista/bastidor dentro de uma fonte de lances (fora do limite de 4 s)
 """
 import sys, os, json, hashlib, subprocess, importlib.util
 import numpy as np
@@ -166,17 +174,17 @@ def checks():
         mx = getattr(edl, "SOURCE_MAX", {}).get(src, 2)
         if len(ss) > mx: rep.append(f"FONTE {tier} {src} usada {len(ss)}x (máx. {mx})")
         for s in ss:
-            if s["dur"] > lim and s["cut"] not in getattr(edl, "INTERVIEW", set()): rep.append(f"FONTE {tier} {src} {s['dur']:.1f}s em {s['t']:.1f}s (máx. {lim:.0f}s)")
+            if s["dur"] > lim and s["cut"] not in getattr(edl, "INTERVIEW", set()) and not s.get("iv"): rep.append(f"FONTE {tier} {src} {s['dur']:.1f}s em {s['t']:.1f}s (máx. {lim:.0f}s)")
     # photos: at most 5% of the video
     imgt = sum(s["dur"] for s in shots if s["k"] in ("img", "insta"))
     if imgt > 0.05 * TOTAL + 1e-6: rep.append(f"FOTOS {imgt:.0f}s = {100 * imgt / TOTAL:.1f}% do vídeo (máx. 5%)")
     # highlights (scenepack / broadcast) max 4 s per use
     for s in shots:
-        if s["k"] == "clip" and edl.TIER.get(edl.SOURCE.get(s["cut"], ""), "") in ("red", "yellow") and s["dur"] > 4.05 and s["cut"] not in getattr(edl, "INTERVIEW", set()):
+        if s["k"] == "clip" and edl.TIER.get(edl.SOURCE.get(s["cut"], ""), "") in ("red", "yellow") and s["dur"] > 4.05 and s["cut"] not in getattr(edl, "INTERVIEW", set()) and not s.get("iv"):
             rep.append(f"HIGHLIGHT LONGO {s['cut']} {s['dur']:.1f}s em {s['t']:.1f}s (máx. 4 s)")
     # support imagery (not the player) max ~3 s
     for s in shots:
-        if (s.get("f") in edl.SUPPORT or s.get("cut") in edl.SUPPORT) and s["dur"] > 3.3 and s.get("cut") not in ("17_1", "18_1", "20_1", "01_1", "01_2"):
+        if (s.get("f") in edl.SUPPORT or s.get("cut") in edl.SUPPORT) and s["dur"] > 3.3 and s.get("cut") not in getattr(edl, "SUPPORT_LONG_OK", set()):
             rep.append(f"APOIO LONGO {label(s)} {s['dur']:.1f}s em {s['t']:.1f}s")
     # A/B alternation: never 3 of the same model in a row
     seq = sorted([(s["t"], s["p"]["type"][0]) for s in shots if s["k"] == "card"] + [(o["t0"], o["p"]["type"][0]) for o in edl.OVER])
@@ -189,10 +197,11 @@ rep, seq = checks()
 tot = {"clip": 0, "img": 0, "card": 0, "split": 0, "insta": 0}
 for s in shots: tot[s["k"]] += s["dur"]
 ovt = sum(o["t1"] - o["t0"] for o in edl.OVER)
-garn = sum(s["dur"] for s in shots if (s["k"] == "img" and s["f"].startswith("garnacho")) or (s["k"] == "clip" and s["cut"] not in edl.SUPPORT and s["cut"] not in ("06_1", "07_1", "08_1")))
+PNAME, PPREF = getattr(edl, "PLAYER", ("Jogador", "jogador")); NOTP = set(edl.SUPPORT) | set(getattr(edl, "NOT_PLAYER", set()))
+garn = sum(s["dur"] for s in shots if (s["k"] == "img" and s["f"].startswith(PPREF)) or (s["k"] == "clip" and s["cut"] not in NOTP))
 summary = [f"duração {TOTAL:.1f}s, {len(shots)} cenas, {len(edl.OVER)} sobreposições",
            "composição: " + ", ".join(f"{k} {v:.0f}s ({100 * v / TOTAL:.0f}%)" for k, v in tot.items()) + f"; sobreposições {ovt:.0f}s",
-           f"Garnacho na tela (fotos e clipes dele): {garn:.0f}s ({100 * garn / TOTAL:.0f}%), mais os cards por cima",
+           f"{PNAME} na tela (fotos e clipes dele): {garn:.0f}s ({100 * garn / TOTAL:.0f}%), mais os cards por cima",
            "sequência de modelos: " + "".join(m for _, m in seq)]
 if MISSING: summary.append(f"FALTA BAIXAR ({len(set(c for _, c in MISSING))}): " + ", ".join(sorted(set(c for _, c in MISSING))))
 print("\n".join(summary)); print("\n".join(rep + warn) or "regras: ok")
@@ -298,6 +307,18 @@ with open(f"{B}/list.txt", "w") as fl:
     for s in shots: fl.write(f"file 'shots/{s['i']:03d}.mp4'\n")
 base = f"{B}/base.mp4"
 sh("ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", f"{B}/list.txt", "-c", "copy", base)
+
+# ---------- cor por trecho: P&B (piada dos nomes) e cor fria (cenas sensíveis), antes dos cards ----------
+GRADE = getattr(edl, "GRADE", [])
+if GRADE:
+    fx = []
+    for t0, t1, kind in GRADE:
+        en = f"enable='between(t\\,{fr(t0) / FPS:.4f}\\,{fr(t1) / FPS - 0.001:.4f})'"
+        if kind == "bw": fx.append(f"hue=s=0:{en}")
+        elif kind == "cold": fx += [f"eq=saturation=0.5:brightness=-0.03:{en}", f"colorbalance=rs=-0.07:gs=-0.01:bs=0.09:rm=-0.05:bm=0.06:{en}"]
+        else: raise SystemExit(f"GRADE desconhecido: {kind}")
+    graded = f"{B}/base_grade.mp4"
+    sh("ffmpeg", "-y", "-v", "error", "-i", base, "-vf", ",".join(fx), *ENC, graded); base = graded
 
 # ---------- overlays, in batches (one ffmpeg pass per batch keeps memory low) ----------
 cur = base

@@ -93,6 +93,8 @@ INTERVIEW = {"42_1", "46_1", "47_1"}
 # o gol de bicicleta é o lance-chave do vídeo: teaser (0:18), o gol (2:38) e a comemoração (2:41)
 SOURCE_MAX = {"7nstavtGBdA": 3}
 SUPPORT = {"17_1", "18_1", "20_1", "01_1", "01_2", "argentina_copa2024_01.jpg", "amorim_utd_01.png"}
+SUPPORT_LONG_OK = {"17_1", "18_1", "20_1", "01_1", "01_2"}  # apoios aprovados com mais de 3 s
+PLAYER = ("Garnacho", "garnacho"); NOT_PLAYER = {"06_1", "07_1", "08_1"}
 
 
 def clip(cut, ss, slow=1.0, **o): return dict(k="clip", cut=cut, ss=ss, slow=slow, **o)
