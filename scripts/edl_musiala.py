@@ -137,7 +137,7 @@ sh(at("terminou entre"), clip("15_1", 33.0))                                # co
 ov(at("terminou entre"), at("pelo bayern já"), type="B.mini", head="EUROCOPA 2024", big="ARTILHEIRO", label="ENTRE OS MELHORES DO TORNEIO")
 sh(at("pelo bayern já"), clip("09_2", 4.4))                                  # título em Colônia com a torcida
 sh(at("em 235"), clip("52_1", 14.3))                                       # comemorando, mão no peito
-sh(at("e 6 títulos") + .06, clip("49_1", 2.2, .7))                      # com a Meisterschale em Colônia (2023)
+sh(at("e 6 títulos") + .06, clip("49_1", 2.22, .64))                      # com a Meisterschale em Colônia (2023)
 ov(at("71 gols"), at("ele era aquele") + 1.0, type="A.status", rows=[["GOLS", "71", ""], ["JOGOS", "235", ""], ["TÍTULOS DA BUNDESLIGA", "6", ""]],
    cue={"rowT.0": at("71 gols"), "rowT.1": at("em 235"), "rowT.2": at("e 6 títulos")})
 sh(at("ele era aquele"), clip("47_1", 13.6))
