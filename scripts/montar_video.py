@@ -34,7 +34,9 @@ ENC = ["-c:v", "libx264", "-preset", "medium" if FINAL else "veryfast", "-crf", 
 
 
 def sh(*a):
-    r = subprocess.run(a, capture_output=True, text=True)
+    for _ in range(3):  # o decodificador AV1 do ffmpeg às vezes falha ("Assertion pkt failed") com vários processos: repetir
+        r = subprocess.run(a, capture_output=True, text=True)
+        if not (r.returncode and "Assertion" in r.stderr): break
     if r.returncode: raise SystemExit(" ".join(map(str, a))[:600] + "\n" + r.stderr[-2000:])
     return r.stdout
 
