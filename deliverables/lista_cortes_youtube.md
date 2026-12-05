@@ -225,3 +225,75 @@ nomes) e nenhum flash. **Apoio curto** = não mostra o Musiala, máx. 2–3 s.
 - O conselho reunido (4:02): sem vídeo de dentro; usar a Allianz à noite (07_1/18_1) ou o Musiala de perto, com cor fria.
 - Lesão na coxa pela seleção (4:45): Musiala com a camisa da Alemanha (48, 13_1, 26_x), sem lance da lesão.
 - Prints que faltam: `images/print_comunicado_bayern.png` (obrigatório) e `images/print_stern.png` (opcional).
+
+## Conferência dos cortes baixados — rodada 2 (44–87, dezembro de 2026)
+
+Conferido em folha de contato (2 s ou 3 s por quadro), detecção de cena e os 4 cantos. Tempos dentro do arquivo baixado
+(`footage/cuts/NN_k.mp4`). Recortes no formato (x0,y0,x1,y1): _TR=(0,.12,.88,1), _TL=(.12,.12,1,1), _BR=(0,0,.88,.88),
+_C=(.1,.1,.9,.9). As janelas escolhidas ainda passam pela checagem a cada 0,25 s antes da EDL.
+
+**Tema de epilepsia:** toda transição que pisca (cluster de cortes em menos de 1 s) fica fora. Os trechos excluídos estão anotados
+em cada corte.
+
+### Reprovados
+- **65_2**: atendimento médico de perto, ele no chão.
+- **66_1**: imagens em moldura sobre fundo borrado, aberração cromática, logo do canal e print do Instagram por cima.
+- **67_1**: sequência de fotos de agência com zoom (não é vídeo) e closes dele no chão.
+- **72_1**: documentário com cortes a cada 2–3 s, letreiro "TOR DES JAHRES" e arquivo de 1980. O Rummenigge fica com o 69_1 e o 71_1.
+- **77_1**: legenda embutida em inglês em quase tudo (mesmo dentro da janela pedida). Só sobra 16–21 (close na chuva) com recorte
+  (.08,0,.92,.84), como reserva.
+- **48_1** e **55_1**: muito fracos, ficam só como reserva.
+
+### Musiala (novas janelas boas)
+| Corte | Janela | O que mostra | Recorte / observação |
+|---|---|---|---|
+| 44_1 | 6.2–31.4, 44–50.6, 52–56.7 | closes, abraço no Gnabry, comemoração com Davies e Mané | sem marca; excluir 0–3, 108–133 e as piscadas 33.4–35, 39.2–40, 42.7–43.4, 50.6–52, 56.7–57.1 |
+| 45_1 | 8.6–19.3, 146.3–159.5, 187.2–197.7 | closes com Davies, Gnabry e Sané | excluir 0–8.6, 197.7+ e piscadas 81.6–83.7, 121.9–124.8, 144.1–144.7, 172.4–173 |
+| 46_1 | 9.2–10.4 | com a Meisterschale ao lado de Coman e Müller ("6 títulos") | (0,.12,.88,.88); curto, esticar em câmera lenta |
+| 47_1 | 8.2–51.3, 55.7–76.4 | twixtor (câmera lenta pronta) | _BR; mesmo jogo do 44_1, sem repetir o momento |
+| 49_1 | 0–6.9 | comemorando o título em Colônia com a torcida | _TR; excluir 32–35, 54.8–64 |
+| 51_1 | ~11.5–13.2 | o Kimmich abraçando a cabeça dele (para a fala do Kimmich) | (0,.12,.88,.88) |
+| 52_1 | 6.9–17.5 | gol na Champions e comemoração em close | 17.5+ é outro jogo |
+| 53_1 | 0–15.5 | contra o Real Madrid, 2024, e com o Kroos | _TL (🔴) |
+| 56_1 / 56_2 | 26.1–32.6 / 0.7–13.5 | entrevista no sofá, close de frente | _TR; excluir as cartelas de pergunta |
+| 57_1 | 0–33 | de terno na coletiva, plano fixo | _TR; bom para diagnóstico e contrato |
+| 58_1 | 0–33 | coletiva da seleção, sem marca | seleção (0:37, 4:45) |
+| 59_1 / 59_2 | 10.8–30.4 / 23.8–28.9 | no CT do Bayern com o apresentador da BBC | _C; excluir o apresentador falando para a câmera |
+| 60_2 | 19.8–33 | podcast, ouvindo e rindo | sem logo |
+| 61_1 | 21.8–23.6, 32.7–35.3 | close; com o Olise em 54–56.1, 93.5–97.3, 132–135.3 | _TR; excluir todas as cartelas do jogo |
+| 62_1 | ~204–222 | no treino, atrás do Tah, reconhecível (conferido em 216) | _TR; apoio de "treinou normalmente" (3:56) |
+| 64_1 | 0–3.5 | o choque com o Donnarumma, filmado da arquibancada, de longe | não usar 3.5+ (ele no chão de perto) |
+| 65_1 | 0–11, 26–31 | andando sozinho e cedendo (de longe); a roda de jogadores | _C; cor fria e dessaturada; excluir 11–26 |
+| 68_1 | 0–6, 19.8–24.3 | entrando no amistoso contra o Leipzig; de perto ao lado do 36 | (.06,.12,.94,1); não mostra a queda |
+| 82_1 | 197.9–206.6 | estreia pela seleção (camisa 8 entrando) | _TL (🔴), máx. 3 s |
+| 83_1 | 62.5–65.6 | gol do título em Colônia, comemorando de costas (42) | (0,.1,.9,1) (🔴) |
+| 83_1 | 133.7–142.6, 193.2–211 | entrevista de boné depois do título (Sky) | (0,.1,.9,1); nada depois de 212 |
+| 84_1 | 34–39 | de volta contra o Lille: conduzindo e close de perfil | (.1,0,.9,.78) tira a marca "ELEVEN90"; máx. 4 s |
+
+### Pessoas citadas (apoio curto, só quando o nome é falado)
+| Pessoa | Corte | Janela | Recorte |
+|---|---|---|---|
+| Hoeneß (P&B #1 e #2) | 69_2 | 0–33 (coletiva) | (0,.12,.88,1) |
+| Hoeneß | 70_1 / 70_2 | 12.7–33 / 0–17 (púlpito) | recorte do topo; 70_2 depois de 17.3 é plateia |
+| Rummenigge (P&B #3) | 69_1 | 0–33 (coletiva) | (0,.12,.88,1) |
+| Rummenigge ("Na Sky…") | 71_1 | 0–19.3 (close em estúdio) | (0,.12,.88,1) |
+| Kompany | 57_2 | 4–33 | _TR |
+| Kimmich | 73_1 / 73_2 | 0–20.2 / 12.4–26.7 (close) | (0,.12,.88,1) |
+| Kimmich (zona mista do Lille, 6:46) | 74_1 / 74_2 | 0–33 / 0–9.5 e 13–33 | _TL |
+| Olise (7:13) | 75_1 | 192–198, 213–219, 279–285 | (0,.1,.9,1); conferir a 0,25 s; também 61_1 |
+| Völler (7:19) | 76_1 / 76_2 | 0–33 | leve zoom central |
+| Donnarumma (2:23) | 77_1 | 16–21 (reserva) | (.08,0,.92,.84) |
+| Bellingham (0:05) | 78_1 | 90.5–94.9, 111.5–116.2 | (0,.1,.9,1); reserva 81_1 2.1–6.3 |
+| Pedri (0:05) | 79_1 | 83.6–89.4, 119.4–123.8 | (.1,.1,1,1); nada depois de 134; reserva 86_1 0–6.6 |
+| Saka (0:05) | 87_1 | 11.7–14.7 (melhor), 8.4–11.7 | (0,.1,.9,1) |
+| Saka (reserva) | 80_1 | 34.2–36.95 | o resto do vídeo pisca: fora |
+
+### Estádios e apoio
+- 63_1 0.1–24 (estádio do Lille vazio e túnel); 63_2 aquecimento em Lille (Musiala não reconhecível).
+- 85_1 (Allianz lotada contra o Real) e 85_2 (mosaico), torcedor, 0–33.
+
+### Prints
+- `images/print_comunicado_bayern.png`: print do site do FC Bayern ("Conversas construtivas com a direção de Musiala"), enviado
+  pelo Rafa. Entra com zoom e marca-texto no exame de 22 de abril de 2025 (depois da renovação de fevereiro de 2025) e na
+  continuação das negociações.
+- `images/print_stern.png` continua sem print (era opcional).
