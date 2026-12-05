@@ -21,7 +21,8 @@
   (`scripts/transcribe.py`).
 - Imagens da FIFA (finais, Copa Árabe, Intercontinental): no máximo 4 s por clipe, em câmera lenta e com gráfico por cima.
 - Guerras e conflitos: só em texto ou card, nunca imagens de míssil ou explosão.
-- Música: Biblioteca de Áudio do YouTube.
+- Música: Biblioteca de Áudio do YouTube (nem todo vídeo tem música; quando tiver, o Rafa manda as faixas). Volume baixo, para não
+  atrapalhar a voz. Nos trechos em P&B (piada dos nomes) a música corta seco e só volta quando a imagem volta a ter cor.
 - Roteiros: os áudios recebidos já estão verificados; se o roteiro tiver trechos que não estão no áudio, siga o áudio.
 - Créditos das fotos do Commons: `images/credits.jsonl` (vão para a descrição do vídeo).
 - Para cumprir os 10% de motion graphics, cards que podem ficar por cima do vídeo (títulos de estádio, contadores, frases, placares
@@ -68,8 +69,8 @@
 ## Animações (legibilidade)
 - Textos pequenos nunca em LED pontilhado: no modelo Placar, títulos, rótulos e cabeçalhos usam fonte sólida (Anton/Bebas)
   com brilho. O LED pontilhado fica só para palavras muito grandes em tela cheia (o nome do capítulo); dentro de painéis menores
-  (B.mini, opções do B.cta) a palavra grande também é fonte sólida com brilho, porque em pontos fica ilegível ("ARTILHEIRO",
-  "CONTRATO", "INACEITÁVEL"). Acento e til em LED usam pontos finos; se ainda ficarem estranhos, fonte sólida.
+  (B.mini, opções do B.cta e o "X" entre elas) a palavra grande também é fonte sólida com brilho, porque em pontos fica
+  ilegível ("ARTILHEIRO", "CONTRATO", "INACEITÁVEL"). Acento e til em LED usam pontos finos; se ainda ficarem estranhos, fonte sólida.
 - Todo texto precisa caber na área do painel (reduza a fonte ou encurte) e ficar centralizado na vertical e na horizontal
   dentro de retângulos e faixas.
 
@@ -121,7 +122,8 @@
   placar e os nomes dos times bem distribuídos no retângulo.
 - **Listas e checklists de pessoas:** sobrepostas na parte de baixo da tela, por cima dos vídeos das pessoas, sem título quando a
   narração já diz o que é. Cards de lista em tela cheia só quando o Rafa pedir (ex.: "SEGUNDO O THE SUN:" no topo).
-- **Citações (A.frase):** rótulo + frase entre aspas; o texto fica pelo menos 1 s depois do fim da fala.
+- **Citações (A.frase):** rótulo + frase entre aspas; o texto fica pelo menos 1 s depois do fim da fala. Toda fala ou declaração de
+  uma pessoa citada ("classificou como inaceitável", "pediu calma") usa A.frase com o nome no rótulo, nunca B.mini.
 - **Instagram e redes sociais:** print do post ou comentário real, com zoom no comentário e efeito de marca-texto passando da esquerda
   para a direita no ritmo da fala; o resto do print escurece. Por cima, só a frase-chave em A.frase. Textos de sites seguem como estão.
 - **Textos centralizados** dentro de cada retângulo ou área reservada (conferir em still ampliado) e **parados**: nenhuma letra pode

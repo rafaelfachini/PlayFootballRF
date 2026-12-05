@@ -75,6 +75,8 @@ O exemplo completo de edição é `scripts/edl_garnacho.py`.
 ## 6. Prévia, revisão e entrega
 1. Renderizar com `python3 scripts/montar_video.py scripts/edl_<jogador>.py deliverables/<jogador>_previewN.mp4`.
    Saem também as folhas de contato (`_folha_*.jpg`) e o relatório.
+   Vídeo com música: `--music trilha.wav` (ducking sob a voz, volume baixo, fade-out de 4 s). A trilha tem silêncio total nos
+   trechos `bw` do GRADE (corte seco na entrada do P&B e volta seca quando a cor volta); conferir o nível da trilha nesses trechos.
 2. Conferir as folhas: início, meio e fim de cada cena, cantos, cards (texto centralizado e parado) e se a imagem
    corresponde à fala.
 3. Mandar a prévia em baixa (540p ou 720p, `ffmpeg -vf scale=960:540 -crf 27`).
