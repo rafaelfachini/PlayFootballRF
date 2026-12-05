@@ -148,7 +148,7 @@ ov(at("na alemanha falavam"), at("rosto da próxima década", end=True) + 1.1, t
    cue={"t2": at("o rosto")})
 
 # ---------------- BLOCO 3 — O PROBLEMA ----------------
-sh(at("só que o problema"), clip("01_3", 11.58, .96))                             # close
+sh(at("só que o problema"), clip("01_3", 11.62, .95))                             # close
 sh(at("daqueles que"), clip("19_2", 12.5))                                  # respondendo, close
 sh(at("não é balada"), clip("24_2", 3.6))                                  # sorrindo no treino
 ov(at("não é balada"), at("o problema do musiala é"), type="B.checklist",
@@ -169,7 +169,7 @@ sh(at("dois meses depois"), clip("58_1", 26.0))                             # co
 sh(at("em abril eles"), clip("25_1", 5))                                    # autoestrada alemã (apoio)
 sh(at("numa autoestrada"), clip("59_1", 11.0))                              # andando no CT
 sh(at("ele e a irmã"), clip("21_1", 6.5))                                   # close
-sh(at("os representantes"), clip("56_2", 1.0))                              # close de frente
+sh(at("os representantes"), clip("56_2", 3.1))                              # close de frente
 sh(at("e a promotoria"), img("justiz_muenchen_01.jpg", .5, .45, 1.04, 1.16))
 sh(at("dois assuntos"), clip("31_1", 3))                                    # entrevista
 sh(at("o detalhe"), clip("59_2", 24.0))                                     # close na grade do CT
@@ -206,7 +206,7 @@ sh(at("poucos dias depois", 170), clip("44_1", 70.9))                           
 sh(at("segundo tempo"), clip("04_1", 99.45))                                # em campo, conduzindo (cor fria)
 sh(at("jogadores dos dois") + .14, clip("65_1", 26.95))                            # a roda, plano aberto (🔴)
 sh(at("em volta dele"), clip("24_1", 16.2, .8))                             # braços cruzados, câmera lenta
-sh(at("quatro dias"), clip("01_2", 19.42, .55))                              # entrevista ao ar livre, câmera lenta na pausa
+sh(at("quatro dias"), clip("01_2", 19.45, .55))                              # entrevista ao ar livre, câmera lenta na pausa
 ov(at("duas quedas"), at("e aí o musiala vai"), type="A.status", rows=[["QUEDAS EM 4 DIAS", "2", ""]], cue={"rowT.0": at("duas quedas")})
 sh(at("e aí o musiala vai"), insta("print_instagram_musiala.png", [.54, .27, .70, .40],
                                     [[.6115, .31, .679, .3265], [.5635, .3265, .634, .343], [.5635, .343, .65, .36]], at("conta a verdade")))
@@ -254,7 +254,7 @@ sh(at("e a previsão"), clip("21_3", 28.38, .88))                              #
 ov(at("quatro semanas"), at("voltou contra"), type="A.status", rows=[["PREVISÃO", "4 SEMANAS", ""], ["FORA", "QUASE 8", "x"]],
    cue={"rowT.0": at("quatro semanas"), "rowT.1": at("quase oito")})
 sh(at("voltou contra"), clip("54_1", 9.2))                                  # correndo
-sh(at("contra o lille"), clip("84_1", 34.17, .78))                                # de volta contra o Lille
+sh(at("contra o lille"), clip("84_1", 34.21, .77))                                # de volta contra o Lille
 sh(at("muscular"), clip("01_1", 14.8, .8))                                  # recuperação
 ov(at("fora até"), at("é aqui que"), type="B.mini", head="FORA ATÉ", big="2027")
 chapter(at("é aqui que"), 5, "FICA SOMBRIO", "QUANDO O CASO DEIXA DE SER MÉDICO")
@@ -286,7 +286,7 @@ sh(at("que o bayer estuda"), clip("83_1", 194.0, iv=True))                  # de
 ov(at("noticiar"), at("vendê", end=True) + 1.2, type="A.frase", label="IMPRENSA INGLESA:", text="BAYERN ESTUDA VENDÊ-LO")
 sh(at("e segundo a sky o"), clip("57_2", 5))                                # Kompany
 sh(at("dúvidas sobre"), clip("39_1", 1))                                    # estádio do Lille à noite (torcedor, apoio)
-sh(at("mas o musiala quis"), clip("84_1", 36.97, .76))                       # close contra o Lille
+sh(at("mas o musiala quis"), clip("84_1", 37.01, .75))                       # close contra o Lille
 sh(at("por causa da pressão"), clip("61_1", 32.7, .9))                      # close
 sh(at("saiu de lá"), clip("01_2", 11.0, .7))                                # treinando, câmera lenta na pausa
 chapter(at("o outro lado"), 6, "O OUTRO LADO", "O QUE DIZ O BAYERN")
