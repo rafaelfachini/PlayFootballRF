@@ -120,7 +120,7 @@ ov(at("jude"), at("os garotos"), type="B.checklist", fill=True,
 sh(at("os garotos"), clip("47_1", 10.1))                                     # twixtor
 sh(at("dominar o futebol") + .9, clip("19_2", 26.1))                       # chegando à Allianz de fone
 sh(at("e o musiala tinha"), clip("04_1", 198.3))                            # comemorando em Mainz
-sh(at("tão grande"), clip("05_1", 67.45, .58))                                # comemorando
+sh(at("tão grande"), clip("05_1", 67.49, .55))                                # comemorando
 sh(at("hoje aos 23"), clip("06_1", 54.2))                                   # sozinho no treino, de gorro
 ov(at("23 anos"), at("e ninguém sabe"), type="A.age", n=23)
 sh(at("e ninguém sabe"), clip("21_3", 7.9))                                 # close sério (seleção)
