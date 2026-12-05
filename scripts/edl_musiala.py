@@ -51,7 +51,7 @@ _TR, _TL, _BR, _BL, _C = (0, .12, .88, 1), (.12, .12, 1, 1), (0, 0, .88, .88), (
 _TOP = (0, .12, .88, 1)
 WATERMARK_CROP = {
     "01_1": _TR, "01_2": _TR, "01_3": _TR, "03_1": (.07, .14, .93, 1), "04_1": _TR, "05_1": (0, .06, .88, .94), "06_1": _TR,
-    "09_1": _TR, "09_3": _TR, "11_1": (.075, .15, .925, 1), "15_1": _TR, "19_1": _TR, "19_2": _TR, "23_1": _TR, "24_1": _TR,
+    "09_1": _TR, "09_2": _TR, "09_3": _TR, "11_1": (.075, .15, .925, 1), "15_1": _TR, "19_1": _TR, "19_2": _TR, "23_1": _TR, "24_1": _TR,
     "24_2": _TR, "25_1": (.08, 0, 1, .92), "29_1": _TR, "31_1": _TR, "35_1": _TR, "37_1": _TR, "40_1": _TR, "43_1": _TL,
     "46_1": (0, .06, .88, .94), "47_1": _BR, "49_1": _TR, "50_1": (.05, .05, .95, .95), "51_1": (0, .06, .88, .94), "54_1": _BR,
     "56_1": _TR, "56_2": _TR, "57_1": _TR, "57_2": _TR, "59_1": _C, "59_2": _C, "61_1": _TR, "62_1": _TR, "65_1": _C,
@@ -81,7 +81,7 @@ _man = json.load(open(os.path.join(ROOT, "footage/cuts/manifest.json")))
 SOURCE = {f"{m['n']:02d}_{m['k']}": m["id"] for m in _man}
 _RED = ["02_2", "10_1", "15_1", "28_1", "32_1", "53_1", "65_1", "82_1"]
 _GREEN = ["07_1", "14_1", "18_1", "22_1", "25_1", "38_1", "39_1", "39_2", "64_1", "85_1", "85_2"]
-_IV = ["01_1", "03_1", "06_1", "09_1", "09_2", "13_1", "19_1", "20_1", "21_1", "23_1", "24_1", "26_1", "31_1", "34_1", "35_1",
+_IV = ["01_1", "03_1", "06_1", "09_1", "09_2", "13_1", "19_1", "20_1", "21_1", "23_1", "24_1", "24_2", "26_1", "31_1", "34_1", "35_1",
        "37_1", "40_1", "43_1", "56_1", "57_1", "58_1", "59_1", "60_1", "61_1", "62_1", "63_1", "69_1", "70_1", "71_1", "73_1",
        "74_1", "75_1", "76_1"]
 TIER = {s: "yellow" for s in SOURCE.values()}
@@ -111,15 +111,15 @@ def chapter(t, n, name, sub, size=280): sh(t, card(type="B.title", num=f"CAPÍTU
 # ---------------- BLOCO 1 — A GERAÇÃO ----------------
 sh(0.0, clip("44_1", 6.3, .8))                                              # já começa com ele em campo, close
 sh(at("nada bate"), clip("01_1", 6.2))                                      # close sério, entrevista do retorno
-sh(at("ele surgiu"), clip("51_1", 13.3, .85))                                # close rindo
+sh(at("ele surgiu"), clip("51_1", 20.0, .85))                                # close rindo
 sh(at("jude"), split(("78_1", 90.6, at("jude")), ("03_1", .5, at("wirtz"), dict(cx=.22)), ("79_1", 84.0, at("pedri")),
                      ("87_1", 11.8, at("bukayo"))))
 ov(at("jude"), at("os garotos"), type="B.checklist", fill=True,
    rows=[["BELLINGHAM", "INGLATERRA", True], ["WIRTZ", "ALEMANHA", True], ["PEDRI", "ESPANHA", True], ["SAKA", "INGLATERRA", True]],
    cue={"rowT.0": at("jude"), "rowT.1": at("wirtz"), "rowT.2": at("pedri"), "rowT.3": at("bukayo")})
-sh(at("os garotos"), clip("47_1", 8.4))                                     # twixtor
-sh(at("dominar o futebol") + .9, clip("50_1", 12.3))                       # com o Davies no aquecimento
-sh(at("e o musiala tinha"), clip("04_1", 6.2))                              # gritando, close
+sh(at("os garotos"), clip("47_1", 10.1))                                     # twixtor
+sh(at("dominar o futebol") + .9, clip("19_2", 26.1))                       # chegando à Allianz de fone
+sh(at("e o musiala tinha"), clip("04_1", 198.3))                            # comemorando em Mainz
 sh(at("tão grande"), clip("05_1", 66.0, .8))                                # comemorando
 sh(at("hoje aos 23"), clip("06_1", 54.2))                                   # sozinho no treino, de gorro
 ov(at("23 anos"), at("e ninguém sabe"), type="A.age", n=23)
@@ -135,27 +135,26 @@ ov(at("com 18"), at("na eurocopa") + 2.0, type="A.age", n=18, sub="ESTREIA PELA 
 sh(at("na eurocopa"), clip("14_1", 5))                                      # abertura da Euro na Allianz (torcedor, apoio)
 sh(at("terminou entre"), clip("15_1", 33.0))                                # comemorando com o Gündogan (🔴)
 ov(at("terminou entre"), at("pelo bayern já"), type="B.mini", head="EUROCOPA 2024", big="ARTILHEIRO", label="ENTRE OS MELHORES DO TORNEIO")
-sh(at("pelo bayern já"), clip("49_1", .3))                                  # título em Colônia com a torcida
+sh(at("pelo bayern já"), clip("09_2", 4.4))                                  # título em Colônia com a torcida
 sh(at("em 235"), clip("45_1", 187.6))                                       # MUSIALA 42
-sh(at("e 6 títulos"), clip("50_1", 20.65, .8))                              # com a Meisterschale
+sh(at("e 6 títulos") + .06, clip("49_1", 2.22, .75))                      # com a Meisterschale em Colônia (2023)
 ov(at("71 gols"), at("ele era aquele") + 1.0, type="A.status", rows=[["GOLS", "71", ""], ["JOGOS", "235", ""], ["TÍTULOS DA BUNDESLIGA", "6", ""]],
    cue={"rowT.0": at("71 gols"), "rowT.1": at("em 235"), "rowT.2": at("e 6 títulos")})
 sh(at("ele era aquele"), clip("47_1", 13.6))
-sh(at("dribla três"), clip("54_1", 128.0))                                  # drible no meio de três
-sh(at("como se a bola"), clip("46_1", 62.0))                                # bola colada no pé, de perto
-sh(at("na alemanha falavam"), clip("21_2", 12.7))                           # close sorrindo, escudo da DFB
+sh(at("dribla três"), clip("54_1", 128.62, .78))                                  # drible no meio de três
+sh(at("como se a bola"), clip("46_1", 64.1))                                # bola colada no pé, de perto
+sh(at("na alemanha falavam"), clip("21_2", 12.65, .95))                           # close sorrindo, escudo da DFB
 ov(at("na alemanha falavam"), at("rosto da próxima década", end=True) + 1.1, type="A.frase", label="NA ALEMANHA:", text="O ROSTO DA PRÓXIMA DÉCADA",
    cue={"t2": at("o rosto")})
 
 # ---------------- BLOCO 3 — O PROBLEMA ----------------
-sh(at("só que o problema"), clip("01_3", 11.6))                             # close
+sh(at("só que o problema"), clip("01_3", 11.58, .96))                             # close
 sh(at("daqueles que"), clip("19_2", 12.5))                                  # respondendo, close
-sh(at("não é balada"), clip("06_1", 90.3))                                  # sorrindo no treino
-sh(at("talento nem"), clip("04_1", 126.2))                                  # rindo com o Müller
+sh(at("não é balada"), clip("24_2", 2.5))                                  # sorrindo no treino
 ov(at("não é balada"), at("o problema do musiala é"), type="B.checklist",
    rows=[["BALADA", "NÃO É", False], ["DISCIPLINA", "NÃO É", False], ["TALENTO", "NÃO É", False], ["VONTADE", "NÃO É", False]],
    cue={"rowT.0": at("balada"), "rowT.1": at("disciplina"), "rowT.2": at("talento"), "rowT.3": at("vontade")})
-sh(at("o problema do musiala é"), clip("01_1", 9.7, .9))                    # na esteira, recuperação
+sh(at("o problema do musiala é"), clip("01_1", 9.7, .82))                    # na esteira, recuperação
 ov(at("o problema do musiala é"), at("e para entender como") + .8, type="A.frase", label="O PROBLEMA É", text="O PRÓPRIO CORPO", noBar=True,
    cue={"t2": at("o próprio corpo")})
 sh(at("e para entender como"), clip("07_1", 5))                             # Allianz ao entardecer (drone, apoio)
@@ -166,7 +165,7 @@ chapter(at("fevereiro de 2025"), 2, "OS SINAIS", "FEVEREIRO DE 2025 A AGOSTO DE 
 sh(at("de muziala até"), clip("23_1", 40.3))                                # na arquibancada com a camisa 2030
 ov(at("até 2030") - .2, at("dois meses depois"), type="B.mini", head="CONTRATO RENOVADO ATÉ", big="2030")
 sh(at("é o maior contrato"), clip("24_1", .3))                              # no gramado da Allianz, de perto
-sh(at("dois meses depois"), clip("23_1", 31.9, .85))                        # close dos olhos
+sh(at("dois meses depois"), clip("58_1", 26.0))                             # coletiva, sério
 sh(at("em abril eles"), clip("25_1", 5))                                    # autoestrada alemã (apoio)
 sh(at("numa autoestrada"), clip("59_1", 11.0))                              # andando no CT
 sh(at("ele e a irmã"), clip("21_1", 6.5))                                   # close
@@ -178,7 +177,7 @@ sh(at("o musiala é examinado"), clip("57_1", 3))                            # d
 ov(at("examinado"), at("ninguém fica") + .5, type="A.frase", label="ABRIL DE 2025:", text="SINTOMAS DE CRISES DE AUSÊNCIA",
    cue={"t2": at("sintomas")})
 sh(at("crises de ausência") + .76, clip("26_2", 3))                         # coletiva, plano fixo ("Ninguém fica sabendo")
-sh(at("em junho"), clip("29_1", .3))                                        # Hard Rock Stadium à noite (apoio)
+sh(at("em junho"), clip("09_1", 19.25, .7))                                      # no gramado, ao lado do Pavard
 sh(at("boca"), clip("05_1", 99.5))                                          # com o Lewandowski
 sh(at("cerca de 20"), clip("09_3", 3.7))                                    # perfilado, sério
 ov(at("boca"), at("oficialmente"), type="B.scores", title="COPA DO MUNDO DE CLUBES • JUNHO DE 2025", rows=[["BAYERN", 2, 1, "BOCA JUNIORS"]], rowT=[.1])
@@ -187,7 +186,7 @@ ov(at("oficialmente"), at("em julho"), type="A.status", rows=[["OFICIALMENTE", "
 sh(at("em julho"), img("mbstadium_01.jpg", .5, .5, 1.04, 1.16))             # estádio da partida em Atlanta
 sh(at("o choque"), clip("64_1", 0.0))                                       # o choque com o Donnarumma, da arquibancada (torcedor)
 ov(at("contra o psg"), at("fratura"), type="B.scores", title="COPA DO MUNDO DE CLUBES • JULHO DE 2025", rows=[["PSG", 2, 0, "BAYERN"]], rowT=[.1])
-sh(at("fratura"), clip("01_1", 18.2, .7))                                   # na piscina, recuperação
+sh(at("fratura"), clip("01_1", 18.18, .66))                                   # na piscina, recuperação
 ov(at("fratura"), at("seis meses"), type="A.status", rows=[["FÍBULA", "FRATURA", "x"], ["TORNOZELO", "LESÃO", "x"]],
    cue={"rowT.0": at("fratura"), "rowT.1": at("lesão no tornozelo")})
 sh(at("seis meses"), clip("06_1", 117.2, .65))                              # de volta ao treino, câmera lenta na pausa
@@ -199,16 +198,16 @@ ov(at("segundo a imprensa"), at("o lado dele") + .5, type="A.frase", label="SEGU
    cue={"t2": at("ele teria tido")})
 sh(at("o lado dele"), clip("26_1", 15, .8))                                 # coletiva, câmera lenta na pausa
 sh(at("até que chega"), clip("68_1", 20.0))                                 # no amistoso contra o Leipzig, de perto
-sh(at("amistoso"), clip("01_3", 1.0, .85))                                  # em Leipzig com os companheiros
+sh(at("amistoso"), clip("01_3", 1.35, .85))                                  # em Leipzig com os companheiros
 ov(at("amistoso"), at("o musiala cai"), type="B.scores", title="AMISTOSO DE PRÉ-TEMPORADA • AGOSTO DE 2026", rows=[["BAYERN", "", "", "LEIPZIG"]], rowT=[.1])
-sh(at("o musiala cai"), clip("65_1", 6.0, .95))                             # sozinho e cedendo, de longe (🔴, cor fria)
-sh(at("sem ninguém"), clip("59_2", .4, .9))                                 # close (cor fria)
-sh(at("poucos dias depois"), clip("44_1", 69.2))                            # no banco
-sh(at("segundo tempo"), clip("55_1", 63.5))                                 # de perto (cor fria)
-sh(at("jogadores dos dois"), clip("65_1", 26.0))                            # a roda, plano aberto (🔴)
+sh(at("o musiala cai"), clip("65_1", 7.6, .95))                             # sozinho e cedendo, de longe (🔴, cor fria)
+sh(at("sem ninguém"), clip("21_1", 22.7, .9))                               # close (cor fria)
+sh(at("poucos dias depois", 170), clip("44_1", 70.9))                            # no banco
+sh(at("segundo tempo"), clip("04_1", 99.45))                                # em campo, conduzindo (cor fria)
+sh(at("jogadores dos dois") + .14, clip("65_1", 26.95))                            # a roda, plano aberto (🔴)
 sh(at("em volta dele"), clip("24_1", 16.2, .8))                             # braços cruzados, câmera lenta
-sh(at("quatro dias"), clip("01_2", 19.5, .59))                              # entrevista ao ar livre, câmera lenta na pausa
-ov(at("duas quedas"), at("e aí o musiala vai"), type="B.mini", n=2, label="QUEDAS EM 4 DIAS", square=True)
+sh(at("quatro dias"), clip("01_2", 19.42, .55))                              # entrevista ao ar livre, câmera lenta na pausa
+ov(at("duas quedas"), at("e aí o musiala vai"), type="A.status", rows=[["QUEDAS EM 4 DIAS", "2", ""]], cue={"rowT.0": at("duas quedas")})
 sh(at("e aí o musiala vai"), insta("print_instagram_musiala.png", [.54, .27, .70, .40],
                                     [[.6115, .31, .679, .3265], [.5635, .3265, .634, .343], [.5635, .343, .65, .36]], at("conta a verdade")))
 
@@ -230,8 +229,8 @@ sh(at("parecia"), clip("06_1", 183.5))                                      # pa
 sh(at("no meio de uma semana"), clip("35_1", 1))                            # treino de novembro (apoio)
 sh(at("veio mais uma crise"), clip("01_1", 23.5, .7))                       # cor fria, câmera lenta na pausa
 ov(at("em novembro"), at("ele treinou"), type="B.mini", head="NOVEMBRO", big="NOVA CRISE")
-sh(at("ele treinou"), clip("62_1", 205))                                    # no treino, atrás do Tah
-sh(at("e os médicos"), clip("06_1", 61.8, .85))
+sh(at("ele treinou"), clip("13_1", 24.6, .95))                              # treinando de colete
+sh(at("e os médicos"), clip("06_1", 65.5, .85))
 sh(at("mas naquela"), clip("18_1", 32))                                     # Allianz vermelha à noite (apoio)
 sh(at("o conselho"), clip("26_2", 12))                                      # coletiva
 sh(at("e o presidente"), clip("70_1", 13.0))                                # Hoeneß no púlpito (P&B na tentativa do nome)
@@ -245,17 +244,17 @@ ov(at("é uma doença"), at("com remédio", end=True) + 1.2, type="A.frase", lab
 chapter(at("agora pensa"), 4, "AS CONTAS", "O LADO DO BAYERN")
 sh(at("o musiala recebe"), clip("24_2", 9.5))                               # ao piano, de smoking
 ov(at("25 milhões"), at("a revista"), type="B.mini", head="POR TEMPORADA", n=25, label="MILHÕES DE EUROS")
-sh(at("a revista"), clip("23_1", 14.5))                                     # camisa 2030
+sh(at("a revista"), clip("23_1", 17.0))                                     # camisa 2030
 ov(at("bônus"), at("ele era o mais"), type="A.status", rows=[["BÔNUS DE ASSINATURA", "22 MILHÕES", ""]], cue={"rowT.0": at("bônus")})
 sh(at("ele era o mais"), clip("24_1", 19.0))                                # segurando a camisa 2030
 sh(at("harry kane"), clip("37_1", 128.5))                                   # Kane
 sh(at("diagnóstico", 282), clip("01_1", 26.3))                              # flexões, recuperação
 sh(at("em setembro"), clip("58_1", 4))                                      # coletiva da seleção
-sh(at("e a previsão"), clip("21_3", 28.4, .9))                              # close (seleção)
+sh(at("e a previsão"), clip("21_3", 28.38, .88))                              # close (seleção)
 ov(at("quatro semanas"), at("voltou contra"), type="A.status", rows=[["PREVISÃO", "4 SEMANAS", ""], ["FORA", "QUASE 8", "x"]],
    cue={"rowT.0": at("quatro semanas"), "rowT.1": at("quase oito")})
 sh(at("voltou contra"), clip("54_1", 9.2))                                  # correndo
-sh(at("contra o lille"), clip("84_1", 34.1))                                # de volta contra o Lille
+sh(at("contra o lille"), clip("84_1", 34.17, .78))                                # de volta contra o Lille
 sh(at("muscular"), clip("01_1", 14.8, .8))                                  # recuperação
 ov(at("fora até"), at("é aqui que"), type="B.mini", head="FORA ATÉ", big="2027")
 chapter(at("é aqui que"), 5, "FICA SOMBRIO", "QUANDO O CASO DEIXA DE SER MÉDICO")
@@ -276,17 +275,18 @@ ov(at("aqueles valores"), at("viáveis", end=True) + 1.0, type="A.frase", label=
    cue={"t2": at("aqueles valores") + .1})
 sh(at("a ideia era"), clip("26_1", 25))                                     # coletiva
 ov(at("reduzir"), at("repara"), type="B.mini", head="A IDEIA:", big="REDUZIR", label="O SALÁRIO DELE")
-sh(at("repara"), clip("60_1", 9.2, .9))                                     # podcast, sério
+sh(at("repara"), clip("60_1", 9.15, .9))                                    # podcast, sério
+sh(at("com uma doença"), clip("57_1", 9.0))                                   # de terno, sério
 sh(at("na televisão"), split(("69_2", 20, at("na televisão")), ("71_1", 10, at("pelos próprios"))))  # os dois dirigentes
 ov(at("repara"), at("e mais na mesma"), type="A.frase", label="REPARA:", text="SALÁRIO DISCUTIDO NA TV", cue={"t2": at("salário discutido")})
 sh(at("e mais na mesma"), clip("23_1", 35.2))                               # xadrez, cor fria
 ov(at("e mais na mesma"), at("a imprensa inglesa"), type="B.mini", head="NA MESMA SEMANA", big="CRISE", label="MAIS UMA")
-sh(at("a imprensa inglesa"), clip("49_1", 52.2))                            # entrevista da seleção
+sh(at("a imprensa inglesa"), clip("49_1", 52.05, .96))                            # entrevista da seleção
 sh(at("que o bayer estuda"), clip("83_1", 194.0, iv=True))                  # de boné, entrevista
 ov(at("noticiar"), at("vendê", end=True) + 1.2, type="A.frase", label="IMPRENSA INGLESA:", text="BAYERN ESTUDA VENDÊ-LO")
 sh(at("e segundo a sky o"), clip("57_2", 5))                                # Kompany
 sh(at("dúvidas sobre"), clip("39_1", 1))                                    # estádio do Lille à noite (torcedor, apoio)
-sh(at("mas o musiala quis"), clip("84_1", 36.9, .78))                       # close contra o Lille
+sh(at("mas o musiala quis"), clip("84_1", 36.97, .76))                       # close contra o Lille
 sh(at("por causa da pressão"), clip("61_1", 32.7, .9))                      # close
 sh(at("saiu de lá"), clip("01_2", 11.0, .7))                                # treinando, câmera lenta na pausa
 chapter(at("o outro lado"), 6, "O OUTRO LADO", "O QUE DIZ O BAYERN")
@@ -302,7 +302,7 @@ sh(at("o comunicado também"), insta("print_comunicado_bayern.png", [.19, .71, .
 sh(at("ou seja"), clip("24_1", 27.0))                                       # fotos com a família na renovação
 
 # ---------------- BLOCO 8 — O VESTIÁRIO ----------------
-sh(at("e aí o vestiário"), clip("51_1", 11.5, .7))                          # o abraço do Kimmich
+sh(at("e aí o vestiário"), clip("51_1", 10.55, .64))                          # o abraço do Kimmich
 sh(at("o kimmich"), clip("74_1", 2.5))                                      # Kimmich na zona mista em Lille
 ov(at("kimmich"), at("disse que o clube"), type="A.lower", name="JOSHUA KIMMICH", sub="CAPITÃO NAQUELE JOGO")
 sh(at("disse que o clube"), clip("31_1", 15))
@@ -322,7 +322,7 @@ sh(at("wohler"), clip("76_1", 3))                                           # Ru
 ov(at("wohler"), at("saiu em defesa") + .4, type="A.lower", name="RUDI VÖLLER", sub="DIRETOR DA SELEÇÃO ALEMÃ")
 sh(at("em defesa"), clip("21_2", 7.0))                                      # close (seleção)
 ov(at("pediu calma"), at("e logo depois"), type="B.mini", head="VÖLLER:", big="CALMA", label="ELE ESTÁ JOGANDO")
-sh(at("e logo depois"), clip("01_3", 24.0))                                 # close
+sh(at("e logo depois"), clip("01_3", 23.5))                                 # close
 sh(at("harry kane", 440), clip("37_1", 208.0))                              # o abraço no Kane
 ov(at("a gente apoia"), at("tem uma frase"), type="A.frase", label="HARRY KANE:", text="“A GENTE APOIA ELE 100%”")
 
@@ -330,14 +330,13 @@ ov(at("a gente apoia"), at("tem uma frase"), type="A.frase", label="HARRY KANE:"
 sh(at("tem uma frase"), card(type="A.vs", title="A FRASE QUE RESUME O CASO", ltop="NÃO ESTÁ ERRADO", lbig="FAZER CONTAS", lsub="O BAYERN PODE FAZER",
                              rtop="O ERRO", rbig="EM PÚBLICO", rsub="COM UM MENINO DOENTE NO MEIO", stamp="",
                              cue={"tTitle": at("tem uma frase"), "tL": at("o bayer não"), "tR": at("o erro foi")}))
-sh(at("o talento"), clip("46_1", 105.5, .85))                               # close sorrindo
+sh(at("o talento"), clip("46_1", 17.3, .85))                                # close com o Davies
 sh(at("o corpo deixa"), clip("52_1", 7.5, .7))                              # o lance de perto, câmera lenta na pausa
 ov(at("o talento"), at("e pra você"), type="B.mini", head="O TALENTO CONTINUA ALI", big="?", label="MAS O CORPO DEIXA?")
 sh(at("e pra você"), card(type="B.cta", q1="E PRA VOCÊ?", q2="O MUSIALA AINDA PODE VOLTAR A JOGAR COMO ANTES?", opts=["SIM", "NÃO"],
                           ticker="RESPONDE AÍ: SIM OU NÃO   •   ", cue={"tPulse": at("responde"), "tTicker": at("responde")}))
 sh(at("também deixa"), clip("20_1", 16.8))                                  # rindo com o Davies
 ov(at("também deixa"), at("e se você tá"), type="A.subscribe", cue={"tLike": at("like"), "tSub": at("se inscreve"), "tBell": at("sininho")})
-sh(at("e se você tá"), clip("01_3", 26.2))                                  # agradecendo a torcida
-sh(at("deixa seu hype"), clip("24_2", 27.0))                                # acenando
+sh(at("e se você tá"), clip("23_1", 49.62, .97))                            # no gramado da Allianz
+sh(at("deixa seu hype"), clip("24_2", 26.9))                                # acenando
 ov(at("deixa seu hype"), at("então é isso"), type="A.hype", text="DEIXA SEU HYPE", tPress=1.2)
-sh(at("então é isso"), clip("45_1", 8.8, .85))                              # com o Davies
