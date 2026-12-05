@@ -16,16 +16,19 @@
 - Renderização: `node scripts/render_mg.js <pagina.html> <saida.mp4> 30` (1920x1080, 30 fps). Página dos cards do vídeo: `mg/cards.html#<json>`.
 
 ## Composição dos vídeos
-- ~75% clipes do YouTube sem transmissão (torcedores, vlogs, imagens do local), ~15% fotos (Wikimedia Commons / prints de
-  posts oficiais), ~10% motion graphics. As imagens devem corresponder à fala; use o Whisper para alinhar (`scripts/transcribe.py`).
-- Imagens da FIFA (finais, Copa Árabe, Intercontinental): no máximo 3 a 5 s por clipe, em câmera lenta e com gráfico por cima.
+- ~85% clipes do YouTube (freeclips, entrevistas, coletivas, treinos e bastidores do jogador; transmissão só nos lances-chave),
+  fotos e prints no máximo 5% e ~10% motion graphics. As imagens devem corresponder à fala; use o Whisper para alinhar
+  (`scripts/transcribe.py`).
+- Imagens da FIFA (finais, Copa Árabe, Intercontinental): no máximo 4 s por clipe, em câmera lenta e com gráfico por cima.
 - Guerras e conflitos: só em texto ou card, nunca imagens de míssil ou explosão.
 - Música: Biblioteca de Áudio do YouTube.
 - Roteiros: os áudios recebidos já estão verificados; se o roteiro tiver trechos que não estão no áudio, siga o áudio.
 - Créditos das fotos do Commons: `images/credits.jsonl` (vão para a descrição do vídeo).
-- Para cumprir os 10% de motion graphics, cards que podem ficar por cima do vídeo (títulos de estádio, contadores, frases)
-  entram como sobreposição transparente sobre o clipe; só ficam em tela cheia os cards de comparação, placares, checklist e CTA.
-- Cada card deve começar junto com a fala do que ele mostra, nunca antes.
+- Para cumprir os 10% de motion graphics, cards que podem ficar por cima do vídeo (títulos de estádio, contadores, frases, placares
+  de jogo, listas) entram como sobreposição transparente sobre o clipe; só ficam em tela cheia os capítulos, as comparações, a frase
+  que resume o caso e o CTA (e as listas que o Rafa pedir em tela cheia).
+- Cada card deve começar junto com a fala do que ele mostra, nunca antes. Exceção: o nome de uma pessoa citada (A.lower) entra junto
+  com a primeira imagem dela (ver as regras da revisão do Musiala).
 
 ## Regras de edição (obrigatórias)
 - **Clipes contínuos:** um clipe nunca é cortado para voltar a ele mesmo logo em seguida. Não divida um clipe em dois cortes
@@ -64,7 +67,9 @@
 
 ## Animações (legibilidade)
 - Textos pequenos nunca em LED pontilhado: no modelo Placar, títulos, rótulos e cabeçalhos usam fonte sólida (Anton/Bebas)
-  com brilho; o LED pontilhado fica só para palavras grandes.
+  com brilho. O LED pontilhado fica só para palavras muito grandes em tela cheia (o nome do capítulo); dentro de painéis menores
+  (B.mini, opções do B.cta) a palavra grande também é fonte sólida com brilho, porque em pontos fica ilegível ("ARTILHEIRO",
+  "CONTRATO", "INACEITÁVEL"). Acento e til em LED usam pontos finos; se ainda ficarem estranhos, fonte sólida.
 - Todo texto precisa caber na área do painel (reduza a fonte ou encurte) e ficar centralizado na vertical e na horizontal
   dentro de retângulos e faixas.
 
@@ -87,7 +92,8 @@
 - Conferir os 4 cantos de cada clipe ampliados (marcas d'água pequenas como "4K Qatar Walks", "AA" da Anadolu, "J UTAH"
   só aparecem assim). Não usar vídeo de agência de notícias nem gravação de tela de transmissão (placar/bug de TV na tela).
 - Antes de aprovar, gerar folha de contato de todas as cenas (início, meio e fim de cada uma) e conferir cada item destas
-  regras e do roteiro (cards pedidos, imagens sugeridas, proporções 75/15/10, regras FIFA/guerra). Só entregar depois disso.
+  regras e do roteiro (cards pedidos, imagens sugeridas, proporções: fotos até 5% e ~10% de motion graphics, regras FIFA/guerra).
+  Só entregar depois disso.
 
 ## Regras acrescentadas no vídeo do Garnacho
 - **Vídeos e imagens predominantemente do jogador:** clipes e fotos de outras pessoas (Cristiano, técnicos, companheiros) e de
@@ -138,3 +144,26 @@
 - **Correções depois de aprovar o ritmo:** não mudar a posição de nada. Um clipe substituído entra com exatamente a mesma duração e
   um trecho cortado é compensado pelo clipe anterior ou pelo seguinte, para que narração, imagens e cards continuem no mesmo lugar.
 - **Prévias** em baixa resolução (540p ou 720p, conforme o Rafa pedir); a versão corrigida final vai em 1080p.
+
+## Regras acrescentadas na revisão do vídeo do Musiala (dezembro de 2026)
+- **Legibilidade dos cards:** toda palavra precisa ser lida de primeira no celular. Nada de LED pontilhado em painel pequeno (ver
+  "Animações"). Num card de várias linhas (rótulo, palavra grande, linha de apoio), o espaço entre as linhas é igual e o bloco fica
+  centralizado no quadro.
+- **Tempo de leitura:** card sobreposto com dado ou palavra fica pelo menos ~3,5 s na tela (1,5 s foi rápido demais).
+- **Nome de pessoa citada (A.lower):** entra junto com a primeira imagem da pessoa e sai quando o vídeo dela sai, para o nome ficar
+  o tempo todo em que ela aparece.
+- **Split de pessoas:** cada pessoa centralizada no seu painel (rosto no meio do painel, sem ficar cortada na divisória).
+- **Textos de sites e redes sociais sempre em português:** o print entra traduzido com a mesma diagramação do site (como a tradução
+  automática do navegador; `scripts/traduzir_print.js`) ou, quando o texto é curto, com a tradução na tela (A.frase, como no post que
+  o Olise curtiu). Vale para legendas de post, comunicados e notas oficiais.
+- **Marca-texto:** grifa o trecho com as palavras inteiras (nunca metade da primeira ou da última palavra) e termina antes de a imagem
+  mudar. Em página de fundo escuro, marca-texto amarelo com o texto escurecido por cima.
+- **Frase que resume o caso:** uma frase só vira um card com a frase inteira escrita (A.sentence), cada trecho entrando junto com a
+  fala e a palavra-chave carimbada. Não dividir a frase num card de comparação.
+- **A animação segue o sentido da fala:** B.mini é para um dado ou uma palavra; não usar "?" como palavra grande. Contraste com dúvida
+  ("o talento continua ali, mas o corpo deixa?") vira painéis com ✓ e ? (B.checklist sobreposto).
+- **Evento ou lugar citado num vídeo de jogador** ("na Eurocopa de 2024, em casa"): mostrar o jogador naquele evento, não o estádio
+  ou a torcida. Se o trecho bom for curto, esticar com câmera lenta interpolada (`clip(..., interp=True)`), sem congelar.
+- **Fim do vídeo:** a imagem termina com fade-out no último segundo.
+- **Correções:** antes de renderizar, comparar o início de todas as cenas com a versão anterior (têm que ser iguais) e mandar ao
+  Rafa um arquivo só com os trechos corrigidos para ele aprovar.
