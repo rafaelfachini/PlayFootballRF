@@ -1,5 +1,5 @@
 {
- "nota": "Narração do Raphinha (ElevenLabs), partes 1 a 4 (blocos 1 a 4). Falas trocadas pelos áudios de correção do Rafa: parte 1 ('Só que, neste momento…' e 'O nome dele é Raphinha…', +2 dB porque vieram mais baixas), parte 2 ('O Messi tem 24 anos… tem jogo de 4 gols.') e parte 3 ('Tentou o Julián Álvarez…'). 'São quatro passos…' ficou de fora de propósito (o Rafa não gostou e não gerou). Pausas de 0,3 s (pausa_depois = pausa desejada - 0,18 s); pausa de anúncio de 1,8 s antes de 'E guarda o nome dele' (bloco 3). Parte 4: 4 áudios de correção; cada fala usa a versão mais recente (correcao1 → 2 → 3 → 4): 'E do lado direito… tem mais.', 'Três dias depois, Camp Nou.', 'O Lamine passa por dois marcadores.' e 'Pênalti… é o capitão.' da correcao1; 'O chamado hat-trick perfeito.' da correcao2; 'O Koke derruba.' da correcao3; 'Gol.' da correcao4. Pausa de anúncio de 2,0 s entre 'Quem pega a bola é o capitão.' e 'Gol.' (bloco 4).",
+ "nota": "Narração do Raphinha (ElevenLabs), partes 1 a 6 (narração completa). Falas trocadas pelos áudios de correção do Rafa: parte 1 ('Só que, neste momento…' e 'O nome dele é Raphinha…', +2 dB porque vieram mais baixas), parte 2 ('O Messi tem 24 anos… tem jogo de 4 gols.') e parte 3 ('Tentou o Julián Álvarez…'). 'São quatro passos…' ficou de fora de propósito (o Rafa não gostou e não gerou). Pausas de 0,3 s (pausa_depois = pausa desejada - 0,18 s); pausa de anúncio de 1,8 s antes de 'E guarda o nome dele' (bloco 3). Parte 4: 4 áudios de correção; cada fala usa a versão mais recente (correcao1 → 2 → 3 → 4): 'E do lado direito… tem mais.', 'Três dias depois, Camp Nou.', 'O Lamine passa por dois marcadores.' e 'Pênalti… é o capitão.' da correcao1; 'O chamado hat-trick perfeito.' da correcao2; 'O Koke derruba.' da correcao3; 'Gol.' da correcao4. Pausa de anúncio de 2,0 s entre 'Quem pega a bola é o capitão.' e 'Gol.' (bloco 4). Parte 5: correção com 'E aproveita pra comentar…' e 'Mas eu falei que tinha uma coincidência…'; pausa de anúncio de 2,0 s antes de 'E mesmo assim… não chegou.'. Parte 6: 3 correções, versão mais recente de cada fala: 'A diferença é que, dessa vez…' da correcao2; 'Seis pontos acima do Real do Mourinho.' e 'Deixa seu like… ajuda muito.' da correcao1; 'Então é isso. Fui!' da correcao3 (o final). Pausa de anúncio de 2,0 s depois de 'No ano dos 50 gols do Messi…'. Sem pausa longa antes do 'Então é isso. Fui!' (regra do Garnacho). A correcao1 da parte 6 veio ~2,5 dB mais baixa: ganho_db 2.",
  "pausa": 0.3,
  "final": 1.0,
  "segmentos": [
@@ -163,7 +163,93 @@
    "arquivo": "audio/raphinha_parte4.mp3",
    "de": 76.58,
    "ate": null,
-   "nota": "O Barcelona vence por 2 a 1 … aquela cena muda as contas."
+   "nota": "O Barcelona vence por 2 a 1 … aquela cena muda as contas.",
+   "pausa_depois": 0.12
+  },
+  {
+   "arquivo": "audio/raphinha_parte5.mp3",
+   "de": 0,
+   "ate": 8.58,
+   "pausa_depois": 0.12,
+   "nota": "Então vamos fazer as contas … faltam 22 rodadas."
+  },
+  {
+   "arquivo": "audio/raphinha_parte5_correcao.mp3",
+   "de": 0,
+   "ate": 7.82,
+   "pausa_depois": 0.12,
+   "nota": "CORREÇÃO 5: E aproveita pra comentar aí embaixo … esse vídeo?"
+  },
+  {
+   "arquivo": "audio/raphinha_parte5.mp3",
+   "de": 15.86,
+   "ate": 37.56,
+   "pausa_depois": 1.82,
+   "nota": "Se ele mantiver … com um jogo a menos. | pausa de anúncio 2,0 s (tensão)"
+  },
+  {
+   "arquivo": "audio/raphinha_parte5.mp3",
+   "de": 37.56,
+   "ate": 129.62,
+   "pausa_depois": 0.12,
+   "nota": "E mesmo assim… não chegou. … o número impossível tá ali."
+  },
+  {
+   "arquivo": "audio/raphinha_parte5_correcao.mp3",
+   "de": 7.82,
+   "ate": null,
+   "pausa_depois": 0.12,
+   "nota": "CORREÇÃO 5: Mas eu falei que tinha uma coincidência que parece roteiro de filme."
+  },
+  {
+   "arquivo": "audio/raphinha_parte6.mp3",
+   "de": 0,
+   "ate": 2.5,
+   "pausa_depois": 1.82,
+   "nota": "No ano dos 50 gols do Messi… | pausa de anúncio 2,0 s (tensão)"
+  },
+  {
+   "arquivo": "audio/raphinha_parte6.mp3",
+   "de": 2.5,
+   "ate": 38.66,
+   "pausa_depois": 0.12,
+   "nota": "quem foi campeão espanhol foi o Real Madrid. … correndo atrás dos 50."
+  },
+  {
+   "arquivo": "audio/raphinha_parte6_correcao2.mp3",
+   "de": 0,
+   "ate": 5.3,
+   "pausa_depois": 0.12,
+   "nota": "CORREÇÃO 6.2: A diferença é que, dessa vez, quem tá na frente é o Barcelona."
+  },
+  {
+   "arquivo": "audio/raphinha_parte6_correcao1.mp3",
+   "de": 4.72,
+   "ate": 7.82,
+   "pausa_depois": 0.12,
+   "nota": "CORREÇÃO 6.1: Seis pontos acima do Real do Mourinho. (depende do resultado de Real Madrid x Athletic)",
+   "ganho_db": 2.0
+  },
+  {
+   "arquivo": "audio/raphinha_parte6.mp3",
+   "de": 46.3,
+   "ate": 86.66,
+   "pausa_depois": 0.12,
+   "nota": "E aí a pergunta muda. … Comenta aqui: CHEGA ou PARA."
+  },
+  {
+   "arquivo": "audio/raphinha_parte6_correcao1.mp3",
+   "de": 7.82,
+   "ate": 19.68,
+   "pausa_depois": 0.12,
+   "nota": "CORREÇÃO 6.1: Deixa seu like … que ajuda muito.",
+   "ganho_db": 2.0
+  },
+  {
+   "arquivo": "audio/raphinha_parte6_correcao3.mp3",
+   "de": 0,
+   "ate": null,
+   "nota": "CORREÇÃO 6.3 (final): Então é isso. Fui!"
   }
  ]
 }
