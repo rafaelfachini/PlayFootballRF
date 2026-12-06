@@ -78,8 +78,9 @@ ov(at("guarda esse numero"), at("agora o homem"), type="A.frase", label="GUARDA 
 
 # ---------------- CAPÍTULO 2 — O JOGADOR QUE NINGUÉM QUERIA ----------------
 chapter(at("dois anos atras"), at("o barcelona precisava"), 2, "O JOGADOR", "QUE NINGUÉM QUERIA", 260)
-ov(at("listas de venda"), at("chegou a achar"), type="B.flap", lines=["LISTA DE VENDA", "TORCIDA DIVIDIDA"],
-   cue={"lineT.0": at("listas de venda"), "lineT.1": at("a propria torcida")})
+ov(at("listas de venda"), at("chegou a achar"), type="B.checklist",
+   rows=[["LISTA DE VENDA", "", False], ["TORCIDA DIVIDIDA", "", False]],
+   cue={"rowT.0": at("listas de venda"), "rowT.1": at("a propria torcida")})
 ov(at("chegou a achar"), at("hansi flick"), type="A.frase", label="RAPHINHA CONTOU:", text="“ACHEI QUE A HISTÓRIA NO BARÇA TINHA ACABADO”")
 ov(at("hansi flick"), at("ligar pro rafinha"), type="A.lower", name="HANSI FLICK", sub="TÉCNICO DO BARCELONA DESDE 2024")
 ov(at("pedir pra ele ficar"), at("o jogador da lista"), type="B.mini", head="O PEDIDO DO FLICK:", big="FICA")
@@ -174,8 +175,9 @@ ov(at("tem quem diga que recorde"), at("e tem quem diga que 45"), type="A.frase"
 full(at("e tem quem diga que 45"), at("talvez o rafinha pare"), type="B.vs", title="O QUE VALE MAIS?", l="COM TÍTULO", r="SEM NADA",
      ln=45, rn=50, ls="GOLS", rs="GOLS",
      banner="FOI O QUE FALTOU PRO MESSI", cue={"tBanner": at("porque foi exatamente")})
-ov(at("talvez o rafinha pare"), at("mas se esses gols"), type="A.duo", label="TALVEZ:", nums=[45, 48],
-   sub="IGUAL AO CRISTIANO", cue={"numT.0": at("pare nos 45"), "numT.1": at("talvez nos 48"), "subT": at("igual ao cristiano")})
+ov(at("talvez o rafinha pare"), at("mas se esses gols"), type="A.status",
+   rows=[["TALVEZ", "45 GOLS", ""], ["TALVEZ", "48 GOLS", ""], ["CRISTIANO, 2014/15", "48 GOLS", ""]],
+   cue={"rowT.0": at("pare nos 45"), "rowT.1": at("talvez nos 48"), "rowT.2": at("igual ao cristiano")})
 
 # ---------------- A FRASE QUE RESUME O CASO E O FIM ----------------
 full(at("mas se esses gols"), at("e pra voce"), type="A.sentence", title="A FRASE QUE RESUME O CASO", box=1, split=2,
