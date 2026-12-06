@@ -245,7 +245,7 @@
    "nota": "CORREÇÃO 6.3 (final): Então é isso. Fui!"
   }
  ],
- "velocidade": 1.16,
+ "velocidade": 1.12,
  "metodo_velocidade": "atempo",
- "nota_velocidade": "SÓ NESTE VÍDEO (teste de retenção pedido pelo Rafa), não é regra do canal. O Rafa pediu 1,2x, mas sem as pausas longas a narração tem 9:19,8 e a 1,2x ficaria com 7:46,5, abaixo do mínimo de 8 min; 1,16x dá ~8:02,6. Acelerado com atempo (ffmpeg), não com o rubberband que deixou a voz robótica."
+ "nota_velocidade": "SÓ NESTE VÍDEO (teste de retenção pedido pelo Rafa), não é regra do canal. Velocidade 1,12x escolhida pelo Rafa (1,2x ficaria abaixo do mínimo de 8 min). Acelerado com atempo (ffmpeg), não com o rubberband que deixou a voz robótica."
 }
