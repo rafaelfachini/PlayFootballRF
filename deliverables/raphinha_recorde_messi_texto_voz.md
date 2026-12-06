@@ -3,7 +3,7 @@
 Gerado de `roteiros/roteiro_raphinha_recorde_messi.md` com as regras de `REGRAS_VOZ.md` (`scripts/texto_voz.py`). **Este texto não é o roteiro:** a grafia foi mudada de propósito para a voz falar do jeito do Rafa.
 Gere cada trecho separado (uma única geração por trecho, que já traz 2 versões para escolher; Eleven v4, estabilidade 50%, similaridade 100%, intensidade da clonagem 100%). Os títulos `## Trecho` não são lidos.
 
-## Trecho 01 — O NÚMERO (950 caracteres)
+## Trecho 01 — O NÚMERO (960 caracteres)
 
 ```text
 Cinquenta.
@@ -14,7 +14,7 @@ Só que, neste momento, tem um brasileiro indo mais rápido do que o Messi foi n
 
 E não é um centroavante. Há dois anos, o Barcelona queria vendê ele. Daqui a poucos dias, ele fais 30 anos. E até três meses atrás, ele nunca tinha jogado de camisa 9.
 
-O nome dele é Rafinha. E ele tem 21 gols em 16 jogos do Barcelona.
+O nome dele é Rafinha. E ele tem 21 gols em 15 jogos no Campeonato Espanhol.
 
 Hoje a gente vai fazê as contas, rodada por rodada, pra respondê uma pergunta: o Rafinha pode quebrá o recorde impossível do Messi?
 
@@ -149,4 +149,6 @@ E pra você: o Rafinha chega aos 50 gols ou para no caminho? Comenta aqui: chega
 Deixa seu like, se inscreve no canal e ative o sininho pra não perdê os próximos vídeos. E se você tá vendo esse vídeo pouco tempo depois dele sê lançado, deixa seu hype, que ajuda muito. Então é isso. Fui!
 ```
 
-**Total:** 7916 caracteres em 6 trechos.
+> ⚠️ **Pode mudar amanhã (Real Madrid x Athletic):** a frase "Seis pontos acima do Real do Mourinho." considera vitória do Real (Barça 45, Real 39). Se o Real empatar: "Oito pontos acima do Real do Mourinho." Se perder: "Nove pontos acima do Real do Mourinho."
+
+**Total:** 7926 caracteres em 6 trechos.

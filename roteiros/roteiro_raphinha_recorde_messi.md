@@ -2,7 +2,7 @@
 
 *Roteiro para a voz clonada. Os títulos dos blocos não são lidos. As reticências (…) marcam as pausas dramáticas.*
 
-> **Números atualizados** depois de Barcelona 4 x 1 Celta (16 jogos do Barça no campeonato; Raphinha com 21 gols).
+> **Números atualizados** depois de Barcelona 4 x 1 Celta (16 jogos do Barça no campeonato; Raphinha com 21 gols em 15 jogos disputados). O roteiro considera vitória do Real Madrid sobre o Athletic (domingo); os trechos que podem mudar têm uma observação ⚠️ logo abaixo.
 
 ---
 
@@ -16,7 +16,7 @@ Só que, neste momento, tem um brasileiro indo mais rápido do que o Messi foi n
 
 E não é um centroavante. Há dois anos, o Barcelona queria vender ele. Daqui a poucos dias, ele faz 30 anos. E até três meses atrás, ele nunca tinha jogado de camisa 9.
 
-O nome dele é Raphinha. E ele tem 21 gols em 16 jogos do Barcelona.
+O nome dele é Raphinha. E ele tem 21 gols em 15 jogos no Campeonato Espanhol.
 
 Hoje a gente vai fazer as contas, rodada por rodada, pra responder uma pergunta: o Raphinha pode quebrar o recorde impossível do Messi?
 
@@ -132,6 +132,8 @@ Agora, olha onde a gente tá. Catorze anos depois, o Mourinho voltou pro banco d
 
 A diferença é que, desta vez, quem tá na frente é o Barcelona. Seis pontos acima do Real do Mourinho.
 
+> ⚠️ **Pode mudar amanhã (Real Madrid x Athletic):** a frase "Seis pontos acima do Real do Mourinho." considera vitória do Real (Barça 45, Real 39). Se o Real empatar: "Oito pontos acima do Real do Mourinho." Se perder: "Nove pontos acima do Real do Mourinho."
+
 E aí a pergunta muda. Tem quem diga que recorde é o que fica pra história: daqui a 50 anos, ninguém vai lembrar quem foi campeão, mas todo mundo vai lembrar do número. E tem quem diga que 45 gols com título valem mais do que 50 sem nada. Porque foi exatamente isso que faltou pro Messi naquele ano.
 
 Talvez o Raphinha pare nos 45. Talvez nos 48, igual ao Cristiano. Mas se esses gols virarem título, ele vai ter conseguido uma coisa que aquele Messi não conseguiu.
@@ -189,7 +191,7 @@ Deixa seu like, se inscreve no canal e ative o sininho pra não perder os próxi
 - **Dupla:** o Raphinha e o Lamine somam 56 participações em gol em 2026-27, a maior marca entre as duplas das cinco grandes ligas, segundo o ge (via Loja do Capita, 3 de dezembro).
 - **Primeiro clássico:** na primeira passagem do Mourinho, foi Barça 5 x 0 Real (2010). Na volta, o Real venceu por 2 a 1 no Camp Nou (Khaleej Times).
 - **Ritmo do Messi:** 12 gols depois de 11 jogos do Barça em 2011-12 (fichajes.net / Shango, com base em gráfico comparativo).
-- **"16 jogos do Barcelona":** são os jogos do time, como nas contas e na comparação com o CR7. O Raphinha entrou em campo em 15 deles (13 como titular), por isso o Google e os sites de estatística mostram "21 gols em 15 jogos" (StatMuse). Somando a Champions (4 gols), ele tem 25 na temporada (Reporte Índigo).
+- **"21 gols em 15 jogos" (bloco 1) e "16 jogos do Barcelona" (bloco 5):** o bloco 1 usa os jogos que o Raphinha disputou; o bloco 5 usa os jogos do time, porque as contas e a comparação com o CR7 são feitas por jogos do time. são os jogos do time, como nas contas e na comparação com o CR7. O Raphinha entrou em campo em 15 deles (13 como titular), por isso o Google e os sites de estatística mostram "21 gols em 15 jogos" (StatMuse). Somando a Champions (4 gols), ele tem 25 na temporada (Reporte Índigo).
 - **Celta (5 de dezembro, 15ª rodada):** Barcelona 4 x 1. O Raphinha saiu do banco, fez dois gols, chegou a 21 no Espanhol e a 100 gols pelo Barça (Terra, CNN Brasil, beIN). Foi o 16º jogo do Barça no campeonato, porque o jogo contra o Atlético (23ª rodada) foi antecipado.
 - **Raphinha antes do Celta:**
   - 18 gols depois do hat-trick no Deportivo, na 14ª rodada, e 19 depois do pênalti contra o Atlético. O jogo contra o Atlético foi da 23ª rodada, antecipado; foi o 15º jogo do Barça.
