@@ -100,3 +100,35 @@ Salvar em `images/raphinha/` (PNG, tela cheia, sem barra do navegador):
 - `print_deco.png`: matéria do Flashscore "Deco exalta Raphinha como camisa 9: nem nós esperávamos esse nível"
 - `print_abola.png`: matéria d'A Bola "Flick mudou-me de dispensável a capitão" (Raphinha conta que achou que a história dele tinha acabado)
 - Opcional: `print_statsfoot.png`, o dado do Stats Foot (primeiro com 19 gols em 15 jogos desde o Cristiano em 2014/15, que tinha 25). Está em espanhol: eu traduzo.
+
+## Conferência dos cortes baixados (dezembro de 2026)
+
+Feita como no Garnacho e no Musiala (`MODELO_EDICAO.md`, item 4): folha de contato de cada corte (`scripts/folha_cortes.py`,
+um quadro a cada 2 s, ou 1 s nos lances), detecção de cena, os 4 cantos ampliados e conferência de quem aparece de fato.
+**Os tempos são do arquivo baixado** (`footage/raphinha/NN_k.mp4`). As notas completas, corte a corte, estão em
+`build/folhas_raphinha/notas.md`; os recortes e exclusões entram na EDL (`scripts/edl_raphinha.py`, `WATERMARK_CROP` e `EXCLUDE`).
+
+### Reprovados
+- **10_1/2/3**: treino atrás da rede, desfocado, o Raphinha não é reconhecível.
+- **15_1**: caixas de chat "ASK LIVE" na tela inteira.
+- **17_1**: cerimônia da Supercopa filmada de longe (não mostra o Raphinha nem o Flick).
+- **19_1, 21_1**: transmissão em plano aberto, com placar e tarja de nome.
+- **27_1**: estúdio de debate com faixa fixa embaixo (não mostra o Lamine caído).
+- **32_1a/32_1b**: tarjas de gol e de nome em quase todos os quadros (só 10–14,5 do 32_1b, close do Lamine, sobra).
+- **44_2**: transmissão do clube com moldura e tarjas.
+- **49_1**: "as TV", contador e CANAL+ em todos os quadros, baixa qualidade.
+- **64_1, 65_1**: logo "as tv" e legendas embutidas; o 64 foi filmado de longe e o 65 é de outra temporada.
+- **18_1**: vídeo com gráficos (o "Flick cumprimentando" em 28,5 é ilustração). **09_x**: treino em grupo sem o Raphinha reconhecível.
+
+### Lances-chave (fontes de transmissão usadas mais de 2 vezes)
+- **24_1** (Deportivo 1x5, resumo do canal do Barça, placar e logo recortados): gol de cabeça 129,5–131,8 (excluir 128–129,4, placar
+  grande), gol de perna direita 153,5–158,5, passe do Lamine e gol de perna esquerda 176–180, comemoração com o Lamine 181–185.
+  São os 4 momentos que a fala cita (o hat-trick), cada um com no máximo 4 s.
+- **26_1** (Barça 2x1 Atlético): drible e falta no Lamine 29,6–32,9, cobrança do pênalti 42,5–47 (gol em 46,25), comemoração 39–42.
+- **56_1a/56_1e** (gols do Messi em 2011/12, transmissão): no máximo 3 s por uso, com recorte do contador e do logo.
+
+### Observações
+- O abraço do Flick no Raphinha de 02_1b (94,2) é a mesma imagem de 38_1 (136,8): usar só uma. 03_1 (30,3) é outro plano, em campo.
+- 23_1b: 92,0 é a placa de substituição "G. JESUS 9"; 10,7 é a roda do time; 8,6 é o túnel da Champions.
+- Lamine triste ou machucado: 35_1b 10–13, 29,5–35,5, 51–59 e 62,8.
+- Fotos usadas (créditos em `images/credits.jsonl`): Zarra e Hugo Sánchez (não há vídeo deles com qualidade), Messi em 2012 e o print do ge.

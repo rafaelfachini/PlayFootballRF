@@ -26,6 +26,8 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); os.chdir(ROO
 args = sys.argv[1:]
 spec = importlib.util.spec_from_file_location("edl", args[0]); edl = importlib.util.module_from_spec(spec); spec.loader.exec_module(edl)
 OUT = args[1]
+# pasta dos cortes do vídeo (FOOTAGE no EDL; o Musiala e o Garnacho usam footage/cuts) e das cópias recodificadas
+FOOT = getattr(edl, "FOOTAGE", "footage/cuts"); FIX = "build/fix" if FOOT == "footage/cuts" else "build/fix_" + os.path.basename(FOOT)
 FINAL = "--final" in args; SHEET_ONLY = "--sheet-only" in args
 MUSIC = args[args.index("--music") + 1] if "--music" in args else None
 FPS, SR, Wd, Hd = 30, 48000, 1920, 1080
@@ -39,8 +41,8 @@ def sh(*a):
         if not (r.returncode and "Assertion" in r.stderr): break
         a = list(a)
         for i, x in enumerate(a):
-            if isinstance(x, str) and x.startswith("footage/cuts/") and x.endswith(".mp4") and i and a[i - 1] == "-i":
-                fx = "build/fix/" + os.path.basename(x); os.makedirs("build/fix", exist_ok=True)
+            if isinstance(x, str) and x.startswith(FOOT + "/") and x.endswith(".mp4") and i and a[i - 1] == "-i":
+                fx = f"{FIX}/" + os.path.basename(x); os.makedirs(FIX, exist_ok=True)
                 if not os.path.exists(fx):
                     subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", x, "-c:v", "libx264", "-preset", "veryfast", "-crf", "14",
                                     "-pix_fmt", "yuv420p", "-c:a", "copy", fx], capture_output=True)
@@ -78,8 +80,8 @@ def label(s):
 
 
 def cut_file(cut):  # cópia recodificada em build/fix quando o original tem carimbos de tempo quebrados (ffmpeg aborta)
-    fx = f"build/fix/{cut}.mp4"
-    return fx if os.path.exists(fx) else f"footage/cuts/{cut}.mp4"
+    fx = f"{FIX}/{cut}.mp4"
+    return fx if os.path.exists(fx) else f"{FOOT}/{cut}.mp4"
 MISSING = []  # (t, what): cuts/images still to download -> rendered as a slate in the preview
 for s_ in shots:
     for c in ([s_["cut"]] if s_["k"] == "clip" else [p["cut"] for p in s_["panels"]] if s_["k"] == "split" else []):
@@ -125,10 +127,16 @@ def render_card(job):
 
 # ---------- clip windows ----------
 _sc = {}
+_SC_CACHE = "build/scenes_cache.json"   # detecção de cena guardada por arquivo (nome, tamanho, data): acelera as próximas rodadas
+_scd = json.load(open(_SC_CACHE)) if os.path.exists(_SC_CACHE) else {}
 def scenes(f):
     if f not in _sc:
-        r = subprocess.run(["ffmpeg", "-i", f, "-vf", "select='gt(scene,0.2)',showinfo", "-f", "null", "-"], capture_output=True, text=True)
-        _sc[f] = [float(l.split("pts_time:")[1].split()[0]) for l in r.stderr.splitlines() if "pts_time:" in l]
+        k = f"{f}|{os.path.getsize(f)}|{int(os.path.getmtime(f))}"
+        if k not in _scd:
+            r = subprocess.run(["ffmpeg", "-i", f, "-vf", "select='gt(scene,0.2)',showinfo", "-f", "null", "-"], capture_output=True, text=True)
+            _scd[k] = [float(l.split("pts_time:")[1].split()[0]) for l in r.stderr.splitlines() if "pts_time:" in l]
+            os.makedirs("build", exist_ok=True); json.dump(_scd, open(_SC_CACHE + ".tmp", "w")); os.replace(_SC_CACHE + ".tmp", _SC_CACHE)
+        _sc[f] = _scd[k]
     return _sc[f]
 
 
