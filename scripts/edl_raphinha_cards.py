@@ -57,7 +57,7 @@ ov(at("21 gols em 15 jogos"), at("responder uma pergunta"), type="B.mini", head=
 ov(at("responder uma pergunta"), at("e no caminho"), type="A.frase", label="A PERGUNTA:", text="ELE PODE QUEBRAR O RECORDE DO MESSI?",
    cue={"t2": at("o rafinha pode quebrar")})
 ov(at("e no caminho"), at("pra entender o tamanho"), type="B.checklist",
-   rows=[["UM NÚMERO ESQUECIDO", "DO CR7?", ""], ["UMA COINCIDÊNCIA", "COM O MOURINHO?", ""]],
+   rows=[["UM NÚMERO ESQUECIDO", "DO CR7", ""], ["UMA COINCIDÊNCIA", "COM O MOURINHO", ""]],
    cue={"rowT.0": at("um numero esquecido"), "rowT.1": at("uma coincidencia com")})
 
 # ---------------- CAPÍTULO 1 — O MURO ----------------
@@ -78,7 +78,7 @@ ov(at("guarda esse numero"), at("agora o homem"), type="A.frase", label="GUARDA 
 
 # ---------------- CAPÍTULO 2 — O JOGADOR QUE NINGUÉM QUERIA ----------------
 chapter(at("dois anos atras"), at("o barcelona precisava"), 2, "O JOGADOR", "QUE NINGUÉM QUERIA", 260)
-ov(at("listas de venda"), at("chegou a achar"), type="B.mini", lines=["LISTA DE VENDA", "TORCIDA DIVIDIDA"],
+ov(at("listas de venda"), at("chegou a achar"), type="B.flap", lines=["LISTA DE VENDA", "TORCIDA DIVIDIDA"],
    cue={"lineT.0": at("listas de venda"), "lineT.1": at("a propria torcida")})
 ov(at("chegou a achar"), at("hansi flick"), type="A.frase", label="RAPHINHA CONTOU:", text="“ACHEI QUE A HISTÓRIA NO BARÇA TINHA ACABADO”")
 ov(at("hansi flick"), at("ligar pro rafinha"), type="A.lower", name="HANSI FLICK", sub="TÉCNICO DO BARCELONA DESDE 2024")
@@ -148,7 +148,7 @@ ov(at("traduzindo"), at("e ele tem tres"), type="A.frase", label="TRADUZINDO:", 
    cue={"t2": at("vai ter que jogar")})
 ov(at("o primeiro e o lamine"), at("agora o rafinha vai"), type="B.mini", head="INIMIGO Nº 1:", big="SEM LAMINE")
 ov(at("o segundo e o calendario"), at("o flick vai precisar"), type="B.mini", head="INIMIGO Nº 2:", big="CALENDÁRIO",
-   label="CHAMPIONS • COPA DO REI • SUPERCOPA")
+   sub="CHAMPIONS • COPA DO REI • SUPERCOPA")
 ov(at("e agora tem o gabriel"), at("cada jogo fora") + .5, type="A.lower", name="GABRIEL JESUS", sub="A OPÇÃO NO BANCO")
 ov(at("o terceiro e o proprio"), at("entao e impossivel"), type="B.mini", head="INIMIGO Nº 3:", big="O PRÓPRIO MESSI")
 ov(at("entao e impossivel"), at("pela primeira vez"), type="A.frase", label="ENTÃO É IMPOSSÍVEL?", text="NÃO.",
@@ -174,9 +174,8 @@ ov(at("tem quem diga que recorde"), at("e tem quem diga que 45"), type="A.frase"
 full(at("e tem quem diga que 45"), at("talvez o rafinha pare"), type="B.vs", title="O QUE VALE MAIS?", l="COM TÍTULO", r="SEM NADA",
      ln=45, rn=50, ls="GOLS", rs="GOLS",
      banner="FOI O QUE FALTOU PRO MESSI", cue={"tBanner": at("porque foi exatamente")})
-ov(at("talvez o rafinha pare"), at("mas se esses gols"), type="B.mini", head="TALVEZ PARE EM:", lines=["45 GOLS", "48 GOLS"],
-   sub="48 = IGUAL AO CRISTIANO",
-   cue={"lineT.0": at("pare nos 45"), "lineT.1": at("talvez nos 48"), "subT": at("igual ao cristiano")})
+ov(at("talvez o rafinha pare"), at("mas se esses gols"), type="A.duo", label="TALVEZ:", nums=[45, 48],
+   sub="IGUAL AO CRISTIANO", cue={"numT.0": at("pare nos 45"), "numT.1": at("talvez nos 48"), "subT": at("igual ao cristiano")})
 
 # ---------------- A FRASE QUE RESUME O CASO E O FIM ----------------
 full(at("mas se esses gols"), at("e pra voce"), type="A.sentence", title="A FRASE QUE RESUME O CASO", box=1, split=2,

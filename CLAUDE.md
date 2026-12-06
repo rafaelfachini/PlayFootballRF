@@ -174,3 +174,11 @@
 - **Fim do vídeo:** a imagem termina com fade-out no último segundo.
 - **Correções:** antes de renderizar, comparar o início de todas as cenas com a versão anterior (têm que ser iguais) e mandar ao
   Rafa um arquivo só com os trechos corrigidos para ele aprovar.
+
+## Regras acrescentadas na revisão dos cards do Raphinha (dezembro de 2026)
+- **Dois-pontos no título do card (B.mini e afins):** o título leva ":" quando anuncia o número ou a palavra grande logo abaixo
+  ("O PEDIDO DO FLICK: FICA", "INIMIGO Nº 1: SEM LAMINE", "MESSI DEPOIS DE 11 RODADAS: 12 GOLS"), sem vírgula no meio do título
+  ("MAIS DE 19 GOLS NESTE SÉCULO:", não "NESTE SÉCULO, MAIS DE 19 GOLS"). Não leva ":" quando o título é só uma etiqueta de
+  contexto (competição, temporada ou dupla: "CAMPEONATO ESPANHOL", "CHAMPIONS 2024/25", "RAPHINHA + LAMINE"), quando título e
+  palavra grande formam uma frase contínua ("O PRIMEIRO CAPITÃO / BRASILEIRO", "O CHAMADO / HAT-TRICK") ou quando os dois-pontos
+  ficariam entre o verbo e o complemento ("TERMINA COM:"): nesse caso, reescrever o título ("SE MANTIVER O RITMO:").

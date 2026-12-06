@@ -211,20 +211,48 @@ const A = {
   frase(t, dur) {
     const g = ctx.createLinearGradient(0, H * .5, 0, H); g.addColorStop(0, 'rgba(10,9,8,0)'); g.addColorStop(1, 'rgba(10,9,8,.85)');
     ctx.fillStyle = g; ctx.fillRect(0, H * .5, W, H * .5);
-    const t1 = P.t1 ?? .1, t2 = P.t2 ?? .5;
-    // rótulo 20 px acima da frase grande, para o acento dela (É, Í, Ã) não encostar na caixa do rótulo
-    const kb = E.out5(prog(t, t1, t1 + .5)); if (!P.noBar) { ctx.fillStyle = C.brownLight; ctx.fillRect(110, 740, 14, 250 * kb); }
-    if (P.label) { const o = fit(P.label, W - 300, { size: 58, font: 'Bebas Neue', ls: 8 });
-      const lw = measure(P.label, o) + 50; ctx.fillStyle = C.black; ctx.fillRect(150, 750, lw * kb, 76);
-      ctx.save(); ctx.beginPath(); ctx.rect(150, 750, lw * kb, 76); ctx.clip(); txtMid(P.label, 175, 788, { ...o, align: 'left', color: C.offwhite }); ctx.restore(); }
+    const t1 = P.t1 ?? .1, t2 = P.t2 ?? .5, full = P.parts ? P.parts.join(' ') : P.text;
+    const o = { ...fit(full, W - 300, { size: 120, ls: 2 }), shadow: 'rgba(0,0,0,.8)' };
+    // distância fixa entre a caixa do rótulo e o topo das letras da frase (a da frase em tamanho cheio, 120):
+    // frase longa encolhe a fonte, então o rótulo desce junto para a distância continuar igual
+    const ly = Math.round(750 + asc('H', { size: 120, ls: 2 }) - asc('H', o));
+    const kb = E.out5(prog(t, t1, t1 + .5)); if (!P.noBar) { ctx.fillStyle = C.brownLight; ctx.fillRect(110, ly - 10, 14, (1000 - ly) * kb); }
+    if (P.label) { const ol = fit(P.label, W - 300, { size: 58, font: 'Bebas Neue', ls: 8 });
+      const lw = measure(P.label, ol) + 50; ctx.fillStyle = C.black; ctx.fillRect(150, ly, lw * kb, 76);
+      ctx.save(); ctx.beginPath(); ctx.rect(150, ly, lw * kb, 76); ctx.clip(); txtMid(P.label, 175, ly + 38, { ...ol, align: 'left', color: C.offwhite }); ctx.restore(); }
     if (P.parts) {  // a frase em partes na mesma linha, cada uma subindo junto com a fala dela
-      const full = P.parts.join(' '), o = { ...fit(full, W - 300, { size: 120, ls: 2 }), shadow: 'rgba(0,0,0,.8)' }; let px = 150;
+      let px = 150;
       P.parts.forEach((pt, i) => { const ti = (P.partT || [])[i] ?? t2 + i * .6; maskUp(pt, Math.round(px), 960, prog(t, ti, ti + .55), o); px += measure(pt + ' ', o); });
-      const kr = E.out5(prog(t, t2 + .4, t2 + 1)); ctx.fillStyle = C.white; ctx.fillRect(150, 1002, Math.min(measure(full, o), W - 300) * kr, 7);
-      return;
-    }
-    maskUp(P.text, 150, 960, prog(t, t2, t2 + .55), { ...fit(P.text, W - 300, { size: 120, ls: 2 }), shadow: 'rgba(0,0,0,.8)' });
-    const kr = E.out5(prog(t, t2 + .4, t2 + 1)); ctx.fillStyle = C.white; ctx.fillRect(150, 1002, Math.min(measure(P.text, fit(P.text, W - 300, { size: 120, ls: 2 })), W - 300) * kr, 7);
+    } else maskUp(P.text, 150, 960, prog(t, t2, t2 + .55), o);
+    const kr = E.out5(prog(t, t2 + .4, t2 + 1)); ctx.fillStyle = C.white; ctx.fillRect(150, 1002, Math.min(measure(full, o), W - 300) * kr, 7);
+  },
+  // dois (ou três) números em blocos de parquet lado a lado, embaixo à esquerda, cada um entrando com a fala (numT);
+  // label opcional numa caixa preta acima; sub opcional numa barra preta embaixo do bloco subOf (entra em subT)
+  duo(t, dur) {
+    const oN = { size: 170 }, oU = { size: 96, font: 'Bebas Neue', ls: 8 }, pad = 50, bh = 210, gap = 36, x0 = 90;
+    const y = H - 90 - (P.sub ? 84 : 0) - bh; let x = x0;
+    if (P.label) { const ol = { size: 54, font: 'Bebas Neue', ls: 8 }, lw = Math.round(measure(P.label, ol) + 50), kl = E.out5(prog(t, 0, .4));
+      ctx.fillStyle = C.black; ctx.fillRect(x0, y - 96, lw * kl, 72);
+      ctx.save(); ctx.beginPath(); ctx.rect(x0, y - 96, lw * kl, 72); ctx.clip(); txtMid(P.label, x0 + 25, y - 60, { ...ol, align: 'left', color: C.offwhite }); ctx.restore(); }
+    P.nums.forEach((n, i) => {
+      n = String(n); const u = (P.units || [])[i] ?? 'GOLS', wN = measure(n, oN), wU = measure(u, oU), bw = Math.round(wN + 26 + wU + pad * 2);
+      const ti = (P.numT || [])[i] ?? .2 + i * .6, k = E.out5(prog(t, ti, ti + .45));
+      if (k > 0) {
+        ctx.save(); ctx.beginPath(); ctx.rect(x, y, bw * k, bh); ctx.clip();
+        ctx.drawImage(woodA, x - 300 - i * 220, y - 200); ctx.fillStyle = 'rgba(0,0,0,.12)'; ctx.fillRect(x, y, bw, bh);
+        ctx.strokeStyle = C.white; ctx.lineWidth = 6; ctx.strokeRect(x + 14, y + 14, bw - 28, bh - 28);
+        const base = Math.round(y + bh / 2 + asc(n, oN) / 2);
+        maskUp(n, x + pad, base, prog(t, ti + .15, ti + .6), { ...oN, shadow: 'rgba(0,0,0,.5)' });
+        maskUp(u, Math.round(x + pad + wN + 26), base, prog(t, ti + .3, ti + .75), oU);
+        ctx.restore();
+      }
+      if (P.sub && i === (P.subOf ?? P.nums.length - 1)) {
+        const os = fit(P.sub, W - 400, { size: 50, font: 'Bebas Neue', ls: 8 }), sw = Math.max(bw, Math.round(measure(P.sub, os) + 80)), ts = P.subT ?? ti + .6, ks = E.out5(prog(t, ts, ts + .45));
+        ctx.fillStyle = C.black; ctx.fillRect(x, y + bh, sw * ks, 84);
+        ctx.save(); ctx.beginPath(); ctx.rect(x, y + bh, sw * ks, 84); ctx.clip(); txtMid(P.sub, x + sw / 2, y + bh + 42, { ...os, align: 'center', color: C.white }); ctx.restore();
+      }
+      x += bw + gap;
+    });
   },
   // age card over footage: "16 ANOS" on a parquet block (+ optional line on a black bar), lower-left
   age(t, dur) {
@@ -525,6 +553,31 @@ const B = {
         txtMid(st, x + 628, y + 70, { ...fit(st, 230, { size: 46, font: 'Bebas Neue', ls: 3 }), color: ok ? C.black : C.white }); ctx.restore(); }
     });
     flashOut(t, dur);
+  },
+  // placar de letras que viram (split-flap) sobre o vídeo, embaixo no centro: uma linha por item (lines), cada uma
+  // entrando com a fala (lineT); as plaquinhas giram letras por ~0,4 s e param na letra certa (depois disso nada se mexe)
+  flap(t, dur) {
+    const n = P.lines.length, L = Math.max(...P.lines.map(l => l.length)), tw = 60, th = 104, tg = 4, rg = 18, padX = 40, padY = 32;
+    const bw = L * (tw + tg) - tg + padX * 2, bh = n * th + (n - 1) * rg + padY * 2, x = Math.round((W - bw) / 2), y = H - 50 - bh;
+    const k = E.out5(prog(t, 0, .4));
+    ctx.save(); ctx.beginPath(); ctx.rect(x - 22, y - 22, bw + 44, (bh + 44) * k); ctx.clip();
+    ctx.fillStyle = ctx.createPattern(woodB, 'repeat'); ctx.fillRect(x - 22, y - 22, bw + 44, bh + 44);
+    ctx.fillStyle = C.black; ctx.fillRect(x, y, bw, bh);
+    const AB = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789';
+    P.lines.forEach((line, r) => {
+      const t0 = (P.lineT || [])[r] ?? .3 + r * .6, off = Math.floor((L - line.length) / 2), ty = y + padY + r * (th + rg);
+      for (let c = 0; c < L; c++) {
+        const tx = x + padX + c * (tw + tg), ch = line[c - off];
+        if (!ch || ch === ' ' || c < off) continue;   // plaquinha só embaixo das letras: cada palavra vira um bloco
+        ctx.fillStyle = '#221d19'; rrect(tx, ty, tw, th, 6); ctx.fill();
+        ctx.fillStyle = 'rgba(0,0,0,.6)'; ctx.fillRect(tx, ty + th / 2 - 1, tw, 3);   // a fresta do meio da plaquinha
+        const ts = t0 + (c - off) * .035, stop = ts + .4; if (t < ts) continue;
+        const shown = t >= stop ? ch : AB[(Math.floor(t * 24) * 7 + c * 13 + r * 5) % AB.length];
+        txtMid(shown, tx + tw / 2, ty + th / 2, { size: 80, color: C.white, alpha: t >= stop ? 1 : .75, shadow: t >= stop ? 'rgba(255,240,220,.45)' : null, blur: 12, sy: 0 });
+        ctx.fillStyle = 'rgba(0,0,0,.35)'; ctx.fillRect(tx, ty + th / 2, tw, 1);
+      }
+    });
+    ctx.restore();
   },
   // compact LED scoreboard in a corner, over footage (use with overlay:true): number (odometer) or big word, label, sub
   mini(t, dur) {
