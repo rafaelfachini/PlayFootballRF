@@ -114,7 +114,8 @@ function maskUp(s, x, y, k, o = {}) {
 // text centred on (x, cy) using real glyph bounds
 function txtMid(str, x, cy, o = {}) {
   ctx.save(); ctx.font = `${o.weight || ''} ${o.size || 80}px ${o.font || 'Anton'}`; ctx.letterSpacing = (o.ls || 0) + 'px';
-  const m = ctx.measureText(str); ctx.restore();
+  // centro pela altura das letras sem acento (acento e til ficam acima): palavras com e sem acento ficam na mesma linha
+  const m = ctx.measureText(String(str).normalize('NFD').replace(/[\u0300-\u036f]/g, '')); ctx.restore();
   const base = cy + (m.actualBoundingBoxAscent - m.actualBoundingBoxDescent) / 2;
   const xx = (o.align || 'center') === 'center' ? x + (o.ls || 0) / 2 : x;
   txt(str, xx, base, { align: 'center', ...o });

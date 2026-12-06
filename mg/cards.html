@@ -212,10 +212,11 @@ const A = {
     const g = ctx.createLinearGradient(0, H * .5, 0, H); g.addColorStop(0, 'rgba(10,9,8,0)'); g.addColorStop(1, 'rgba(10,9,8,.85)');
     ctx.fillStyle = g; ctx.fillRect(0, H * .5, W, H * .5);
     const t1 = P.t1 ?? .1, t2 = P.t2 ?? .5;
-    const kb = E.out5(prog(t, t1, t1 + .5)); if (!P.noBar) { ctx.fillStyle = C.brownLight; ctx.fillRect(110, 760, 14, 230 * kb); }
+    // rótulo 20 px acima da frase grande, para o acento dela (É, Í, Ã) não encostar na caixa do rótulo
+    const kb = E.out5(prog(t, t1, t1 + .5)); if (!P.noBar) { ctx.fillStyle = C.brownLight; ctx.fillRect(110, 740, 14, 250 * kb); }
     if (P.label) { const o = fit(P.label, W - 300, { size: 58, font: 'Bebas Neue', ls: 8 });
-      const lw = measure(P.label, o) + 50; ctx.fillStyle = C.black; ctx.fillRect(150, 770, lw * kb, 76);
-      ctx.save(); ctx.beginPath(); ctx.rect(150, 770, lw * kb, 76); ctx.clip(); txtMid(P.label, 175, 808, { ...o, align: 'left', color: C.offwhite }); ctx.restore(); }
+      const lw = measure(P.label, o) + 50; ctx.fillStyle = C.black; ctx.fillRect(150, 750, lw * kb, 76);
+      ctx.save(); ctx.beginPath(); ctx.rect(150, 750, lw * kb, 76); ctx.clip(); txtMid(P.label, 175, 788, { ...o, align: 'left', color: C.offwhite }); ctx.restore(); }
     maskUp(P.text, 150, 960, prog(t, t2, t2 + .55), { ...fit(P.text, W - 300, { size: 120, ls: 2 }), shadow: 'rgba(0,0,0,.8)' });
     const kr = E.out5(prog(t, t2 + .4, t2 + 1)); ctx.fillStyle = C.white; ctx.fillRect(150, 1002, Math.min(measure(P.text, fit(P.text, W - 300, { size: 120, ls: 2 })), W - 300) * kr, 7);
   },
@@ -417,7 +418,8 @@ const B = {
     panel(200, 400, 560, 230, prog(t, .5, .9)); panel(1160, 400, 560, 230, prog(t, .7, 1.1));
     if (t > .7) odo(P.ln, 480, 580, 150, prog(t, .7, 1.8), { align: 'center' });
     if (t > 1.2) odo(P.rn, 1440, 580, 150, prog(t, 1.2, 2.6), { align: 'center' });
-    led('X', W / 2, 590, { size: 150, cell: 10, align: 'center', k: prog(t, 1, 1.3) });
+    { const kx = E.out(prog(t, 1, 1.3));  // X sólido com brilho (em LED pontilhado ficava ilegível), no centro da altura dos números
+      if (kx > 0) txtMid('X', W / 2, Math.round(580 - asc('0', { size: 150 }) / 2), { size: 110, alpha: kx, shadow: 'rgba(255,240,220,.55)', blur: 20, sy: 0 }); }
     txt(P.ls, 480, 690, { ...fit(P.ls, 540, { size: 46, font: 'Bebas Neue', ls: 6 }), align: 'center', alpha: E.out(prog(t, 1.4, 1.8)) });
     txt(P.rs, 1440, 690, { ...fit(P.rs, 540, { size: 46, font: 'Bebas Neue', ls: 6 }), align: 'center', alpha: E.out(prog(t, 2.4, 2.8)) });
     if (P.banner) bannerB(P.banner, t, P.tBanner || 3.2);
@@ -531,8 +533,10 @@ const B = {
     const ns = sq ? 190 : 130, bigS = P.n !== undefined ? 0 : fit(P.big, w - 90, { size: sq ? 170 : 124 }).size;
     const oL = P.label ? fit(P.label, w - 60, { size: sq ? 96 : 62 }) : null;
     const hH = oH ? asc('A', oH) : 0, hN = P.n !== undefined ? asc('0', { size: ns }) : asc('H', { size: bigS }), hL = oL ? asc('A', oL) : 0, g = sq ? 34 : 30;
-    const blk = (oH ? hH + g : 0) + hN + (oL ? g + hL : 0); let cy = Math.round(y + h / 2 - blk / 2);
-    if (oH) { cy += hH; txt(P.head, x + w / 2 + 4, cy, { ...oH, align: 'center', color: C.offwhite, alpha: E.out(prog(t, .2, .5)), shadow: 'rgba(255,240,220,.4)', blur: 12, sy: 0 }); cy += g; }
+    // palavra grande com acento (PRÓPRIO, CALENDÁRIO): o acento sobe acima da altura das letras, então abre esse espaço acima dela
+    const ac = P.n === undefined && oH ? Math.max(0, Math.round(asc(P.big, { size: bigS }) - hN)) : 0;
+    const blk = (oH ? hH + g + ac : 0) + hN + (oL ? g + hL : 0); let cy = Math.round(y + h / 2 - blk / 2);
+    if (oH) { cy += hH; txt(P.head, x + w / 2 + 4, cy, { ...oH, align: 'center', color: C.offwhite, alpha: E.out(prog(t, .2, .5)), shadow: 'rgba(255,240,220,.4)', blur: 12, sy: 0 }); cy += g + ac; }
     cy += hN;
     if (P.n !== undefined) { if (t > .3) odo(P.n, x + w / 2, cy, ns, prog(t, .3, 1.6), { align: 'center' }); }
     else txt(P.big, x + w / 2, cy, { size: bigS, align: 'center', alpha: E.out(prog(t, .3, .7)), shadow: 'rgba(255,240,220,.55)', blur: 18, sy: 0 });
