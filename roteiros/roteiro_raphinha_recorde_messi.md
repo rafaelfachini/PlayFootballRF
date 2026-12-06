@@ -2,7 +2,7 @@
 
 *Roteiro para a voz clonada. Os títulos dos blocos não são lidos. As reticências (…) marcam as pausas dramáticas.*
 
-> **⚠️ Atualizar antes de gravar:** os números são de depois de Barcelona 2 x 1 Atlético (15 jogos do Barça no campeonato). O Barça enfrenta o Celta neste fim de semana. Se o Raphinha marcar, troque o "19 gols em 15 jogos" e refaça as contas do bloco 5 (a tabela de contas está nas notas).
+> **Números atualizados** depois de Barcelona 4 x 1 Celta (16 jogos do Barça no campeonato; Raphinha com 21 gols).
 
 ---
 
@@ -16,7 +16,7 @@ Só que, neste momento, tem um brasileiro indo mais rápido do que o Messi foi n
 
 E não é um centroavante. Há dois anos, o Barcelona queria vender ele. Daqui a poucos dias, ele faz 30 anos. E até três meses atrás, ele nunca tinha jogado de camisa 9.
 
-O nome dele é Raphinha. E ele tem 19 gols em 15 jogos.
+O nome dele é Raphinha. E ele tem 21 gols em 16 jogos.
 
 Hoje a gente vai fazer as contas, rodada por rodada, pra responder uma pergunta: o Raphinha pode quebrar o recorde impossível do Messi?
 
@@ -88,17 +88,19 @@ Só que, no segundo tempo, o Lamine sai mancando. E aquela cena muda as contas.
 
 Então vamos fazer as contas.
 
-O Raphinha tem 19 gols em 15 jogos. Faltam 23 rodadas.
+O Raphinha tem 21 gols em 16 jogos. Faltam 22 rodadas.
 
-Se ele mantiver exatamente esse ritmo, termina o campeonato com 48. O mesmo número do CR7 no melhor ano dele.
+E aproveita pra comentar aí embaixo: quantos gols o Raphinha tem agora, no momento em que você tá assistindo esse vídeo?
 
-E é aqui que entra aquele número esquecido. Na temporada em que fez 48, o Cristiano tinha 25 gols depois de 15 jogos. Seis a mais do que o Raphinha tem hoje.
+Se ele mantiver exatamente esse ritmo, termina o campeonato com 50. Iguala o recorde do Messi, mas não passa.
+
+E é aqui que entra aquele número esquecido. Na temporada em que fez 48, o Cristiano tinha 25 gols depois de 15 jogos. Quatro a mais do que o Raphinha tem hoje, e com um jogo a menos.
 
 E mesmo assim… não chegou.
 
 Ou seja: tá na frente do Messi agora não garante nada. O próprio Messi começou atrás e terminou com 50.
 
-Pra igualar o recorde, o Raphinha precisa de 31 gols nos 23 jogos que faltam. Isso dá 1,35 gol por partida. Exatamente a média do Messi naquele ano. Pra passar, ele precisa de 32.
+Pra igualar o recorde, o Raphinha precisa de 29 gols nos 22 jogos que faltam. Pra passar, precisa de 30. Isso dá 1,36 gol por partida. Praticamente a média do Messi naquele ano, que foi de 1,35.
 
 Traduzindo: pra quebrar o recorde do Messi, o Raphinha vai ter que jogar o resto do campeonato sendo… o Messi.
 
@@ -165,13 +167,11 @@ Deixa seu like, se inscreve no canal e ative o sininho pra não perder os próxi
 3. Bloco 5, antes de "E mesmo assim… não chegou." (~5:50)
 4. Bloco 6, depois de "No ano dos 50 gols do Messi…" (~8:00)
 
-**Contas do bloco 5** (refazer se o Raphinha marcar contra o Celta):
+**Contas do bloco 5** (depois do Celta):
 
-| Situação | Gols | Jogos | Faltam | Ritmo → total | Para igualar (50) | Para passar (51) |
-|---|---|---|---|---|---|---|
-| Agora | 19 | 15 | 23 | 1,27/jogo → 48 | 31 (1,35/jogo) | 32 (1,39/jogo) |
-| +1 gol | 20 | 16 | 22 | 1,25/jogo → 47,5 | 30 (1,36/jogo) | 31 (1,41/jogo) |
-| +2 gols | 21 | 16 | 22 | 1,31/jogo → 50 | 29 (1,32/jogo) | 30 (1,36/jogo) |
+| Gols | Jogos | Faltam | Ritmo → total | Para igualar (50) | Para passar (51) |
+|---|---|---|---|---|---|
+| 21 | 16 | 22 | 1,31/jogo → 49,9 | 29 (1,32/jogo) | 30 (1,36/jogo) |
 
 **Duração estimada:** cerca de 1436 palavras, ou uns 9.8 minutos a 147 palavras por minuto (antes de encurtar as pausas).
 
@@ -189,7 +189,8 @@ Deixa seu like, se inscreve no canal e ative o sininho pra não perder os próxi
 - **Dupla:** o Raphinha e o Lamine somam 56 participações em gol em 2026-27, a maior marca entre as duplas das cinco grandes ligas, segundo o ge (via Loja do Capita, 3 de dezembro).
 - **Primeiro clássico:** na primeira passagem do Mourinho, foi Barça 5 x 0 Real (2010). Na volta, o Real venceu por 2 a 1 no Camp Nou (Khaleej Times).
 - **Ritmo do Messi:** 12 gols depois de 11 jogos do Barça em 2011-12 (fichajes.net / Shango, com base em gráfico comparativo).
-- **Raphinha agora:**
+- **Celta (5 de dezembro, 15ª rodada):** Barcelona 4 x 1. O Raphinha saiu do banco, fez dois gols, chegou a 21 no Espanhol e a 100 gols pelo Barça (Terra, CNN Brasil, beIN). Foi o 16º jogo do Barça no campeonato, porque o jogo contra o Atlético (23ª rodada) foi antecipado.
+- **Raphinha antes do Celta:**
   - 18 gols depois do hat-trick no Deportivo, na 14ª rodada, e 19 depois do pênalti contra o Atlético. O jogo contra o Atlético foi da 23ª rodada, antecipado; foi o 15º jogo do Barça.
   - Segundo o Stats Foot, ele é o primeiro a fazer 19 gols nos 15 primeiros jogos do time desde o Cristiano em 2014-15, que tinha 25.
 - **Quase vendido:** em 2024 ele aparecia como vendável (Goal). O próprio Raphinha contou que achou que a história dele tinha acabado até a ligação do Flick (A Bola). Renovou até 2030.
@@ -214,12 +215,14 @@ Deixa seu like, se inscreve no canal e ative o sininho pra não perder os próxi
   - O Mourinho voltou ao Real em 2026-27.
   - O Real venceu o Barça por 2 a 1 no Camp Nou, na 10ª rodada (El Mundo SV, Khaleej Times).
 - **Contas:**
-  - 19/15 = 1,267 gol por jogo; × 38 = 48,1.
-  - 31/23 = 1,348 gol por jogo, a média do Messi (50/37 = 1,351).
+  - 21/16 = 1,3125 gol por jogo; × 38 = 49,9, ou seja, 50.
+  - Para passar: 30/22 = 1,364 gol por jogo. A média do Messi foi 50/37 = 1,351.
+  - O CR7 tinha 25 gols depois de 15 jogos; o Raphinha tem 21 depois de 16.
 - **Fora do roteiro de propósito:** o vídeo viral diz que o Raphinha precisa de "menos de 2,5 chutes por gol, o melhor registro da década". Não achei fonte para esse dado.
 
 ## Fontes
 
+- [Terra — Raphinha faz dois no Celta e chega a 21](https://www.terra.com.br/esportes/futebol/internacional/equipes/barcelona/na-goleada-sobre-o-celta-raphinha-chega-aos-100-gols-com-a-camisa-do-barca,8464802cfdbb1dd46d9b1d400e2d18f547ok6h58.html)
 - [Guinness World Records — 50 gols do Messi](https://www.guinnessworldrecords.com/world-records/most-goals-scored-in-a-season-in-the-top-division-of-spanish-football)
 - [Catalan News — artilheiros históricos (Zarra e Hugo Sánchez com 38)](https://www.catalannews.com/sports/item/messis-record-breaking-pichichi-and-golden-boot)
 - [Latin Post — melhores temporadas do Espanhol (CR7 48)](https://www.latinpost.com/articles/55310/20150526/la-liga-top-10-goal-scorers-in-a-season-lionel-messi-keeps-scoring-record-over-cristiano-ronaldo.htm)
