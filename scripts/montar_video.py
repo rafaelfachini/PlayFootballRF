@@ -1,6 +1,6 @@
 """Monta o vídeo a partir de um EDL (scripts/edl_<nome>.py), da narração pronta, dos cortes, das fotos e dos cards.
 
-uso: python3 scripts/montar_video.py scripts/edl_garnacho.py <saida.mp4> [--music arquivo.mp3] [--final] [--sheet-only]
+uso: python3 scripts/montar_video.py scripts/edl_<jogador>.py <saida.mp4> [--music arquivo.mp3] [--final] [--sheet-only]
   --final       codificação final (mais lenta e com mais qualidade); sem ele, sai uma prévia rápida em 1080p
   --music       trilha da Biblioteca de Áudio do YouTube (vai em ducking sob a voz, fade-out de 4 s)
   --sheet-only  não renderiza nada: só confere as regras e lista as cenas
@@ -9,6 +9,14 @@ Regras do CLAUDE.md aplicadas aqui: janela sem corte interno em cada clipe (dete
 nenhum trecho repetido em menos de 60 s, recorte de logo/placar, sem bordas pretas (fundo desfocado para fonte
 vertical), Ken Burns em toda foto, cards com movimento até o fim, voz tratada sem redução de ruído, -14 LUFS.
 Grava também <saida>_folha_*.jpg (início, meio e fim de cada cena, já com os cards) e <saida>_relatorio.md.
+
+Opcionais no EDL:
+  GRADE = [(t0, t1, "bw" | "cold"), ...]  preto e branco (piada dos nomes) ou cor fria e dessaturada (cenas sensíveis), por
+                                          intervalo de tempo, aplicados antes dos cards (os cards ficam em cor)
+  PLAYER = ("Musiala", "musiala")         nome do jogador e prefixo das fotos dele (resumo da composição)
+  NOT_PLAYER = {...}                      cortes que não mostram o jogador (pessoas citadas, estádios), além de SUPPORT
+  SUPPORT_LONG_OK = {...}                 apoios que podem passar de ~3 s
+  clip(..., iv=True)                      cena de entrevista/bastidor dentro de uma fonte de lances (fora do limite de 4 s)
 """
 import sys, os, json, hashlib, subprocess, importlib.util
 import numpy as np
@@ -26,7 +34,17 @@ ENC = ["-c:v", "libx264", "-preset", "medium" if FINAL else "veryfast", "-crf", 
 
 
 def sh(*a):
-    r = subprocess.run(a, capture_output=True, text=True)
+    for _ in range(3):  # "Assertion pkt failed": vídeo com carimbos de tempo quebrados -> recodificar uma cópia limpa e repetir
+        r = subprocess.run(a, capture_output=True, text=True)
+        if not (r.returncode and "Assertion" in r.stderr): break
+        a = list(a)
+        for i, x in enumerate(a):
+            if isinstance(x, str) and x.startswith("footage/cuts/") and x.endswith(".mp4") and i and a[i - 1] == "-i":
+                fx = "build/fix/" + os.path.basename(x); os.makedirs("build/fix", exist_ok=True)
+                if not os.path.exists(fx):
+                    subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", x, "-c:v", "libx264", "-preset", "veryfast", "-crf", "14",
+                                    "-pix_fmt", "yuv420p", "-c:a", "copy", fx], capture_output=True)
+                a[i] = fx
     if r.returncode: raise SystemExit(" ".join(map(str, a))[:600] + "\n" + r.stderr[-2000:])
     return r.stdout
 
@@ -59,7 +77,9 @@ def label(s):
     return s.get("cut") or s.get("f") or s["p"]["type"]
 
 
-def cut_file(cut): return f"footage/cuts/{cut}.mp4"
+def cut_file(cut):  # cópia recodificada em build/fix quando o original tem carimbos de tempo quebrados (ffmpeg aborta)
+    fx = f"build/fix/{cut}.mp4"
+    return fx if os.path.exists(fx) else f"footage/cuts/{cut}.mp4"
 MISSING = []  # (t, what): cuts/images still to download -> rendered as a slate in the preview
 for s_ in shots:
     for c in ([s_["cut"]] if s_["k"] == "clip" else [p["cut"] for p in s_["panels"]] if s_["k"] == "split" else []):
@@ -116,7 +136,9 @@ used = {}  # clip -> [(a, b, t)]
 def pick(s):
     cut = s["cut"]; f = cut_file(cut); s["file"] = f
     if not os.path.exists(f): return s["ss"]
-    need = s["dur"] * s["slow"]; D = dur_of(f) - 0.1; sc = scenes(f); bad = edl.EXCLUDE.get(cut, [])
+    need = s["dur"] * s["slow"]; D = dur_of(f) - 0.1; bad = edl.EXCLUDE.get(cut, [])
+    # falsos cortes (câmera rápida) conferidos quadro a quadro: SCENE_IGNORE = {corte: [(a, b), ...]} no EDL
+    sc = [c for c in scenes(f) if not any(a < c < b for a, b in getattr(edl, "SCENE_IGNORE", {}).get(cut, []))]
     ok = lambda x: x >= 0 and x + need <= D and not any(x - .04 < c < x + need + .04 for c in sc) and not any(x < b1 and b0 < x + need for b0, b1 in bad)
     fresh = lambda x: not any(x < b and a < x + need and abs(s["t"] - t) < 60 for a, b, t in used.get(cut, []))
     for want in (True, False):
@@ -166,17 +188,17 @@ def checks():
         mx = getattr(edl, "SOURCE_MAX", {}).get(src, 2)
         if len(ss) > mx: rep.append(f"FONTE {tier} {src} usada {len(ss)}x (máx. {mx})")
         for s in ss:
-            if s["dur"] > lim and s["cut"] not in getattr(edl, "INTERVIEW", set()): rep.append(f"FONTE {tier} {src} {s['dur']:.1f}s em {s['t']:.1f}s (máx. {lim:.0f}s)")
+            if s["dur"] > lim and s["cut"] not in getattr(edl, "INTERVIEW", set()) and not s.get("iv"): rep.append(f"FONTE {tier} {src} {s['dur']:.1f}s em {s['t']:.1f}s (máx. {lim:.0f}s)")
     # photos: at most 5% of the video
     imgt = sum(s["dur"] for s in shots if s["k"] in ("img", "insta"))
     if imgt > 0.05 * TOTAL + 1e-6: rep.append(f"FOTOS {imgt:.0f}s = {100 * imgt / TOTAL:.1f}% do vídeo (máx. 5%)")
     # highlights (scenepack / broadcast) max 4 s per use
     for s in shots:
-        if s["k"] == "clip" and edl.TIER.get(edl.SOURCE.get(s["cut"], ""), "") in ("red", "yellow") and s["dur"] > 4.05 and s["cut"] not in getattr(edl, "INTERVIEW", set()):
+        if s["k"] == "clip" and edl.TIER.get(edl.SOURCE.get(s["cut"], ""), "") in ("red", "yellow") and s["dur"] > 4.05 and s["cut"] not in getattr(edl, "INTERVIEW", set()) and not s.get("iv"):
             rep.append(f"HIGHLIGHT LONGO {s['cut']} {s['dur']:.1f}s em {s['t']:.1f}s (máx. 4 s)")
     # support imagery (not the player) max ~3 s
     for s in shots:
-        if (s.get("f") in edl.SUPPORT or s.get("cut") in edl.SUPPORT) and s["dur"] > 3.3 and s.get("cut") not in ("17_1", "18_1", "20_1", "01_1", "01_2"):
+        if (s.get("f") in edl.SUPPORT or s.get("cut") in edl.SUPPORT) and s["dur"] > 3.3 and s.get("cut") not in getattr(edl, "SUPPORT_LONG_OK", set()):
             rep.append(f"APOIO LONGO {label(s)} {s['dur']:.1f}s em {s['t']:.1f}s")
     # A/B alternation: never 3 of the same model in a row
     seq = sorted([(s["t"], s["p"]["type"][0]) for s in shots if s["k"] == "card"] + [(o["t0"], o["p"]["type"][0]) for o in edl.OVER])
@@ -189,10 +211,11 @@ rep, seq = checks()
 tot = {"clip": 0, "img": 0, "card": 0, "split": 0, "insta": 0}
 for s in shots: tot[s["k"]] += s["dur"]
 ovt = sum(o["t1"] - o["t0"] for o in edl.OVER)
-garn = sum(s["dur"] for s in shots if (s["k"] == "img" and s["f"].startswith("garnacho")) or (s["k"] == "clip" and s["cut"] not in edl.SUPPORT and s["cut"] not in ("06_1", "07_1", "08_1")))
+PNAME, PPREF = getattr(edl, "PLAYER", ("Jogador", "jogador")); NOTP = set(edl.SUPPORT) | set(getattr(edl, "NOT_PLAYER", set()))
+garn = sum(s["dur"] for s in shots if (s["k"] == "img" and s["f"].startswith(PPREF)) or (s["k"] == "clip" and s["cut"] not in NOTP))
 summary = [f"duração {TOTAL:.1f}s, {len(shots)} cenas, {len(edl.OVER)} sobreposições",
            "composição: " + ", ".join(f"{k} {v:.0f}s ({100 * v / TOTAL:.0f}%)" for k, v in tot.items()) + f"; sobreposições {ovt:.0f}s",
-           f"Garnacho na tela (fotos e clipes dele): {garn:.0f}s ({100 * garn / TOTAL:.0f}%), mais os cards por cima",
+           f"{PNAME} na tela (fotos e clipes dele): {garn:.0f}s ({100 * garn / TOTAL:.0f}%), mais os cards por cima",
            "sequência de modelos: " + "".join(m for _, m in seq)]
 if MISSING: summary.append(f"FALTA BAIXAR ({len(set(c for _, c in MISSING))}): " + ", ".join(sorted(set(c for _, c in MISSING))))
 print("\n".join(summary)); print("\n".join(rep + warn) or "regras: ok")
@@ -214,7 +237,7 @@ RCODE = hashlib.md5(open(__file__, "rb").read()).hexdigest().encode()  # código
 
 def render(s):
     out = f"{B}/shots/{s['i']:03d}.mp4"; n = s["n"]
-    key = hashlib.md5(json.dumps({k: v for k, v in s.items() if k not in ("i",)}, sort_keys=True, default=str).encode() + str(FINAL).encode() + (card_file(s["params"], False).encode() if s["k"] == "card" else b"") + RCODE).hexdigest()
+    key = hashlib.md5(json.dumps({k: v for k, v in s.items() if k not in ("i",)}, sort_keys=True, default=str).encode() + str(FINAL).encode() + (card_file(s["params"], False).encode() if s["k"] == "card" else b"") + (open("mg/insta.html", "rb").read() + open(f"images/{s['img']}", "rb").read()[:4096] if s["k"] == "insta" else b"") + RCODE).hexdigest()
     if os.path.exists(out) and os.path.exists(out + ".key") and open(out + ".key").read() == key: return s
     if s.get("missing"):
         what = esc("FALTA BAIXAR: " + label(s)); fnt = "mg/fonts/BebasNeue-Regular.ttf"
@@ -223,6 +246,8 @@ def render(s):
     elif s["k"] == "insta":
         p = dict(img="../images/" + s["img"], dur=round(s["dur"], 3), box=s["box"], lines=s.get("lines"), tZoom=s.get("tZoom", .3),
                  tHl=round(max(.1, s["tHl"] - s["t"]), 3), hlDur=s.get("hlDur", 1.8))
+        for k_ in ("color", "dark"):
+            if s.get(k_): p[k_] = s[k_]
         tmp = out + ".tmp.mp4"; sh("node", "scripts/render_mg.js", "mg/insta.html", tmp, str(FPS), "--hash", json.dumps(p))
         sh("ffmpeg", "-y", "-v", "error", "-i", tmp, "-vf", f"fps={FPS},tpad=stop_mode=clone:stop_duration=2,setsar=1", "-frames:v", str(n), *ENC, out); os.remove(tmp)
     elif s["k"] == "split":
@@ -272,13 +297,16 @@ def render(s):
         wm = s.get("crop") or edl.WATERMARK_CROP.get(s["cut"])  # crop por cena (zoom num lance) tem prioridade
         if wm:
             vf.append(f"crop=iw*{wm[2] - wm[0]:.3f}:ih*{wm[3] - wm[1]:.3f}:iw*{wm[0]:.3f}:ih*{wm[1]:.3f}"); w, h = w * (wm[2] - wm[0]), h * (wm[3] - wm[1])
-        if slow != 1: vf.append(f"setpts=PTS/{slow},framerate=fps={FPS}")
+        interp = slow != 1 and s.get("interp")  # câmera lenta forte num trecho curto: quadros intermediários por movimento (suave)
+        if interp: pass
+        elif slow != 1: vf.append(f"setpts=PTS/{slow},framerate=fps={FPS}")
         else: vf.append(f"fps={FPS}")
         if w / h < 1.6:
             vf.append(f"split[a][b];[a]scale={Wd}:{Hd}:force_original_aspect_ratio=increase,crop={Wd}:{Hd},boxblur=40:4,eq=brightness=-0.18[bg];"
                       f"[b]scale=-2:{Hd}[fg];[bg][fg]overlay=(W-w)/2:0")
         else:
             vf.append(f"scale={Wd}:{Hd}:force_original_aspect_ratio=increase,crop={Wd}:{Hd}")
+        if interp: vf.append(f"setpts=PTS/{slow},minterpolate=fps={FPS}:mi_mode=mci:mc_mode=aobmc:me_mode=bidir:vsbmc=1")
         vf.append("setsar=1")
         sh("ffmpeg", "-y", "-v", "error", "-ss", f"{ss:.3f}", "-t", f"{need + 0.3:.3f}", "-i", f, "-filter_complex", ",".join(vf),
            "-frames:v", str(n), *ENC, out)
@@ -299,6 +327,18 @@ with open(f"{B}/list.txt", "w") as fl:
 base = f"{B}/base.mp4"
 sh("ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", f"{B}/list.txt", "-c", "copy", base)
 
+# ---------- cor por trecho: P&B (piada dos nomes) e cor fria (cenas sensíveis), antes dos cards ----------
+GRADE = getattr(edl, "GRADE", [])
+if GRADE:
+    fx = []
+    for t0, t1, kind in GRADE:
+        en = f"enable='between(t\\,{fr(t0) / FPS:.4f}\\,{fr(t1) / FPS - 0.001:.4f})'"
+        if kind == "bw": fx.append(f"hue=s=0:{en}")
+        elif kind == "cold": fx += [f"eq=saturation=0.5:brightness=-0.03:{en}", f"colorbalance=rs=-0.07:gs=-0.01:bs=0.09:rm=-0.05:bm=0.06:{en}"]
+        else: raise SystemExit(f"GRADE desconhecido: {kind}")
+    graded = f"{B}/base_grade.mp4"
+    sh("ffmpeg", "-y", "-v", "error", "-i", base, "-vf", ",".join(fx), *ENC, graded); base = graded
+
 # ---------- overlays, in batches (one ffmpeg pass per batch keeps memory low) ----------
 cur = base
 ovs = sorted(edl.OVER, key=lambda o: o["t0"])
@@ -308,6 +348,8 @@ for b in range(0, len(ovs), 10):
         t0 = fr(o["t0"]) / FPS
         ins += ["-itsoffset", f"{t0:.4f}", "-i", card_file(o["params"], True)]
         fl.append(f"[{k + 1}:v]format=rgba[o{k}];[{last}][o{k}]overlay=eof_action=pass:format=auto[v{k}]"); last = f"v{k}"
+    if b + 10 >= len(ovs):  # fim do vídeo: a imagem some num fade-out de 1 s (o áudio já termina com 1 s de silêncio)
+        fl.append(f"[{last}]fade=t=out:st={TOTAL - 1:.3f}:d=1[vend]"); last = "vend"
     nxt = f"{B}/ov_{b // 10}.mp4"
     sh("ffmpeg", "-y", "-v", "error", *ins, "-filter_complex", ";".join(fl), "-map", f"[{last}]", *ENC, nxt); cur = nxt
 video = cur

@@ -11,6 +11,7 @@ html,body{margin:0;background:#000}canvas{display:block}
 // Usage: insta.html#{"img":"../images/print.png","dur":6,"box":[x0,y0,x1,y1],"lines":[[x0,y0,x1,y1],...],"tZoom":.3,"tHl":1.5,"hlDur":2}
 //   box   = region to zoom into (fractions of the image); lines = rectangles to highlight, in reading order (fractions)
 //   tHl / hlDur = when the highlighter starts and how long it takes over all lines (sync with the narration)
+//   color = marker colour; dark = true for light text on a dark page (yellow band, text turns dark)
 const P = JSON.parse(decodeURIComponent(location.hash.slice(1) || '{}'));
 const im = new Image();
 im.onload = () => {
@@ -37,11 +38,18 @@ im.onload = () => {
     ctx.beginPath(); ctx.rect(0, 0, iw, ih); ctx.rect(bx0 * iw, by0 * ih, bw, bh); ctx.fill('evenodd');
     // highlighter: one stroke per line, left to right, in reading order
     let done = clamp((t - tH) / hd) * tot;
-    ctx.globalCompositeOperation = 'multiply'; ctx.fillStyle = P.color || '#e3b25e';
+    // fundo claro: tinta multiplicada por cima do texto; fundo escuro (dark): faixa da cor do marca-texto com o texto escuro
+    // por cima (a imagem invertida em cinza, multiplicada), como um marca-texto de verdade
+    const col = P.color || '#e3b25e';
     lines.forEach((l, i) => {
       const w = Math.min(lens[i], Math.max(0, done)); done -= lens[i]; if (w <= 0) return;
       const x = l[0] * iw, y = l[1] * ih, h = (l[3] - l[1]) * ih, pad = h * .12;
-      ctx.beginPath(); ctx.roundRect(x - pad, y - pad * .5, w + pad * 2, h + pad, h * .18); ctx.fill();
+      ctx.save(); ctx.beginPath(); ctx.roundRect(x - pad, y - pad * .5, w + pad * 2, h + pad, h * .18);
+      if (P.dark) {
+        ctx.clip(); ctx.fillStyle = col; ctx.fill();
+        ctx.globalCompositeOperation = 'multiply'; ctx.filter = 'invert(1) grayscale(1) contrast(1.5)'; ctx.drawImage(im, 0, 0);
+      } else { ctx.globalCompositeOperation = 'multiply'; ctx.fillStyle = col; ctx.fill(); }
+      ctx.restore();
     });
     ctx.restore();
   } }]);

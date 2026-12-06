@@ -1,0 +1,170 @@
+{
+ "img": "images/print_instagram_musiala.png",
+ "size": [
+  1920,
+  1080
+ ],
+ "blocks": [
+  {
+   "clear": [
+    [
+     1078,
+     192,
+     268,
+     380
+    ]
+   ],
+   "bg": "#fff",
+   "x": 1081,
+   "y": 191,
+   "w": 262,
+   "h": 378,
+   "font": "Open Sans",
+   "size": 13.5,
+   "lh": 18,
+   "color": "#000",
+   "paras": [
+    "O mais importante primeiro: eu estou bem!",
+    "Sou muito grato pelas mensagens e pelo apoio de vocês!",
+    "Entendo que muitos de vocês estejam preocupados. Hoje eu quero tirar essa preocupação de vocês e explicar uma coisa:",
+    "Foram identificadas em mim crises de ausência breves e temporárias, mas bem tratáveis, causadas por uma disfunção neurológica.",
+    "Elas podem causar momentos como os que aconteceram recentemente, contra o Leipzig e agora também em Heidenheim.",
+    "Sei que, à primeira vista, isso assusta, mas hoje elas fazem parte do meu dia a dia. Estou recebendo o melhor tratamento médico e estou muito otimista."
+   ]
+  },
+  {
+   "clear": [
+    [
+     1209,
+     118,
+     52,
+     22
+    ]
+   ],
+   "bg": "#fff",
+   "x": 1212,
+   "y": 121,
+   "w": 80,
+   "font": "Open Sans",
+   "weight": 600,
+   "size": 13.5,
+   "lh": 18,
+   "color": "rgb(49,67,227)",
+   "paras": [
+    "Seguir"
+   ]
+  },
+  {
+   "clear": [
+    [
+     1199,
+     172,
+     50,
+     20
+    ]
+   ],
+   "bg": "#fff",
+   "x": 1202,
+   "y": 173,
+   "w": 80,
+   "font": "Open Sans",
+   "size": 13.5,
+   "lh": 18,
+   "color": "rgb(115,115,115)",
+   "paras": [
+    "15 sem."
+   ]
+  },
+  {
+   "clear": [
+    [
+     1068,
+     584,
+     56,
+     20
+    ]
+   ],
+   "bg": "#fff",
+   "x": 1071,
+   "y": 586,
+   "w": 80,
+   "font": "Open Sans",
+   "weight": 600,
+   "size": 13.5,
+   "lh": 18,
+   "color": "#000",
+   "paras": [
+    "1,8 mi"
+   ]
+  },
+  {
+   "clear": [
+    [
+     1039,
+     612,
+     66,
+     20
+    ]
+   ],
+   "bg": "#fff",
+   "x": 1042,
+   "y": 614,
+   "w": 120,
+   "font": "Open Sans",
+   "size": 12,
+   "lh": 16,
+   "color": "rgb(115,115,115)",
+   "paras": [
+    "18 de agosto"
+   ]
+  },
+  {
+   "clear": [
+    [
+     1039,
+     652,
+     306,
+     42
+    ]
+   ],
+   "bg": "#fff",
+   "x": 1042,
+   "y": 654,
+   "w": 300,
+   "font": "Open Sans",
+   "size": 13.5,
+   "lh": 18,
+   "color": "rgb(115,115,115)",
+   "html": true,
+   "paras": [
+    "<span style=\"color:rgb(65,80,247)\">Entre</span> para curtir ou comentar."
+   ]
+  },
+  {
+   "clear": [
+    [
+     482,
+     810,
+     246,
+     22
+    ]
+   ],
+   "bg": "#fff",
+   "x": 486,
+   "y": 812,
+   "w": 300,
+   "font": "Open Sans",
+   "size": 12,
+   "lh": 16,
+   "color": "rgb(115,115,115)",
+   "html": true,
+   "paras": [
+    "Mais publicações de <span style=\"color:#000;font-weight:600\">jamalmusiala10</span>"
+   ]
+  }
+ ],
+ "hl": {
+  "block": 0,
+  "phrase": "crises de ausência breves e temporárias, mas bem tratáveis"
+ }
+}
