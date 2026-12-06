@@ -94,7 +94,7 @@ O exemplo completo de edição é `scripts/edl_garnacho.py`.
   `A.subscribe`; `A.sentence` (a frase inteira em tela cheia, cada linha entrando com a fala, `box` = linha carimbada).
 - **Modelo B, "Placar":** `B.title` (capítulos), `B.counter`, `B.vs`, `B.scores` (placar compacto no canto),
   `B.checklist` (em tela cheia ou sobreposto; com `fill=True`, um quadro por painel do split, com os das pontas nos cantos do
-  vídeo; `ok=None` mostra "?" no lugar de ✓/✗), `B.mini` (um dado ou uma palavra, em fonte sólida, linhas com espaço igual) e
+  vídeo; `ok=None` mostra "?" no lugar de ✓/✗), `B.mini` (um dado ou uma palavra, em fonte sólida, linhas com espaço igual; fica embaixo, a 50 px da borda, sem precisar de `y`) e
   `B.cta`.
 - O vídeo termina com fade-out da imagem no último segundo (o montador faz sozinho).
 - **Teste rápido de um card:** `node scripts/render_mg.js mg/cards.html out.png 30 --alpha --stills 2 --hash '<json>'`.

@@ -129,6 +129,8 @@
 - **Textos centralizados** dentro de cada retângulo ou área reservada (conferir em still ampliado) e **parados**: nenhuma letra pode
   tremer ou deslizar depois de entrar (posições inteiras, sem escala animada no texto, sem grão por cima de texto pequeno).
 - O narrador pede animação "menor e sobreposta" quando o card é só um dado: preferir sobreposição a tela cheia nesses casos.
+- **Posição do B.mini (quadro de dado sobreposto, retangular ou quadrado):** no canto inferior direito, baixo, com o painel terminando
+  a 50 px da borda de baixo (padrão do `mg/cards.html`). Só o quadro com faixa branca embaixo (`sub`) fica mais alto, para a faixa caber.
 
 ## Regras acrescentadas na aprovação do vídeo do Garnacho (dezembro de 2026)
 - **Modelo de produção:** seguir `MODELO_EDICAO.md` (narração → transcrição → pesquisa → lista de cortes → conferência dos cortes
