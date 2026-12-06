@@ -519,7 +519,7 @@ const B = {
   },
   // compact LED scoreboard in a corner, over footage (use with overlay:true): number (odometer) or big word, label, sub
   mini(t, dur) {
-    const sq = !!P.square, w = sq ? 440 : (P.w || 820), h = sq ? 440 : 330, x = P.side === "l" ? 90 : W - 90 - w, y = P.y ?? (sq ? H - 90 - 440 : 560);
+    const sq = !!P.square, w = sq ? 440 : (P.w || 820), h = sq ? 440 : 330, x = P.side === "l" ? 90 : W - 90 - w, y = P.y ?? (sq ? H - 90 - 440 : P.sub ? 556 : H - 90 - h);  // mais para baixo: painel termina a 90 px da borda, como o A.age
     const k = E.out5(prog(t, 0, .45));
     ctx.save(); ctx.beginPath(); ctx.rect(x - 22, y - 22, (w + 44) * k, h + 44); ctx.clip();
     ctx.fillStyle = ctx.createPattern(woodB, 'repeat'); ctx.fillRect(x - 22, y - 22, w + 44, h + 44);
