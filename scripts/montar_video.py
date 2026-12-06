@@ -377,10 +377,23 @@ if MUSIC:
     ins += ["-stream_loop", "-1", "-i", MUSIC]
     fl += (f"[3:a]aresample={SR},atrim=0:{TOTAL:.3f},afade=t=in:d=1,afade=t=out:st={TOTAL - 4:.3f}:d=4,volume=0.22[mus];"
            f"[1:a]asplit[n1][n2];[mus][n1]sidechaincompress=threshold=0.02:ratio=8:attack=15:release=400[duck];"
-           f"[n2][duck][hit]amix=inputs=3:duration=first:normalize=0,loudnorm=I=-14:TP=-1.0:LRA=9[a]")
+           f"[n2][duck][hit]amix=inputs=3:duration=first:normalize=0[a]")
 else:
-    fl += f"[1:a][hit]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-14:TP=-1.0:LRA=9[a]"
-sh("ffmpeg", "-y", "-v", "error", *ins, "-filter_complex", fl, "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k",
+    fl += f"[1:a][hit]amix=inputs=2:duration=first:normalize=0[a]"
+# Loudness -14 LUFS sem loudnorm dinâmico (ele subia o volume em até +3 dB depois das pausas longas e baixava aos poucos):
+# mixa, mede o volume integrado e aplica um ganho fixo + limitador só nos picos (-1 dBTP).
+mix = f"{B}/mix.wav"
+sh("ffmpeg", "-y", "-v", "error", *ins, "-filter_complex", fl, "-map", "[a]", "-ar", str(SR), "-t", f"{TOTAL:.3f}", mix)
+def lufs(f, af=""):
+    r = subprocess.run(["ffmpeg", "-hide_banner", "-i", f, "-af", af + "loudnorm=I=-14:TP=-1.0:LRA=9:print_format=json", "-f", "null", "-"],
+                       capture_output=True, text=True, check=True)
+    return float(json.loads(r.stderr[r.stderr.rindex("{"): r.stderr.rindex("}") + 1])["input_i"])
+LIM = "alimiter=limit=0.89:attack=1:release=40:level=false"
+ganho = -14 - lufs(mix)
+for _ in range(2):  # o limitador come um pouco do volume: mede de novo e corrige o ganho fixo
+    ganho += -14 - lufs(mix, f"volume={ganho:.2f}dB,{LIM},")
+sh("ffmpeg", "-y", "-v", "error", "-i", video, "-i", mix, "-map", "0:v", "-map", "1:a", "-c:v", "copy",
+   "-af", f"volume={ganho:.2f}dB,{LIM}", "-c:a", "aac", "-b:a", "192k",
    "-ar", str(SR), "-t", f"{TOTAL:.3f}", "-movflags", "+faststart", OUT)
 
 # ---------- contact sheet (from the finished video, overlays included) ----------
