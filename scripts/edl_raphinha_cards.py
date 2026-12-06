@@ -148,7 +148,7 @@ ov(at("traduzindo"), at("e ele tem tres"), type="A.frase", label="TRADUZINDO:", 
    cue={"t2": at("vai ter que jogar")})
 ov(at("o primeiro e o lamine"), at("agora o rafinha vai"), type="B.mini", head="INIMIGO Nº 1:", big="SEM LAMINE")
 ov(at("o segundo e o calendario"), at("o flick vai precisar"), type="B.mini", head="INIMIGO Nº 2:", big="CALENDÁRIO",
-   sub="CHAMPIONS • COPA DO REI • SUPERCOPA")
+   sub="CHAMPIONS • COPA DO REI • SUPERCOPA", subCenter=True)
 ov(at("e agora tem o gabriel"), at("cada jogo fora") + .5, type="A.lower", name="GABRIEL JESUS", sub="A OPÇÃO NO BANCO")
 ov(at("o terceiro e o proprio"), at("entao e impossivel"), type="B.mini", head="INIMIGO Nº 3:", big="O PRÓPRIO MESSI")
 ov(at("entao e impossivel"), at("pela primeira vez"), type="A.frase", label="ENTÃO É IMPOSSÍVEL?", text="NÃO.",

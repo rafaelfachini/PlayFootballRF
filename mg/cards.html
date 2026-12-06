@@ -525,6 +525,12 @@ const B = {
         ctx.save(); ctx.globalAlpha = E.out(k);
         ctx.fillStyle = ctx.createPattern(woodB, 'repeat'); ctx.fillRect(x - 8, y - 8, pw + 16, ph + 16);
         ctx.fillStyle = 'rgba(10,9,8,.92)'; ctx.fillRect(x, y, pw, ph);
+        if (!st) {  // só o nome: marca + nome centralizados no painel
+          const on = fit(name, pw - 160, { size: 70 }), nw = measure(name, on), cx = x + pw / 2 + 40;
+          txtMid(name, cx, y + ph / 2, on);
+          if (ok !== '' && ok !== undefined) mark(ok ? 'ok' : 'x', cx - nw / 2 - 52, y + ph / 2, 34, E.out(prog(t, t0 + .3, t0 + .6)), C.white, 8);
+          ctx.restore(); return;
+        }
         txtMid(name, x + pw / 2, y + 50, fit(name, pw - 40, { size: 54 }));
         const ks = prog(t, t0 + .3, t0 + .6);
         if (ks > 0) { ctx.globalAlpha = clamp(ks * 2);
@@ -581,6 +587,9 @@ const B = {
   },
   // compact LED scoreboard in a corner, over footage (use with overlay:true): number (odometer) or big word, label, sub
   mini(t, dur) {
+    if (P.bigs) { let i = 0; P.bigs.forEach((b, j) => { if (t >= ((P.bigT || [])[j] ?? .3 + j * 1.5)) i = j; });
+      P.big = P.bigs[i]; P._bt = (P.bigT || [])[i] ?? .3 + i * 1.5;
+      P._bs = Math.min(...P.bigs.map(b => fit(b, (P.square ? 440 : (P.w || 820)) - 90, { size: P.square ? 170 : 124 }).size)); }
     const sq = !!P.square, w = sq ? 440 : (P.w || 820), h = sq ? 440 : 330, x = P.side === "l" ? 90 : W - 90 - w, y = P.y ?? (P.sub ? (sq ? H - 90 - 440 : 556) : H - 50 - h);  // mais para baixo: painel termina a 50 px da borda inferior
     const k = E.out5(prog(t, 0, .45));
     ctx.save(); ctx.beginPath(); ctx.rect(x - 22, y - 22, (w + 44) * k, h + 44); ctx.clip();
@@ -599,7 +608,7 @@ const B = {
         if (i < n - 1) { const kd = E.out(prog(t, ti + .2, ti + .6)); ctx.fillStyle = 'rgba(246,242,234,.35)'; ctx.fillRect(Math.round(x + w / 2 - 160 * kd), cy + gl / 2 - 1, Math.round(320 * kd), 3); }
         cy += gl; });
     } else {
-    const ns = sq ? 190 : 130, bigS = P.n !== undefined ? 0 : fit(P.big, w - 90, { size: sq ? 170 : 124 }).size;
+    const ns = sq ? 190 : 130, bigS = P.n !== undefined ? 0 : P._bs || fit(P.big, w - 90, { size: sq ? 170 : 124 }).size;
     const oL = P.label ? fit(P.label, w - 60, { size: sq ? 96 : 62 }) : null;
     const hH = oH ? asc('A', oH) : 0, hN = P.n !== undefined ? asc('0', { size: ns }) : asc('H', { size: bigS }), hL = oL ? asc('A', oL) : 0, g = sq ? 34 : 30;
     // palavra grande com acento (PRÓPRIO, CALENDÁRIO): o acento sobe acima da altura das letras, então abre esse espaço acima dela
@@ -608,14 +617,14 @@ const B = {
     if (oH) { cy += hH; txt(P.head, x + w / 2 + 4, cy, { ...oH, align: 'center', color: C.offwhite, alpha: E.out(prog(t, .2, .5)), shadow: 'rgba(255,240,220,.4)', blur: 12, sy: 0 }); cy += g + ac; }
     cy += hN;
     if (P.n !== undefined) { if (t > .3) odo(P.n, x + w / 2, cy, ns, prog(t, .3, 1.6), { align: 'center' }); }
-    else txt(P.big, x + w / 2, cy, { size: bigS, align: 'center', alpha: E.out(prog(t, .3, .7)), shadow: 'rgba(255,240,220,.55)', blur: 18, sy: 0 });
+    else txt(P.big, x + w / 2, cy, { size: bigS, align: 'center', alpha: E.out(prog(t, P._bt ?? .3, (P._bt ?? .3) + .35)), shadow: 'rgba(255,240,220,.55)', blur: 18, sy: 0 });
     if (oL) { cy += g + hL; txt(P.label, x + w / 2, cy, { ...oL, align: 'center', alpha: E.out(prog(t, .9, 1.3)), shadow: 'rgba(255,240,220,.45)', blur: 14, sy: 0 }); }
     }
     ctx.restore();
     if (P.sub) { const ts = P.subT ?? 1.3, o = fit(P.sub, w, { size: 46, font: 'Bebas Neue', ls: 6 }), sw = measure(P.sub, o) + 50, ks = E.out5(prog(t, ts, ts + .5));
-      const sx = P.side === 'l' ? x - 22 : x + w + 22 - sw * ks;
+      const sx = P.subCenter ? Math.round(x + w / 2 - sw * ks / 2) : P.side === 'l' ? x - 22 : x + w + 22 - sw * ks;
       ctx.fillStyle = C.white; ctx.fillRect(sx, y + h + 34, sw * ks, 70);
-      ctx.save(); ctx.beginPath(); ctx.rect(sx, y + h + 34, sw * ks, 70); ctx.clip(); txtMid(P.sub, sx + sw / 2, y + h + 69, { ...o, color: C.black }); ctx.restore(); }
+      ctx.save(); ctx.beginPath(); ctx.rect(sx, y + h + 34, sw * ks, 70); ctx.clip(); txtMid(P.sub, P.subCenter ? x + w / 2 : sx + sw / 2, y + h + 69, { ...o, color: C.black }); ctx.restore(); }
   },
   cta(t, dur) {
     frameB(t);
