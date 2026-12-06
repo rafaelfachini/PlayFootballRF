@@ -27,6 +27,7 @@ Tempos de **vídeo** = posição na narração montada (`audio/raphinha_narracao
 | `raphinha_parte6_correcao1.mp3` (21,4 s) | "A diferença é que… Seis pontos acima do Real do Mourinho.", o CTA ("Deixa seu like…") e "Então é isso. Fui!" |
 | `raphinha_parte6_correcao2.mp3` (6,9 s) | "A diferença é que, dessa vez, quem tá na frente é o Barcelona." e "Então é isso. Fui!" de novo |
 | `raphinha_parte6_correcao3.mp3` (1,9 s) | "Então é isso. Fui!" (o final) |
+| `raphinha_parte6_correcao4.mp3` (2,8 s) | "Oito pontos acima do Real do Mourinho." (o Real empatou com o Athletic em 6/12) |
 
 ## Montagem
 
@@ -68,7 +69,7 @@ o rubberband que deixou a voz robótica no Garnacho. Volume com ganho fixo e lim
 | 6:45,2–6:49,1 | "Mas eu falei que tinha uma coincidência que parece roteiro de filme." | **correção 5** |
 | 6:49,3–7:23,4 | "No ano dos 50 gols do Messi, quem foi campeão espanhol … correndo atrás dos 50." | parte 6 |
 | 7:23,7–7:27,7 | "A diferença é que, dessa vez, quem tá na frente é o Barcelona." | **correção 6.2** |
-| 7:28,4–7:30,5 | "Seis pontos acima do Real do Mourinho." | **correção 6.1** |
+| 7:28,4–7:30,5 | "Oito pontos acima do Real do Mourinho." | **correção 6.4** |
 | 7:30,7–8:06,6 | "E aí a pergunta muda. … Comenta aqui: CHEGA ou PARA." | parte 6 |
 | 8:06,6–8:17,1 | "Deixa seu like … que ajuda muito." | **correção 6.1** |
 | 8:17,6–8:18,8 | "Então é isso. Fui!" (sem pausa longa antes, regra do Garnacho) | **correção 6.3** |
@@ -76,8 +77,7 @@ o rubberband que deixou a voz robótica no Garnacho. Volume com ganho fixo e lim
 - **Parte 4 com várias correções da mesma fala:** usei sempre a versão mais recente (4.1 → 4.2 → 4.3 → 4.4). Assim, "hat-trick
   perfeito" vem da 4.2, "O Koke derruba" da 4.3 e "Gol" da 4.4; o resto das falas regravadas vem da 4.1. Se preferir outra versão de
   alguma fala, é só trocar o arquivo daquele trecho no config.
-- **Parte 6, mesma lógica:** "A diferença é que…" vem da 6.2 (a mais recente com essa frase), "Seis pontos acima do Real do Mourinho" e o
-  CTA vêm da 6.1 (a 6.2 não regravou essas falas) e o "Então é isso. Fui!" vem da 6.3, o final.
+- **Parte 6, mesma lógica:** "A diferença é que…" vem da 6.2 (a mais recente com essa frase), o CTA vem da 6.1 (a 6.2 não regravou essas falas) e o "Então é isso. Fui!" vem da 6.3, o final.
 - Volume: as correções 1 e 6.1 vieram ~2,5 dB mais baixas e entraram com +2 dB (`ganho_db`). As outras correções já vieram no volume das partes (no bloco 4, a voz de cada trecho fica entre −18 e −15,5 dB, como nas partes).
   Conferido na narração montada: cada correção fica a no máximo 0,5 LU das frases vizinhas.
 - Pausas: as comuns ficam entre 0,1 e 0,34 s de silêncio real; a única longa é a do "Gol" (1,8 s depois de acelerar); as de 3:51, 6:03 e 7:43 da versão anterior saíram a pedido do Rafa. Nenhum fim de palavra cortado nas emendas.
@@ -95,7 +95,7 @@ o rubberband que deixou a voz robótica no Garnacho. Volume com ganho fixo e lim
   mas o corpo cobra.") **não está no áudio**, e "E o quarto é o próprio Messi" virou **"O terceiro é o próprio Messi"**. Os cards
   dos inimigos ficam com 3 itens: Lamine, calendário e o próprio Messi.
 - Bloco 6: "o Raphinha chega aos 50 gols" → **"chega nos 50 gols"**.
-- ⚠️ **O Real empatou com o Athletic (6/12): a fala "Seis pontos acima do Real do Mourinho." (7:28,4–7:30,5) vira "Oito pontos acima
-  do Real do Mourinho."** Aguardando a regravação do Rafa; a nova entra no mesmo lugar, e o card mostra 8 pontos. A fala de 4:40 ("abre 6
-  pontos na liderança") continua certa, porque fala da vantagem logo depois do 2 a 1 no Atlético (2/12).
+- **O Real empatou com o Athletic (6/12):** a fala do roteiro "Seis pontos acima do Real do Mourinho." virou **"Oito pontos acima do Real
+  do Mourinho."** (correção 6.4, no mesmo lugar, 7:28,4–7:30,5, com −2 dB para ficar no volume das frases vizinhas). O card mostra 8 pontos.
+  A fala de 4:40 ("abre 6 pontos na liderança") continua, porque fala da vantagem logo depois do 2 a 1 no Atlético (2/12).
 - As reticências ("Mbappé…", "CR7…", "desse número…") ficaram com o ritmo normal (~0,3 s).

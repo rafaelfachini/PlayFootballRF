@@ -216,12 +216,12 @@
    "nota": "CORREÇÃO 6.2: A diferença é que, dessa vez, quem tá na frente é o Barcelona."
   },
   {
-   "arquivo": "audio/raphinha_parte6_correcao1.mp3",
-   "de": 4.72,
-   "ate": 7.82,
+   "arquivo": "audio/raphinha_parte6_correcao4.mp3",
+   "de": 0,
+   "ate": null,
    "pausa_depois": 0.12,
-   "nota": "CORREÇÃO 6.1: Seis pontos acima do Real do Mourinho. (depende do resultado de Real Madrid x Athletic)",
-   "ganho_db": 2.0
+   "nota": "CORREÇÃO 6.4: Oito pontos acima do Real do Mourinho. (o Real empatou com o Athletic em 6/12)",
+   "ganho_db": -2.0
   },
   {
    "arquivo": "audio/raphinha_parte6.mp3",
