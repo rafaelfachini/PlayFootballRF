@@ -3,7 +3,7 @@
 Gerado de `roteiros/roteiro_raphinha_recorde_messi.md` com as regras de `REGRAS_VOZ.md` (`scripts/texto_voz.py`). **Este texto não é o roteiro:** a grafia foi mudada de propósito para a voz falar do jeito do Rafa.
 Gere cada trecho separado (uma única geração por trecho, que já traz 2 versões para escolher; Eleven v4, estabilidade 50%, similaridade 100%, intensidade da clonagem 100%). Os títulos `## Trecho` não são lidos.
 
-## Trecho 01 — O NÚMERO (937 caracteres)
+## Trecho 01 — O NÚMERO (950 caracteres)
 
 ```text
 Cinquenta.
@@ -14,7 +14,7 @@ Só que, neste momento, tem um brasileiro indo mais rápido do que o Messi foi n
 
 E não é um centroavante. Há dois anos, o Barcelona queria vendê ele. Daqui a poucos dias, ele fais 30 anos. E até três meses atrás, ele nunca tinha jogado de camisa 9.
 
-O nome dele é Rafinha. E ele tem 21 gols em 16 jogos.
+O nome dele é Rafinha. E ele tem 21 gols em 16 jogos do Barcelona.
 
 Hoje a gente vai fazê as contas, rodada por rodada, pra respondê uma pergunta: o Rafinha pode quebrá o recorde impossível do Messi?
 
@@ -89,12 +89,12 @@ O Barcelona vence por 2 a 1 e abre seis pontos na liderança.
 Só que, no segundo tempo, o Lamíne sai mancando. E aquela cena muda as contas.
 ```
 
-## Trecho 05 — QUARTO: AS CONTAS (1960 caracteres)
+## Trecho 05 — QUARTO: AS CONTAS (1973 caracteres)
 
 ```text
 Então vamo fazê as contas.
 
-O Rafinha tem 21 gols em 16 jogos. Faltam 22 rodadas.
+O Rafinha tem 21 gols em 16 jogos do Barcelona. Faltam 22 rodadas.
 
 E aproveita pra comentá aí embaixo: quantos gols o Rafinha tem agora, no momento em que você tá assistindo esse vídeo?
 
@@ -149,4 +149,4 @@ E pra você: o Rafinha chega aos 50 gols ou para no caminho? Comenta aqui: chega
 Deixa seu like, se inscreve no canal e ative o sininho pra não perdê os próximos vídeos. E se você tá vendo esse vídeo pouco tempo depois dele sê lançado, deixa seu hype, que ajuda muito. Então é isso. Fui!
 ```
 
-**Total:** 7890 caracteres em 6 trechos.
+**Total:** 7916 caracteres em 6 trechos.
