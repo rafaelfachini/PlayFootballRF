@@ -113,7 +113,7 @@ sh(at("na espanha ninguem"), clip("01_1a", 40.2))                            # c
 sh(at("recorde", 17), clip("05_1a", 89.6))                                   # close sério, camisa escura
 sh(at("so que nesse momento"), clip("02_1a", 21.8))                          # conduzindo a bola
 sh(at("rapido", 22), clip("57_1", 11.0))                                     # Messi em 2012 (close)
-sh(at("e nao e um centroavante"), clip("01_1a", 59.55, .84))                  # close sério, camisa preta
+sh(at("e nao e um centroavante"), clip("01_1a", 59.57, .83))                  # close sério, camisa preta
 sh(at("daqui a poucos dias"), clip("02_1b", 47.3))                           # apontando, sorrindo
 sh(at("e ate 3 meses"), clip("05_1b", 45.45, .76, interp=True))               # de costas, RAPHINHA 11
 sh(at("o nome dele e"), clip("01_1b", 63.5))                                 # close com a braçadeira
@@ -138,7 +138,7 @@ sh(at("o messi terminou"), clip("59_1", 48.4))                               # M
 sh(at("em 37 jogos"), img("raphinha/messi2012_01.jpg", .5, .4, 1.04, 1.16))  # Messi em 2012 (foto)
 sh(at("ele nao quebrou"), clip("58_1", 8.16, .68, interp=True))              # Messi em close (câmera lenta)
 sh(at("e contando todas"), clip("59_1", 4.9))                                # Messi comemorando com o Tello (🔴)
-sh(at("foram 73"), clip("58_1", 27.47))                                       # Messi em close
+sh(at("foram 73"), clip("58_1", 27.46, .97))                                       # Messi em close
 sh(at("mas tem um detalhe"), clip("01_1a", 63.3, .95))                       # Raphinha em close
 sh(at("o messi comecou") - .1, clip("58_1", 0.4))                            # Messi perfilado (2011)
 sh(at("depois de 11 rodadas"), clip("58_1", 32.8, .9))                       # Messi driblando (dezembro de 2011)
@@ -210,7 +210,7 @@ sh(at("entao vamos fazer") + 4.0, clip("02_1b", 39.0))                       # a
 sh(at("e aproveita"), clip("01_1b", 43.2))                                   # no túnel, de agasalho
 sh(at("quantos gols"), clip("02_1b", 86.58, .96))                            # deitado no gramado, rindo
 sh(at("se ele mantiver"), clip("02_1b", 43.8))                               # punho erguido
-sh(at("termina o campeonato"), clip("12_1b", 125.45))                         # Raphinha (12_1b)
+sh(at("termina o campeonato"), clip("12_1b", 125.46, .97))                         # Raphinha (12_1b)
 sh(308.66, clip("57_1", 15.37))                                              # Messi em close ("igual ao recorde do Messi")
 sh(at("e e aqui que"), clip("47_1a", 69.6))                                  # Cristiano com o Di María
 sh(at("ou seja ta na frente"), clip("20_1a", 74.0))                          # Raphinha no aquecimento
