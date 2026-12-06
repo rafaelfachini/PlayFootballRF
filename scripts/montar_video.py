@@ -263,11 +263,13 @@ def render(s):
         N = len(s["panels"]); pw = Wd // N; ins = ["-f", "lavfi", "-i", f"color=c=0x24140b:s={Wd}x{Hd}:r={FPS}"]; fl = []; last = "0:v"
         for j, q in enumerate(s["panels"]):
             rel = max(0, q["t"] - s["t"]); need = s["end"] - q["t"]
-            ins += ["-ss", f"{q['ss0']:.3f}", "-t", f"{need + .3:.3f}", "-i", q["file"]]
+            qs = q.get("slow", 1)   # painel em câmera lenta (trecho limpo curto): interp=True gera quadros intermediários
+            ins += ["-ss", f"{q['ss0']:.3f}", "-t", f"{need * qs + .3:.3f}", "-i", q["file"]]
             ch = []
             wm = edl.WATERMARK_CROP.get(q["cut"])
             if wm: ch.append(f"crop=iw*{wm[2] - wm[0]:.3f}:ih*{wm[3] - wm[1]:.3f}:iw*{wm[0]:.3f}:ih*{wm[1]:.3f}")
             cx = q.get("cx", .5)
+            if qs != 1: ch.append(f"setpts=PTS/{qs}," + (f"minterpolate=fps={FPS}:mi_mode=mci:mc_mode=aobmc:me_mode=bidir:vsbmc=1" if q.get("interp") else f"framerate=fps={FPS}"))
             ch += [f"fps={FPS}", f"scale=-2:{Hd}", f"crop={pw}:{Hd}:max(0\\,min(iw-{pw}\\,iw*{cx}-{pw // 2})):0", "format=rgba",
                    "fade=t=in:st=0:d=0.25:alpha=1", f"setpts=PTS-STARTPTS+{rel:.3f}/TB"]
             fl.append(f"[{j + 1}:v]{','.join(ch)}[p{j}];[{last}][p{j}]overlay=x={j * pw}:y=0:eof_action=pass[s{j}]"); last = f"s{j}"
