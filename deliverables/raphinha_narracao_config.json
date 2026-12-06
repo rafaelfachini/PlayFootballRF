@@ -1,5 +1,5 @@
 {
- "nota": "Narração do Raphinha (ElevenLabs), partes 1 a 6 (narração completa). Falas trocadas pelos áudios de correção do Rafa: parte 1 ('Só que, neste momento…' e 'O nome dele é Raphinha…', +2 dB porque vieram mais baixas), parte 2 ('O Messi tem 24 anos… tem jogo de 4 gols.') e parte 3 ('Tentou o Julián Álvarez…'). 'São quatro passos…' ficou de fora de propósito (o Rafa não gostou e não gerou). Pausas de 0,3 s (pausa_depois = pausa desejada - 0,18 s); pausa de anúncio de 1,8 s antes de 'E guarda o nome dele' (bloco 3). Parte 4: 4 áudios de correção; cada fala usa a versão mais recente (correcao1 → 2 → 3 → 4): 'E do lado direito… tem mais.', 'Três dias depois, Camp Nou.', 'O Lamine passa por dois marcadores.' e 'Pênalti… é o capitão.' da correcao1; 'O chamado hat-trick perfeito.' da correcao2; 'O Koke derruba.' da correcao3; 'Gol.' da correcao4. Pausa de anúncio de 2,0 s entre 'Quem pega a bola é o capitão.' e 'Gol.' (bloco 4). Parte 5: correção com 'E aproveita pra comentar…' e 'Mas eu falei que tinha uma coincidência…'; pausa de anúncio de 2,0 s antes de 'E mesmo assim… não chegou.'. Parte 6: 3 correções, versão mais recente de cada fala: 'A diferença é que, dessa vez…' da correcao2; 'Seis pontos acima do Real do Mourinho.' e 'Deixa seu like… ajuda muito.' da correcao1; 'Então é isso. Fui!' da correcao3 (o final). Pausa de anúncio de 2,0 s depois de 'No ano dos 50 gols do Messi…'. Sem pausa longa antes do 'Então é isso. Fui!' (regra do Garnacho). A correcao1 da parte 6 veio ~2,5 dB mais baixa: ganho_db 2.",
+ "nota": "Narração do Raphinha (ElevenLabs), partes 1 a 6 (narração completa). Falas trocadas pelos áudios de correção do Rafa: parte 1 ('Só que, neste momento…' e 'O nome dele é Raphinha…', +2 dB porque vieram mais baixas), parte 2 ('O Messi tem 24 anos… tem jogo de 4 gols.') e parte 3 ('Tentou o Julián Álvarez…'). 'São quatro passos…' ficou de fora de propósito (o Rafa não gostou e não gerou). Pausas de 0,3 s (pausa_depois = pausa desejada - 0,18 s); sem pausa longa antes de 'E guarda o nome dele' (bloco 3). Parte 4: 4 áudios de correção; cada fala usa a versão mais recente (correcao1 → 2 → 3 → 4): 'E do lado direito… tem mais.', 'Três dias depois, Camp Nou.', 'O Lamine passa por dois marcadores.' e 'Pênalti… é o capitão.' da correcao1; 'O chamado hat-trick perfeito.' da correcao2; 'O Koke derruba.' da correcao3; 'Gol.' da correcao4. Pausa de anúncio de 2,0 s entre 'Quem pega a bola é o capitão.' e 'Gol.' (bloco 4). Parte 5: correção com 'E aproveita pra comentar…' e 'Mas eu falei que tinha uma coincidência…'; sem pausa longa antes de 'E mesmo assim… não chegou.'. Parte 6: 3 correções, versão mais recente de cada fala: 'A diferença é que, dessa vez…' da correcao2; 'Seis pontos acima do Real do Mourinho.' e 'Deixa seu like… ajuda muito.' da correcao1; 'Então é isso. Fui!' da correcao3 (o final). Sem pausa depois de 'No ano dos 50 gols do Messi'. Sem pausa longa antes do 'Então é isso. Fui!' (regra do Garnacho). A correcao1 da parte 6 veio ~2,5 dB mais baixa: ganho_db 2. Revisão do Rafa: tiradas as pausas longas de 3:51, 6:03 e 7:43 (fica só a do 'Gol').",
  "pausa": 0.3,
  "final": 1.0,
  "segmentos": [
@@ -79,8 +79,8 @@
    "arquivo": "audio/raphinha_parte3.mp3",
    "de": 55.02,
    "ate": 87.46,
-   "pausa_depois": 1.62,
-   "nota": "No último dia de mercado … de um Campeonato Espanhol. | pausa de anúncio 1,8 s (tensão)"
+   "pausa_depois": 0.12,
+   "nota": "No último dia de mercado … de um Campeonato Espanhol. | pausa normal (o Rafa pediu para tirar a pausa longa de 3:51)"
   },
   {
    "arquivo": "audio/raphinha_parte3.mp3",
@@ -184,8 +184,8 @@
    "arquivo": "audio/raphinha_parte5.mp3",
    "de": 15.86,
    "ate": 37.56,
-   "pausa_depois": 1.82,
-   "nota": "Se ele mantiver … com um jogo a menos. | pausa de anúncio 2,0 s (tensão)"
+   "pausa_depois": 0.12,
+   "nota": "Se ele mantiver … com um jogo a menos. | pausa normal (o Rafa pediu para tirar a pausa longa de 6:03)"
   },
   {
    "arquivo": "audio/raphinha_parte5.mp3",
@@ -204,16 +204,9 @@
   {
    "arquivo": "audio/raphinha_parte6.mp3",
    "de": 0,
-   "ate": 2.5,
-   "pausa_depois": 1.82,
-   "nota": "No ano dos 50 gols do Messi… | pausa de anúncio 2,0 s (tensão)"
-  },
-  {
-   "arquivo": "audio/raphinha_parte6.mp3",
-   "de": 2.5,
    "ate": 38.66,
    "pausa_depois": 0.12,
-   "nota": "quem foi campeão espanhol foi o Real Madrid. … correndo atrás dos 50."
+   "nota": "No ano dos 50 gols do Messi, quem foi campeão … correndo atrás dos 50. | sem pausa depois de 'Messi' (o Rafa pediu)"
   },
   {
    "arquivo": "audio/raphinha_parte6_correcao2.mp3",
@@ -251,5 +244,8 @@
    "ate": null,
    "nota": "CORREÇÃO 6.3 (final): Então é isso. Fui!"
   }
- ]
+ ],
+ "velocidade": 1.16,
+ "metodo_velocidade": "atempo",
+ "nota_velocidade": "SÓ NESTE VÍDEO (teste de retenção pedido pelo Rafa), não é regra do canal. O Rafa pediu 1,2x, mas sem as pausas longas a narração tem 9:19,8 e a 1,2x ficaria com 7:46,5, abaixo do mínimo de 8 min; 1,16x dá ~8:02,6. Acelerado com atempo (ffmpeg), não com o rubberband que deixou a voz robótica."
 }

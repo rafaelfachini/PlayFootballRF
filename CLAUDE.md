@@ -86,6 +86,9 @@
 - **Não acelerar a voz com time-stretch** (rubberband/atempo): mesmo 2,5% deixou o timbre diferente, robótico e com estalos.
   Para deixar a narração mais rápida, encurtar as pausas (`pausa`/`pausa_depois` no config de `scripts/montar_edicao.py`).
 - Deixar 1 s de silêncio depois da última fala; a música termina com fade-out de 4 s.
+- **Volume da narração sem loudnorm dinâmico:** o loudnorm de uma passada sobe o volume em até +3 dB logo depois de pausas longas e vai
+  baixando em 1–2 s (o Rafa ouviu o som "diferente, voltando aos poucos ao normal" no vídeo do Raphinha). O `scripts/montar_edicao.py`
+  mede antes e aplica ganho fixo + limitador só nos picos.
 - Tratar a voz (passa-alta, de-esser, EQ de presença, compressão e limitador; **sem redução de ruído** em áudio gerado por IA) e mixar a música em
   ducking abaixo da voz; loudness final -14 LUFS.
 

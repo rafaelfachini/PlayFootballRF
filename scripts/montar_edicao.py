@@ -7,6 +7,7 @@ config.json:
   "pausa": 0.3,                      # silêncios internos maiores que isso viram 0,3 s
   "final": 1.0,                      # silêncio depois da última fala
   "velocidade": 1.025,               # opcional, NÃO USAR na voz: o time-stretch deixou a voz robótica (ver CLAUDE.md); para acelerar, encurte as pausas
+  "metodo_velocidade": "atempo",     # só com "velocidade" pedida pelo Rafa: "atempo" (WSOLA do ffmpeg) ou "rubberband" (padrão antigo)
   "segmentos": [
     {"arquivo": "audio/rafa_v2/parte_01.mp3", "de": 0, "ate": 34.04, "pausa_depois": 0.3},
     {"arquivo": "audio/correcao.mp3", "de": 0, "ate": 5.9, "ganho_db": 2.0},   # ganho_db opcional: iguala o volume de um
@@ -108,7 +109,21 @@ for k, s in enumerate(cfg["segmentos"]):
 
 y = np.concatenate(pieces)
 pcm = (np.clip(y, -1, 1) * 32767).astype(np.int16).tobytes()
-subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "s16le", "-ar", str(SR), "-ac", "1", "-i", "-",
-                "-af", (f"rubberband=tempo={cfg['velocidade']}:pitchq=quality:window=short:formant=preserved," if cfg.get("velocidade", 1.0) != 1.0 else "") + "loudnorm=I=-16:TP=-1.5:LRA=11", "-ar", str(SR), "-b:a", "192k", out], input=pcm, check=True)
+vel = cfg.get("velocidade", 1.0)
+tempo = ""
+if vel != 1.0:
+    tempo = (f"atempo={vel}," if cfg.get("metodo_velocidade") == "atempo"
+             else f"rubberband=tempo={vel}:pitchq=quality:window=short:formant=preserved,")
+# volume em duas passadas, com ganho fixo: o loudnorm dinâmico (uma passada) aumentava o volume em até +3 dB logo depois de
+# pausas longas e ia baixando em 1–2 s (o Rafa ouviu o som "diferente, voltando aos poucos ao normal" no vídeo do Raphinha).
+# 1) mede o loudness; 2) aplica um ganho único até -16 LUFS e um limitador rápido só nos picos (-1,5 dB), sem bombear nas pausas.
+inp = ["ffmpeg", "-hide_banner", "-y", "-f", "s16le", "-ar", str(SR), "-ac", "1", "-i", "-"]
+r = subprocess.run(inp + ["-af", tempo + "loudnorm=I=-16:TP=-1.5:LRA=11:print_format=json", "-f", "null", "-"],
+                   input=pcm, capture_output=True, check=True)
+txt = r.stderr.decode(); m = json.loads(txt[txt.rindex("{"): txt.rindex("}") + 1])
+ganho = -16 - float(m["input_i"])
+subprocess.run(inp + ["-af", tempo + f"volume={ganho:.2f}dB,alimiter=limit=0.84:attack=1:release=40:level=false",
+                      "-ar", str(SR), "-b:a", "192k", out], input=pcm, capture_output=True, check=True)
+print(f"volume: entrada {m['input_i']} LUFS (pico {m['input_tp']} dBTP), ganho fixo {ganho:+.2f} dB e limitador a -1,5 dB")
 json.dump(dict(duracao=round(len(y) / SR / cfg.get("velocidade", 1.0), 2), velocidade=cfg.get("velocidade", 1.0), segmentos=log), open(out + ".json", "w"), ensure_ascii=False, indent=1)
 print("duração", round(len(y) / SR / cfg.get("velocidade", 1.0), 1), "s")

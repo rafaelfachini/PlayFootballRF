@@ -3,7 +3,7 @@
 Comparação de `roteiros/roteiro_raphinha_recorde_messi.md` com a narração do ElevenLabs, transcrita com o Whisper (medium, com
 tempo por palavra). **A edição segue o áudio** (padrão do canal): cards e textos na tela usam o que foi falado.
 
-Tempos de **vídeo** = posição na narração montada (`audio/raphinha_narracao.mp3`, narração completa, 9:24,7), feita por
+Tempos de **vídeo** = posição na narração montada (`audio/raphinha_narracao.mp3`, narração completa, **8:02,8, acelerada 1,16x**), feita por
 `scripts/montar_edicao.py` com `deliverables/raphinha_narracao_config.json`. Transcrição: `transcripts/raphinha_narracao.json`.
 
 ## Áudios recebidos
@@ -30,47 +30,48 @@ Tempos de **vídeo** = posição na narração montada (`audio/raphinha_narracao
 
 ## Montagem
 
+**Velocidade 1,16x só neste vídeo** (teste de retenção do Rafa, não é regra do canal). O Rafa pediu 1,2x, mas sem as pausas longas a
+narração tem 9:19,8 e a 1,2x ficaria com 7:46,5, abaixo do mínimo de 8 min; 1,16x dá 8:02,8. Acelerada com `atempo` (ffmpeg), não com
+o rubberband que deixou a voz robótica no Garnacho. Volume com ganho fixo e limitador (o loudnorm dinâmico subia o volume em até
++3 dB depois de cada pausa longa, e era isso que deixava o som "diferente" voltando aos poucos ao normal em 7:43).
+
 | vídeo | fala | origem |
 |---|---|---|
-| 0:00,0–0:22,1 | "Cinquenta. … Chamam de impossível." | parte 1 |
-| 0:22,4–0:27,9 | "Só que, neste momento, … naquele ano." | **correção 1** |
-| 0:28,2–0:40,4 | "E não é um centroavante. … camisa 9." | parte 1 |
-| 0:40,7–0:46,9 | "O nome dele é Raphinha. … Campeonato Espanhol." | **correção 1** |
-| 0:47,2–1:05,6 | "Hoje a gente vai fazer as contas … roteiro de filme." | parte 1 |
-| 1:06,0–1:13,3 | "Pra entender o tamanho disso … no Barcelona." | parte 2 |
-| 1:13,7–1:26,2 | "O Messi tem 24 anos … tem jogo de quatro gols." | **correção 2** |
-| 1:26,3–2:23,8 | "Pra você ter uma ideia … quase nem tava mais no Barcelona." | parte 2 |
-| 2:24,2–3:15,5 | "Dois anos atrás … ficou sem centroavante." | parte 3 |
-| 3:15,6–3:19,1 | "Tentou o Julián Álvarez, e o Atlético não vendeu." | **correção 3** |
-| 3:19,4–3:51,7 | "No último dia de mercado … de um Campeonato Espanhol." | parte 3 |
-| 3:51,7–3:53,5 | **pausa de anúncio, 1,8 s** (bloco 3, antes de "E guarda o nome dele") | — |
-| 3:53,5–3:58,6 | "E guarda o nome dele … Cristiano Ronaldo." | parte 3 |
-| 3:58,9–4:19,1 | "Mas como um ponta vira … quando ninguém tá olhando." | parte 4 |
-| 4:19,4–4:37,1 | "E do lado direito tem o Lamine Yamal … tem mais." | **correção 4.1** |
-| 4:37,4–4:53,9 | "Olha o que aconteceu em La Coruña … depois de um passe do Lamine." | parte 4 |
-| 4:54,2–4:56,5 | "O chamado hat-trick perfeito." | **correção 4.2** |
-| 4:56,8–4:59,2 | "Três dias depois, Camp Nou." | **correção 4.1** |
-| 4:59,7–5:03,8 | "Barcelona contra Atlético de Madrid, os dois brigando pela liderança." | parte 4 |
-| 5:04,1–5:06,2 | "O Lamine passa por dois marcadores." | **correção 4.1** |
-| 5:06,6–5:07,7 | "O Koke derruba." | **correção 4.3** |
-| 5:08,2–5:12,8 | "Pênalti. O estádio fica em silêncio. Quem pega a bola é o capitão." | **correção 4.1** |
-| 5:12,8–5:15,2 | **pausa de anúncio, 2,0 s** (bloco 4, antes de "Gol.") | — |
-| 5:15,2–5:15,5 | "Gol." | **correção 4.4** |
-| 5:15,9–5:26,2 | "O Barcelona vence por 2 a 1 … aquela cena muda as contas." | parte 4 |
-| 5:26,2–5:34,6 | "Então vamos fazer as contas … Faltam 22 rodadas." | parte 5 |
-| 5:35,0–5:41,7 | "E aproveita pra comentar aí embaixo … esse vídeo?" | **correção 5** |
-| 5:42,0–6:03,4 | "Se ele mantiver exatamente esse ritmo … com um jogo a menos." | parte 5 |
-| 6:03,4–6:05,4 | **pausa de anúncio, 2,0 s** (bloco 5, antes de "E mesmo assim… não chegou.") | — |
-| 6:05,4–7:37,0 | "E mesmo assim… não chegou. … o número impossível tá ali." | parte 5 |
-| 7:37,3–7:41,3 | "Mas eu falei que tinha uma coincidência que parece roteiro de filme." | **correção 5** |
-| 7:41,6–7:43,7 | "No ano dos 50 gols do Messi…" | parte 6 |
-| 7:43,7–7:45,6 | **pausa de anúncio, 2,0 s** (bloco 6) | — |
-| 7:45,6–8:21,5 | "quem foi campeão espanhol foi o Real Madrid. … correndo atrás dos 50." | parte 6 |
-| 8:21,8–8:26,4 | "A diferença é que, dessa vez, quem tá na frente é o Barcelona." | **correção 6.2** |
-| 8:27,1–8:29,4 | "Seis pontos acima do Real do Mourinho." | **correção 6.1** |
-| 8:29,7–9:09,8 | "E aí a pergunta muda. … Comenta aqui: CHEGA ou PARA." | parte 6 |
-| 9:09,8–9:21,6 | "Deixa seu like … que ajuda muito." | **correção 6.1** |
-| 9:22,1–9:23,5 | "Então é isso. Fui!" (sem pausa longa antes, regra do Garnacho) | **correção 6.3** |
+| 0:00,0–0:19,1 | "Cinquenta. … Chamam de impossível." | parte 1 |
+| 0:19,3–0:24,0 | "Só que, neste momento, … naquele ano." | **correção 1** |
+| 0:24,3–0:34,9 | "E não é um centroavante. … camisa 9." | parte 1 |
+| 0:35,2–0:40,6 | "O nome dele é Raphinha. … Campeonato Espanhol." | **correção 1** |
+| 0:40,8–0:56,6 | "Hoje a gente vai fazer as contas … roteiro de filme." | parte 1 |
+| 0:56,8–1:03,2 | "Pra entender o tamanho disso … no Barcelona." | parte 2 |
+| 1:03,6–1:14,3 | "O Messi tem 24 anos … tem jogo de quatro gols." | **correção 2** |
+| 1:14,4–2:03,9 | "Pra você ter uma ideia … quase nem tava mais no Barcelona." | parte 2 |
+| 2:04,3–2:48,3 | "Dois anos atrás … ficou sem centroavante." | parte 3 |
+| 2:48,6–2:51,6 | "Tentou o Julián Álvarez, e o Atlético não vendeu." | **correção 3** |
+| 2:51,9–3:19,8 | "No último dia de mercado … de um Campeonato Espanhol." | parte 3 |
+| 3:20,1–3:24,4 | "E guarda o nome dele … Cristiano Ronaldo." | parte 3 |
+| 3:24,7–3:42,0 | "Mas como um ponta vira … quando ninguém tá olhando." | parte 4 |
+| 3:42,0–3:57,6 | "E do lado direito tem o Lamine Yamal … tem mais." | **correção 4.1** |
+| 3:57,8–4:12,1 | "Olha o que aconteceu em La Coruña … depois de um passe do Lamine." | parte 4 |
+| 4:12,4–4:14,4 | "O chamado hat-trick perfeito." | **correção 4.2** |
+| 4:14,7–4:16,6 | "Três dias depois, Camp Nou." | **correção 4.1** |
+| 4:17,0–4:20,6 | "Barcelona contra Atlético de Madrid, os dois brigando pela liderança." | parte 4 |
+| 4:20,8–4:22,7 | "O Lamine passa por dois marcadores." | **correção 4.1** |
+| 4:23,0–4:24,0 | "O Koke derruba." | **correção 4.3** |
+| 4:24,4–4:28,5 | "Pênalti. O estádio fica em silêncio. Quem pega a bola é o capitão." | **correção 4.1** |
+| 4:28,5–4:30,4 | **pausa de anúncio, 1,7 s** (bloco 4, antes de "Gol."; 2,0 s antes de acelerar) | — |
+| 4:30,4–4:30,9 | "Gol." | **correção 4.4** |
+| 4:31,0–4:39,9 | "O Barcelona vence por 2 a 1 … aquela cena muda as contas." | parte 4 |
+| 4:39,9–4:47,2 | "Então vamos fazer as contas … Faltam 22 rodadas." | parte 5 |
+| 4:47,5–4:53,3 | "E aproveita pra comentar aí embaixo … esse vídeo?" | **correção 5** |
+| 4:53,5–5:12,0 | "Se ele mantiver exatamente esse ritmo … com um jogo a menos." | parte 5 |
+| 5:12,3–6:31,2 | "E mesmo assim… não chegou. … o número impossível tá ali." | parte 5 |
+| 6:31,2–6:35,0 | "Mas eu falei que tinha uma coincidência que parece roteiro de filme." | **correção 5** |
+| 6:35,2–7:08,1 | "No ano dos 50 gols do Messi, quem foi campeão espanhol … correndo atrás dos 50." | parte 6 |
+| 7:08,4–7:12,3 | "A diferença é que, dessa vez, quem tá na frente é o Barcelona." | **correção 6.2** |
+| 7:12,9–7:15,0 | "Seis pontos acima do Real do Mourinho." | **correção 6.1** |
+| 7:15,2–7:49,8 | "E aí a pergunta muda. … Comenta aqui: CHEGA ou PARA." | parte 6 |
+| 7:49,8–8:00,0 | "Deixa seu like … que ajuda muito." | **correção 6.1** |
+| 8:00,4–8:01,6 | "Então é isso. Fui!" (sem pausa longa antes, regra do Garnacho) | **correção 6.3** |
 
 - **Parte 4 com várias correções da mesma fala:** usei sempre a versão mais recente (4.1 → 4.2 → 4.3 → 4.4). Assim, "hat-trick
   perfeito" vem da 4.2, "O Koke derruba" da 4.3 e "Gol" da 4.4; o resto das falas regravadas vem da 4.1. Se preferir outra versão de
@@ -79,7 +80,7 @@ Tempos de **vídeo** = posição na narração montada (`audio/raphinha_narracao
   CTA vêm da 6.1 (a 6.2 não regravou essas falas) e o "Então é isso. Fui!" vem da 6.3, o final.
 - Volume: as correções 1 e 6.1 vieram ~2,5 dB mais baixas e entraram com +2 dB (`ganho_db`). As outras correções já vieram no volume das partes (no bloco 4, a voz de cada trecho fica entre −18 e −15,5 dB, como nas partes).
   Conferido na narração montada: cada correção fica a no máximo 0,5 LU das frases vizinhas.
-- Pausas: as comuns ficam entre 0,1 e 0,34 s de silêncio real; as longas são só as de anúncio (bloco 3, 1,8 s; blocos 4, 5 e 6, 2,0 s). Nenhum fim de palavra cortado nas emendas.
+- Pausas: as comuns ficam entre 0,1 e 0,34 s de silêncio real; a única longa é a do "Gol" (1,7 s depois de acelerar); as de 3:51, 6:03 e 7:43 da versão anterior saíram a pedido do Rafa. Nenhum fim de palavra cortado nas emendas.
 
 ## Diferenças do roteiro (os cards seguem o áudio)
 
@@ -95,5 +96,5 @@ Tempos de **vídeo** = posição na narração montada (`audio/raphinha_narracao
   dos inimigos ficam com 3 itens: Lamine, calendário e o próprio Messi.
 - Bloco 6: "o Raphinha chega aos 50 gols" → **"chega nos 50 gols"**.
 - ⚠️ **"Seis pontos acima do Real do Mourinho"** considera vitória do Real sobre o Athletic (domingo, 6 de dezembro). Se o Real empatar
-  ("Oito pontos") ou perder ("Nove pontos"), essa fala (8:27,1–8:29,4) precisa ser regravada; a nova entra no mesmo lugar.
+  ("Oito pontos") ou perder ("Nove pontos"), essa fala (7:12,9–7:15,0) precisa ser regravada; a nova entra no mesmo lugar.
 - As reticências ("Mbappé…", "CR7…", "desse número…") ficaram com o ritmo normal (~0,3 s).
