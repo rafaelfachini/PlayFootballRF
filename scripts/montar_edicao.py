@@ -9,7 +9,8 @@ config.json:
   "velocidade": 1.025,               # opcional, NÃO USAR na voz: o time-stretch deixou a voz robótica (ver CLAUDE.md); para acelerar, encurte as pausas
   "segmentos": [
     {"arquivo": "audio/rafa_v2/parte_01.mp3", "de": 0, "ate": 34.04, "pausa_depois": 0.3},
-    ...
+    {"arquivo": "audio/correcao.mp3", "de": 0, "ate": 5.9, "ganho_db": 2.0},   # ganho_db opcional: iguala o volume de um
+    ...                                                                          # áudio de correção gerado mais baixo
   ],
   "correcoes": [                     # opcional: baixa uma faixa de frequência num trecho curto do arquivo de origem
     {"arquivo": "audio/x.mp3", "de": 87.22, "ate": 87.56, "banda": [3500, 10000], "ganho_db": -10}
@@ -97,6 +98,7 @@ for k, s in enumerate(cfg["segmentos"]):
     outp.append(seg[pos:])
     seg = np.concatenate(outp)
     fade = int(0.015 * SR); seg[:fade] *= np.linspace(0, 1, fade); seg[-fade:] *= np.linspace(1, 0, fade)
+    if s.get("ganho_db"): seg *= 10 ** (s["ganho_db"] / 20)
     pieces.append(seg)
     vel = cfg.get("velocidade", 1.0)
     gap = s.get("pausa_depois", cfg["pausa"]) if k < len(cfg["segmentos"]) - 1 else cfg["final"] * vel  # o silêncio final fica com 1 s depois de acelerar

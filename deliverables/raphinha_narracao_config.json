@@ -1,0 +1,17 @@
+{
+ "nota": "Narração do Raphinha, parte 1 (bloco 1, ElevenLabs). Duas falas trocadas pelo áudio de correção do Rafa (raphinha_parte1_correcao.mp3): 'Só que, neste momento… naquele ano.' e 'O nome dele é Raphinha… Campeonato Espanhol.'. A correção veio ~2 dB mais baixa: ganho_db 2. Pausas de 0,3 s (pausa_depois = pausa desejada - 0,18 s); sem pausa longa no bloco 1 (as pausas de anúncio do roteiro ficam nos blocos 3 a 6). Faltam os áudios das próximas partes.",
+ "pausa": 0.3,
+ "final": 1.0,
+ "segmentos": [
+  {"arquivo": "audio/raphinha_parte1.mp3", "de": 0, "ate": 22.76, "pausa_depois": 0.12,
+   "nota": "Cinquenta … Chamam de impossível."},
+  {"arquivo": "audio/raphinha_parte1_correcao.mp3", "de": 0, "ate": 5.96, "pausa_depois": 0.12, "ganho_db": 2.0,
+   "nota": "CORREÇÃO: Só que, neste momento, tem um brasileiro indo mais rápido do que o Messi foi naquele ano."},
+  {"arquivo": "audio/raphinha_parte1.mp3", "de": 28.34, "ate": 40.86, "pausa_depois": 0.12,
+   "nota": "E não é um centroavante … nunca tinha jogado de camisa 9."},
+  {"arquivo": "audio/raphinha_parte1_correcao.mp3", "de": 5.96, "ate": null, "pausa_depois": 0.12, "ganho_db": 2.0,
+   "nota": "CORREÇÃO: O nome dele é Raphinha. E ele tem 21 gols em 15 jogos no Campeonato Espanhol."},
+  {"arquivo": "audio/raphinha_parte1.mp3", "de": 47.22, "ate": null,
+   "nota": "Hoje a gente vai fazer as contas … roteiro de filme."}
+ ]
+}
