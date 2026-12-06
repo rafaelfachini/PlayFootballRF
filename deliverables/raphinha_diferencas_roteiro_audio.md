@@ -3,30 +3,48 @@
 Comparação de `roteiros/roteiro_raphinha_recorde_messi.md` com a narração do ElevenLabs, transcrita com o Whisper (medium, com
 tempo por palavra). **A edição segue o áudio** (padrão do canal): cards e textos na tela usam o que foi falado.
 
-Tempos de **vídeo** = posição na narração montada (`audio/raphinha_narracao_parte1.mp3`, 66,7 s, montada por
-`scripts/montar_edicao.py` com `deliverables/raphinha_narracao_config.json`).
+Tempos de **vídeo** = posição na narração montada (`audio/raphinha_narracao.mp3`, blocos 1 a 3, 3:59,7), feita por
+`scripts/montar_edicao.py` com `deliverables/raphinha_narracao_config.json`. Transcrição: `transcripts/raphinha_narracao.json`.
 
-## Parte 1 (bloco 1 — O NÚMERO)
+## Áudios recebidos
 
-Áudios recebidos:
-- `raphinha_parte1.mp3` (ElevenLabs, 65,7 s): bloco 1 de "Cinquenta." até "…parece roteiro de filme."
-- `raphinha_parte1_correcao.mp3` (ElevenLabs, 12,1 s): duas falas regravadas, que **substituem** as mesmas falas da parte 1.
+| arquivo | conteúdo |
+|---|---|
+| `raphinha_parte1.mp3` (65,7 s) | bloco 1, de "Cinquenta." até "…parece roteiro de filme." |
+| `raphinha_parte1_correcao.mp3` (12,1 s) | 2 falas regravadas do bloco 1 |
+| `raphinha_parte2.mp3` (79,2 s) | bloco 2, de "Pra entender o tamanho disso" até "…quase nem tava mais no Barcelona." |
+| `raphinha_parte2_correcao.mp3` (12,7 s) | 3 frases regravadas do bloco 2 |
+| `raphinha_parte3.mp3` (92,8 s) | bloco 3, de "Dois anos atrás" até "…Cristiano Ronaldo." |
+| `raphinha_parte3_correcao.mp3` (3,9 s) | 1 frase regravada do bloco 3 |
+
+## Montagem
 
 | vídeo | fala | origem |
 |---|---|---|
-| 0:00,0–0:22,1 | "Cinquenta. … Chamam de impossível." | parte 1 (0,00–22,41) |
-| 0:22,4–0:27,9 | "Só que, neste momento, tem um brasileiro indo mais rápido do que o Messi foi naquele ano." | **correção** (0,00–5,70) |
-| 0:28,2–0:40,4 | "E não é um centroavante. … nunca tinha jogado de camisa 9." | parte 1 (28,28–40,65) |
-| 0:40,7–0:46,9 | "O nome dele é Raphinha. E ele tem 21 gols em 15 jogos no Campeonato Espanhol." | **correção** (5,79–12,12) |
-| 0:47,2–0:65,6 | "Hoje a gente vai fazer as contas … parece roteiro de filme." | parte 1 (47,08–65,69) |
+| 0:00,0–0:22,1 | "Cinquenta. … Chamam de impossível." | parte 1 |
+| 0:22,4–0:27,9 | "Só que, neste momento, … naquele ano." | **correção 1** |
+| 0:28,2–0:40,4 | "E não é um centroavante. … camisa 9." | parte 1 |
+| 0:40,7–0:46,9 | "O nome dele é Raphinha. … Campeonato Espanhol." | **correção 1** |
+| 0:47,2–1:05,6 | "Hoje a gente vai fazer as contas … roteiro de filme." | parte 1 |
+| 1:06,0–1:13,3 | "Pra entender o tamanho disso … no Barcelona." | parte 2 |
+| 1:13,7–1:26,2 | "O Messi tem 24 anos … tem jogo de quatro gols." | **correção 2** |
+| 1:26,3–2:23,8 | "Pra você ter uma ideia … quase nem tava mais no Barcelona." | parte 2 |
+| 2:24,2–3:15,5 | "Dois anos atrás … ficou sem centroavante." | parte 3 |
+| 3:15,6–3:19,1 | "Tentou o Julián Álvarez, e o Atlético não vendeu." | **correção 3** |
+| 3:19,4–3:51,7 | "No último dia de mercado … de um Campeonato Espanhol." | parte 3 |
+| 3:51,7–3:53,5 | **pausa de anúncio, 1,8 s** (bloco 3, antes de "E guarda o nome dele") | — |
+| 3:53,5–3:58,6 | "E guarda o nome dele … Cristiano Ronaldo." | parte 3 |
 
-A correção veio ~2,5 dB mais baixa que a parte 1 e entrou com +2 dB (`ganho_db`), para o volume ficar igual ao das frases vizinhas
-(conferido: −17,5 e −17,4 LUFS nas correções contra −17,3 e −16,9 LUFS em volta). Pausas nas emendas: ~0,25–0,28 s de silêncio
-real, como as outras pausas do bloco. Nenhum fim de palavra cortado (o "s" de "espanhol" decai até −69 dB antes da emenda).
+- Volume: a correção 1 veio ~2,5 dB mais baixa e entrou com +2 dB (`ganho_db`). As correções 2 e 3 já vieram no volume das partes.
+  Conferido na narração montada: cada correção fica a no máximo 0,5 LU das frases vizinhas.
+- Pausas: as comuns ficam entre 0,1 e 0,34 s de silêncio real; a única longa é a do anúncio. Nenhum fim de palavra cortado nas emendas.
 
-Diferenças do roteiro:
-- **"São quatro passos: o muro, o jogador, o segredo e as contas."** (última frase do bloco 1) **não está no áudio da parte 1.**
-  Se ela vier no começo da parte 2, entra normalmente; se não vier, o card dos quatro passos sai do vídeo.
-- **"neste momento" → provavelmente "nesse momento"** na correção (o Whisper ouve "nesse"; na parte 1 ouvia "neste"). Não muda card.
-- Não há pausa longa no bloco 1 (as pausas de anúncio do roteiro ficam nos blocos 3 a 6). As reticências de "Mbappé…" e
-  "CR7…" ficaram com o ritmo normal (~0,3 s).
+## Diferenças do roteiro (os cards seguem o áudio)
+
+- **"São quatro passos: o muro, o jogador, o segredo e as contas."** (fim do bloco 1): **cortada de propósito** (o Rafa não gostou
+  e não gerou). Não entra card dos quatro passos. Os capítulos continuam com os cards "CAPÍTULO N", sem a lista dos passos.
+- Bloco 1: "neste momento" → **"nesse momento"** (correção 1, pelo Whisper).
+- Bloco 2: na correção, **"joga de falso 9, no meio de tudo" → "joga de falso 9"** (sem "no meio de tudo") e **"Tem jogo de quatro."
+  → "Tem jogo de quatro gols."**
+- Bloco 3: "A própria torcida dividia opinião" → **"dividia a opinião"**.
+- As reticências ("Mbappé…", "CR7…", "desse número…") ficaram com o ritmo normal (~0,3 s).
