@@ -1,6 +1,7 @@
 """Download the remaining free photos (Wikimedia Commons) on a home connection (Commons rate-limits the cloud).
     python3 scripts/baixar_fotos.py [lista.json] [pasta]
-lista.json (opcional, uma lista por vídeo): [["busca no Commons", quantidade, "prefixo"], ...]
+lista.json (opcional, uma lista por vídeo): [["busca no Commons", quantidade, "prefixo"(, largura_minima, retrato)], ...]
+  a busca pode ser um arquivo exato ("File:Nome.jpg"); largura_minima/retrato afrouxam o filtro (fotos antigas, pequenas e em pé)
 Writes <pasta>/<prefix>_NN.jpg (default images/) and appends author/licence to images/credits.jsonl (for the video description)."""
 import os, subprocess, sys, time
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); os.chdir(ROOT)
@@ -13,7 +14,9 @@ Q = [("Jude Bellingham Real Madrid", 1, "bellingham"), ("Florian Wirtz", 1, "wir
      ("Mercedes-Benz Stadium Atlanta", 1, "mbstadium"), ("Justizpalast München", 1, "justiz_muenchen")]
 if len(sys.argv) > 1:
     import json; Q = [tuple(x) for x in json.load(open(sys.argv[1], encoding="utf-8"))]
-for q, n, p in Q:
+for q, n, p, *extra in Q:
     if any(f.startswith(p + "_") for f in os.listdir(DIR)): print("já tem", p); continue
-    subprocess.run([sys.executable, "scripts/commons.py", DIR, q, str(n), p]); time.sleep(3)
+    r = subprocess.run([sys.executable, "scripts/commons.py", DIR, q, str(n), p] + [str(int(e)) for e in extra])
+    if not any(f.startswith(p + "_") for f in os.listdir(DIR)): print("NÃO ACHOU:", q)
+    time.sleep(3)
 print("pronto: confira se cada foto mostra a pessoa certa antes do commit")

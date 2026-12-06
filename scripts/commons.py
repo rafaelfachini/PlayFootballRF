@@ -1,5 +1,7 @@
 """Search Wikimedia Commons and download images + license metadata.
-usage: python3 commons.py <outdir> "<query>" <n> [prefix]"""
+usage: python3 commons.py <outdir> "<query>" <n> [prefix] [largura_minima] [retrato]
+<query> começando com "File:" baixa exatamente esse arquivo (sem filtro de tamanho nem de orientação).
+largura_minima (padrão 1200) e retrato ("1" aceita foto em pé) afrouxam o filtro da busca (fotos antigas são pequenas e em pé)."""
 import sys, json, os, re, urllib.request, urllib.parse
 UA = {"User-Agent": "PFRF-video-research/1.0 (educational video editing)"}
 import time
@@ -14,9 +16,15 @@ def fetch(url):
 def get(url):
     return json.loads(fetch(url))
 out, q, n = sys.argv[1], sys.argv[2], int(sys.argv[3])
-prefix = sys.argv[4] if len(sys.argv) > 4 else re.sub(r'\W+', '_', q)[:30]
+prefix = sys.argv[4] if len(sys.argv) > 4 and sys.argv[4] else re.sub(r'\W+', '_', q)[:30]
+exact = q.startswith("File:")
+minw = int(sys.argv[5]) if len(sys.argv) > 5 else 1200
+retrato = exact or (len(sys.argv) > 6 and sys.argv[6] == "1")
+if exact: minw = 0
 os.makedirs(out, exist_ok=True)
 api = "https://commons.wikimedia.org/w/api.php?" + urllib.parse.urlencode({
+    "action": "query", "format": "json", "titles": q, "prop": "imageinfo", "iiprop": "url|size|extmetadata", "iiurlwidth": 1280}) if exact else \
+    "https://commons.wikimedia.org/w/api.php?" + urllib.parse.urlencode({
     "action": "query", "format": "json", "generator": "search", "gsrsearch": f"filetype:bitmap {q}",
     "gsrnamespace": 6, "gsrlimit": n * 3, "prop": "imageinfo", "iiprop": "url|size|extmetadata", "iiurlwidth": 1280})
 pages = sorted(get(api).get("query", {}).get("pages", {}).values(), key=lambda p: p.get("index", 0))
@@ -27,7 +35,7 @@ for p in pages:
     if p["title"] in seen:  # a mesma foto já veio de outra busca
         continue
     ii = p["imageinfo"][0]
-    if ii["width"] < 1200 or ii["width"] < ii["height"]:
+    if ii["width"] < minw or (not retrato and ii["width"] < ii["height"]):
         continue
     em = ii.get("extmetadata", {})
     lic = em.get("LicenseShortName", {}).get("value", "")
