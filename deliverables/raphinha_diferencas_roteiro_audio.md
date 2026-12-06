@@ -95,6 +95,7 @@ o rubberband que deixou a voz robótica no Garnacho. Volume com ganho fixo e lim
   mas o corpo cobra.") **não está no áudio**, e "E o quarto é o próprio Messi" virou **"O terceiro é o próprio Messi"**. Os cards
   dos inimigos ficam com 3 itens: Lamine, calendário e o próprio Messi.
 - Bloco 6: "o Raphinha chega aos 50 gols" → **"chega nos 50 gols"**.
-- ⚠️ **"Seis pontos acima do Real do Mourinho"** considera vitória do Real sobre o Athletic (domingo, 6 de dezembro). Se o Real empatar
-  ("Oito pontos") ou perder ("Nove pontos"), essa fala (7:28,4–7:30,5) precisa ser regravada; a nova entra no mesmo lugar.
+- ⚠️ **O Real empatou com o Athletic (6/12): a fala "Seis pontos acima do Real do Mourinho." (7:28,4–7:30,5) vira "Oito pontos acima
+  do Real do Mourinho."** Aguardando a regravação do Rafa; a nova entra no mesmo lugar, e o card mostra 8 pontos. A fala de 4:40 ("abre 6
+  pontos na liderança") continua certa, porque fala da vantagem logo depois do 2 a 1 no Atlético (2/12).
 - As reticências ("Mbappé…", "CR7…", "desse número…") ficaram com o ritmo normal (~0,3 s).
