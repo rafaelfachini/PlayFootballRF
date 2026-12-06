@@ -33,12 +33,14 @@ def at(phrase, after=0.0, end=False):
 
 FULL, OVER = [], []
 def full(t0, t1, **p): FULL.append(dict(t0=t0, t1=t1, p=p))
-def ov(t0, t1, **p): OVER.append(dict(t0=t0, t1=t1, p=dict(p, overlay=True)))
+def ov(t0, t1, **p):
+    if p.get("type") == "A.lower": p.setdefault("y", 870)  # nome mais baixo (pedido do Rafa neste vídeo; padrão do cards.html continua 800)
+    OVER.append(dict(t0=t0, t1=t1, p=dict(p, overlay=True)))
 def chapter(t0, t1, n, name, sub, size=280): full(t0, t1, type="B.title", num=f"CAPÍTULO {n}", name=name, sub=sub, nameSize=size)
 
 
 # ---------------- ABERTURA ----------------
-ov(0.0, at("o cristiano ronaldo"), type="B.mini", head="O NÚMERO MAIS DIFÍCIL DA ESPANHA", n=50, label="GOLS")
+ov(0.0, at("o cristiano ronaldo"), type="B.mini", head="O NÚMERO MAIS DIFÍCIL DA ESPANHA:", n=50, label="GOLS")
 ov(at("o cristiano ronaldo"), at("suarez"), type="A.lower", name="CRISTIANO RONALDO", sub="48 GOLS EM 2014/15, O MELHOR ANO DELE")
 ov(at("suarez"), at("na espanha ninguem"), type="B.checklist", fill=True,
    rows=[["SUÁREZ", "NÃO PASSOU DE 40", False], ["BENZEMA", "NÃO PASSOU DE 40", False],
@@ -55,7 +57,7 @@ ov(at("21 gols em 15 jogos"), at("responder uma pergunta"), type="B.mini", head=
 ov(at("responder uma pergunta"), at("e no caminho"), type="A.frase", label="A PERGUNTA:", text="ELE PODE QUEBRAR O RECORDE DO MESSI?",
    cue={"t2": at("o rafinha pode quebrar")})
 ov(at("e no caminho"), at("pra entender o tamanho"), type="B.checklist",
-   rows=[["UM NÚMERO ESQUECIDO", "DO CR7", None], ["UMA COINCIDÊNCIA", "COM O MOURINHO", None]],
+   rows=[["UM NÚMERO ESQUECIDO", "DO CR7?", ""], ["UMA COINCIDÊNCIA", "COM O MOURINHO?", ""]],
    cue={"rowT.0": at("um numero esquecido"), "rowT.1": at("uma coincidencia com")})
 
 # ---------------- CAPÍTULO 1 — O MURO ----------------
@@ -68,20 +70,19 @@ ov(at("de falta") - .2, at("pra voce ter uma ideia"), type="B.checklist",
 ov(at("durante mais de 60"), at("ele nao quebrou"), type="A.status",
    rows=[["RECORDE POR 60 ANOS", "38 GOLS", ""], ["CRISTIANO, 2010/11", "40 GOLS", ""], ["MESSI, 2011/12", "50 GOLS", "ok"]],
    cue={"rowT.0": at("foi de 38"), "rowT.1": at("tinha chegado a 40"), "rowT.2": at("terminou com 50")})
-ov(at("uma media de"), at("ele nao quebrou") + 1.6, type="B.mini", head="EM 37 JOGOS", n="1,35", label="GOL POR PARTIDA")
+ov(at("uma media de"), at("ele nao quebrou") + 1.6, type="B.mini", head="EM 37 JOGOS:", n="1,35", label="GOL POR PARTIDA")
 ov(at("foram 73"), at("o messi comecou devagar"), type="A.status", rows=[["NA TEMPORADA", "73 GOLS", ""]], cue={"rowT.0": at("foram 73")})
-ov(at("depois de 11 rodadas"), at("guarda esse numero"), type="B.mini", head="MESSI, DEPOIS DE 11 RODADAS", n=12, label="GOLS",
+ov(at("depois de 11 rodadas"), at("guarda esse numero"), type="B.mini", head="MESSI DEPOIS DE 11 RODADAS:", n=12, label="GOLS",
    sub="O RECORDE VEIO NA RETA FINAL")
 ov(at("guarda esse numero"), at("agora o homem"), type="A.frase", label="GUARDA ESSE NÚMERO:", text="50 GOLS", cue={"t2": at("50", at("guarda esse numero"))})
 
 # ---------------- CAPÍTULO 2 — O JOGADOR QUE NINGUÉM QUERIA ----------------
 chapter(at("dois anos atras"), at("o barcelona precisava"), 2, "O JOGADOR", "QUE NINGUÉM QUERIA", 260)
-ov(at("listas de venda"), at("chegou a achar"), type="B.checklist",
-   rows=[["LISTA DE VENDA", "RAPHINHA", False], ["TORCIDA", "DIVIDIDA", False]],
-   cue={"rowT.0": at("listas de venda"), "rowT.1": at("a propria torcida")})
-ov(at("chegou a achar"), at("hansi flick"), type="A.frase", label="RAPHINHA CONTOU:", text="ACHOU QUE A HISTÓRIA NO BARÇA TINHA ACABADO")
+ov(at("listas de venda"), at("chegou a achar"), type="B.mini", lines=["LISTA DE VENDA", "TORCIDA DIVIDIDA"],
+   cue={"lineT.0": at("listas de venda"), "lineT.1": at("a propria torcida")})
+ov(at("chegou a achar"), at("hansi flick"), type="A.frase", label="RAPHINHA CONTOU:", text="“ACHEI QUE A HISTÓRIA NO BARÇA TINHA ACABADO”")
 ov(at("hansi flick"), at("ligar pro rafinha"), type="A.lower", name="HANSI FLICK", sub="TÉCNICO DO BARCELONA DESDE 2024")
-ov(at("pedir pra ele ficar"), at("o jogador da lista"), type="B.mini", head="O PEDIDO DO FLICK", big="FICA")
+ov(at("pedir pra ele ficar"), at("o jogador da lista"), type="B.mini", head="O PEDIDO DO FLICK:", big="FICA")
 ov(at("o jogador da lista"), at("naquela primeira temporada") + 1.0, type="A.status",
    rows=[["2024", "À VENDA", "x"], ["2024/25", "O MELHOR DO TIME", "ok"]],
    cue={"rowT.0": at("o jogador da lista"), "rowT.1": at("virou o melhor")})
@@ -98,15 +99,15 @@ ov(at("o rafinha foi para o meio"), at("parecia"), type="B.checklist",
 ov(at("o primeiro capitao"), at("parecia") + 1.4, type="B.mini", head="O PRIMEIRO CAPITÃO", big="BRASILEIRO", label="DA HISTÓRIA DO BARÇA")
 ov(at("ate o diretor"), at("porque o dado") + 1.0, type="A.frase", label="DECO, DIRETOR ESPORTIVO DO BARÇA:", text="“NEM NÓS ESPERÁVAMOS ESSE NÍVEL”",
    cue={"t2": at("nem eles esperavam")})
-ov(at("neste seculo"), at("e guarda o nome"), type="B.mini", head="NESTE SÉCULO, MAIS DE 19 GOLS", n=1, label="JOGADOR",
+ov(at("neste seculo"), at("e guarda o nome"), type="B.mini", head="MAIS DE 19 GOLS NESTE SÉCULO:", n=1, label="JOGADOR",
    sub="NOS 15 PRIMEIROS JOGOS DO ESPANHOL")
 ov(at("porque ele e a chave"), at("mas como um ponta"), type="A.lower", name="CRISTIANO RONALDO", sub="A CHAVE DAS CONTAS")
 
 # ---------------- CAPÍTULO 3 — O SEGREDO ----------------
 chapter(at("mas como um ponta"), at("o segredo e que"), 3, "O SEGREDO", "O 9 QUE NÃO JOGA COMO 9")
-ov(at("ele comeca longe"), at("e do lado direito"), type="B.checklist",
-   rows=[["COMEÇA", "LONGE", True], ["PRESSIONA", "E CORRE", True], ["APARECE", "NA ÁREA", True]],
-   cue={"rowT.0": at("ele comeca longe"), "rowT.1": at("pressiona"), "rowT.2": at("e aparece na area")})
+ov(at("ele comeca longe"), at("e do lado direito"), type="A.frase", label="COMO ELE JOGA:",
+   parts=["COMEÇA LONGE,", "PRESSIONA", "E APARECE NA ÁREA"], text="COMEÇA LONGE, PRESSIONA E APARECE NA ÁREA",
+   cue={"t2": at("ele comeca longe"), "partT.0": at("ele comeca longe"), "partT.1": at("pressiona"), "partT.2": at("e aparece na area")})
 ov(at("e do lado direito"), at("segundo um levantamento"), type="A.lower", name="LAMINE YAMAL", sub="PUXA DOIS, TRÊS MARCADORES")
 ov(at("56 participacoes"), at("olha o que aconteceu"), type="B.mini", head="RAPHINHA + LAMINE", n=56, label="PARTICIPAÇÕES EM GOL",
    sub="NENHUMA DUPLA DAS 5 GRANDES LIGAS TEM MAIS")
@@ -132,26 +133,24 @@ ov(at("entao vamos fazer") + 4.0, at("e aproveita"), type="A.status",
    cue={"rowT.0": at("entao vamos fazer") + 4.0, "rowT.1": at("entao vamos fazer") + 4.3, "rowT.2": at("faltam 22")})
 ov(at("e aproveita"), at("se ele mantiver"), type="A.frase", label="COMENTA AÍ:", text="QUANTOS GOLS O RAPHINHA TEM AGORA?",
    cue={"t2": at("quantos gols")})
-ov(at("termina o campeonato"), at("e e aqui que"), type="B.mini", head="NO MESMO RITMO, TERMINA COM", n=50, label="GOLS",
+ov(at("termina o campeonato"), at("e e aqui que"), type="B.mini", head="SE MANTIVER O RITMO:", n=50, label="GOLS",
    sub="IGUALA O MESSI, MAS NÃO PASSA")
 full(at("na temporada em que fez"), at("ou seja ta na frente"), type="A.vs", title="DEPOIS DE 15 JOGOS",
      ltop="CRISTIANO 2014/15", lbig="25 GOLS", lsub="TERMINOU COM 48", rtop="RAPHINHA HOJE", rbig="21 GOLS", rsub="EM 16 JOGOS DO BARÇA",
      stamp="NÃO CHEGOU", stampSide="l", stampMark="x", cue={"tR": at("4 a mais"), "tStamp": at("nao chegou")})
 ov(at("para igualar o recorde"), at("isso da"), type="B.checklist",
-   rows=[["PARA IGUALAR", "29 GOLS", None], ["PARA PASSAR", "30 GOLS", None]],
+   rows=[["PARA IGUALAR", "29 GOLS", ""], ["PARA PASSAR", "30 GOLS", ""]],
    cue={"rowT.0": at("precisa de 29"), "rowT.1": at("precisa de 30")})
 full(at("isso da"), at("traduzindo"), type="A.vs", title="GOLS POR PARTIDA", ltop="O RAPHINHA PRECISA", lbig="1,36",
      lsub="NOS 22 JOGOS QUE FALTAM", rtop="MESSI EM 2011/12", rbig="1,35", rsub="A MÉDIA DO RECORDE", stamp="",
      cue={"tR": at("praticamente a media")})
 ov(at("traduzindo"), at("e ele tem tres"), type="A.frase", label="TRADUZINDO:", text="VAI TER QUE SER O MESSI",
    cue={"t2": at("vai ter que jogar")})
-ov(at("o primeiro e o lamine"), at("agora o rafinha vai"), type="B.mini", head="INIMIGO Nº 1", big="SEM LAMINE",
-   label="ELE SÓ VOLTA EM JANEIRO")
-ov(at("o segundo e o calendario"), at("o flick vai precisar"), type="B.mini", head="INIMIGO Nº 2", big="CALENDÁRIO",
+ov(at("o primeiro e o lamine"), at("agora o rafinha vai"), type="B.mini", head="INIMIGO Nº 1:", big="SEM LAMINE")
+ov(at("o segundo e o calendario"), at("o flick vai precisar"), type="B.mini", head="INIMIGO Nº 2:", big="CALENDÁRIO",
    label="CHAMPIONS • COPA DO REI • SUPERCOPA")
 ov(at("e agora tem o gabriel"), at("cada jogo fora") + .5, type="A.lower", name="GABRIEL JESUS", sub="A OPÇÃO NO BANCO")
-ov(at("o terceiro e o proprio"), at("entao e impossivel"), type="B.mini", head="INIMIGO Nº 3", big="O PRÓPRIO MESSI",
-   label="ACELEROU NA RETA FINAL")
+ov(at("o terceiro e o proprio"), at("entao e impossivel"), type="B.mini", head="INIMIGO Nº 3:", big="O PRÓPRIO MESSI")
 ov(at("entao e impossivel"), at("pela primeira vez"), type="A.frase", label="ENTÃO É IMPOSSÍVEL?", text="NÃO.",
    cue={"t2": at("nao", at("entao e impossivel"))})
 ov(at("pela primeira vez"), at("o rafinha ja fez"), type="B.mini", head="PELA PRIMEIRA VEZ EM 14 ANOS", big="AS CONTAS", label="FECHAM")
@@ -175,9 +174,9 @@ ov(at("tem quem diga que recorde"), at("e tem quem diga que 45"), type="A.frase"
 full(at("e tem quem diga que 45"), at("talvez o rafinha pare"), type="B.vs", title="O QUE VALE MAIS?", l="COM TÍTULO", r="SEM NADA",
      ln=45, rn=50, ls="GOLS", rs="GOLS",
      banner="FOI O QUE FALTOU PRO MESSI", cue={"tBanner": at("porque foi exatamente")})
-ov(at("talvez o rafinha pare"), at("mas se esses gols"), type="B.checklist",
-   rows=[["45 GOLS", "TALVEZ", None], ["48 GOLS", "IGUAL AO CRISTIANO", None]],
-   cue={"rowT.0": at("pare nos 45"), "rowT.1": at("talvez nos 48")})
+ov(at("talvez o rafinha pare"), at("mas se esses gols"), type="B.mini", head="TALVEZ PARE EM:", lines=["45 GOLS", "48 GOLS"],
+   sub="48 = IGUAL AO CRISTIANO",
+   cue={"lineT.0": at("pare nos 45"), "lineT.1": at("talvez nos 48"), "subT": at("igual ao cristiano")})
 
 # ---------------- A FRASE QUE RESUME O CASO E O FIM ----------------
 full(at("mas se esses gols"), at("e pra voce"), type="A.sentence", title="A FRASE QUE RESUME O CASO", box=1, split=2,
