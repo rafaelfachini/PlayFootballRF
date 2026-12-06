@@ -44,7 +44,8 @@ for p in pages:
     url = ii["url"] if ii["width"] <= 4200 else ii.get("thumburl", ii["url"])
     ext = os.path.splitext(urllib.parse.urlparse(url).path)[1].lower() or ".jpg"
     fn = f"{prefix}_{got+1:02d}{ext}"
-    open(os.path.join(out, fn), "wb").write(fetch(url))
+    data = fetch(url)  # baixa antes de abrir o arquivo: se cair no meio, não fica arquivo vazio
+    open(os.path.join(out, fn), "wb").write(data)
     artist = re.sub("<[^>]+>", "", em.get("Artist", {}).get("value", "")).strip()
     with open(meta_path, "a") as f:
         f.write(json.dumps({"file": fn, "title": p["title"], "license": lic, "artist": artist,
