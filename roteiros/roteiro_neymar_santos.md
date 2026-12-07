@@ -8,9 +8,13 @@
 
 **BLOCO 1 — "TU TEM QUE RENOVAR MEU CONTRATO, HEIN, CEO?"**
 
-Abu Dhabi. O Neymar tá de férias, filmando o pai numa loja. O pai paga a conta no caixa, e o Neymar provoca: tá cheio de dinheiro, né? O Santos tu não quer comprar, né? Mas aqui tu quer.
+Abu Dhabi. O Neymar tá de férias, filmando o pai numa loja. O pai paga a conta no caixa, e o Neymar provoca.
 
-E termina com uma cobrança: tu tem que renovar meu contrato, hein, CEO?
+> 🎬 **VÍDEO DO NEYMAR 1 (áudio original, não é narrado):** stories de Abu Dhabi, o Neymar falando: "Tá cheio de dinheiro, né, Neyfera? O Santos tu não quer comprar, né? Mas aqui tu quer, né?" Entra logo depois de "e o Neymar provoca", com legenda.
+
+E termina com uma cobrança.
+
+> 🎬 **VÍDEO DO NEYMAR 2 (áudio original, não é narrado):** mesmo stories: "Tu tem que renovar meu contrato, hein, CEO?" Entra logo depois de "E termina com uma cobrança", com legenda.
 
 É brincadeira de pai e filho. Só que o pai do Neymar é, de verdade, o CEO do Santos.
 
@@ -165,7 +169,7 @@ Deixa seu like, se inscreve no canal e ative o sininho pra não perder os próxi
 
 | Padrão dos virais | Onde aparece no roteiro |
 |---|---|
-| Abrir numa cena concreta que já mostra a contradição (o telão do Neto, o iate de 46 m) | Bloco 1: o vídeo de Abu Dhabi, com o filho cobrando a renovação do pai, que é o CEO |
+| Abrir numa cena concreta que já mostra a contradição (o telão do Neto, o iate de 46 m) | Bloco 1: o vídeo de Abu Dhabi, com o próprio Neymar falando (áudio original) e cobrando a renovação do pai, que é o CEO |
 | Promessa de um caminho com fim claro ("um dia a bordo", "de menos a mais ridículo") | "Peça por peça, da mais inocente até a mais perigosa": seis peças numeradas |
 | Laço aberto pago mais tarde ("já já eu chego lá") | O gigante que caiu (pago no bloco 6) e a peça mais perigosa (paga no bloco 8) |
 | "E ainda não chegamos à mais cara" | "Agora vem a peça que mudou o tamanho de tudo", "E ainda falta a peça mais perigosa" |
