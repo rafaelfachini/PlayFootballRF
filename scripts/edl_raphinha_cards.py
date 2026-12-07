@@ -34,7 +34,8 @@ def at(phrase, after=0.0, end=False):
 FULL, OVER = [], []
 def full(t0, t1, **p): FULL.append(dict(t0=t0, t1=t1, p=p))
 def ov(t0, t1, **p):
-    if p.get("type") == "A.lower": p.setdefault("y", 870)  # nome mais baixo (pedido do Rafa neste vídeo; padrão do cards.html continua 800)
+    if p.get("type") == "A.lower": p.setdefault("y", 870)
+    if p.get("type") == "B.mini" and p.get("sub"): p.setdefault("subCenter", True)  # faixa branca centralizada no quadro (pedido do Rafa na revisão)  # nome mais baixo (pedido do Rafa neste vídeo; padrão do cards.html continua 800)
     OVER.append(dict(t0=t0, t1=t1, p=dict(p, overlay=True)))
 def chapter(t0, t1, n, name, sub, size=280): full(t0, t1, type="B.title", num=f"CAPÍTULO {n}", name=name, sub=sub, nameSize=size)
 
@@ -80,7 +81,7 @@ ov(at("guarda esse numero"), at("agora o homem"), type="A.frase", label="GUARDA 
 chapter(at("dois anos atras"), at("o barcelona precisava"), 2, "O JOGADOR", "QUE NINGUÉM QUERIA", 260)
 ov(at("listas de venda"), at("chegou a achar"), type="B.checklist",
    rows=[["LISTA DE VENDA", "", False], ["TORCIDA DIVIDIDA", "", False]],
-   cue={"rowT.0": at("listas de venda"), "rowT.1": at("a propria torcida")})
+   cue={"rowT.0": at("listas de venda"), "rowT.1": at("torcida", 138)})
 ov(at("chegou a achar"), at("hansi flick"), type="A.frase", label="RAPHINHA CONTOU:", text="“ACHEI QUE A HISTÓRIA NO BARÇA TINHA ACABADO”")
 ov(at("ate que chegou"), at("ligar pro rafinha"), type="A.lower", name="HANSI FLICK", sub="TÉCNICO DO BARCELONA DESDE 2024")
 ov(at("pedir pra ele ficar"), at("o jogador da lista"), type="B.mini", head="O PEDIDO DO FLICK:", big="FICA")
@@ -94,7 +95,7 @@ ov(at("o lewandowski e o ferran"), at("tentou o julian"), type="B.checklist", fi
    cue={"rowT.0": at("o lewandowski e o ferran"), "rowT.1": at("ferran torres")})
 ov(at("tentou o julian"), at("no ultimo dia"), type="A.lower", name="JULIÁN ÁLVAREZ", sub="O ATLÉTICO NÃO VENDEU")
 ov(at("no ultimo dia"), at("mas o flick ja"), type="A.lower", name="GABRIEL JESUS", sub="CONTRATADO NO ÚLTIMO DIA DE MERCADO")
-ov(at("o rafinha foi para o meio"), at("parecia"), type="B.checklist",
+ov(at("o rafinha foi para o meio"), at("o primeiro capitao"), type="B.checklist",
    rows=[["POSIÇÃO", "CAMISA 9", True], ["BRAÇADEIRA", "CAPITÃO", True]],
    cue={"rowT.0": at("o rafinha foi para o meio"), "rowT.1": at("ganhou a bracadeira")})
 ov(at("o primeiro capitao"), at("parecia") + 1.4, type="B.mini", head="O PRIMEIRO CAPITÃO", big="BRASILEIRO", label="DA HISTÓRIA DO BARÇA")
@@ -102,10 +103,10 @@ ov(at("ate o diretor"), at("porque o dado") + 1.0, type="A.frase", label="DECO, 
    cue={"t2": at("nem eles esperavam")})
 ov(at("neste seculo"), at("e guarda o nome"), type="B.mini", head="MAIS DE 19 GOLS NESTE SÉCULO:", n=1, label="JOGADOR",
    sub="NOS 15 PRIMEIROS JOGOS DO ESPANHOL")
-ov(at("porque ele e a chave"), at("mas como um ponta"), type="A.lower", name="CRISTIANO RONALDO", sub="A CHAVE DAS CONTAS")
+ov(at("cristiano ronaldo", 210), at("mas como um ponta") + 1.5, type="A.lower", name="CRISTIANO RONALDO", sub="A CHAVE DAS CONTAS")
 
 # ---------------- CAPÍTULO 3 — O SEGREDO ----------------
-chapter(at("mas como um ponta"), at("o segredo e que"), 3, "O SEGREDO", "O 9 QUE NÃO JOGA COMO 9")
+chapter(at("mas como um ponta") + 1.5, at("o segredo e que"), 3, "O SEGREDO", "O 9 QUE NÃO JOGA COMO 9")
 ov(at("ele comeca longe"), at("e do lado direito"), type="A.frase", label="COMO ELE JOGA:",
    parts=["COMEÇA LONGE,", "PRESSIONA", "E APARECE NA ÁREA"], text="COMEÇA LONGE, PRESSIONA E APARECE NA ÁREA",
    cue={"t2": at("ele comeca longe"), "partT.0": at("ele comeca longe"), "partT.1": at("pressiona"), "partT.2": at("e aparece na area")})
@@ -120,18 +121,17 @@ ov(at("um de cabeca"), at("o chamado hat"), type="A.status",
 ov(at("o chamado hat"), at("camp nou") + 1.0, type="B.mini", head="O CHAMADO", big="HAT-TRICK", label="PERFEITO")
 ov(at("barcelona contra atletico"), at("o lamine passa"), type="B.scores", title="CAMPEONATO ESPANHOL • 02/12/2026",
    rows=[["BARCELONA", "", "", "ATLÉTICO"]], rowT=[.1])
-ov(at("o lamine passa"), at("penalti", 273), type="A.lower", name="KOKE", sub="CAPITÃO DO ATLÉTICO")
-ov(at("o barcelona vence por"), at("so que no segundo"), type="B.scores", title="CAMPEONATO ESPANHOL • 02/12/2026",
+ov(at("o barcelona vence por"), at("abre 6 pontos"), type="B.scores", title="CAMPEONATO ESPANHOL • 02/12/2026",
    rows=[["BARCELONA", 2, 1, "ATLÉTICO"]], rowT=[.1])
 ov(at("abre 6 pontos"), at("so que no segundo") + 1.6, type="B.mini", head="NA LIDERANÇA", big="+6 PONTOS", label="DE VANTAGEM")
 ov(at("o lamine sai mancando"), at("entao vamos fazer"), type="A.status", rows=[["LAMINE YAMAL", "LESÃO NA COXA", "x"]],
    cue={"rowT.0": at("o lamine sai mancando")})
 
 # ---------------- CAPÍTULO 4 — AS CONTAS ----------------
-chapter(at("entao vamos fazer"), at("entao vamos fazer") + 4.0, 4, "AS CONTAS", "RODADA POR RODADA")
-ov(at("entao vamos fazer") + 4.0, at("e aproveita"), type="A.status",
+chapter(at("entao vamos fazer"), at("21", 292), 4, "AS CONTAS", "RODADA POR RODADA")
+ov(at("21", 292), at("e aproveita"), type="A.status",
    rows=[["GOLS", "21", ""], ["JOGOS DO BARÇA", "16", ""], ["FALTAM", "22 RODADAS", ""]],
-   cue={"rowT.0": at("entao vamos fazer") + 4.0, "rowT.1": at("entao vamos fazer") + 4.3, "rowT.2": at("faltam 22")})
+   cue={"rowT.0": at("21", 292), "rowT.1": at("16 jogos", 293), "rowT.2": at("faltam 22")})
 ov(at("e aproveita"), at("se ele mantiver"), type="A.frase", label="COMENTA AÍ:", text="QUANTOS GOLS O RAPHINHA TEM AGORA?",
    cue={"t2": at("quantos gols")})
 ov(at("termina o campeonato"), at("e e aqui que"), type="B.mini", head="SE MANTIVER O RITMO:", n=50, label="GOLS",

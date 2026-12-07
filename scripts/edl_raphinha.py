@@ -38,6 +38,14 @@ PLAYER = ("Raphinha", "raphinha/raphinha")
 # única pausa longa da narração: antes do "Gol." do pênalti contra o Atlético (batida grave, a imagem segue em câmera lenta)
 PAUSES = [at("e o capitao", end=True)]
 GRADE = []
+# trilha (scripts/trilha_musica.py): as três faixas que o Rafa mandou, na sequência, trocando na abertura dos capítulos;
+# a Like That (182 s) não cobre os caps. 3 e 4 inteiros: no "Então é impossível? Não." volta a primeira de onde parou
+# (as três somam 7:32 e o vídeo tem 8:20). fim_util = antes do fade/silêncio final do arquivo
+MUSICA = dict(faixas={"beat": ("audio/musica/beat_your_competition.mp3", 170.5),
+                      "duty": ("audio/musica/duty_calls.mp3", 99.0),
+                      "like": ("audio/musica/like_that.mp3", 182.0)},
+              partes=[(0, "beat"), (at("dois anos atras"), "duty"), (at("mas como um ponta") + 1.5, "like"),
+                      (at("nao", 388.5), "beat")])
 
 # recortes contra logo/placar/texto (x0, y0, x1, y1; mesma proporção nos dois eixos = sem distorção)
 _TR, _TL, _BR, _BL = (0, .12, .88, 1), (.12, .12, 1, 1), (0, 0, .88, .88), (.12, 0, 1, .88)
@@ -49,19 +57,19 @@ WATERMARK_CROP = {
     "22_1": _BL, "23_1a": (.06, .06, .94, .94), "23_1b": (.06, .06, .94, .94), "24_1": _TV, "25_1": _TL, "26_1": _TV,
     "29_1": _TV, "30_1": _BR, "31_1": (.17, .18, .86, .87), "33_1": _TV, "33_3": (.17, .18, .93, .94), "34_1": (.15, .17, .85, .87), "35_1a": _TL, "35_1b": _TL, "36_1": _TL,
     "37_1": _TR, "37_2": _TR, "39_1": (.15, 0, .85, .7), "40_1": _TR, "42_1": _TOP, "43_1": _TR, "44_1": _TR, "46_1": _TR,
-    "51_1": _TL, "52_1a": _TR, "53_1": _TR, "54_1": _TR, "55_1": _TR, "56_1a": _C2, "56_1e": _C2, "57_1": _TL, "58_1": _TL,
+    "52_1a": _TR, "53_1": _TR, "54_1": _TR, "55_1": _TR, "56_1a": _C2, "56_1e": _C2, "57_1": _TL, "58_1": _TL,
     "59_1": _TL, "60_1": _TR, "61_1": _TL, "62_1": (0, .13, 1, .94),  # 62_1: logos da TV no alto (já sem as tarjas pretas do cropdetect)
     "63_1a": _TR}
 # trechos proibidos (vinhetas, botões de inscrever, tarjas de nome, placares grandes, telas pretas)
 EXCLUDE = {
     "62_1": [(63.0, 63.58), (65.47, 67.05)],   # CAMPEONES limpo só em 63,6-65,45 (antes: corte; depois: fusão)
     "01_1a": [(0, 8.6)], "01_1b": [(72.5, 90), (94.5, 98.5)], "02_1a": [(0, 8.6), (10, 12.2), (33.5, 36), (96, 999)],
-    "03_1": [(0, 7.2), (106, 122), (127, 999)], "04_1": [(0, 17.2), (57.5, 62.5), (139.5, 999)], "05_1a": [(0, 16.2), (21, 24)],
+    "03_1": [(0, 7.2), (106, 121.45), (127, 999)], "04_1": [(0, 17.2), (57.5, 62.5), (139.5, 999)], "05_1a": [(0, 16.2), (21, 24)],
     "05_1b": [(36.5, 43.5), (59.5, 999)], "06_1a": [(0, 16.2)], "11_1": [(17, 25), (203, 999)], "12_1a": [(6.5, 13.5)],
     "12_1b": [(141, 999)], "20_1b": [(117, 999)], "23_1a": [(13, 20)], "24_1": [(0, 4.2), (128, 129.85), (131.85, 137.7), (187, 999)],
     "25_1": [(2.4, 4.2), (16.4, 18.6)], "26_1": [(0, 4.2), (116, 120.5), (184, 999)], "28_1": [(89, 93.5)],
     "29_1": [(0, 4.2), (184, 999)], "33_1": [(18, 20.6)], "33_3": [(6, 8.6)], "34_1": [(10.5, 99)],
-    "35_1a": [(0, 7.8)], "39_1": [(0, 3.2)], "40_1": [(26.5, 30)], "43_1": [(0, 15.5), (150, 999)], "47_1a": [(0, 9.4)],
+    "35_1a": [(0, 7.8)], "39_1": [(0, 3.2)], "40_1": [(26.5, 30)], "43_1": [(0, 15.5), (150, 999)], "47_1a": [(0, 8.7)],
     "50_1": [(0, 2.6), (12, 15), (21.84, 99)], "51_1": [(0, 1.3), (56.3, 999)], "52_1a": [(0, 16.2), (20, 24.3), (52, 54.2)],
     "54_1": [(0, 5.3)], "55_1": [(0, 4.5), (6, 17.5), (102, 999)], "57_1": [(0, 9.2)], "58_1": [(3, 6), (22.3, 27.45), (30.2, 32.75), (35.8, 36.6)], "59_1": [(16.5, 18.3)],
     # cortes que a detecção não pega (conferidos quadro a quadro) e trechos sem o jogador
@@ -85,7 +93,7 @@ INTERVIEW = set()
 SUPPORT = {"66_1", "67_1", "68_1"}
 SUPPORT_LONG_OK = set()
 NOT_PLAYER = {"35_1a", "35_1b", "36_1", "37_1", "37_2", "39_1", "40_1", "41_1", "41_2", "42_1", "43_1", "44_1", "46_1", "47_1a",
-              "47_1b", "48_1a", "50_1", "51_1", "52_1a", "53_1", "54_1", "55_1", "56_1a", "56_1e", "57_1", "58_1", "59_1", "60_1",
+              "47_1b", "48_1a", "50_1", "51_1", "52_1a", "52_1b", "53_1", "54_1", "55_1", "56_1a", "56_1e", "57_1", "58_1", "59_1", "60_1",
               "61_1", "62_1", "63_1a"}
 
 
@@ -108,13 +116,13 @@ for c in _cards.FULL: sh(c["t0"], card(**c["p"]))
 # janelas escolhidas dentro dos trechos sem corte (detecção de cena em build/scenes_cache.json + conferência quadro a quadro)
 sh(0.0, clip("03_1", 8.6))                                                   # já começa com ele em campo: ajoelhado, sorrindo, braçadeira
 sh(at("esse e o numero"), clip("02_1a", 47.2, .95))                         # comemorando com o Cubarsí
-sh(at("o cristiano ronaldo"), clip("47_1a", 9.45, .75, interp=True))         # Cristiano em close (2014/15, Fly Emirates)
+sh(at("o cristiano ronaldo"), clip("47_1a", 8.75))                             # Cristiano em close (2014/15, Fly Emirates), velocidade normal
 sh(at("chegou a 48"), clip("47_1b", 50.59))                                  # Cristiano (2014/15, Fly Emirates)
-sh(at("suarez"), split(("50_1", 19.46, at("suarez"), dict(slow=.47, interp=True)), ("51_1", 1.6, at("benzema")),
-                       ("41_1", 4.8, at("lewandowski")), ("52_1a", 24.5, at("mbappe"))))   # um painel por nome, entrando com a fala
+sh(at("suarez"), split(("50_1", 19.44, at("suarez"), dict(slow=.33, interp=True, cx=.6)), ("51_1", 1.6, at("benzema"), dict(cx=.55)),
+                       ("41_1", 4.8, at("lewandowski")), ("52_1b", 3.48, at("mbappe"), dict(cx=.55, slow=.96))))   # um painel por nome, entrando com a fala
 sh(at("na espanha ninguem"), clip("01_1a", 40.2))                            # close olhando para cima
 sh(at("recorde", 17), clip("05_1a", 89.6))                                   # close sério, camisa escura
-sh(at("so que nesse momento"), clip("02_1a", 21.8))                          # conduzindo a bola
+sh(at("so que nesse momento"), clip("02_1a", 22.12))                          # conduzindo a bola
 sh(at("rapido", 22), clip("57_1", 11.0))                                     # Messi em 2012 (close)
 sh(at("e nao e um centroavante"), clip("01_1a", 59.57, .83))                  # close sério, camisa preta
 sh(at("daqui a poucos dias"), clip("02_1b", 48.08, .7, interp=True))         # apontando, sorrindo
@@ -133,8 +141,8 @@ sh(at("o messi tem 24"), clip("58_1", 10.97, .97))                            # 
 sh(at("faz gol de falta"), clip("56_1a", 3.2))                               # gols do Messi em 2011/12 (🔴)
 sh(at("de penalti"), clip("58_1", 14.5))                                     # Messi driblando o goleiro
 sh(at("tem jogo de 3"), clip("57_1", 17.95))                                 # Messi passando pela defesa (Zaragoza)
-sh(at("pra voce ter uma ideia"), img("raphinha/zarra_01.jpg", .5, .42, 1.06, 1.18))   # Zarra, o dono dos 38 gols (1950/51)
-sh(at("o recorde do campeonato"), img("raphinha/hugo_sanchez1988_01.jpg", .45, .4, 1.04, 1.16))   # Hugo Sánchez, 38 em 1989/90
+sh(at("pra voce ter uma ideia"), img("raphinha/zarra_01.jpg", .45, .19, 1.06, 1.18))   # Zarra, o dono dos 38 gols (1950/51)
+sh(at("o recorde do campeonato"), img("raphinha/hugo_sanchez1988_01.jpg", .52, .46, 1.04, 1.16))   # Hugo Sánchez, 38 em 1989/90
 sh(at("um ano antes"), clip("47_1a", 45.9))                                  # Cristiano comemorando (2010/11)
 sh(at("e todo mundo achou"), clip("47_1b", 34.4))                            # Cristiano em campo (bwin)
 sh(at("o messi terminou"), clip("59_1", 49.8))                               # Messi abraça o Guardiola depois do 50º gol (🔴)
@@ -150,7 +158,7 @@ sh(115.9, clip("58_1", 17.35))                                               # M
 sh(at("guarda esse numero") - .1, clip("57_1", 29.42, .97))                        # Messi sorrindo, apontando
 sh(at("e guarda o jeito"), clip("02_1b", 13.2, .94))                              # Raphinha em close com a braçadeira
 sh(at("agora o homem"), clip("05_1a", 47.5))                                 # Raphinha driblando o goleiro
-sh(at("quase nem tava"), clip("16_1", 11.0))                                 # era Xavi, sério (🔴)
+sh(at("quase nem tava"), clip("16_1", 11.0, crop=(.15, 0, .72, .57)))                                 # era Xavi, sério (🔴)
 
 # ---------------- CAPÍTULO 2 — O JOGADOR QUE NINGUÉM QUERIA ----------------
 sh(at("o barcelona precisava"), clip("01_1b", 13.0))                          # ajoelhado, com a braçadeira
@@ -180,6 +188,7 @@ sh(at("neste seculo"), clip("31_1", 36.2))                                   # R
 sh(at("mais de 19"), clip("33_3", 19.79))                                    # close comemorando (🔴)
 sh(at("de um campeonato espanhol"), clip("01_1b", 69.47))                    # close com fundo amarelo
 sh(at("porque ele e a chave"), clip("47_1b", 20.1))                          # Cristiano sorrindo com o troféu
+sh(at("cristiano ronaldo", 210), clip("47_1b", 23.7))                       # Cristiano (bwin), no nome dele
 
 # ---------------- CAPÍTULO 3 — O SEGREDO ----------------
 sh(at("o segredo e que"), clip("23_1a", 92.2))                               # drible, câmera nele
@@ -201,7 +210,7 @@ sh(at("lamine", 260), clip("24_1", 181.0, .78))                                 
 sh(at("tres dias depois"), clip("67_1", 1.0))                                # o Camp Nou (torcedor, apoio)
 sh(at("contra atletico"), clip("05_1a", 44.17, .85))                         # com Lamine e Pedri antes do jogo
 sh(at("o lamine passa"), clip("26_1", 29.75))                                # o Lamine passa por dois e é derrubado
-sh(at("penalti", 273), clip("66_1", 30.0))                                   # o estádio (torcedor, apoio)
+sh(at("penalti", 273), clip("03_1", 121.6))                                   # close de costas, concentrado (como antes de cobrar)
 sh(at("quem pega a bola", 276), clip("26_1", 43.07))                         # a cobrança: a bola entra no "Gol."
 sh(at("gol", 279), clip("26_1", 39.0))                                       # comemorando, apontando
 sh(at("e abre 6 pontos"), clip("02_1a", 74.2))                               # comemorando, apontando
@@ -209,7 +218,7 @@ sh(at("so que no segundo"), clip("35_1b", 29.7))                             # L
 sh(at("e aquela cena"), clip("35_1b", 51.2))                                 # Lamine sentado na escada do túnel
 
 # ---------------- CAPÍTULO 4 — AS CONTAS ----------------
-sh(at("entao vamos fazer") + 4.0, clip("02_1b", 39.0))                       # aquecimento
+sh(at("21", 292), clip("02_1b", 39.0))                       # aquecimento
 sh(at("e aproveita"), clip("01_1b", 43.2))                                   # no túnel, de agasalho
 sh(at("quantos gols"), clip("02_1b", 86.58, .96))                            # deitado no gramado, rindo
 sh(at("se ele mantiver"), clip("02_1b", 43.8))                               # punho erguido
@@ -236,11 +245,11 @@ sh(at("cada jogo fora"), clip("02_1b", 50.4))                                # a
 sh(at("o terceiro e o proprio"), clip("57_1", 11.0))                         # Messi em close
 sh(at("na reta final", 380), clip("56_1e", 29.1))                            # Messi na reta final de 2011/12 (🔴)
 sh(at("o messi acelerou") , clip("58_1", 6.05, .84))                         # Messi em close
-sh(at("nao", 388.5), clip("25_1", 19.19))                                    # close olhando para cima
+sh(at("nao", 388.5), clip("06_1a", 76.0))                                     # close sério
 sh(at("pela primeira vez"), clip("20_1b", 75.9))                             # aplaudindo a torcida
 sh(at("nessa altura"), clip("03_1", 91.07, .98))                                  # comemorando
 sh(at("o rafinha ja fez"), clip("29_1", 117.75))                              # um dos gols do hat-trick em Sevilha
-sh(at("mais um ou dois"), clip("28_1", 52.3, .85))                                # o 100º gol, abraçado (torcedor)
+sh(at("mais um ou dois"), clip("28_1", 52.42, .85))                                # o 100º gol, abraçado (torcedor)
 sh(at("e o numero impossivel"), clip("02_1a", 30.15))                        # de costas, camisa 11
 
 # ---------------- CAPÍTULO 5 — O ROTEIRO ----------------
