@@ -150,7 +150,7 @@
   vizinho; os quadros das pontas encostam nos cantos do vídeo (`B.checklist` com `fill=True`).
 - **Correções depois de aprovar o ritmo:** não mudar a posição de nada. Um clipe substituído entra com exatamente a mesma duração e
   um trecho cortado é compensado pelo clipe anterior ou pelo seguinte, para que narração, imagens e cards continuem no mesmo lugar.
-- **Prévias** em baixa resolução (540p ou 720p, conforme o Rafa pedir); a versão corrigida final vai em 1080p.
+- **Prévias** e arquivos de correções em 540p (pedido do Rafa no vídeo do Raphinha); a versão corrigida final vai em 1080p.
 
 ## Regras acrescentadas na revisão do vídeo do Musiala (dezembro de 2026)
 - **Legibilidade dos cards:** toda palavra precisa ser lida de primeira no celular. Nada de LED pontilhado em painel pequeno (ver
