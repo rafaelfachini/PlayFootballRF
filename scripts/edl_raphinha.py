@@ -245,7 +245,7 @@ sh(at("cada jogo fora"), clip("02_1b", 50.4))                                # a
 sh(at("o terceiro e o proprio"), clip("57_1", 11.0))                         # Messi em close
 sh(at("na reta final", 380), clip("56_1e", 29.1))                            # Messi na reta final de 2011/12 (🔴)
 sh(at("o messi acelerou") , clip("58_1", 6.05, .84))                         # Messi em close
-sh(at("nao", 388.5), clip("06_1a", 76.0))                                     # close sério
+sh(at("nao", 388.5), clip("06_1a", 76.0, crop=(0, .17, .83, 1)))              # close sério (zoom esconde o bloco pixelado no alto à esquerda)
 sh(at("pela primeira vez"), clip("20_1b", 75.9))                             # aplaudindo a torcida
 sh(at("nessa altura"), clip("03_1", 91.07, .98))                                  # comemorando
 sh(at("o rafinha ja fez"), clip("29_1", 117.75))                              # um dos gols do hat-trick em Sevilha
