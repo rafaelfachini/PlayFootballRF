@@ -82,7 +82,7 @@ ov(at("listas de venda"), at("chegou a achar"), type="B.checklist",
    rows=[["LISTA DE VENDA", "", False], ["TORCIDA DIVIDIDA", "", False]],
    cue={"rowT.0": at("listas de venda"), "rowT.1": at("a propria torcida")})
 ov(at("chegou a achar"), at("hansi flick"), type="A.frase", label="RAPHINHA CONTOU:", text="“ACHEI QUE A HISTÓRIA NO BARÇA TINHA ACABADO”")
-ov(at("hansi flick"), at("ligar pro rafinha"), type="A.lower", name="HANSI FLICK", sub="TÉCNICO DO BARCELONA DESDE 2024")
+ov(at("ate que chegou"), at("ligar pro rafinha"), type="A.lower", name="HANSI FLICK", sub="TÉCNICO DO BARCELONA DESDE 2024")
 ov(at("pedir pra ele ficar"), at("o jogador da lista"), type="B.mini", head="O PEDIDO DO FLICK:", big="FICA")
 ov(at("o jogador da lista"), at("naquela primeira temporada") + 1.0, type="A.status",
    rows=[["2024", "À VENDA", "x"], ["2024/25", "O MELHOR DO TIME", "ok"]],
@@ -120,7 +120,7 @@ ov(at("um de cabeca"), at("o chamado hat"), type="A.status",
 ov(at("o chamado hat"), at("camp nou") + 1.0, type="B.mini", head="O CHAMADO", big="HAT-TRICK", label="PERFEITO")
 ov(at("barcelona contra atletico"), at("o lamine passa"), type="B.scores", title="CAMPEONATO ESPANHOL • 02/12/2026",
    rows=[["BARCELONA", "", "", "ATLÉTICO"]], rowT=[.1])
-ov(at("koke derruba"), at("o estadio fica") + .3, type="A.lower", name="KOKE", sub="CAPITÃO DO ATLÉTICO")
+ov(at("o lamine passa"), at("penalti", 273), type="A.lower", name="KOKE", sub="CAPITÃO DO ATLÉTICO")
 ov(at("o barcelona vence por"), at("so que no segundo"), type="B.scores", title="CAMPEONATO ESPANHOL • 02/12/2026",
    rows=[["BARCELONA", 2, 1, "ATLÉTICO"]], rowT=[.1])
 ov(at("abre 6 pontos"), at("so que no segundo") + 1.6, type="B.mini", head="NA LIDERANÇA", big="+6 PONTOS", label="DE VANTAGEM")
@@ -150,7 +150,7 @@ ov(at("traduzindo"), at("e ele tem tres"), type="A.frase", label="TRADUZINDO:", 
 ov(at("o primeiro e o lamine"), at("agora o rafinha vai"), type="B.mini", head="INIMIGO Nº 1:", big="SEM LAMINE")
 ov(at("o segundo e o calendario"), at("o flick vai precisar"), type="B.mini", head="INIMIGO Nº 2:", big="CALENDÁRIO",
    sub="CHAMPIONS • COPA DO REI • SUPERCOPA", subCenter=True)
-ov(at("e agora tem o gabriel"), at("cada jogo fora") + .5, type="A.lower", name="GABRIEL JESUS", sub="A OPÇÃO NO BANCO")
+ov(at("e agora tem o gabriel"), at("cada jogo fora"), type="A.lower", name="GABRIEL JESUS", sub="A OPÇÃO NO BANCO")
 ov(at("o terceiro e o proprio"), at("entao e impossivel"), type="B.mini", head="INIMIGO Nº 3:", big="O PRÓPRIO MESSI")
 ov(at("entao e impossivel"), at("pela primeira vez"), type="A.frase", label="ENTÃO É IMPOSSÍVEL?", text="NÃO.",
    cue={"t2": at("nao", at("entao e impossivel"))})
