@@ -18,7 +18,7 @@ E isso é só uma peça. A empresa da família emprestou dinheiro pro clube. Os 
 
 O título desse vídeo parece exagero. Mas, na noite em que esse plano deu certo, um gigante do futebol brasileiro caiu pra Série B. Já já eu chego lá.
 
-Hoje a gente vai montar esse plano peça por peça, da mais inocente até a mais perigosa. E a última peça pode ser decidida numa urna, daqui a poucos dias.
+Hoje a gente vai montar esse plano peça por peça, da mais inocente até a mais perigosa. E a última peça pode ser decidida numa urna.
 
 Tudo que você vai ouvir aqui tem fonte. O que não deu pra confirmar ficou de fora.
 
