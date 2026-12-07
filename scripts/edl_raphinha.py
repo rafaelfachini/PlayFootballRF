@@ -50,9 +50,11 @@ WATERMARK_CROP = {
     "29_1": _TV, "30_1": _BR, "31_1": (.17, .18, .86, .87), "33_1": _TV, "33_3": (.17, .18, .93, .94), "34_1": (.15, .17, .85, .87), "35_1a": _TL, "35_1b": _TL, "36_1": _TL,
     "37_1": _TR, "37_2": _TR, "39_1": (.15, 0, .85, .7), "40_1": _TR, "42_1": _TOP, "43_1": _TR, "44_1": _TR, "46_1": _TR,
     "51_1": _TL, "52_1a": _TR, "53_1": _TR, "54_1": _TR, "55_1": _TR, "56_1a": _C2, "56_1e": _C2, "57_1": _TL, "58_1": _TL,
-    "59_1": _TL, "60_1": _TR, "61_1": _TL, "62_1": _TR, "63_1a": _TR}
+    "59_1": _TL, "60_1": _TR, "61_1": _TL, "62_1": (0, .13, 1, .94),  # 62_1: logos da TV no alto (já sem as tarjas pretas do cropdetect)
+    "63_1a": _TR}
 # trechos proibidos (vinhetas, botões de inscrever, tarjas de nome, placares grandes, telas pretas)
 EXCLUDE = {
+    "62_1": [(63.0, 63.58), (65.47, 67.05)],   # CAMPEONES limpo só em 63,6-65,45 (antes: corte; depois: fusão)
     "01_1a": [(0, 8.6)], "01_1b": [(72.5, 90), (94.5, 98.5)], "02_1a": [(0, 8.6), (10, 12.2), (33.5, 36), (96, 999)],
     "03_1": [(0, 7.2), (106, 122), (127, 999)], "04_1": [(0, 17.2), (57.5, 62.5), (139.5, 999)], "05_1a": [(0, 16.2), (21, 24)],
     "05_1b": [(36.5, 43.5), (59.5, 999)], "06_1a": [(0, 16.2)], "11_1": [(17, 25), (203, 999)], "12_1a": [(6.5, 13.5)],
@@ -244,7 +246,7 @@ sh(at("e o numero impossivel"), clip("02_1a", 30.15))                        # d
 # ---------------- CAPÍTULO 5 — O ROTEIRO ----------------
 sh(at("no ano dos 50"), clip("58_1", 27.5))                                   # Messi em close
 sh(at("quem foi campeao espanhol"), clip("62_1", 23.55))                     # Casillas com a taça, 2012
-sh(at("o real madrid dos 100"), clip("62_1", 64.1, .83))                          # elenco do Real: CAMPEONES
+sh(at("o real madrid dos 100"), clip("62_1", 63.62, .53, interp=True))                        # elenco do Real: CAMPEONES
 sh(at("o real madrid do jose"), clip("62_1", 226.0))                         # Mourinho com o microfone, 2012
 sh(at("agora olha onde"), clip("01_1b", 19.17))                              # Raphinha olhando o estádio
 sh(at("14 anos depois o mourinho"), clip("54_1", 19.0))                      # Mourinho de volta ao Real (CT)
