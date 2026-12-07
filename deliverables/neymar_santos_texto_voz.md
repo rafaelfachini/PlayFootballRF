@@ -64,7 +64,7 @@ No fim de agosto, chegou o Arthur, que jogou com o Neymar na seleção. Depois, 
 
 Na internet, virou piada: o Santos montou o bonde do Ney. Só que o time que brigava pra não caí começou a subí na tabela.
 
-E nesta semana, o Neymar mostrou como ele enxerga esse grupo. Perguntaram se o Gabigol fica, e ele respondeu: espero que sim. Se um ficá, todo mundo tem que ficá.
+E nessa semana, o Neymar mostrou como ele enxerga esse grupo. Perguntaram se o Gabigol fica, e ele respondeu: espero que sim. Se um ficá, todo mundo tem que ficá.
 
 Repara: não é um jogador renovando. É um pacote.
 
@@ -119,7 +119,7 @@ Mas a distância entre o sonho e a tabela ainda é grande. O Santos terminou em 
 E ainda falta a peça mais perigosa. Ela tá escrita num contrato.
 ```
 
-## Trecho 08 — PEÇA 6: A CLÁUSULA E A URNA (1286 caracteres)
+## Trecho 08 — PEÇA 6: A CLÁUSULA E A URNA (1300 caracteres)
 
 ```text
 Por causa dos direitos de imagem do Neymar, o Santos reconheceu uma dívida de 90 milhões e meio de reais com a empresa da família. Como garantia, ofereceu o cê tê Meninos da Vila. O lugar onde o próprio Neymar foi formado.
@@ -132,7 +132,7 @@ O Teixeira é o candidato apoiado pela família do Neymar. A eleição acontece 
 
 A oposição acusa o presidente de tê entregado o Santos pra empresa do Neymar. Mas nem a oposição qué a família longe: um dos candidatos disse que o pai do Neymar vai continuá ajudando o Santos de qualquer jeito.
 
-Ao mesmo tempo, um grupo americano ofereceu dois bilhões de reais por 80% do futebol do Santos. A votação que abriria esse caminho ficou pra depois da eleição.
+Ao mesmo tempo, um grupo americano ofereceu dois bilhões de reais por oitenta por cento do futebol do Santos. A votação que abriria esse caminho ficou pra depois da eleição.
 
 Ou seja: o Santos mais forte em muitos anos pode sê decidido numa urna, antes mesmo de a bola rolá.
 ```
@@ -155,4 +155,4 @@ E pra você: o plano do Neymar vai salvá o Santos ou deixá o clube refém da f
 Deixa seu like, se inscreve no canal e ative o sininho pra não perdê os próximos vídeos. E se você tá vendo esse vídeo pouco tempo depois dele sê lançado, deixa seu hype, que ajuda muito. Então é isso. Fui!
 ```
 
-**Total:** 7961 caracteres em 9 trechos.
+**Total:** 7975 caracteres em 9 trechos.

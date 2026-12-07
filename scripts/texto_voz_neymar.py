@@ -14,9 +14,11 @@ W = {
  "está":"tá","estão":"tão","estou":"tô","estava":"tava","estavam":"tavam","estar":"tá",
  "fez":"feis","faz":"fais","vez":"veis","talvez":"talveis","diz":"dis",
  "vamos":"vamo","nós":"nóis",
+ "neste":"nesse","nesta":"nessa","nestes":"nesses","nestas":"nessas","este":"esse","esta":"essa","estes":"esses","estas":"essas",
+ "deste":"desse","desta":"dessa","destes":"desses","destas":"dessas",
  "Tite":"Tchítchi","CEO":"Ci-i-ôu","SAF":"Sáfi","Monaco":"Mônaco","Rodrygo":"Rodrigo","CT":"cê tê","ESPN":"ê ésse pê éne",
 }
-P = {"Abu Dhabi":"Abu Dábi","NR Sports":"Éne Érre Spórts","Philippe Coutinho":"Filípi Coutinho","SALVA ou REFÉM":"salva ou refém"}
+P = {"Abu Dhabi":"Abu Dábi","NR Sports":"Éne Érre Spórts","Philippe Coutinho":"Filípi Coutinho","SALVA ou REFÉM":"salva ou refém","80%":"oitenta por cento"}
 WR = re.compile(r"(?<![\wÀ-ÿ])(" + "|".join(sorted(map(re.escape, W), key=len, reverse=True)) + r")(?![\wÀ-ÿ])", re.I)
 def rep(m):
     w = m.group(0); r = W[next(k for k in W if k.lower() == w.lower())]

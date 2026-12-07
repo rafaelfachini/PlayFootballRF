@@ -65,7 +65,10 @@ Só o verbo. Não mexer em estádio, estrela, Estados Unidos, estreia etc.
 - vamos → **vamo**, sempre.
 - nós (pronome) → **nóis**. O "nos" sem acento ("nos mostra") não muda.
 
-### 3.5. Nomes, siglas e números
+### 3.5. "Este" e "neste" viram "esse" e "nesse"
+O Rafa fala "esse", nunca "este": este → **esse**, esta → **essa**, estes → **esses**, estas → **essas**, neste → **nesse**, nesta → **nessa**, deste → **desse**, desta → **dessa** (e os plurais). Não confundir com o verbo **está** (com acento), que segue a regra 3.3.
+
+### 3.6. Nomes, siglas e números
 - Cada roteiro traz uma **tabela de pronúncia** dos nomes estrangeiros (ex.: Garnacho → Garnátcho). Aplicar no texto da voz e conferir na transcrição.
 - Siglas que a voz pode soletrar errado vão escritas como se falam: CR7 → **cê érre sete**, Vini Jr. → **Vini Júnior**.
 - Números e símbolos: seguir `PADRAO_ROTEIRO.md` (por extenso quando houver risco, nunca £, €, %, x ou 2-1).
@@ -73,7 +76,7 @@ Só o verbo. Não mexer em estádio, estrela, Estados Unidos, estreia etc.
 ## 4. Checklist antes de enviar a narração
 
 - [ ] Modelo, voz e ajustes da seção 1
-- [ ] Texto da voz com todas as regras da seção 3 (verbos, Z, estar, vamo, nóis, nomes)
+- [ ] Texto da voz com todas as regras da seção 3 (verbos, Z, estar, vamo, nóis, esse/nesse, nomes)
 - [ ] Uma geração (2 versões) por trecho, comparadas com a voz real; estimativa de créditos aprovada pelo Rafa
 - [ ] Transcrição conferida: nenhuma frase faltando ou trocada
 - [ ] Narração completa enviada ao Rafa **antes** de começar a edição
