@@ -12,7 +12,7 @@ Abu Dhabi. O Neymar tá de férias, filmando o pai numa loja. O pai paga a conta
 
 E termina com uma cobrança: tu tem que renovar meu contrato, hein, CEO?
 
-É brincadeira de pai e filho. Só que o pai do Neymar é, de verdade, o CEO do Santos. O clube que precisa renovar o contrato do filho dele.
+É brincadeira de pai e filho. Só que o pai do Neymar é, de verdade, o CEO do Santos.
 
 E isso é só uma peça. A empresa da família emprestou dinheiro pro clube. Os amigos do Neymar tão no elenco. E o centro de treinamento onde ele aprendeu a jogar virou garantia de uma dívida com a empresa do pai dele.
 
@@ -214,7 +214,7 @@ Deixa seu like, se inscreve no canal e ative o sininho pra não perder os próxi
   - Neymar disse "Eu tenho desejo de ficar" e "De Libertadores a gente entende", sobre o Gabigol ter duas.
   - O Neymar foi campeão da Libertadores com o Santos em 2011, mas com a camisa 11; a 10 era do Ganso (ESPN, escalação da final; Lance). Por isso o roteiro não diz que ele era o camisa 10 naquela época. Hoje ele usa a 10.
   - O Neymar Pai disse que a chance de o filho sair é "nula" e que a renovação será conduzida por Alexandre Mattos.
-- **Renovação conduzida por Alexandre Mattos:** segundo a imprensa, a renovação é negociada pelo executivo, e não pelo pai, para evitar conflito de interesse (Rádio Bandeirantes). Por isso o gancho diz que o pai é o CEO do clube que precisa renovar o contrato, e não que ele cuida do contrato.
+- **Renovação conduzida por Alexandre Mattos:** segundo a imprensa, a renovação é negociada pelo executivo, e não pelo pai, para evitar conflito de interesse (Rádio Bandeirantes). Por isso o gancho não diz que o pai cuida do contrato.
 - **Plano para 2027:**
   - Manter Coutinho, Cebolinha e Arthur e comprar o Gabigol em definitivo. O dono do Cruzeiro disse que ele deve ficar.
   - Manter o técnico Cuca.
