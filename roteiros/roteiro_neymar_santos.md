@@ -20,8 +20,6 @@ O título desse vídeo parece exagero. Mas, na noite em que esse plano deu certo
 
 Hoje a gente vai montar esse plano peça por peça, da mais inocente até a mais perigosa. E a última peça pode ser decidida numa urna.
 
-Tudo que você vai ouvir aqui tem fonte. O que não deu pra confirmar ficou de fora.
-
 **BLOCO 2 — PEÇA 1: O CAMISA 10**
 
 A primeira peça é a mais óbvia. O próprio Neymar.
@@ -171,7 +169,7 @@ Deixa seu like, se inscreve no canal e ative o sininho pra não perder os próxi
 | Promessa de um caminho com fim claro ("um dia a bordo", "de menos a mais ridículo") | "Peça por peça, da mais inocente até a mais perigosa": seis peças numeradas |
 | Laço aberto pago mais tarde ("já já eu chego lá") | O gigante que caiu (pago no bloco 6) e a peça mais perigosa (paga no bloco 8) |
 | "E ainda não chegamos à mais cara" | "Agora vem a peça que mudou o tamanho de tudo", "E ainda falta a peça mais perigosa" |
-| Selo de honestidade ("o que não fechou ficou de fora") | Fim do bloco 1, e "Por enquanto, é só conversa" no Rodrygo |
+| Selo de honestidade ("o que não fechou ficou de fora") | "Por enquanto, é só conversa" no Rodrygo |
 | Comparação com a vida de quem assiste (tanque = apartamento) | "Imagina pedir aumento… e o seu chefe ser o seu pai" |
 | Corte antes/depois (o Neto de julho × o Neto de dezembro) | Neymar chorando em julho (bloco 2) × Neymar rindo em dezembro (bloco 6) |
 | Conta somada no fim ("sumemos solo cuatro cosas") | "Mais de 115 milhões de reais ligando o Santos à empresa do pai" |
