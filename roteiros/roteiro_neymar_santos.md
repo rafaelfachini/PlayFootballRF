@@ -2,135 +2,141 @@
 
 *Roteiro para a voz clonada. Os títulos dos blocos não são lidos. As reticências (…) marcam as pausas dramáticas.*
 
+> **Versão 2**, reestruturada com os padrões dos vídeos virais de referência (ver "Estrutura de retenção" nas notas). Considera que o vídeo sai **antes da eleição do Santos** (sábado, 12 de dezembro). Os trechos que mudam depois dela têm uma observação ⚠️ logo abaixo.
+
 ---
 
-**BLOCO 1 — A NOITE EM QUE UM GIGANTE CAIU**
+**BLOCO 1 — "TU TEM QUE RENOVAR MEU CONTRATO, HEIN, CEO?"**
 
-Quarta-feira à noite, Vila Belmiro. Quatro minutos de jogo. O Neymar cobra uma falta, a bola sobra na área… e o Everton Cebolinha abre o placar. Antes do intervalo, o Cebolinha já tinha feito três.
+Abu Dhabi. O Neymar tá de férias, filmando o pai numa loja. O pai paga a conta no caixa, e o Neymar provoca: tá cheio de dinheiro, né? O Santos tu não quer comprar, né? Mas aqui tu quer.
 
-Do outro lado, o Botafogo do Tite. O mesmo Tite que foi técnico do Neymar na seleção. Quando o juiz apita o fim, o Santos tá na Libertadores… e o Botafogo tá rebaixado.
+E termina com uma cobrança: tu tem que renovar meu contrato, hein, CEO?
 
-O título desse vídeo parece exagero. Mas repara: na noite em que o plano do Neymar começou a dar certo, um gigante do futebol brasileiro caiu pra Série B.
+Parece só brincadeira de pai e filho. Só que o pai do Neymar é, de verdade, o CEO do Santos. O homem que tá cuidando do contrato do próprio filho.
 
-E depois do jogo, quem foi na sala de imprensa falar do futuro do Santos não foi o presidente. Foi o CEO do clube. O pai do Neymar.
+E isso é só uma peça. A empresa da família emprestou dinheiro pro clube. Os amigos do Neymar tão no elenco. E o centro de treinamento onde ele aprendeu a jogar virou garantia de uma dívida com a empresa do pai dele.
 
-Hoje você vai entender o plano inteiro. De onde saiu o dinheiro que tirou o Santos do buraco. Como o Neymar montou um time com os próprios amigos. E a cláusula de um contrato que amarrou o futuro do Santos a uma eleição em dezembro.
+O título desse vídeo parece exagero. Mas, na noite em que esse plano deu certo, um gigante do futebol brasileiro caiu pra Série B. Já já eu chego lá.
 
-**BLOCO 2 — O MENINO QUE VOLTOU PRA CASA**
+Hoje a gente vai montar esse plano peça por peça, da mais inocente até a mais perigosa. E a última peça pode ser decidida numa urna, daqui a poucos dias.
 
-Vamos entender como tudo isso começou.
+Tudo que você vai ouvir aqui tem fonte. O que não deu pra confirmar ficou de fora.
 
-O Neymar voltou pro Santos com 32 anos, depois de passar quase todo o tempo machucado na Arábia Saudita. A ideia era simples: recuperar o futebol e chegar bem na Copa do Mundo.
+**BLOCO 2 — PEÇA 1: O CAMISA 10**
 
-Só que o primeiro ano foi um sufoco. Lesão atrás de lesão, e o Santos brigando pra não cair. Na reta final, o Neymar jogou no sacrifício, fez gol atrás de gol, e o Santos se salvou nas últimas rodadas.
+A primeira peça é a mais óbvia. O próprio Neymar.
 
-Quando renovou o contrato, ele escreveu uma frase que ninguém deu muita atenção: que era com a torcida do Santos que ele queria conquistar os sonhos que faltam.
+Ele voltou pro Santos com 32 anos, depois de passar quase todo o tempo machucado na Arábia Saudita. O plano era recuperar o futebol e chegar bem na Copa do Mundo.
 
-Na época, todo mundo achou que o sonho era um só. A Copa do Mundo.
+O primeiro ano foi um sufoco. Lesão atrás de lesão, e o Santos brigando pra não cair. Na reta final, ele jogou no sacrifício e ajudou o time a se salvar.
 
-**BLOCO 3 — "AGORA ACABOU"**
+Quando renovou, escreveu que era com a torcida do Santos que ele queria conquistar os sonhos que faltam. Todo mundo achou que o sonho era um só: a Copa.
 
-E a Copa chegou. O Neymar foi convocado pelo Ancelotti, mesmo depois de uma cirurgia no joelho que tirou ele de mais da metade dos jogos do Santos no primeiro semestre.
+E a Copa chegou. Oitavas de final, contra a Noruega. O Brasil perdeu por dois a um. O Neymar fez o gol, de pênalti, já no fim… e chorou no gramado. Na saída, resumiu: tentei, tentei. Agora acabou.
 
-Oitavas de final, contra a Noruega. O Brasil perde por dois a um. O Neymar faz o único gol, de pênalti, já no fim do jogo… e chora no gramado.
+Guarda essa imagem: o Neymar chorando em julho. Daqui a pouco você vai ver o Neymar de dezembro.
 
-Na saída, ele resume tudo em poucas palavras: tentei, tentei. Agora acabou. E lembrou que tinha estreado pela seleção naquele mesmo estádio.
+Com 34 anos, o último sonho com a seleção tinha acabado. Sobrou o Santos. Só que o Santos que ele reencontrou tava quebrado.
 
-Com 34 anos, o último sonho com a camisa amarela tinha acabado. Sobrou um sonho só.
+**BLOCO 3 — PEÇA 2: O DINHEIRO**
 
-O Santos.
+A dívida chegava perto de um bilhão de reais. Os salários estavam atrasados. O time brigava contra o rebaixamento. E a FIFA tinha proibido o Santos de registrar jogadores novos, por causa de uma dívida com o Monaco, da França.
 
-**BLOCO 4 — UM CLUBE QUEBRADO**
+Ou seja: o Santos não podia contratar nem se quisesse.
 
-Só que o Santos que o Neymar reencontrou depois da Copa era um clube quebrado.
+É aí que entra a segunda peça. Segundo a Máquina do Esporte, a NR Sports, empresa da família do Neymar, comandada pelo pai dele, emprestou 12 milhões de reais ao Santos. O clube pagou o Monaco… e a proibição caiu.
 
-A dívida chegava perto de um bilhão de reais. Os salários estavam atrasados. O time brigava contra o rebaixamento no Brasileirão. E o pior: a FIFA tinha proibido o Santos de registrar jogadores novos, por causa de uma dívida com o Monaco, da França.
+E segundo a ESPN, a mesma empresa ainda vai bancar cerca de 15 milhões num gramado novo pra Vila Belmiro.
 
-Ou seja: mesmo que quisesse, o Santos não podia contratar ninguém.
+Pensa assim: o clube não podia nem contratar. Quem destrancou a porta foi a família do jogador. E pela porta aberta entrou a terceira peça.
 
-E é aqui que começa o plano.
-
-**BLOCO 5 — DE ONDE SAIU O DINHEIRO**
-
-A primeira peça não foi um jogador. Foi dinheiro.
-
-Segundo a Máquina do Esporte, a NR Sports, empresa da família do Neymar, comandada pelo pai dele, emprestou 12 milhões de reais ao Santos. Com esse dinheiro, o clube pagou o Monaco… e a proibição da FIFA caiu.
-
-E não parou aí. O presidente Marcelo Teixeira já tinha contado que a empresa da família investiu no centro de treinamento, no marketing e na reforma da Vila Belmiro. E segundo a ESPN, ela ainda vai bancar cerca de 15 milhões de reais num gramado novo pra Vila.
-
-Em poucos meses, o Santos passou a depender da família do Neymar pra quase tudo. E com a porta das contratações aberta, veio a segunda parte do plano.
-
-**BLOCO 6 — O BONDE DO NEY**
+**BLOCO 4 — PEÇA 3: OS AMIGOS**
 
 Os amigos.
 
-No fim de agosto, chega o Arthur, volante que jogou com o Neymar na seleção e no Barcelona. Logo depois, o Everton Cebolinha, outro companheiro de seleção. E em setembro, o Philippe Coutinho, que estava sem clube e foi um dos maiores parceiros do Neymar na carreira.
+No fim de agosto, chegou o Arthur, que jogou com o Neymar na seleção e no Barcelona. Depois, o Everton Cebolinha, outro parceiro de seleção. Em setembro, o Philippe Coutinho, que tava sem clube. Eles se juntaram ao Gabigol, que tinha chegado no começo do ano. Segundo a imprensa, o Neymar participou das conversas com vários deles.
 
-Eles se juntaram ao Gabigol, que já tinha voltado pro Santos no começo do ano. Segundo a imprensa, o Neymar participou diretamente das conversas com vários deles.
+Na internet, virou piada: o Santos montou o bonde do Ney. Só que o time que brigava pra não cair começou a subir na tabela.
 
-Na internet, virou piada: o Santos montou o bonde do Ney. Só que a piada começou a ganhar jogo. O time se afastou da zona de rebaixamento e começou a subir na tabela.
+E nesta semana, o Neymar mostrou como ele enxerga esse grupo. Perguntaram se o Gabigol fica, e ele respondeu: espero que sim. Se um ficar, todo mundo tem que ficar.
 
-Mas pra transformar isso num projeto de verdade, faltava uma coisa: alguém da família dentro da sala da diretoria.
+Repara: não é um jogador renovando. É um pacote.
 
-**BLOCO 7 — O PAI NO COMANDO**
+E me conta aqui nos comentários: você é santista? E de qual cidade você tá assistindo?
 
-O passo seguinte veio em novembro. O Santos anuncia o novo CEO do clube: Neymar da Silva Santos. O pai do Neymar.
+Agora vem a peça que mudou o tamanho de tudo.
 
-O cargo fica logo abaixo do presidente. E a primeira missão aparece no dia seguinte: o Santos paga cerca de 37 milhões de reais em salários e direitos de imagem atrasados do elenco. Segundo a imprensa, com participação direta do Neymar Pai.
+**BLOCO 5 — PEÇA 4: O PAI NO COMANDO**
 
-Repara no tamanho disso. O pai é o chefe do clube. O filho é o camisa 10. Os amigos do filho estão no elenco. E a empresa da família empresta dinheiro pro clube.
+No começo de novembro, o Santos anunciou o novo CEO do clube: Neymar da Silva Santos. O pai do Neymar. Um cargo logo abaixo do presidente.
+
+No dia seguinte, o clube pagou cerca de 37 milhões de reais em salários e direitos de imagem atrasados. Segundo a imprensa, parte desse dinheiro veio da NR Sports.
+
+E quando perguntaram se o filho podia sair, o pai respondeu do jeito dele: chance zero. E brincou que, se o Neymar não ficar, ele mata.
+
+Agora junta tudo. O pai é o chefe do clube. O filho é o camisa 10. Os amigos do filho tão no elenco. E a empresa da família empresta dinheiro pro clube.
+
+Imagina pedir aumento… e o seu chefe ser o seu pai. E a empresa ainda dever dinheiro pra sua família.
 
 É difícil lembrar de uma família com tanto poder dentro de um clube grande sem ser dona dele.
 
 E três semanas depois, o plano entrou em campo.
 
-**BLOCO 8 — A RETA FINAL**
+**BLOCO 6 — O GIGANTE QUE CAIU**
 
-Penúltima rodada, contra o Vitória, em Salvador. O Neymar faz dois gols, dá uma assistência… e chega aos 500 gols na carreira.
+Penúltima rodada, em Salvador. O Neymar fez dois gols, deu uma assistência na vitória sobre o Vitória e chegou aos 500 gols na carreira.
 
-E aí vem a noite do começo desse vídeo. O Neymar cobra a falta do primeiro gol, cabeceia na jogada do terceiro, e o Cebolinha, um dos amigos que chegaram com o plano, faz três. Quatro a zero. Santos na Libertadores depois de seis anos.
+E aí veio a última rodada. Vila Belmiro, contra o Botafogo do Tite, o mesmo Tite que foi técnico do Neymar na seleção. Aos quatro minutos, o Neymar cobrou uma falta, a bola sobrou… e o Cebolinha abriu o placar. Antes do intervalo, o Cebolinha já tinha feito três. Quatro a zero.
 
-Depois do jogo, o Neymar diz: eu tenho desejo de ficar. E brinca: de Libertadores a gente entende, lembrando que o Gabigol já ganhou duas.
+O Santos voltou a se classificar pra Libertadores depois de seis anos. E o Botafogo… caiu pra Série B.
 
-Ele podia ter falado de si mesmo. A última vez que o Santos ganhou a Libertadores, o camisa 10 era ele.
+Lembra do Neymar chorando em julho? Agora olha o de dezembro. Rindo na entrevista, dizendo que quer ficar e brincando: de Libertadores a gente entende.
 
-E na sala de imprensa, o pai garante que a chance de o Neymar sair é praticamente nenhuma.
+Ele tava falando do Gabigol, que tem duas. Mas podia ter falado de si mesmo. A última vez que o Santos ganhou a Libertadores, o camisa 10 era ele.
 
-**BLOCO 9 — O SANTOS DE 2027**
+Parece que alguém trocou a fita.
+
+**BLOCO 7 — PEÇA 5: O SANTOS DE 2027**
 
 Agora vem a parte mais ambiciosa.
 
-Segundo a imprensa, o plano pra próxima temporada é manter o Neymar, o Coutinho, o Cebolinha e o Arthur, comprar o Gabigol em definitivo e manter o técnico Cuca. A renovação do Neymar não vai ser negociada pelo pai, e sim pelo executivo Alexandre Mattos, pra evitar conflito de interesse.
+Segundo a imprensa, a renovação do Neymar por mais um ano tá encaminhada, mas ainda não foi assinada. O plano é manter o Coutinho, o Cebolinha e o Arthur, comprar o Gabigol em definitivo e seguir com o técnico Cuca.
 
-E tem mais um nome. O Rodrygo, do Real Madrid, revelado na Vila e fã declarado do Neymar, foi visto fazendo recuperação de uma lesão no centro de treinamento do Santos. Segundo o jornalista Fábio Sormani, com confirmação da ESPN, o Santos já começou conversas informais pra trazer ele emprestado no começo do ano que vem.
+E tem mais um nome. O Rodrygo, do Real Madrid, revelado na Vila e fã declarado do Neymar, fez parte da recuperação de uma lesão no centro de treinamento do Santos. Segundo o jornalista Fábio Sormani, com confirmação da ESPN, o Santos abriu conversas informais pra trazer ele emprestado. Por enquanto, é só conversa.
 
 Pensa nesse time: Neymar, Rodrygo, Coutinho, Gabigol, Cebolinha e Arthur. Na Libertadores.
 
-Só que existe uma distância enorme entre o sonho e a tabela. O Santos terminou em sétimo, com 56 pontos. O Flamengo foi campeão com mais de vinte pontos a mais.
+Mas a distância entre o sonho e a tabela ainda é grande. O Santos terminou em sétimo. O Flamengo foi campeão com mais de vinte pontos a mais.
 
-E tem um problema ainda maior. Ele tá escrito num contrato.
+E ainda falta a peça mais perigosa. Ela tá escrita num contrato.
 
-**BLOCO 10 — A CLÁUSULA**
+**BLOCO 8 — PEÇA 6: A CLÁUSULA E A URNA**
 
-Lembra da cláusula que eu falei no começo?
+Por causa dos direitos de imagem do Neymar, o Santos reconheceu uma dívida de 90 milhões e meio de reais com a empresa da família. Como garantia, ofereceu o CT Meninos da Vila. O lugar onde o próprio Neymar foi formado.
 
-Por causa dos direitos de imagem do Neymar, o Santos reconheceu uma dívida de 90 milhões e meio de reais com a empresa da família. Como garantia, o clube ofereceu o CT Meninos da Vila. O lugar onde o próprio Neymar foi formado.
+Somando o empréstimo, o gramado e essa dívida, são mais de 115 milhões de reais ligando o Santos à empresa do pai do camisa 10.
 
-E segundo documentos revelados pela imprensa, esse contrato previa que a dívida inteira teria que ser paga de uma vez em dois casos: se o Santos virar SAF… ou se o presidente Marcelo Teixeira não for reeleito em dezembro.
+E segundo documentos revelados pela imprensa, esse contrato previa que a dívida inteira teria que ser paga de uma vez em dois casos: se o Santos virasse SAF… ou se o presidente Marcelo Teixeira não fosse reeleito.
 
-E o Teixeira é o presidente que tem o apoio da família do Neymar. A eleição acontece em poucos dias, e a oposição promete mudar tudo. Ao mesmo tempo, um grupo americano ofereceu dois bilhões de reais pra comprar 80% do futebol do Santos, mas a votação que abriria esse caminho foi adiada pra depois da eleição.
+> ⚠️ **Muda depois da eleição (12/12):** os quatro parágrafos a seguir tratam a eleição como futura. Se o vídeo sair depois dela, troque pelo resultado.
 
-Ou seja: o plano do Neymar pode virar o Santos mais forte em muitos anos… ou pode ser decidido numa urna, antes mesmo da bola rolar.
+O Teixeira é o candidato apoiado pela família do Neymar. A eleição acontece daqui a poucos dias. O próprio presidente disse que a renovação do Neymar só vai ser discutida depois da votação. E o contrato do pai como CEO vai só até dezembro.
 
-**BLOCO 11 — SALVADOR OU DONO?**
+A oposição acusa o presidente de ter entregado o Santos pra empresa do Neymar. Mas nem a oposição quer a família longe: um dos candidatos disse que o pai do Neymar vai continuar ajudando o Santos de qualquer jeito.
+
+Ao mesmo tempo, um grupo americano ofereceu dois bilhões de reais por 80% do futebol do Santos. A votação que abriria esse caminho ficou pra depois da eleição.
+
+Ou seja: o Santos mais forte em muitos anos pode ser decidido numa urna, antes mesmo de a bola rolar.
+
+**BLOCO 9 — SALVA OU REFÉM**
 
 Então, o Neymar salvou o Santos ou tá virando dono dele?
 
-Tem os dois lados. Sem o dinheiro e a influência da família, o Santos não teria derrubado a proibição da FIFA, não teria pago os salários e talvez nem estivesse na Libertadores. O presidente diz que a empresa do Neymar não participa da negociação da SAF.
+Tem os dois lados. Sem o dinheiro e a influência da família, o Santos não teria derrubado a proibição da FIFA, não teria pago os salários e talvez nem estivesse na Libertadores. E o próprio Neymar diz que o pai foi importante na carreira inteira, mas que a decisão final sempre foi dele.
 
-Mas teve conselheiro do próprio Santos pedindo o fim do contrato com a empresa da família. E um clube onde o chefe, o craque, os amigos do craque e o maior credor fazem parte do mesmo grupo… é um clube que depende de uma família só.
+Mas um clube onde o chefe, o craque, os amigos do craque e um credor de 90 milhões fazem parte do mesmo grupo é um clube que depende de uma família só. Se essa família for embora, vai junto o dinheiro, vai junto o elenco… e fica uma dívida com o CT como garantia.
 
-O Neymar perdeu o último sonho com a seleção. Agora, ele aposta tudo no sonho que sobrou. Resta saber se o Santos vai ganhar junto… ou ficar preso a ele.
+Lembra do vídeo de Abu Dhabi? Tu tem que renovar meu contrato, hein, CEO? Agora você sabe por que essa brincadeira não é só uma brincadeira.
 
 E pra você: o plano do Neymar vai salvar o Santos ou deixar o clube refém da família dele? Comenta aqui: SALVA ou REFÉM.
 
@@ -144,30 +150,50 @@ Deixa seu like, se inscreve no canal e ative o sininho pra não perder os próxi
 
 | Nome | Como escrever para a voz |
 |---|---|
+| Abu Dhabi | Abu Dábi |
 | Tite | Tchítchi |
 | NR Sports | Éne Érre Spórts |
 | CEO | Ci-i-ôu |
 | SAF | Sáfi |
 | Monaco | Mônaco |
-| Ancelotti | Ancelóti |
 | Fábio Sormani | Fábio Sormâni |
 | Rodrygo | Rodrigo |
-| Alexandre Mattos | Alexandre Mátos |
 | Philippe Coutinho | Filípi Coutinho |
 
 **Pausas para anúncio** (momentos de tensão, 1,2 a 2,5 s, conforme o CLAUDE.md):
-1. Bloco 3, depois de "Sobrou um sonho só." e antes de "O Santos." (~2:40)
-2. Bloco 7, antes de "E três semanas depois, o plano entrou em campo." (~5:50)
-3. Bloco 9, depois de "Ele tá escrito num contrato." (~8:20)
-4. Bloco 10, antes de "Ou seja: o plano do Neymar pode virar…" (~9:30)
+1. Bloco 2, depois de "Agora acabou." (~2:20)
+2. Bloco 5, antes de "E três semanas depois, o plano entrou em campo." (~5:15)
+3. Bloco 7, depois de "Ela tá escrita num contrato." (~7:40)
+4. Bloco 8, antes de "Ou seja: o Santos mais forte em muitos anos…" (~8:50)
 
-**Duração estimada:** cerca de 1512 palavras, ou 10 min a 10 min 20 s a 147 palavras por minuto (antes de encurtar as pausas).
+**Duração estimada:** cerca de 1573 palavras, ou uns 10.7 minutos a 147 palavras por minuto (velocidade 1,0, antes de encurtar as pausas). Na velocidade 1,1, cerca de 9.7 minutos.
 
-**⚠️ Conferir antes de gravar:** a eleição do Santos está marcada para 12 de dezembro. Se o vídeo sair depois dela, o bloco 10 e o bloco 11 precisam ser atualizados com o resultado.
+## Estrutura de retenção (o que foi tirado dos vídeos de referência)
 
----
+| Padrão dos virais | Onde aparece no roteiro |
+|---|---|
+| Abrir numa cena concreta que já mostra a contradição (o telão do Neto, o iate de 46 m) | Bloco 1: o vídeo de Abu Dhabi, com o filho cobrando a renovação do pai, que é o CEO |
+| Promessa de um caminho com fim claro ("um dia a bordo", "de menos a mais ridículo") | "Peça por peça, da mais inocente até a mais perigosa": seis peças numeradas |
+| Laço aberto pago mais tarde ("já já eu chego lá") | O gigante que caiu (pago no bloco 6) e a peça mais perigosa (paga no bloco 8) |
+| "E ainda não chegamos à mais cara" | "Agora vem a peça que mudou o tamanho de tudo", "E ainda falta a peça mais perigosa" |
+| Selo de honestidade ("o que não fechou ficou de fora") | Fim do bloco 1, e "Por enquanto, é só conversa" no Rodrygo |
+| Comparação com a vida de quem assiste (tanque = apartamento) | "Imagina pedir aumento… e o seu chefe ser o seu pai" |
+| Corte antes/depois ("parece que alguém trocou a fita") | Neymar chorando em julho (bloco 2) × Neymar rindo em dezembro (bloco 6) |
+| Conta somada no fim ("sumemos solo cuatro cosas") | "Mais de 115 milhões de reais ligando o Santos à empresa do pai" |
+| Pergunta de comentário no meio + pergunta de fechamento | "Você é santista? De qual cidade você tá assistindo?" (bloco 4) e "SALVA ou REFÉM" |
+| Final circular, voltando à primeira cena | "Lembra do vídeo de Abu Dhabi?" no bloco 9 |
+| Narrador com opinião, mas justo com os dois lados | Bloco 9: o que a família resolveu × a dependência de uma família só |
 
 ## Checagem dos fatos
+
+- **Vídeo de Abu Dhabi (stories do Instagram, 6 de dezembro de 2026):** o Neymar filmou o pai numa loja e disse: "Tá cheio de dinheiro, né, Neyfera? O Santos tu não quer comprar, né? Mas aqui tu quer, né?" e "Tu tem que renovar meu contrato, hein, CEO?" (Lance). No roteiro, o apelido "Neyfera" e o "Fala para mim" foram tirados.
+- **"Se um ficar, todo mundo tem que ficar" e "a decisão final sempre foi minha":** falas do Neymar à ESPN antes do jogo Natal Sem Fome, na Vila, em 3 de dezembro (DGABC).
+- **"Chance zero… eu mato ele":** frase do Neymar Pai em entrevista, citada pelo Lance ("Zero de Neymar não ficar, eu mato ele!").
+- **Renovação até dezembro de 2027:** encaminhada, mas não oficializada (Lance, VTV News, Esporte News Mundo). O Teixeira disse que a renovação só seria discutida depois da eleição (TV Sim Brasil).
+- **Oposição:** a oposição diz que o presidente "entregou" o Santos para a NR Sports (The Football). O candidato Maurício Maruca disse: "Neymar Pai continuará ajudando o Santos, independentemente de qualquer jogada eleitoreira de Marcelo Teixeira" (Piranot).
+- **Mais de 115 milhões:** R$ 12 milhões do empréstimo + cerca de R$ 15 milhões do gramado + R$ 90,5 milhões da dívida reconhecida = cerca de R$ 117,5 milhões. A dívida já foi parcialmente paga (cerca de R$ 11 milhões em julho) e hoje fica perto de R$ 80 milhões (The Football). Como o roteiro fala do total reconhecido, "mais de 115 milhões" é o valor somado das três frentes, não o saldo atual.
+- **CEO até dezembro:** o contrato do Neymar Pai vai até dezembro e pode continuar se o Teixeira for reeleito (Forbes). Segundo o The Football, ele diz que o projeto para 2027 não depende do Teixeira.
+- **"Voltou a se classificar pra Libertadores depois de seis anos":** a última classificação tinha sido para a edição de 2021. Desta vez a vaga é para a fase preliminar.
 
 - **Santos 4 x 0 Botafogo (2 de dezembro de 2026, 38ª rodada):** Cebolinha marcou três gols no primeiro tempo e Rollheiser fez o quarto. O primeiro gol saiu de uma falta cobrada pelo Neymar, aos 4 minutos, e o terceiro de um rebote de cabeçada dele. O Santos terminou em 7º, com 56 pontos, e foi à pré-Libertadores depois de seis anos. O Botafogo, treinado pelo Tite, caiu.
 - **Retorno:** Neymar voltou ao Santos em janeiro de 2025, depois de sair do Al-Hilal, onde jogou só sete partidas por causa das lesões. Ajudou o time a escapar do rebaixamento com gols nas últimas rodadas de 2025. Renovou até dezembro de 2026 dizendo que queria "conquistar os sonhos que faltam".
@@ -187,7 +213,7 @@ Deixa seu like, se inscreve no canal e ative o sininho pra não perder os próxi
 - **Neymar Pai CEO:**
   - Anunciado em 6 de novembro de 2026, com mandato até o fim de dezembro e cargo logo abaixo do presidente (ESPN).
   - No dia seguinte, o clube pagou cerca de R$ 37 milhões em salários e direitos de imagem atrasados.
-  - O pagamento foi feito com participação direta do Neymar Pai, segundo a imprensa (Esporte News Mundo). **Reportagem.**
+  - Parte do dinheiro veio da NR Sports, e o resto foi conseguido pela presidência (Tribuna do Sertão). **Reportagem.**
 - **Reta final:** Vitória 2 x 3 Santos, em 29 de novembro de 2026. Neymar fez dois gols e deu uma assistência, chegando aos 500 gols na carreira (Gazeta Esportiva).
 - **Depois do jogo contra o Botafogo:**
   - Neymar disse "Eu tenho desejo de ficar" e "De Libertadores a gente entende", sobre o Gabigol ter duas.
@@ -213,9 +239,20 @@ Deixa seu like, se inscreve no canal e ative o sininho pra não perder os próxi
   - A assembleia do estatuto foi adiada para depois da eleição.
   - O Teixeira diz que a NR não participa da SAF.
   - Conselheiros pediram o fim do contrato com a NR em abril de 2026.
-- **"É difícil lembrar de uma família com tanto poder…":** é uma **opinião do roteiro**, não um dado.
+- **"É difícil lembrar de uma família com tanto poder…" e "um clube que depende de uma família só":** são **opiniões do roteiro**, não dados.
+- **"Um credor de 90 milhões":** a NR Sports não é necessariamente a maior credora do Santos (a dívida total passa de R$ 900 milhões), por isso o roteiro não usa "maior credor".
 
 ## Fontes
+
+- [Lance — vídeo de Abu Dhabi: "Tu tem que renovar meu contrato, hein, CEO?"](https://www.lance.com.br/santos/neymar-brinca-com-neymar-pai-ceo-do-santos-e-cobra-tu-tem-que-renovar-meu-contrato.html)
+- [DGABC — "Se um ficar, todo mundo tem que ficar"](https://www.dgabc.com.br/Noticia/4372357/neymar-condiciona-renovacao-com-santos-a-eleicao-e-manutencao-de-atacante)
+- [Lance — renovação encaminhada até 2027](https://www.lance.com.br/santos/santos-encaminha-renovacao-com-neymar-ate-2027.html)
+- [TV Sim Brasil — renovação só depois da eleição](https://tvsimbrasil.com.br/sp/santos/esportes/noticia/2026/11/26/santos-adia-renovacao-neymar-depois-eleicao-clube)
+- [Forbes — Neymar Pai CEO até dezembro](https://forbes.com.br/carreira/2026/11/neymar-pai-assume-comando-executivo-do-santos-e-amplia-influencia-no-clube/)
+- [Tribuna do Sertão — R$ 37 milhões, parte da NR Sports](https://www.tribunadosertao.com.br/esportes/2026/11/07/1016060-santos-quita-divida-milionaria-em-salarios-e-direitos-de-imagem-com-neymar-pai-no-comando)
+- [Piranot — fala do Maruca](https://www.piranot.com.br/2026/11/07/noticias/esporte/santos-neymar-pai-ceo-eleicao/)
+- [The Football — oposição: "entregou" o Santos à NR](https://thefootball.com.br/santos-coloca-neymar-e-sua-familia-no-centro-de-uma-equacao-financeira-e-politica-na-vila-belmiro/)
+- [The Football — o Santos de 2027, com ou sem Teixeira](https://thefootball.com.br/neymar-pai-prepara-o-santos-de-2027-com-cuca-neymar-coutinho-gabigol-cebolinha-e-alguns-reforcos-com-ou-sem-marcelo-teixeira)
 
 - [Gazeta Esportiva — Santos 4 x 0 Botafogo](https://www.gazetaesportiva.com/times/santos/santos-goleia-botafogo-libertadores-rebaixamento/)
 - [Agência Esporte — lances do Neymar no jogo](https://agenciaesporte.com.br/santos/santos-goleia-o-botafogo-garante-vaga-na-libertadores-e-empurra-o-rival-para-a-serie-b/)
