@@ -54,7 +54,7 @@ Pensa assim: o clube não podia nem contratar. Quem destrancou a porta foi a fam
 
 Os amigos.
 
-No fim de agosto, chegou o Arthur, que jogou com o Neymar na seleção e no Barcelona. Depois, o Everton Cebolinha, outro parceiro de seleção. Em setembro, o Philippe Coutinho, que tava sem clube. Eles se juntaram ao Gabigol, que tinha chegado no começo do ano. Segundo a imprensa, o Neymar participou das conversas com vários deles.
+No fim de agosto, chegou o Arthur, que jogou com o Neymar na seleção. Depois, o Everton Cebolinha, outro parceiro de seleção. Em setembro, o Philippe Coutinho, que tava sem clube. Eles se juntaram ao Gabigol, que tinha chegado no começo do ano. Segundo a imprensa, o Neymar participou das conversas com vários deles.
 
 Na internet, virou piada: o Santos montou o bonde do Ney. Só que o time que brigava pra não cair começou a subir na tabela.
 
@@ -205,7 +205,7 @@ Deixa seu like, se inscreve no canal e ative o sininho pra não perder os próxi
 - **Clube quebrado:** a dívida total era de R$ 998,5 milhões no balanço de 2025, e havia salários atrasados. O transfer ban da FIFA foi causado por uma dívida com o Monaco. O empréstimo de R$ 12 milhões da NR Sports veio da Máquina do Esporte. O time esteve na zona de rebaixamento em 2026.
 - **Investimentos da NR:** CT Rei Pelé, marketing e retrofit da Vila, segundo o presidente Marcelo Teixeira (via Terra). O novo gramado da Vila, de cerca de R$ 15 milhões, veio da ESPN (via Santistas).
 - **Reforços:**
-  - Arthur: anunciado em 31 de agosto, sem custo, depois de sair da Juventus.
+  - Arthur: anunciado em 31 de agosto, sem custo, depois de sair da Juventus. Jogou com o Neymar na seleção; no Barcelona, não (o Arthur chegou em 2018, um ano depois de o Neymar sair).
   - Coutinho: chegou em setembro, também sem custo, depois de deixar o Vasco.
   - Cebolinha, Rodinei e Lima também chegaram nessa leva.
   - Gabigol e Lucas Veríssimo tinham chegado no começo do ano.
