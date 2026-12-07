@@ -12,7 +12,7 @@ Abu Dhabi. O Neymar tá de férias, filmando o pai numa loja. O pai paga a conta
 
 E termina com uma cobrança: tu tem que renovar meu contrato, hein, CEO?
 
-Parece só brincadeira de pai e filho. Só que o pai do Neymar é, de verdade, o CEO do Santos. O homem que tá cuidando do contrato do próprio filho.
+É brincadeira de pai e filho. Só que o pai do Neymar é, de verdade, o CEO do Santos. O clube que precisa renovar o contrato do filho dele.
 
 E isso é só uma peça. A empresa da família emprestou dinheiro pro clube. Os amigos do Neymar tão no elenco. E o centro de treinamento onde ele aprendeu a jogar virou garantia de uma dívida com a empresa do pai dele.
 
@@ -72,7 +72,7 @@ No começo de novembro, o Santos anunciou o novo CEO do clube: Neymar da Silva S
 
 No dia seguinte, o clube pagou cerca de 37 milhões de reais em salários e direitos de imagem atrasados. Segundo a imprensa, parte desse dinheiro veio da NR Sports.
 
-E quando perguntaram se o filho podia sair, o pai respondeu do jeito dele: chance zero. E brincou que, se o Neymar não ficar, ele mata.
+E quando perguntaram se o filho podia sair, o pai respondeu do jeito dele: chance zero.
 
 Agora junta tudo. O pai é o chefe do clube. O filho é o camisa 10. Os amigos do filho tão no elenco. E a empresa da família empresta dinheiro pro clube.
 
@@ -88,13 +88,9 @@ Penúltima rodada, em Salvador. O Neymar fez dois gols, deu uma assistência na 
 
 E aí veio a última rodada. Vila Belmiro, contra o Botafogo do Tite, o mesmo Tite que foi técnico do Neymar na seleção. Aos quatro minutos, o Neymar cobrou uma falta, a bola sobrou… e o Cebolinha abriu o placar. Antes do intervalo, o Cebolinha já tinha feito três. Quatro a zero.
 
-O Santos voltou a se classificar pra Libertadores depois de seis anos. E o Botafogo… caiu pra Série B.
+O Santos voltou à Libertadores depois de seis anos. E o Botafogo… caiu pra Série B.
 
-Lembra do Neymar chorando em julho? Agora olha o de dezembro. Rindo na entrevista, dizendo que quer ficar e brincando: de Libertadores a gente entende.
-
-Ele tava falando do Gabigol, que tem duas. Mas podia ter falado de si mesmo. A última vez que o Santos ganhou a Libertadores, o camisa 10 era ele.
-
-Parece que alguém trocou a fita.
+Lembra do Neymar chorando em julho? Agora olha ele em dezembro. Rindo na entrevista, dizendo que quer ficar e brincando: de Libertadores a gente entende.
 
 **BLOCO 7 — PEÇA 5: O SANTOS DE 2027**
 
@@ -102,7 +98,7 @@ Agora vem a parte mais ambiciosa.
 
 Segundo a imprensa, a renovação do Neymar por mais um ano tá encaminhada, mas ainda não foi assinada. O plano é manter o Coutinho, o Cebolinha e o Arthur, comprar o Gabigol em definitivo e seguir com o técnico Cuca.
 
-E tem mais um nome. O Rodrygo, do Real Madrid, revelado na Vila e fã declarado do Neymar, fez parte da recuperação de uma lesão no centro de treinamento do Santos. Segundo o jornalista Fábio Sormani, com confirmação da ESPN, o Santos abriu conversas informais pra trazer ele emprestado. Por enquanto, é só conversa.
+E tem mais um nome. O Rodrygo, do Real Madrid, foi revelado na Vila, é fã declarado do Neymar e fez parte da recuperação de uma lesão no centro de treinamento do Santos. Segundo a imprensa, o Santos abriu conversas informais pra trazer ele emprestado. Por enquanto, é só conversa.
 
 Pensa nesse time: Neymar, Rodrygo, Coutinho, Gabigol, Cebolinha e Arthur. Na Libertadores.
 
@@ -134,9 +130,9 @@ Então, o Neymar salvou o Santos ou tá virando dono dele?
 
 Tem os dois lados. Sem o dinheiro e a influência da família, o Santos não teria derrubado a proibição da FIFA, não teria pago os salários e talvez nem estivesse na Libertadores. E o próprio Neymar diz que o pai foi importante na carreira inteira, mas que a decisão final sempre foi dele.
 
-Mas um clube onde o chefe, o craque, os amigos do craque e um credor de 90 milhões fazem parte do mesmo grupo é um clube que depende de uma família só. Se essa família for embora, vai junto o dinheiro, vai junto o elenco… e fica uma dívida com o CT como garantia.
+Mas repara no Santos de hoje: o pai manda no clube, o filho é o craque do time, os amigos dele tão no elenco e a empresa da família tem dinheiro pra receber. Ou seja: o Santos depende de uma família só. Se essa família for embora, vai junto o dinheiro, vai junto o elenco… e fica uma dívida com o CT como garantia.
 
-Lembra do vídeo de Abu Dhabi? Tu tem que renovar meu contrato, hein, CEO? Agora você sabe por que essa brincadeira não é só uma brincadeira.
+Lembra do vídeo de Abu Dhabi? Tu tem que renovar meu contrato, hein, CEO? Foi brincadeira. Mas ela só tem graça porque é verdade: o pai do camisa 10 é mesmo o CEO do clube.
 
 E pra você: o plano do Neymar vai salvar o Santos ou deixar o clube refém da família dele? Comenta aqui: SALVA ou REFÉM.
 
@@ -156,7 +152,6 @@ Deixa seu like, se inscreve no canal e ative o sininho pra não perder os próxi
 | CEO | Ci-i-ôu |
 | SAF | Sáfi |
 | Monaco | Mônaco |
-| Fábio Sormani | Fábio Sormâni |
 | Rodrygo | Rodrigo |
 | Philippe Coutinho | Filípi Coutinho |
 
@@ -166,7 +161,7 @@ Deixa seu like, se inscreve no canal e ative o sininho pra não perder os próxi
 3. Bloco 7, depois de "Ela tá escrita num contrato." (~7:40)
 4. Bloco 8, antes de "Ou seja: o Santos mais forte em muitos anos…" (~8:50)
 
-**Duração estimada:** cerca de 1573 palavras, ou uns 10.7 minutos a 147 palavras por minuto (velocidade 1,0, antes de encurtar as pausas). Na velocidade 1,1, cerca de 9.7 minutos.
+**Duração estimada:** cerca de 1536 palavras, ou uns 10.4 minutos a 147 palavras por minuto (velocidade 1,0, antes de encurtar as pausas). Na velocidade 1,1, cerca de 9.5 minutos.
 
 ## Estrutura de retenção (o que foi tirado dos vídeos de referência)
 
@@ -178,7 +173,7 @@ Deixa seu like, se inscreve no canal e ative o sininho pra não perder os próxi
 | "E ainda não chegamos à mais cara" | "Agora vem a peça que mudou o tamanho de tudo", "E ainda falta a peça mais perigosa" |
 | Selo de honestidade ("o que não fechou ficou de fora") | Fim do bloco 1, e "Por enquanto, é só conversa" no Rodrygo |
 | Comparação com a vida de quem assiste (tanque = apartamento) | "Imagina pedir aumento… e o seu chefe ser o seu pai" |
-| Corte antes/depois ("parece que alguém trocou a fita") | Neymar chorando em julho (bloco 2) × Neymar rindo em dezembro (bloco 6) |
+| Corte antes/depois (o Neto de julho × o Neto de dezembro) | Neymar chorando em julho (bloco 2) × Neymar rindo em dezembro (bloco 6) |
 | Conta somada no fim ("sumemos solo cuatro cosas") | "Mais de 115 milhões de reais ligando o Santos à empresa do pai" |
 | Pergunta de comentário no meio + pergunta de fechamento | "Você é santista? De qual cidade você tá assistindo?" (bloco 4) e "SALVA ou REFÉM" |
 | Final circular, voltando à primeira cena | "Lembra do vídeo de Abu Dhabi?" no bloco 9 |
@@ -188,12 +183,12 @@ Deixa seu like, se inscreve no canal e ative o sininho pra não perder os próxi
 
 - **Vídeo de Abu Dhabi (stories do Instagram, 6 de dezembro de 2026):** o Neymar filmou o pai numa loja e disse: "Tá cheio de dinheiro, né, Neyfera? O Santos tu não quer comprar, né? Mas aqui tu quer, né?" e "Tu tem que renovar meu contrato, hein, CEO?" (Lance). No roteiro, o apelido "Neyfera" e o "Fala para mim" foram tirados.
 - **"Se um ficar, todo mundo tem que ficar" e "a decisão final sempre foi minha":** falas do Neymar à ESPN antes do jogo Natal Sem Fome, na Vila, em 3 de dezembro (DGABC).
-- **"Chance zero… eu mato ele":** frase do Neymar Pai em entrevista, citada pelo Lance ("Zero de Neymar não ficar, eu mato ele!").
+- **"Chance zero":** frase do Neymar Pai em entrevista, citada pelo Lance ("Zero de Neymar não ficar…").
 - **Renovação até dezembro de 2027:** encaminhada, mas não oficializada (Lance, VTV News, Esporte News Mundo). O Teixeira disse que a renovação só seria discutida depois da eleição (TV Sim Brasil).
 - **Oposição:** a oposição diz que o presidente "entregou" o Santos para a NR Sports (The Football). O candidato Maurício Maruca disse: "Neymar Pai continuará ajudando o Santos, independentemente de qualquer jogada eleitoreira de Marcelo Teixeira" (Piranot).
 - **Mais de 115 milhões:** R$ 12 milhões do empréstimo + cerca de R$ 15 milhões do gramado + R$ 90,5 milhões da dívida reconhecida = cerca de R$ 117,5 milhões. A dívida já foi parcialmente paga (cerca de R$ 11 milhões em julho) e hoje fica perto de R$ 80 milhões (The Football). Como o roteiro fala do total reconhecido, "mais de 115 milhões" é o valor somado das três frentes, não o saldo atual.
 - **CEO até dezembro:** o contrato do Neymar Pai vai até dezembro e pode continuar se o Teixeira for reeleito (Forbes). Segundo o The Football, ele diz que o projeto para 2027 não depende do Teixeira.
-- **"Voltou a se classificar pra Libertadores depois de seis anos":** a última classificação tinha sido para a edição de 2021. Desta vez a vaga é para a fase preliminar.
+- **"Voltou à Libertadores depois de seis anos":** a última participação foi em 2021 (Gazeta Esportiva). Desta vez a vaga é para a fase preliminar (pré-Libertadores).
 
 - **Santos 4 x 0 Botafogo (2 de dezembro de 2026, 38ª rodada):** Cebolinha marcou três gols no primeiro tempo e Rollheiser fez o quarto. O primeiro gol saiu de uma falta cobrada pelo Neymar, aos 4 minutos, e o terceiro de um rebote de cabeçada dele. O Santos terminou em 7º, com 56 pontos, e foi à pré-Libertadores depois de seis anos. O Botafogo, treinado pelo Tite, caiu.
 - **Retorno:** Neymar voltou ao Santos em janeiro de 2025, depois de sair do Al-Hilal, onde jogou só sete partidas por causa das lesões. Ajudou o time a escapar do rebaixamento com gols nas últimas rodadas de 2025. Renovou até dezembro de 2026 dizendo que queria "conquistar os sonhos que faltam".
@@ -217,8 +212,9 @@ Deixa seu like, se inscreve no canal e ative o sininho pra não perder os próxi
 - **Reta final:** Vitória 2 x 3 Santos, em 29 de novembro de 2026. Neymar fez dois gols e deu uma assistência, chegando aos 500 gols na carreira (Gazeta Esportiva).
 - **Depois do jogo contra o Botafogo:**
   - Neymar disse "Eu tenho desejo de ficar" e "De Libertadores a gente entende", sobre o Gabigol ter duas.
-  - O Neymar foi campeão da Libertadores com o Santos em 2011.
+  - O Neymar foi campeão da Libertadores com o Santos em 2011, mas com a camisa 11; a 10 era do Ganso (ESPN, escalação da final; Lance). Por isso o roteiro não diz que ele era o camisa 10 naquela época. Hoje ele usa a 10.
   - O Neymar Pai disse que a chance de o filho sair é "nula" e que a renovação será conduzida por Alexandre Mattos.
+- **Renovação conduzida por Alexandre Mattos:** segundo a imprensa, a renovação é negociada pelo executivo, e não pelo pai, para evitar conflito de interesse (Rádio Bandeirantes). Por isso o gancho diz que o pai é o CEO do clube que precisa renovar o contrato, e não que ele cuida do contrato.
 - **Plano para 2027:**
   - Manter Coutinho, Cebolinha e Arthur e comprar o Gabigol em definitivo. O dono do Cruzeiro disse que ele deve ficar.
   - Manter o técnico Cuca.
@@ -254,6 +250,8 @@ Deixa seu like, se inscreve no canal e ative o sininho pra não perder os próxi
 - [The Football — oposição: "entregou" o Santos à NR](https://thefootball.com.br/santos-coloca-neymar-e-sua-familia-no-centro-de-uma-equacao-financeira-e-politica-na-vila-belmiro/)
 - [The Football — o Santos de 2027, com ou sem Teixeira](https://thefootball.com.br/neymar-pai-prepara-o-santos-de-2027-com-cuca-neymar-coutinho-gabigol-cebolinha-e-alguns-reforcos-com-ou-sem-marcelo-teixeira)
 
+- [Gazeta Esportiva — volta à Libertadores depois de seis anos](https://www.gazetaesportiva.com/?p=3898366)
+- [Lance — Neymar foi o camisa 11 na primeira passagem](https://www.lance.com.br/santos/neymar-sera-o-10-do-santos-apos-mensagem-de-pele.html)
 - [Gazeta Esportiva — Santos 4 x 0 Botafogo](https://www.gazetaesportiva.com/times/santos/santos-goleia-botafogo-libertadores-rebaixamento/)
 - [Agência Esporte — lances do Neymar no jogo](https://agenciaesporte.com.br/santos/santos-goleia-o-botafogo-garante-vaga-na-libertadores-e-empurra-o-rival-para-a-serie-b/)
 - [Band — Botafogo do Tite](https://www.band.com.br/esportes/futebol/neto-manda-recado-para-gabigol-arregaca-o-botafogo)
