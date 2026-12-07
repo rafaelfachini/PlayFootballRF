@@ -245,9 +245,9 @@ sh(at("e o numero impossivel"), clip("02_1a", 30.15))                        # d
 
 # ---------------- CAPÍTULO 5 — O ROTEIRO ----------------
 sh(at("no ano dos 50"), clip("58_1", 27.5))                                   # Messi em close
-sh(at("quem foi campeao espanhol"), clip("62_1", 23.55))                     # Casillas com a taça, 2012
+sh(at("quem foi campeao espanhol"), clip("62_1", 23.55, crop=(0, .12, .82, .70)))                     # Casillas com a taça, 2012
 sh(at("o real madrid dos 100"), clip("62_1", 63.62, .53, interp=True))                        # elenco do Real: CAMPEONES
-sh(at("o real madrid do jose"), clip("62_1", 226.0))                         # Mourinho com o microfone, 2012
+sh(at("o real madrid do jose"), clip("62_1", 226.0, crop=(0, .10, .82, .677)))                         # Mourinho com o microfone, 2012
 sh(at("agora olha onde"), clip("01_1b", 19.17))                              # Raphinha olhando o estádio
 sh(at("14 anos depois o mourinho"), clip("54_1", 19.0))                      # Mourinho de volta ao Real (CT)
 sh(at("na primeira passagem"), clip("63_1a", 4.1))                           # mosaico do Camp Nou, 2010 (🔴)
