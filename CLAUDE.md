@@ -14,6 +14,7 @@
   o mesmo estilo mais de duas vezes seguidas.
 - O Modelo C ("Recorte") foi descartado.
 - Renderização: `node scripts/render_mg.js <pagina.html> <saida.mp4> 30` (1920x1080, 30 fps). Página dos cards do vídeo: `mg/cards.html#<json>`.
+  Card sobreposto: `--alpha` gera .mov com transparência em PNG (sem perda e ~4x menor que o qtrle; um card longo em qtrle passava de 100 MB).
 
 ## Composição dos vídeos
 - ~85% clipes do YouTube (freeclips, entrevistas, coletivas, treinos e bastidores do jogador; transmissão só nos lances-chave),
@@ -65,6 +66,14 @@
 - **Download de vídeos:** o YouTube bloqueia download e miniaturas completas a partir da nuvem. Daqui só é possível buscar
   (`scripts/yt_search.sh`) e conferir as miniaturas públicas (`scripts/thumbs.py`, a 25/50/75% do vídeo). O download é
   feito em outro computador com `scripts/baixar_cortes.py`, que lê `deliverables/lista_cortes_youtube.md`.
+- **Download sem recomprimir** (aprendido no vídeo do Mundial, num Mac de 1,8 GHz dual-core): recodificar os cortes
+  (`--force-keyframes-at-cuts` ou recompressão para caber em 95 MB) levaria de 1,5 a 3 dias. O script copia o trecho sem
+  recodificar (minutos) e divide em partes, também sem recodificar, o corte acima de 95 MB (`NN_k.mp4`, `NN_k_2.mp4`...; o início
+  de cada parte fica no `manifest.json`). A cópia começa no quadro-chave anterior, então o corte pode começar alguns segundos antes:
+  os tempos da EDL saem sempre do arquivo baixado. No macOS o ffmpeg estático não acha os certificados ("certificate verify failed",
+  erro 251): o script exporta os do sistema e passa `-ca_file`; se mesmo assim falhar, baixa o vídeo inteiro e corta no computador
+  (plano B). O aviso "No supported JavaScript runtime" não impede o download (deno é opcional). Para parar: Ctrl+C ou fechar o
+  Terminal com "Terminate"; ao rodar de novo, os cortes prontos são pulados. Nunca pedir cookies ou senha do YouTube.
 
 ## Animações (legibilidade)
 - Textos pequenos nunca em LED pontilhado: no modelo Placar, títulos, rótulos e cabeçalhos usam fonte sólida (Anton/Bebas)
@@ -73,6 +82,8 @@
   ilegível ("ARTILHEIRO", "CONTRATO", "INACEITÁVEL"). Acento e til em LED usam pontos finos; se ainda ficarem estranhos, fonte sólida.
 - Todo texto precisa caber na área do painel (reduza a fonte ou encurte) e ficar centralizado na vertical e na horizontal
   dentro de retângulos e faixas.
+- A centralização vertical usa a altura das maiúsculas (`txtMid` em `mg/cards.html`): acento e til ficam acima e não empurram
+  o texto para baixo ("DEUTERONÔMIO 32:4", "1 JOGO • CAMPEÃO"). Setas entre palavras (`→`) ficam no meio das maiúsculas (`txtArrow`).
 
 ## Áudio
 - Narração gerada no ElevenLabs com a voz clonada do Rafa: seguir `REGRAS_VOZ.md` (configuração, escolha da versão
@@ -129,8 +140,9 @@
 - **Textos centralizados** dentro de cada retângulo ou área reservada (conferir em still ampliado) e **parados**: nenhuma letra pode
   tremer ou deslizar depois de entrar (posições inteiras, sem escala animada no texto, sem grão por cima de texto pequeno).
 - O narrador pede animação "menor e sobreposta" quando o card é só um dado: preferir sobreposição a tela cheia nesses casos.
-- **Posição do B.mini (quadro de dado sobreposto, retangular ou quadrado):** no canto inferior direito, baixo, com o painel terminando
-  a 50 px da borda de baixo (padrão do `mg/cards.html`). Só o quadro com faixa branca embaixo (`sub`) fica mais alto, para a faixa caber.
+- **Posição do B.mini (quadro de dado sobreposto, retangular ou quadrado):** no canto inferior direito, baixo (padrão do
+  `mg/cards.html`). O quadro retangular fica sempre na mesma altura, com ou sem a faixa branca embaixo (`sub`), para quadros seguidos
+  não pularem; a faixa fica centralizada embaixo do quadro e termina a 50 px da borda de baixo.
 
 ## Regras acrescentadas na aprovação do vídeo do Garnacho (dezembro de 2026)
 - **Modelo de produção:** seguir `MODELO_EDICAO.md` (narração → transcrição → pesquisa → lista de cortes → conferência dos cortes
@@ -140,7 +152,8 @@
   trecho anterior (câmera lenta leve) para cobrir o espaço dele.
 - **O lance tem que ser do jogador e o lance citado tem que aparecer** ("acerta uma bicicleta" mostra a bicicleta acontecendo).
 - **A.status:** cada linha no formato "RÓTULO: VALOR" ("GOLEIROS RESERVAS: 2", "GARNACHO: FORA"), com rótulo e valor na mesma
-  fonte e no mesmo tamanho.
+  fonte e no mesmo tamanho. Todas as linhas do card no mesmo tamanho; o quadro cresce até 1000 px e, se a linha ainda ficar pequena,
+  resumir o texto ("CUNHADO DO PRESIDENTE DO PAÍS"). Sem os dois pontos (`sep=" "`) só quando o Rafa pedir.
 - **Linhas de apoio dos cards** (a linha embaixo do nome no A.lower, a linha embaixo da idade no A.age) ficam centralizadas na faixa
   reservada para elas.
 - **Nomes sobre um split de vídeos:** um quadro por painel, encaixado na largura do vídeo daquela pessoa e sem invadir o painel
@@ -171,3 +184,22 @@
 - **Fim do vídeo:** a imagem termina com fade-out no último segundo.
 - **Correções:** antes de renderizar, comparar o início de todas as cenas com a versão anterior (têm que ser iguais) e mandar ao
   Rafa um arquivo só com os trechos corrigidos para ele aprovar.
+
+## Regras acrescentadas no vídeo do Mundial injusto (dezembro de 2026)
+- **Texto dos quadros de dado (B.mini):** a linha de cima continua na palavra grande e na linha de baixo, formando uma frase
+  ("O MUNDIAL COM / 5 / INJUSTIÇAS", "PALMEIRAS TEVE / 2 / JOGOS EM 3 DIAS", "O MAMELODI TEM"), ou termina com dois pontos quando o dado é o
+  valor de algo ("SAFONOV:", "ESTÊVÃO → CHELSEA:", "RECEITA DO PALMEIRAS EM 2025:"). Quadros desse tipo lado a lado ficam alinhados
+  na mesma altura e com o texto branco centralizado.
+- **Rótulos de cima do A.vs com dois pontos** quando apresentam o valor de baixo ("SUL-AMERICANO:", "EUROPEU:", "PALMEIRAS:", "PSG:").
+  Conferir os outros cards do vídeo e aplicar o mesmo padrão em todos.
+- **Card com muito texto:** reduzir a fonte só naquele card (`scale=0.82` no B.mini) e só quando o Rafa pedir; o padrão continua igual.
+- **Valor em moeda estrangeira:** a conversão para reais vem entre parênteses ("€ 837 MI" e, embaixo, "(CERCA DE R$ 5,3 BI)"), com o câmbio
+  usado na pesquisa do roteiro.
+- **Separadores em títulos e linhas de apoio:** "•" entre as partes, inclusive antes da data ("SÁBADO • 05/12/2026").
+- **Opinião do narrador:** o card se chama "MINHA OPINIÃO" (não "PRA MIM").
+- **Parentesco explícito no A.lower:** escrever a relação inteira ("O FILHO DO PRESIDENTE DA CAF • COMANDA O MAMELODI").
+- **Sequência de datas com intervalo curto** ("campeão no dia 30, de novo 8 dias depois e estreou 3 dias depois"): usar
+  `B.timeline` sobreposto, com os pontos acendendo junto com a fala e os intervalos ("8 DIAS", "3 DIAS") escritos na linha. Aprovado
+  pelo Rafa no card do Botafogo 2024; preferir a linha do tempo a checklist, lista de status ou quadro de dado nesses casos.
+- **Revisão dos cards:** mandar folhas com o quadro final de cada card (não o meio da animação) e, depois das correções, só os cards
+  alterados.

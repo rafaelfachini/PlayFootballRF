@@ -30,9 +30,12 @@ O exemplo completo de edição é `scripts/edl_garnacho.py`.
 ## 3. Lista de cortes e download
 - Escrever `deliverables/lista_cortes_youtube.md`, uma linha por corte, no formato que `scripts/baixar_cortes.py` lê:
   `NN. https://youtu.be/ID?t=S — m:ss–m:ss | m:ss–m:ss — [bloco] 🟢/🟡/🔴 descrição (recortes, trechos a pular)`.
-- O Rafa baixa em outro computador (`deliverables/prompt_download.md`). O script deixa 4 s de margem em cada ponta:
-  tempo no arquivo = tempo original − (início − 4).
-- Os cortes chegam em `footage/cuts/NN_k.mp4`, junto com o `manifest.json`.
+- O Rafa baixa em outro computador (`deliverables/prompt_download.md`). O script deixa 4 s de margem em cada ponta e copia o
+  trecho sem recodificar: a cópia começa no quadro-chave anterior, então tempo no arquivo ≈ tempo original − (início − 4) mais
+  alguns segundos. Conferir o tempo exato no próprio arquivo (folha de contato da seção 4) antes de escrever a EDL.
+- Os cortes chegam em `footage/cuts/NN_k.mp4`, junto com o `manifest.json`. Um corte acima de 95 MB vem em partes
+  (`NN_k.mp4`, `NN_k_2.mp4`...); em `parts` do manifest, `offset` é o início de cada parte dentro do corte (tempo na parte =
+  tempo no corte − offset). Se não precisar de nada nesse corte além do que está numa parte, usar só ela.
 
 ## 4. Conferência dos cortes baixados (obrigatória)
 - Fazer uma folha de contato de cada corte (um quadro a cada 1,5–3 s) e olhar os 4 cantos ampliados: marcas d'água,
@@ -50,7 +53,7 @@ O exemplo completo de edição é `scripts/edl_garnacho.py`.
   `insta(img, box, lines, tHl, hlDur, color=..., dark=True)` (print com zoom e marca-texto; `dark` para página escura, com
   marca-texto amarelo `#ffd93b`). O marca-texto termina antes do fim da cena.
 - **Câmera lenta forte num trecho curto:** `clip(corte, ss, slow, interp=True)` cria quadros intermediários (minterpolate).
-- **Sobreposições:** `ov(t0, t1, type=..., ...)` (A.lower, A.frase, A.age, A.status, B.scores, B.mini, B.checklist).
+- **Sobreposições:** `ov(t0, t1, type=..., ...)` (A.lower, A.frase, A.age, A.status, B.scores, B.mini, B.checklist, B.timeline).
   O A.lower de uma pessoa citada vai do início da imagem dela até a troca de vídeo; card de dado fica pelo menos ~3,5 s.
 - **Freeclips do jogador:**
   - `g(t)` pega a fonte da fila menos usada.
@@ -89,12 +92,25 @@ O exemplo completo de edição é `scripts/edl_garnacho.py`.
 5. Entregar em 1080p; para o upload, usar `--final` (crf 17). Subir como não listado e esperar a verificação de direitos autorais.
 
 ## 7. Cards (mg/cards.html)
-- **Modelo A, "Quadra":** `A.title`, `A.lower` (nome + linha embaixo, centralizada), `A.vs`, `A.status` ("RÓTULO: VALOR", tudo
-  na mesma fonte e tamanho), `A.quote`, `A.frase` (rótulo + frase), `A.age` ("16 ANOS" + linha centralizada), `A.hype` e
+- **Modelo A, "Quadra":** `A.title`, `A.lower` (nome + linha embaixo, centralizada), `A.vs` (`ltop`/`rtop` com dois pontos quando
+  apresentam o valor de baixo), `A.status` ("RÓTULO: VALOR", tudo na mesma fonte e no mesmo tamanho em todas as linhas; `sep=" "`
+  tira os dois pontos, só quando pedido), `A.quote`, `A.frase` (rótulo + frase), `A.age` ("16 ANOS" + linha centralizada), `A.hype` e
   `A.subscribe`; `A.sentence` (a frase inteira em tela cheia, cada linha entrando com a fala, `box` = linha carimbada).
 - **Modelo B, "Placar":** `B.title` (capítulos), `B.counter`, `B.vs`, `B.scores` (placar compacto no canto),
   `B.checklist` (em tela cheia ou sobreposto; com `fill=True`, um quadro por painel do split, com os das pontas nos cantos do
-  vídeo; `ok=None` mostra "?" no lugar de ✓/✗), `B.mini` (um dado ou uma palavra, em fonte sólida, linhas com espaço igual; fica embaixo, a 50 px da borda, sem precisar de `y`) e
-  `B.cta`.
+  vídeo; `ok=None` mostra "?" no lugar de ✓/✗), `B.mini` (um dado ou uma palavra, em fonte sólida, linhas com espaço igual: `head` em cima,
+  `n` (número em odômetro) ou `big` no meio, `label` embaixo e `sub` na faixa branca centralizada embaixo do quadro; fica sempre na
+  mesma altura, sem precisar de `y`; `scale=0.82` diminui as letras de um card com muito texto, só quando pedido; `→` no `head` fica
+  no meio das maiúsculas), `B.timeline` e `B.cta`.
+- **`B.timeline`** (linha do tempo sobreposta na parte de baixo, para datas seguidas com intervalos):
+  `points=[["LIBERTADORES", "CAMPEÃO • 30/11"], ["BRASILEIRÃO", "CAMPEÃO • 08/12"], ["CATAR", "ESTREIA • 11/12"]]` (nome em Anton,
+  todos no mesmo tamanho; detalhe em Bebas), `gaps=["8 DIAS", "3 DIAS"]` (escritos na linha entre os pontos), `pos=[0, 8/11, 1]`
+  (posição de cada ponto de 0 a 1, proporcional aos dias; sem `pos`, espaço igual), `title="BOTAFOGO • 2024"` (etiqueta branca colada
+  em cima, à esquerda, opcional) e `cue={"ptT.0": at(...), "ptT.1": at(...), ...}` (cada ponto acende com a fala; a linha acesa
+  cresce até ele no 0,7 s anterior). Exemplo aprovado: card de 3:27 do vídeo do Mundial injusto.
+- **Centralização:** `txtMid` centraliza pela altura das maiúsculas (acentos não empurram o texto) e `txtArrow` sobe a seta `→`
+  para o meio das letras.
 - O vídeo termina com fade-out da imagem no último segundo (o montador faz sozinho).
 - **Teste rápido de um card:** `node scripts/render_mg.js mg/cards.html out.png 30 --alpha --stills 2 --hash '<json>'`.
+- **Mudou o `mg/cards.html`?** O nome de cada card renderizado inclui o hash do template: re-renderizar todos os cards do vídeo e
+  apagar os arquivos antigos.

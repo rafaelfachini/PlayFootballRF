@@ -26,7 +26,8 @@ const path = require('path');
     await b.close(); return;
   }
   const dur = await p.evaluate('window.DURATION');
-  const enc = alpha ? ['-c:v', 'qtrle', '-pix_fmt', 'argb'] : ['-c:v', 'libx264', '-pix_fmt', 'yuv420p', '-crf', '16', '-preset', 'medium'];
+  // transparência em PNG dentro do .mov: sem perda, como o qtrle, e ~4x menor (um card de 8 s em qtrle passava de 100 MB)
+  const enc = alpha ? ['-c:v', 'png', '-pix_fmt', 'rgba'] : ['-c:v', 'libx264', '-pix_fmt', 'yuv420p', '-crf', '16', '-preset', 'medium'];
   const ff = spawn('ffmpeg', ['-y', '-v', 'error', '-f', 'image2pipe', '-framerate', String(fps), '-i', '-', ...enc, '-r', String(fps), out], { stdio: ['pipe', 'inherit', 'inherit'] });
   const n = Math.round(dur * fps);
   for (let i = 0; i < n; i++) {

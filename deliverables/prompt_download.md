@@ -15,7 +15,7 @@ Preciso baixar a segunda rodada de cortes do vídeo do Musiala do canal PlayFoot
 
 3. Baixe os cortes novos:
    python3 scripts/baixar_cortes.py
-   O script lê a lista inteira, pula os arquivos que já existem e baixa só os novos: 44 vídeos, 56 cortes (footage/cuts/44_1.mp4 até 87_1.mp4). Ele também regrava footage/cuts/manifest.json e recomprime sozinho qualquer arquivo acima de 95 MB.
+   O script lê a lista inteira, pula os arquivos que já existem e baixa só os novos: 44 vídeos, 56 cortes (footage/cuts/44_1.mp4 até 87_1.mp4). Ele também regrava footage/cuts/manifest.json e divide sozinho, sem recomprimir, qualquer corte acima de 95 MB (NN_k.mp4, NN_k_2.mp4...).
    - Se algum corte falhar, rode o script de novo (ele pula o que já foi baixado).
    - O vídeo 64 (4-IAhCohU6c) tem restrição de idade, e outros podem pedir "Sign in to confirm you're not a bot". Nesses casos, rode com os cookies do navegador onde eu já estou logado no YouTube: adicione "--cookies-from-browser", "chrome" (ou o meu navegador) na lista de argumentos do yt-dlp dentro do script, só nesta execução, sem fazer commit dessa mudança. Não faça login em nenhuma conta minha.
    - Se um vídeo tiver sido removido ou estiver privado, não procure substituto: anote o número dele para me avisar.
