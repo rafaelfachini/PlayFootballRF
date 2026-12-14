@@ -55,7 +55,7 @@ for L in LANGS:
     for key, hrs in (('semana', 168), ('3dias', 72), ('24h', 24)):
         sel = sorted([k for k in kept if k['lang'] == L and k['age'] <= hrs], key=lambda k: -k['v'])[:TOP]
         lists[L][key] = sel
-payload = json.dumps({'generated': data['generated'], 'crit': CRIT, 'top': TOP, 'lists': lists, 'excl': excl}, ensure_ascii=False)
+payload = json.dumps({'generated': data['generated'], 'crit': CRIT, 'top': TOP, 'lists': lists, 'excl': excl, 'nota': rev.get('nota')}, ensure_ascii=False)
 tpl = open(sys.path[0] + '/template.html').read()
 open(out, 'w').write(tpl.replace('/*DATA*/null', payload.replace('</', '<\\/')))
 print({L: {k: len(x) for k, x in d.items()} for L, d in lists.items()}, excl)

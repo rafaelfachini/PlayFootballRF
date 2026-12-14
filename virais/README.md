@@ -3,7 +3,9 @@
 Página com os 50 vídeos de futebol mais vistos por idioma (pt, en, es, it, fr) na semana, nos últimos 3 dias
 e nas últimas 24 horas. Critérios: canal com menos de 10.000 inscritos, vídeo com mais de 120 mil views, sem
 highlights de jogadores nem melhores momentos, sem Shorts. Canais que postam mais de 1 vídeo por dia são aceitos.
-Os limites ficam no topo de `api_collect.py` (`MIN_VIEWS`, `MAX_SUBS`) e de `build_page.py` (`TOP`, `MAX_UPLOADS_7D`).
+Os limites ficam no topo de `api_collect.py` (`MIN_VIEWS`, `MAX_SUBS`) e de `build_page.py` (`TOP`, `MAX_UPLOADS_7D`);
+`api_collect.py ... --max-subs 5000 --min-views 120000` muda os limites numa coleta, e a página lê os limites usados no arquivo.
+A coleta de 14/12/2026 (a página atual) usa canais com até 5.000 inscritos.
 
 ## Por que buscar por tema
 
@@ -47,6 +49,9 @@ Se o `langdetect` não compilar, rode antes `pip install --ignore-installed setu
   buscas extras por idioma (~7 mil unidades da cota diária de 10 mil).
 - `build_page.py` + `template.html`: aplica os filtros e gera a página (`build_page.py dados.json saida.html [bloqueio.json]`,
   onde `bloqueio.json` é uma lista de IDs descartados na revisão manual, ou `{"bloqueio": {id: motivo}, "idioma": {id: "en"}}`).
+- `api_temas.py saida.json`: busca por tema pela API oficial (81 buscas, ~8.100 unidades), para quando a busca do site
+  estiver bloqueada. Saída no formato `{"videos": [{"id", "hits"}]}`, aceita por `api_collect.py`.
+- Na revisão, `"nota": "..."` vira um item a mais em "Como a lista foi feita".
 - `collect.py --extra`: segunda rodada de buscas em italiano e francês.
 - `collect.py --longos` e `--longos2`: rodadas só de vídeos longos nos 5 idiomas (react, podcast, notícias de clube, vlog, live…).
 - `api_collect.py` aceita vários arquivos separados por vírgula, inclusive uma saída anterior dele mesmo (reaproveita os IDs).
@@ -61,3 +66,12 @@ Se o `langdetect` não compilar, rode antes `pip install --ignore-installed setu
 - Cota usada: ~9.300 unidades (as buscas no site do YouTube não gastam cota; só a conferência pela API).
 - Semana: português 32, espanhol 31, inglês 11, francês 2, italiano 0. Em inglês, quase tudo que viraliza em canal pequeno
   são lives de simulação, ASMR e outros assuntos; em italiano e francês a busca devolve quase só conteúdo de outros idiomas.
+
+## Coleta de 14 de dezembro de 2026 (canais com até 5 mil inscritos)
+
+- `dados/candidatos_2026-12-14.json`: busca geral no site (`collect.py`, vídeos com 60 mil+ views na busca).
+- A busca por tema no site (`collect_temas.py`) foi bloqueada pelo YouTube (HTTP 403) depois de ~1.000 das 4.881 buscas, e o
+  resultado parcial se perdeu. No lugar dela: `api_temas.py` → `dados/api_temas_2026-12-14.json` (81 buscas, 2.845 IDs).
+- `dados/api_2026-12-14.json`: dados da API (`--max-subs 5000`); `dados/revisao_2026-12-14.json`: revisão manual.
+- Cota usada: ~8.200 unidades.
+- Semana: português 23, espanhol 20, inglês 11, francês 1, italiano 0. Cobertura menor que a de 4/12 por causa do bloqueio.
