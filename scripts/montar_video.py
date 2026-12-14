@@ -107,11 +107,11 @@ for s in shots:
         s["params"] = card_params(s["p"], s["t"], s["end"]); jobs.append((s["params"], False))
 for o in edl.OVER:
     o["params"] = card_params(o["p"], o["t0"], o["t1"]); jobs.append((o["params"], True))
-SRC = open("mg/cards.html").read() + open("mg/common.js").read()
+from card_hash import card_src  # só o código compartilhado + a função do tipo: mexer em um tipo não renderiza os outros
 
 
 def card_file(p, alpha):
-    h = hashlib.md5((json.dumps(p, sort_keys=True, ensure_ascii=False) + SRC).encode()).hexdigest()[:16]
+    h = hashlib.md5((json.dumps(p, sort_keys=True, ensure_ascii=False) + card_src(p["type"])).encode()).hexdigest()[:16]
     return f"build/cards/{h}.{'mov' if alpha else 'mp4'}"
 
 

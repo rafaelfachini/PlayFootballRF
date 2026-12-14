@@ -5,6 +5,7 @@ usage: python3 scripts/assemble.py [--preview] [--sheet]
 Channel rules enforced here (see CLAUDE.md): continuous clips (never cut back to the same clip, windows without
 internal scene cuts), minimum shot length 2 s, watermark crops, black-border removal, cards synced to narration."""
 import json, os, subprocess, sys, importlib.util, glob, hashlib, wave
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); from card_hash import card_src
 import numpy as np
 from concurrent.futures import ThreadPoolExecutor
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -98,7 +99,7 @@ def card_job(c):
         else: p[k] = v
     c["g0"], c["g1"], c["params"] = t0, t1, p
     ext = "mov" if c.get("alpha") else "mp4"; out = f"build/cards/{c['id']}.{ext}"
-    h = hashlib.md5((json.dumps(p, sort_keys=True) + open("mg/cards.html").read() + open("mg/common.js").read()).encode()).hexdigest()
+    h = hashlib.md5((json.dumps(p, sort_keys=True) + card_src(p["type"])).encode()).hexdigest()  # ver scripts/card_hash.py
     hf = out + ".hash"
     if os.path.exists(out) and os.path.exists(hf) and open(hf).read() == h: return c["id"], "cached"
     args = ["node", "scripts/render_mg.js", "mg/cards.html", out, "30", "--hash", json.dumps(p, ensure_ascii=False)]

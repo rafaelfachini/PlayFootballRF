@@ -112,5 +112,6 @@ O exemplo completo de edição é `scripts/edl_garnacho.py`.
   para o meio das letras.
 - O vídeo termina com fade-out da imagem no último segundo (o montador faz sozinho).
 - **Teste rápido de um card:** `node scripts/render_mg.js mg/cards.html out.png 30 --alpha --stills 2 --hash '<json>'`.
-- **Mudou o `mg/cards.html`?** O nome de cada card renderizado inclui o hash do template: re-renderizar todos os cards do vídeo e
-  apagar os arquivos antigos.
+- **Mudou o `mg/cards.html`?** O nome de cada card renderizado leva o código compartilhado (`mg/common.js` e o que não é função
+  de tipo) mais só a função do próprio tipo (`scripts/card_hash.py`). Mexeu só no `lower`? Só os A.lower renderizam de novo.
+  Mexeu num ajudante compartilhado (bgA, frameB, ticker...)? Todos renderizam de novo. Depois apagar os arquivos que sobraram.
