@@ -36,6 +36,19 @@ O exemplo completo de edição é `scripts/edl_garnacho.py`.
 - Os cortes chegam em `footage/cuts/NN_k.mp4`, junto com o `manifest.json`. Um corte acima de 95 MB vem em partes
   (`NN_k.mp4`, `NN_k_2.mp4`...); em `parts` do manifest, `offset` é o início de cada parte dentro do corte (tempo na parte =
   tempo no corte − offset). Se não precisar de nada nesse corte além do que está numa parte, usar só ela.
+- **Download dos cortes no Mac pelo Terminal** (método do vídeo do Mundial; não precisa instalar Python, pip nem Homebrew):
+  1. Daqui, gerar os dois scripts: `python3 scripts/preparar_mac.py <slug> "<título>" <repositório> <branch> <pasta dos cortes>`.
+     Eles saem em `deliverables/mac/` (`baixar_cortes_<slug>.sh` e `enviar_cortes_<slug>.sh`, feitos a partir de `scripts/mac/`)
+     e vão para o Rafa como arquivo.
+  2. No Mac, o Rafa salva os dois na pasta onde quer os cortes (pode ser um HD externo), abre o Terminal, digita `bash ` (com
+     espaço), arrasta o `baixar_cortes_<slug>.sh` para a janela e aperta Enter. Na primeira vez ele baixa sozinho o yt-dlp, o
+     ffmpeg e o deno para a pasta `ferramentas/`. Os cortes saem em `cortes/`, sem recomprimir; acima de 95 MB viram partes
+     (`NN_k_2.mp4`...) com os inícios em `cortes/partes.txt`. Se o ffmpeg não abrir o YouTube (certificados), baixa o vídeo
+     inteiro e corta no Mac. Pode rodar de novo: o que já baixou é pulado.
+  3. Depois, do mesmo jeito, roda o `enviar_cortes_<slug>.sh`: ele sobe os cortes para o GitHub em lotes de ~400 MB (lotes de
+     1,5 GB davam "HTTP 400"), baixa só a pasta dos cortes do repositório, pula o que já está lá e retoma um lote que falhou.
+     Na primeira vez o macOS pode pedir para instalar as ferramentas de linha de comando (git): clicar em Instalar e rodar de novo.
+  4. Nunca pedir cookies, senha do YouTube ou o token do GitHub no chat: o git do Mac pede o login sozinho.
 
 ## 4. Conferência dos cortes baixados (obrigatória)
 - Fazer uma folha de contato de cada corte (um quadro a cada 1,5–3 s) e olhar os 4 cantos ampliados: marcas d'água,

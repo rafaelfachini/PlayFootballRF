@@ -65,7 +65,9 @@
 - **Temas de epilepsia ou convulsão:** nenhum flash, estrobo ou piscada no vídeo inteiro.
 - **Download de vídeos:** o YouTube bloqueia download e miniaturas completas a partir da nuvem. Daqui só é possível buscar
   (`scripts/yt_search.sh`) e conferir as miniaturas públicas (`scripts/thumbs.py`, a 25/50/75% do vídeo). O download é
-  feito em outro computador com `scripts/baixar_cortes.py`, que lê `deliverables/lista_cortes_youtube.md`.
+  feito em outro computador com `scripts/baixar_cortes.py`, que lê `deliverables/lista_cortes_youtube.md`, ou, num Mac,
+  pelo Terminal com os scripts gerados por `scripts/preparar_mac.py` (baixar e enviar para o GitHub; passo a passo em
+  `MODELO_EDICAO.md`, seção 3).
 - **Download sem recomprimir** (aprendido no vídeo do Mundial, num Mac de 1,8 GHz dual-core): recodificar os cortes
   (`--force-keyframes-at-cuts` ou recompressão para caber em 95 MB) levaria de 1,5 a 3 dias. O script copia o trecho sem
   recodificar (minutos) e divide em partes, também sem recodificar, o corte acima de 95 MB (`NN_k.mp4`, `NN_k_2.mp4`...; o início
