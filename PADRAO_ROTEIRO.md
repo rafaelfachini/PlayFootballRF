@@ -13,6 +13,8 @@ Use este documento como prompt ou checklist em qualquer chat novo.
 - Português do Brasil, linguagem de **narração falada**: frases curtas, ritmo forte, sem formalidade.
 - Tratamento sempre no **"você" informal** ("deixa", "se inscreve", "ativa"). Não misturar com formal ("ative") nem plural ("vocês", "não perderem").
 - Contar a história, não só listar fatos: viradas, tensão e perguntas ao espectador.
+- **Nunca usar a palavra "ídolo"** (roteiro, texto da voz, título, descrição e tags).
+- **Evitar palavras e frases com cara de texto de IA:** já acusaram o canal de usar IA. Preferir o jeito que o Rafa fala.
 
 ## 2. Pesquisa antes de escrever (obrigatório)
 
@@ -26,6 +28,9 @@ Use este documento como prompt ou checklist em qualquer chat novo.
 - Todo roteiro termina com uma seção **"Checagem dos fatos"** e uma **lista de fontes com links**.
 
 ## 3. Estrutura do roteiro
+
+- **Seguir a estrutura dos vídeos que deram certo:** Raphinha (`roteiros/roteiro_raphinha_recorde_messi.md`) e Garnacho
+  (`roteiros/roteiro_garnacho.md`).
 
 ### Gancho (primeiros 30–60 s)
 - Abre com uma **frase de impacto** ou um fato forte. Nunca "Olá, pessoal".
@@ -69,6 +74,15 @@ Use este documento como prompt ou checklist em qualquer chat novo.
 - Nunca colocar informação importante depois do encerramento.
 - O encerramento dura cerca de 12 s e coincide com a **tela final** do YouTube (card de próximo vídeo + botão de inscrição).
 
+### Versículo no final (todos os vídeos)
+- Todo vídeo termina com um **versículo bíblico curto** exaltando a Deus, diferente a cada vídeo, que combine com a história.
+- Posição: depois dos pedidos do encerramento (like, inscrição, sininho, hype) e antes de "Então é isso. Fui!", que continua sozinho
+  no último segundo. Fórmula usada: "E fica uma frase que eu levo comigo: [versículo]. [Livro] [capítulo], versículo [n]."
+- Ritmo normal, sem pausa longa antes do versículo nem antes do "Então é isso. Fui!". Com o versículo, o encerramento passa de ~12 s
+  para ~19 s (a tela final do YouTube aceita até 20 s): versículo curto, ou só um trecho dele.
+- Texto conferido na tradução **Almeida** (Revista e Corrigida).
+- Conferir e registrar o versículo em [`versiculos_usados.md`](versiculos_usados.md) para não repetir.
+
 ## 4. Retenção (o que segura o espectador até o fim)
 
 Técnicas tiradas do manual interno de produção do MrBeast (vazado em 2024), de guias de storytelling para YouTube e da estrutura de documentários esportivos. Todas valem para os roteiros do canal.
@@ -98,7 +112,7 @@ Técnicas tiradas do manual interno de produção do MrBeast (vazado em 2024), d
 
 Regras tiradas da análise de um vídeo viral sobre o Garnacho (dezembro de 2026), comparado com o primeiro roteiro do canal sobre o mesmo tema.
 
-- **Fio condutor único.** Escolher **uma ideia** que amarra a vida inteira do personagem e apresentá-la no gancho (ex.: o aviso do ídolo que ele não escutou). Cada capítulo volta a ela com uma frase, e o final a transforma na tese. Sem fio condutor, o vídeo vira uma lista de acontecimentos.
+- **Fio condutor único.** Escolher **uma ideia** que amarra a vida inteira do personagem e apresentá-la no gancho (ex.: o aviso do Cristiano que ele não escutou). Cada capítulo volta a ela com uma frase, e o final a transforma na tese. Sem fio condutor, o vídeo vira uma lista de acontecimentos.
 - **Personagem com desejo.** Cada capítulo começa dizendo o que o personagem **quer** naquele momento ("ele quer ser o novo herói de Old Trafford"). Desejo + obstáculo é o que faz o público torcer, mesmo por um personagem que erra.
 - **Fórmula do capítulo** (cerca de 1 min cada):
   1. Abertura: o desejo ou a pergunta do capítulo.
@@ -110,9 +124,9 @@ Regras tiradas da análise de um vídeo viral sobre o Garnacho (dezembro de 2026
 - **Provar o rótulo do título.** Se o título diz "fominha", "egoísta" ou "arrogante", o roteiro precisa mostrar **quem disse** e **o que aconteceu em campo**. Um adjetivo sem prova parece ataque gratuito.
 - **Personagem-espelho.** Comparar com alguém que passou pela mesma situação e reagiu diferente (ex.: Rashford e Mainoo, afastados pelo mesmo técnico, foram pra Copa; o Garnacho não). É a forma mais forte de mostrar que a escolha foi dele.
 - **Ironias de destino** valem um bloco: o país que ele recusou foi campeão do mundo contra a seleção que ele escolheu.
-- **Callbacks visuais e verbais:** repetir um gesto ou uma cena em contextos diferentes (o pulo do Cristiano na bicicleta, a saída pelo túnel, o Casemiro elogiado pelo ídolo dando o aviso anos depois).
+- **Callbacks visuais e verbais:** repetir um gesto ou uma cena em contextos diferentes (o pulo do Cristiano na bicicleta, a saída pelo túnel, o Casemiro elogiado pelo Cristiano dando o aviso anos depois).
 - **Confissão do personagem perto do fim**, se existir ("comecei a fazer umas coisas erradas"). Ela humaniza e prepara a tese com dois lados.
-- **Final retoma o fio condutor** e termina com um desafio aberto ("ainda dá tempo de provar que o ídolo estava errado").
+- **Final retoma o fio condutor** e termina com um desafio aberto ("ainda dá tempo de provar que o Cristiano estava errado").
 
 ### Usando vídeos virais como referência
 
@@ -149,7 +163,8 @@ Referências: [manual de produção do MrBeast](https://www.alexanderjarvis.com/
 
 1. Avisos de premissa (se houver).
 2. Sugestões de título (2 opções) e alerta sobre a thumbnail, se for o caso.
-3. Roteiro limpo: só o texto narrado, com os títulos dos blocos (que não são lidos).
+3. Roteiro limpo: só o texto narrado, com os títulos dos blocos (que não são lidos). **Sem indicação de cena ou B-roll:** as cenas só
+   são planejadas depois da transcrição da narração aprovada.
 4. Notas de narração: pronúncia, pausas para anúncio e duração estimada.
 5. Checagem dos fatos.
 6. Fontes.
@@ -205,6 +220,9 @@ O plano de edição é feito na montagem, seguindo o `CLAUDE.md` e o áudio grav
 - [ ] Tese com dois lados
 - [ ] Pergunta polarizadora antes do encerramento
 - [ ] Encerramento fixo, com "Então é isso. Fui!" no final
+- [ ] Versículo curto (Almeida) entre os pedidos e o "Então é isso. Fui!", diferente dos já usados e registrado em `versiculos_usados.md`
+- [ ] Nenhum "ídolo" e nenhuma frase com cara de texto de IA
+- [ ] Roteiro sem indicação de cena ou B-roll
 - [ ] Thumbnail sem citação inventada
 - [ ] Palavras contadas e duração entre 8 e 11 min
 - [ ] Notas para voz clonada (pronúncia, pausas)
