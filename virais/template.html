@@ -68,13 +68,8 @@ details ul{margin:6px 0 0;padding-left:20px}
   <svg class="lines" viewBox="0 0 1200 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g fill="none" stroke="#f6f2ea" stroke-width="4"><rect x="20" y="20" width="1160" height="360"/><line x1="600" y1="20" x2="600" y2="380"/><circle cx="600" cy="200" r="70"/><path d="M20 90 a110 110 0 0 1 0 220M1180 90 a110 110 0 0 0 0 220"/></g></svg>
   <div class="wrap">
     <h1>Os vídeos de futebol que mais viralizaram em canais pequenos</h1>
-    <p class="lede" id="lede">Os 50 vídeos mais vistos por idioma em cada período, do mais visto para o menos visto.</p>
-    <ul class="crit">
-      <li>Canal com menos de 10.000 inscritos</li>
-      <li>Mais de 120 mil views</li>
-      <li>Sem highlights de jogadores nem melhores momentos</li>
-      <li>Sem Shorts</li>
-    </ul>
+    <p class="lede" id="lede"></p>
+    <ul class="crit" id="crit"></ul>
     <div class="langs" role="tablist" id="langs"></div>
   </div>
 </header>
@@ -105,6 +100,9 @@ const short=n=>n>=1e6?(n/1e6).toLocaleString("pt-BR",{maximumFractionDigits:1})+
 const ago=h=>h<1?"há menos de 1 h":h<48?`há ${Math.round(h)} h`:`há ${Math.round(h/24)} dias`;
 const dur=s=>{s=+s||0;const h=Math.floor(s/3600),m=Math.floor(s%3600/60),x=s%60;return (h?h+":"+String(m).padStart(2,"0"):m)+":"+String(x).padStart(2,"0")};
 let lang="pt",per="semana";
+const TOP=DATA.top||50,CR=DATA.crit||{max_subs:10000,min_views:120000};
+document.getElementById("lede").textContent=`Os ${TOP} vídeos mais vistos por idioma em cada período, do mais visto para o menos visto.`;
+document.getElementById("crit").innerHTML=[`Canal com menos de ${nf.format(CR.max_subs)} inscritos`,`Mais de ${nf.format(CR.min_views/1000)} mil views`,"Sem highlights de jogadores nem melhores momentos","Sem Shorts"].map(t=>`<li>${esc(t)}</li>`).join("");
 const read=()=>{const m=(location.hash.slice(1)).match(/^(pt|en|es|it|fr)-(semana|3dias|24h)$/);if(m){lang=m[1];per=m[2]}};
 const langsEl=document.getElementById("langs"),perEl=document.getElementById("periods");
 function render(){
@@ -112,9 +110,9 @@ function render(){
   perEl.innerHTML=PER.map(([k,n])=>`<button id="per-${k}" aria-pressed="${k===per}" data-p="${k}">${n}</button>`).join("");
   const L=LANGS.find(x=>x[0]===lang)[1],P=PER.find(x=>x[0]===per);
   const rows=(DATA.lists[lang]||{})[per]||[];
-  document.getElementById("ttl").textContent=rows.length>=50?`${L}: os 50 mais vistos ${P[2]}`:rows.length>1?`${L}: os ${rows.length} vídeos que passaram ${P[2]}`:rows.length?`${L}: o único vídeo que passou ${P[2]}`:`${L}: nenhum vídeo ${P[2]}`;
+  document.getElementById("ttl").textContent=rows.length>=TOP?`${L}: os ${TOP} mais vistos ${P[2]}`:rows.length>1?`${L}: os ${rows.length} vídeos que passaram ${P[2]}`:rows.length?`${L}: o único vídeo que passou ${P[2]}`:`${L}: nenhum vídeo ${P[2]}`;
   const gen=new Date(DATA.generated);
-  document.getElementById("meta").textContent="Dados coletados em "+gen.toLocaleString("pt-BR",{dateStyle:"long",timeStyle:"short"})+(rows.length&&rows.length<50?" · poucos vídeos de canais pequenos passaram nos critérios neste período":"");
+  document.getElementById("meta").textContent="Dados coletados em "+gen.toLocaleString("pt-BR",{dateStyle:"long",timeStyle:"short"})+(rows.length&&rows.length<TOP?" · poucos vídeos de canais pequenos passaram nos critérios neste período":"");
   const max=rows.length?rows[0].v:1;
   document.getElementById("rank").innerHTML=rows.length?rows.map((r,i)=>{
     const url="https://www.youtube.com/"+(r.short?"shorts/":"watch?v=")+encodeURIComponent(r.id);

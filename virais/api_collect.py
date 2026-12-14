@@ -7,6 +7,10 @@ KEY = os.environ.get('YOUTUBE_API_KEY')
 MIN_VIEWS = 120000   # views mínimas do vídeo
 MAX_SUBS = 10000     # canal com menos que isso
 RAW_MIN = 60000      # pré-filtro nas views vistas na busca (o vídeo pode ter crescido desde então)
+def _arg(name, default):
+    return int(sys.argv[sys.argv.index(name) + 1]) if name in sys.argv else default
+MAX_SUBS = _arg('--max-subs', MAX_SUBS)     # ex.: --max-subs 5000
+MIN_VIEWS = _arg('--min-views', MIN_VIEWS)
 S = requests.Session()
 units = 0
 def call(ep, cost=1, **p):
@@ -113,7 +117,7 @@ def main(raw_path, out_path, do_search=True):
         v['lang_meta'] = lang; v['lang_detect'] = det
         out.append(v)
     mark_shorts(out)
-    json.dump({'generated': iso(NOW), 'units': units, 'videos': out}, open(out_path, 'w'), ensure_ascii=False, indent=1)
+    json.dump({'generated': iso(NOW), 'units': units, 'criteria': {'max_subs': MAX_SUBS, 'min_views': MIN_VIEWS}, 'videos': out}, open(out_path, 'w'), ensure_ascii=False, indent=1)
     print('small-channel videos:', len(out), 'units used', units)
 if __name__ == '__main__':
     if '--shorts-only' in sys.argv:  # marca Shorts num arquivo já coletado, sem gastar cota

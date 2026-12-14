@@ -7,6 +7,7 @@ block = rev.get('bloqueio', {}); lang_fix = rev.get('idioma', {})
 for v in data['videos']:
     if v['id'] in lang_fix: v['lang_override'] = lang_fix[v['id']]
 NOW = dt.datetime.fromisoformat(data['generated'].replace('Z', '+00:00'))
+CRIT = data.get('criteria', {'max_subs': 10000, 'min_views': 120000})
 LANGS = ['pt', 'en', 'es', 'it', 'fr']
 TOP = 50            # vídeos por período e idioma
 MAX_UPLOADS_7D = None  # None = aceita canais que postam mais de 1 vídeo por dia (antes: 7)
@@ -20,6 +21,7 @@ def excluded(v):
     for name, rx in EXC.items():
         if re.search(rx, t): return name
     if v.get('short'): return 'Short'
+    if (v.get('subs') or 0) >= CRIT['max_subs'] or v['views'] < CRIT['min_views']: return 'fora dos limites'
     if MAX_UPLOADS_7D is not None and (v.get('uploads_7d') or 0) > MAX_UPLOADS_7D: return 'canal posta mais de 1 vídeo/dia'
     if v['id'] in block: return block[v['id']]
     return None
@@ -53,7 +55,7 @@ for L in LANGS:
     for key, hrs in (('semana', 168), ('3dias', 72), ('24h', 24)):
         sel = sorted([k for k in kept if k['lang'] == L and k['age'] <= hrs], key=lambda k: -k['v'])[:TOP]
         lists[L][key] = sel
-payload = json.dumps({'generated': data['generated'], 'lists': lists, 'excl': excl}, ensure_ascii=False)
+payload = json.dumps({'generated': data['generated'], 'crit': CRIT, 'top': TOP, 'lists': lists, 'excl': excl}, ensure_ascii=False)
 tpl = open(sys.path[0] + '/template.html').read()
 open(out, 'w').write(tpl.replace('/*DATA*/null', payload.replace('</', '<\\/')))
 print({L: {k: len(x) for k, x in d.items()} for L, d in lists.items()}, excl)
