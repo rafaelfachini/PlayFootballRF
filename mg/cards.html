@@ -99,7 +99,7 @@ const A = {
   // transparent lower-third over footage
   lower(t, dur) {
     const kin = E.out5(prog(t, 0, .5)), kout = E.in(prog(t, dur - .4, dur));
-    const x = 90 - kout * 1500, y = 920;  // faixa branca termina a 90 px da borda de baixo, alinhada com o A.status
+    const x = 90 - kout * 1500, y = 960;  // faixa branca termina a 50 px da borda de baixo
     const nw = P.num ? 230 : 0, w = Math.max(measure(P.name, { size: 110, ls: 4 }), measure(P.sub || '', { size: 46, font: 'Bebas Neue', ls: 8 })) + 80;
     ctx.save(); ctx.translate(Math.round(x), 0);
     // year block (brown parquet): only a year or nothing, never a shirt number
