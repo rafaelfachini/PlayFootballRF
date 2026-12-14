@@ -102,7 +102,7 @@ const dur=s=>{s=+s||0;const h=Math.floor(s/3600),m=Math.floor(s%3600/60),x=s%60;
 let lang="pt",per="semana";
 const TOP=DATA.top||50,CR=DATA.crit||{max_subs:10000,min_views:120000};
 document.getElementById("lede").textContent=`Os ${TOP} vídeos mais vistos por idioma em cada período, do mais visto para o menos visto.`;
-document.getElementById("crit").innerHTML=[`Canal com menos de ${nf.format(CR.max_subs)} inscritos`,`Mais de ${nf.format(CR.min_views/1000)} mil views`,"Sem highlights de jogadores nem melhores momentos","Sem Shorts"].map(t=>`<li>${esc(t)}</li>`).join("");
+document.getElementById("crit").innerHTML=[`Canal com menos de ${nf.format(CR.max_subs)} inscritos`,`Mais de ${nf.format(CR.min_views/1000)} mil views`+(CR.min_views_24h&&CR.min_views_24h<CR.min_views?` (${nf.format(CR.min_views_24h/1000)} mil nas últimas 24 horas)`:""),"Sem highlights de jogadores nem melhores momentos","Sem Shorts"].map(t=>`<li>${esc(t)}</li>`).join("");
 const read=()=>{const m=(location.hash.slice(1)).match(/^(pt|en|es|it|fr)-(semana|3dias|24h)$/);if(m){lang=m[1];per=m[2]}};
 const langsEl=document.getElementById("langs"),perEl=document.getElementById("periods");
 function render(){
