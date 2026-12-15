@@ -95,7 +95,7 @@ O exemplo completo de edição é `scripts/edl_garnacho.py`.
    trechos `bw` do GRADE (corte seco na entrada do P&B e volta seca quando a cor volta); conferir o nível da trilha nesses trechos.
 2. Conferir as folhas: início, meio e fim de cada cena, cantos, cards (texto centralizado e parado) e se a imagem
    corresponde à fala.
-3. Mandar a prévia em baixa (540p ou 720p, `ffmpeg -vf scale=960:540 -crf 27`).
+3. Mandar a prévia sempre em 540p (`ffmpeg -vf scale=960:540 -crf 27`), inteira, por trecho ou só com as correções.
 4. O Rafa revisa por minutagem. **Depois que o ritmo foi aprovado, as correções não mexem em nenhum tempo:**
    - um clipe substituído entra com exatamente a mesma duração;
    - um trecho cortado é coberto esticando o clipe anterior ou o seguinte (câmera lenta leve);
