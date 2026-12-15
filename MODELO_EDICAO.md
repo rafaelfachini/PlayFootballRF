@@ -39,7 +39,9 @@ O exemplo completo de edição é `scripts/edl_garnacho.py`.
 - **Download dos cortes no Mac pelo Terminal** (método do vídeo do Mundial; não precisa instalar Python, pip nem Homebrew):
   1. Daqui, gerar os dois scripts: `python3 scripts/preparar_mac.py <slug> "<título>" <repositório> <branch> <pasta dos cortes>`.
      Eles saem em `deliverables/mac/` (`baixar_cortes_<slug>.sh` e `enviar_cortes_<slug>.sh`, feitos a partir de `scripts/mac/`)
-     e vão para o Rafa como arquivo.
+     e vão para o Rafa como arquivo: conferir (finais de linha LF, nenhum marcador `@@` sobrando, `bash -n` sem erro, número de
+     cortes igual ao da lista), gravar no repositório junto com a lista (no Claude_Duet, `videos/<vídeo>/entregas/mac/`), fazer
+     commit e push e enviar os dois arquivos no chat. Não colar o conteúdo no chat como bloco `cat <<'FIM_DO_SCRIPT'`.
   2. No Mac, o Rafa salva os dois na pasta onde quer os cortes (pode ser um HD externo), abre o Terminal, digita `bash ` (com
      espaço), arrasta o `baixar_cortes_<slug>.sh` para a janela e aperta Enter. Na primeira vez ele baixa sozinho o yt-dlp, o
      ffmpeg e o deno para a pasta `ferramentas/`. Os cortes saem em `cortes/`, sem recomprimir; acima de 95 MB viram partes
