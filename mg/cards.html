@@ -234,20 +234,6 @@ const A = {
     });
     wipeOutA(t, dur);
   },
-  // versículo no fim: parquet com as linhas da quadra, referência numa etiqueta branca e o texto entrando por máscara,
-  // tudo na parte de cima (o inscreva-se e o hype passam por baixo); escurece até o preto no último segundo
-  verse(t, dur) {
-    bgA(t, dur, .3); courtLines(E.inOut(prog(t, 0, 2.2)), W / 2, .3); vignette(.85); wipeInA(t);
-    const L = P.lines, o = { size: Math.min(...L.map(l => fit(l, W - 360, { size: 112, ls: 2 }).size)), ls: 2 };
-    const hc = asc('H', o), g = Math.round(hc * .5), oR = { size: 58, font: 'Bebas Neue', ls: 16 }, rw = Math.round(measure(P.ref, oR) + 80), rh = 84;
-    const blk = rh + 70 + L.length * hc + (L.length - 1) * g; let y = Math.round((80 + 760) / 2 - blk / 2);
-    const kr = E.out5(prog(t, .5, .9));
-    ctx.fillStyle = C.white; ctx.fillRect(W / 2 - rw / 2 * kr, y, rw * kr, rh);
-    ctx.save(); ctx.beginPath(); ctx.rect(W / 2 - rw / 2 * kr, y, rw * kr, rh); ctx.clip(); txtMid(P.ref, W / 2, y + rh / 2, { ...oR, color: C.black }); ctx.restore();
-    y += rh + 70 + hc;
-    L.forEach((l, i) => { maskUp(l, W / 2 + 1, y, prog(t, .9 + i * .45, 1.4 + i * .45), { ...o, align: 'center', color: C.white, shadow: 'rgba(0,0,0,.6)' }); y += hc + g; });
-    const kf = prog(t, dur - 1, dur); if (kf > 0) { ctx.fillStyle = `rgba(0,0,0,${kf})`; ctx.fillRect(0, 0, W, H); }
-  },
   // quote band over footage: small label + big line, bottom of the frame (use with overlay:true)
   frase(t, dur) {
     const g = ctx.createLinearGradient(0, H * .5, 0, H); g.addColorStop(0, 'rgba(10,9,8,0)'); g.addColorStop(1, 'rgba(10,9,8,.85)');

@@ -215,6 +215,3 @@
   `tSub` escolhe quando a faixa entra (padrão 1,3 s).
 - **"+" na palavra grande** ("160 + GOLS"): o "+" fica no meio, entre o número e a palavra, com espaço igual dos dois lados e
   centrado na altura das maiúsculas (no Anton ele fica baixo; o `B.mini` sobe ele sozinho quando a palavra tem " + ").
-- **Versículo no fim (A.verse):** card em tela cheia que entra no "Deixa seu like" e vai até o fim do áudio, de fundo para o
-  inscreva-se e o hype (que vão em trilhas acima dele). Referência numa etiqueta branca e o texto na parte de cima da tela, livre das
-  animações de baixo; termina com fade-out para o preto, encerrando o vídeo. O versículo não fica no meio do vídeo.
