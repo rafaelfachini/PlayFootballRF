@@ -144,7 +144,7 @@
 - O narrador pede animação "menor e sobreposta" quando o card é só um dado: preferir sobreposição a tela cheia nesses casos.
 - **Posição do B.mini (quadro de dado sobreposto, retangular ou quadrado):** no canto inferior direito, baixo (padrão do
   `mg/cards.html`). O quadro retangular fica sempre na mesma altura, com ou sem a faixa branca embaixo (`sub`), para quadros seguidos
-  não pularem; a faixa fica centralizada embaixo do quadro e termina a 50 px da borda de baixo.
+  não pularem; a faixa fica centralizada embaixo do quadro e termina a 34 px da borda de baixo (ver as regras do vídeo do Caça-Rato).
 
 ## Regras acrescentadas na aprovação do vídeo do Garnacho (dezembro de 2026)
 - **Modelo de produção:** seguir `MODELO_EDICAO.md` (narração → transcrição → pesquisa → lista de cortes → conferência dos cortes
@@ -205,3 +205,16 @@
   pelo Rafa no card do Botafogo 2024; preferir a linha do tempo a checklist, lista de status ou quadro de dado nesses casos.
 - **Revisão dos cards:** mandar folhas com o quadro final de cada card (não o meio da animação) e, depois das correções, só os cards
   alterados.
+
+## Regras acrescentadas no vídeo Neymar x Caça-Rato (dezembro de 2026)
+- **Placares compactos simétricos (B.scores sobreposto):** o espaço entre o nome do time e o número é igual dos dois lados
+  ("SANTA CRUZ 1" e "1 BETIM"), medido pela tinta das letras, e a margem entre o texto e a borda também. O tamanho da letra dos nomes
+  não muda: é a largura do quadro que se ajusta ao texto (fica mais estreito com nomes curtos, nunca menor que o título colado em cima).
+  `pad` (margem, 44) e `gap` (nome ↔ número, 56) só mudam quando pedido.
+- **B.mini mais baixo:** o quadro retangular desceu 40 px; a faixa branca (`sub`) fica 18 px abaixo do quadro, com 62 px de altura.
+  `tSub` escolhe quando a faixa entra (padrão 1,3 s).
+- **"+" na palavra grande** ("160 + GOLS"): o "+" fica no meio, entre o número e a palavra, com espaço igual dos dois lados e
+  centrado na altura das maiúsculas (no Anton ele fica baixo; o `B.mini` sobe ele sozinho quando a palavra tem " + ").
+- **Versículo no fim (A.verse):** card em tela cheia que entra no "Deixa seu like" e vai até o fim do áudio, de fundo para o
+  inscreva-se e o hype (que vão em trilhas acima dele). Referência numa etiqueta branca e o texto na parte de cima da tela, livre das
+  animações de baixo; termina com fade-out para o preto, encerrando o vídeo. O versículo não fica no meio do vídeo.

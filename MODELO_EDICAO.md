@@ -108,11 +108,13 @@ O exemplo completo de edição é `scripts/edl_garnacho.py`.
 - **Modelo A, "Quadra":** `A.title`, `A.lower` (nome + linha embaixo, centralizada), `A.vs` (`ltop`/`rtop` com dois pontos quando
   apresentam o valor de baixo), `A.status` ("RÓTULO: VALOR", tudo na mesma fonte e no mesmo tamanho em todas as linhas; `sep=" "`
   tira os dois pontos, só quando pedido), `A.quote`, `A.frase` (rótulo + frase), `A.age` ("16 ANOS" + linha centralizada), `A.hype` e
-  `A.subscribe`; `A.sentence` (a frase inteira em tela cheia, cada linha entrando com a fala, `box` = linha carimbada).
-- **Modelo B, "Placar":** `B.title` (capítulos), `B.counter`, `B.vs`, `B.scores` (placar compacto no canto),
+  `A.subscribe`; `A.sentence` (a frase inteira em tela cheia, cada linha entrando com a fala, `box` = linha carimbada); `A.verse`
+  (versículo do fim em tela cheia, de fundo para o inscreva-se e o hype: `ref="ROMANOS 11:36"`, `lines=[...]`; termina em fade-out).
+- **Modelo B, "Placar":** `B.title` (capítulos), `B.counter`, `B.vs`, `B.scores` (placar compacto no canto, simétrico, com a largura
+  ajustada aos nomes; `pad`/`gap` só quando pedido),
   `B.checklist` (em tela cheia ou sobreposto; com `fill=True`, um quadro por painel do split, com os das pontas nos cantos do
   vídeo; `ok=None` mostra "?" no lugar de ✓/✗), `B.mini` (um dado ou uma palavra, em fonte sólida, linhas com espaço igual: `head` em cima,
-  `n` (número em odômetro) ou `big` no meio, `label` embaixo e `sub` na faixa branca centralizada embaixo do quadro; fica sempre na
+  `n` (número em odômetro) ou `big` no meio, `label` embaixo e `sub` na faixa branca centralizada embaixo do quadro, entrando em `tSub`; um " + " no `big` fica no meio das maiúsculas; fica sempre na
   mesma altura, sem precisar de `y`; `scale=0.82` diminui as letras de um card com muito texto, só quando pedido; `→` no `head` fica
   no meio das maiúsculas), `B.timeline` e `B.cta`.
 - **`B.timeline`** (linha do tempo sobreposta na parte de baixo, para datas seguidas com intervalos):
