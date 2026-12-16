@@ -111,6 +111,17 @@ O exemplo completo de edição é `scripts/edl_garnacho.py`.
   apresentam o valor de baixo), `A.status` ("RÓTULO: VALOR", tudo na mesma fonte e no mesmo tamanho em todas as linhas; `sep=" "`
   tira os dois pontos, só quando pedido), `A.quote`, `A.frase` (rótulo + frase), `A.age` ("16 ANOS" + linha centralizada), `A.hype` e
   `A.subscribe`; `A.sentence` (a frase inteira em tela cheia, cada linha entrando com a fala, `box` = linha carimbada).
+- **`A.perfil`** (card de perfil em tela cheia, aprovado no vídeo do pai do Neymar, Claude_Duet 02): fundo de quadra, a pessoa num
+  retângulo de moldura branca à esquerda (vídeo ou foto, com aproximação lenta) e o nome ao lado em duas linhas (`l1`, `l2`). Serve
+  para apresentar o personagem principal quando a narração diz o nome completo dele, no lugar do A.lower. Com `tS` (segundos desde
+  o início do card, na fala da segunda pessoa) o retângulo troca para a segunda pessoa numa varredura, a palavra `drop` sai da
+  segunda linha e entra a faixa branca `tag`. Exemplo: `l1="NEYMAR DA SILVA"`, `l2="SANTOS"`, `drop="JÚNIOR"`, `tag="(NEYMAR PAI)"`.
+  - Quadros: `a`/`na` (pasta e número de quadros da 1ª pessoa, `0001.jpg`... a 30 fps; foto parada = um quadro só, `na=1`),
+    `rateA` (abaixo de 1 desacelera o vídeo da 1ª pessoa para durar até a troca), `b`/`nb` (2ª pessoa). Extrair recortado no rosto,
+    na proporção do retângulo (660x800), com a cabeça inteira e um pouco de ombro:
+    `ffmpeg -ss <início> -i <corte> -t <s> -vf "crop=<w>:<h>:<x>:<y>,scale=660:800:flags=lanczos,fps=30" -q:v 2 <pasta>/%04d.jpg`
+    (`h = w × 800/660`; o rosto no meio na horizontal e perto de 1/3 da altura).
+  - Duração: da fala do nome até a cena seguinte. O card abre com a varredura preta (`wipeInA`) e fecha com `wipeOutA`.
 - **Modelo B, "Placar":** `B.title` (capítulos), `B.counter`, `B.vs`, `B.scores` (placar compacto no canto, simétrico, com a largura
   ajustada aos nomes; `pad`/`gap` só quando pedido),
   `B.checklist` (em tela cheia ou sobreposto; com `fill=True`, um quadro por painel do split, com os das pontas nos cantos do

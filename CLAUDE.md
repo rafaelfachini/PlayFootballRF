@@ -28,7 +28,8 @@
 - Créditos das fotos do Commons: `images/credits.jsonl` (vão para a descrição do vídeo).
 - Para cumprir os 10% de motion graphics, cards que podem ficar por cima do vídeo (títulos de estádio, contadores, frases, placares
   de jogo, listas) entram como sobreposição transparente sobre o clipe; só ficam em tela cheia os capítulos, as comparações, a frase
-  que resume o caso e o CTA (e as listas que o Rafa pedir em tela cheia).
+  que resume o caso, o CTA, o card de perfil do personagem principal (A.perfil, no nome completo dele) e as listas que o Rafa pedir
+  em tela cheia.
 - Cada card deve começar junto com a fala do que ele mostra, nunca antes. Exceção: o nome de uma pessoa citada (A.lower) entra junto
   com a primeira imagem dela (ver as regras da revisão do Musiala).
 

@@ -117,6 +117,56 @@ const A = {
     if (P.sub) txtMid(P.sub, nw + w / 2, y + 35, { size: 46, font: 'Bebas Neue', ls: 8, color: C.black, align: 'center', alpha: E.out(prog(t, .7, 1)) });
     ctx.restore(); ctx.restore();
   },
+  perfil(t, dur) {
+    // card de perfil em tela cheia (aprovado no vídeo 02 do Claude_Duet, pai do Neymar): fundo de quadra, a pessoa num retângulo de
+    // moldura branca à esquerda (vídeo em quadros JPG ou uma foto) e o nome ao lado. Com tS, o retângulo troca para a segunda pessoa
+    // (varredura com faixa branca), a palavra `drop` sai da segunda linha do nome e entra a faixa branca `tag`.
+    // P: l1, l2 (linhas do nome), drop, tag, tS, a/na (pasta e nº de quadros 0001.jpg... a 30 fps da 1ª pessoa), rateA (<1 desacelera),
+    //    b/nb (2ª pessoa). Pasta absoluta (/...) ou relativa ao mg/. Foto parada: na=1.
+    const S = window.__perfil || (window.__perfil = (() => {   // carrega os quadros antes de o render começar (segura o READY)
+      const F = [[], []]; let left = 0, ready = false, loaded = false;
+      const load = (dir, n, k) => { for (let i = 0; i < n; i++) {
+        const im = new Image(); left++; im.onload = im.onerror = () => { if (--left === 0) loaded = true; };
+        im.src = (dir.startsWith('/') ? 'file://' : '') + `${dir}/${String(i + 1).padStart(4, '0')}.jpg`; F[k][i] = im; } };
+      if (P.a) load(P.a, P.na || 1, 0); if (P.b) load(P.b, P.nb || 1, 1); if (!left) loaded = true;
+      Object.defineProperty(window, 'READY', { get: () => ready && loaded, set: v => { ready = v; }, configurable: true });
+      return { F };
+    })());
+    const RX = 170, RY = 140, RW = 660, RH = 800, tS = P.tS ?? 1e9;
+    const frame = (F, tt, rate = 1) => F[Math.max(0, Math.min(F.length - 1, Math.floor(tt * rate * 30)))];
+    const vid = im => {                                       // aproximação lenta dentro do retângulo
+      if (!im || !im.complete || !im.naturalWidth) return;
+      const z = 1 + .06 * t / dur, w = RW * z, h = RH * z; ctx.drawImage(im, RX - (w - RW) / 2, RY - (h - RH) * .35, w, h);
+    };
+    bgA(t, dur, .25); courtLines(E.inOut(prog(t, .2, 1.6)), 1480, .5); vignette(.75);
+    const kr = E.out5(prog(t, .15, .8)), yb = RY - 12 + (RH + 24) * (1 - kr);   // moldura e vídeo sobem juntos
+    ctx.save(); ctx.translate(0, (1 - kr) * 90); ctx.globalAlpha = clamp(kr * 2);
+    ctx.save(); ctx.shadowColor = 'rgba(0,0,0,.65)'; ctx.shadowBlur = 50; ctx.shadowOffsetY = 18;
+    ctx.fillStyle = C.white; ctx.fillRect(RX - 12, yb, RW + 24, RY + RH + 12 - yb); ctx.restore();
+    ctx.save(); ctx.beginPath(); ctx.rect(RX, Math.max(RY, yb + 12), RW, RY + RH - Math.max(RY, yb + 12)); ctx.clip();
+    vid(frame(S.F[0], t, P.rateA || 1));
+    const ks = E.inOut(prog(t, tS - .05, tS + .45));
+    if (ks > 0 && S.F[1].length) {
+      const xe = RX + ks * (RW + 60);
+      ctx.save(); ctx.beginPath(); ctx.rect(RX, RY, xe - RX - 30, RH); ctx.clip(); vid(frame(S.F[1], t - (tS - .05))); ctx.restore();
+      if (ks < 1) { ctx.fillStyle = C.white; ctx.fillRect(xe - 30, RY, 30, RH); }
+    }
+    ctx.restore(); ctx.restore();
+    const X = 930, o = { ...fit(P.l1, 870, { size: 150, ls: 4 }), shadow: 'rgba(0,0,0,.6)' };
+    ctx.fillStyle = C.brownLight; ctx.fillRect(X - 46, 360, 14, 340 * E.out5(prog(t, .5, 1)));
+    maskUp(P.l1, X, 510, prog(t, .55, 1.05), o);
+    maskUp(P.l2 || '', X, 690, prog(t, .75, 1.25), o);
+    if (P.drop) { const kd = prog(t, .95, 1.45) * (1 - prog(t, tS, tS + .4)); if (kd > 0) maskUp(P.drop, X + measure((P.l2 || '') + ' ', o), 690, kd, o); }
+    if (P.tag) {
+      const ot = { size: 84, font: 'Bebas Neue', ls: 8, color: C.black }, tw = measure(P.tag, ot) + 70, kt = E.out5(prog(t, tS + .25, tS + .75));
+      if (kt > 0) {
+        ctx.fillStyle = C.white; ctx.fillRect(X - 6, 742, tw * kt, 110);
+        ctx.save(); ctx.beginPath(); ctx.rect(X - 6, 742, tw * kt, 110); ctx.clip();
+        txtMid(P.tag, X + 29, 797, { ...ot, align: 'left', alpha: E.out(prog(t, tS + .45, tS + .8)) }); ctx.restore();
+      }
+    }
+    wipeInA(t); wipeOutA(t, dur);
+  },
   money(t, dur) {
     bgA(t, dur, .35); vignette(.85); wipeInA(t);
     const tn = P.tNum ?? 2.2, k = E.out(prog(t, Math.max(.3, tn - 1.6), tn + .2));
