@@ -1,5 +1,8 @@
 # Regras das simulações (animações de jogo)
 
+> ⚠️ **Motor de desenho em Python** (`canvas.py` + `cards.py`, na pasta `scripts/motor/` das animações):
+> usar em Python somente se o Rafa pedir. O padrão continua sendo o `mg/cards.html` renderizado pelo `scripts/render_mg.js`.
+
 Definidas no vídeo "O que acontece se ninguém errar nos pênaltis?" (dezembro de 2026). Valem para toda simulação animada
 de jogo, como a disputa de pênaltis da final imaginária.
 

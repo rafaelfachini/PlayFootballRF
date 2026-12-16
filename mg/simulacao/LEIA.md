@@ -1,5 +1,7 @@
 # Simulações dos pênaltis (vídeo "O que acontece se ninguém errar nos pênaltis?")
 
+> ⚠️ O motor de desenho em Python (`scripts/motor/`) só deve ser usado se o Rafa pedir.
+
 Animações desenhadas em Python (vista de cima, gramado, personagens, placar do canal), 1920x1080, 30 fps.
 Regras de estilo e de uso: `REGRAS_SIMULACAO.md`, na raiz do repositório.
 
@@ -13,8 +15,8 @@ Regras de estilo e de uso: `REGRAS_SIMULACAO.md`, na raiz do repositório.
 
 ## Como gerar
 Precisa de Python 3 com numpy e Pillow, ffmpeg e as bibliotecas cairo, harfbuzz e freetype do sistema.
-O desenho usa o motor `canvas.py` + `cards.py` (cópia em Python do `mg/cards.html`), que não está nesta pasta:
-coloque os dois em `scripts/motor/` (com a pasta `fonts/` do canal) ou indique a pasta em `MOTOR_CARDS`.
+O desenho usa o motor de desenho em `scripts/motor/` (`canvas.py` + `cards.py`, cópia em Python do `mg/cards.html`).
+**⚠️ Usar o motor em Python somente se o Rafa pedir.** Ver `scripts/motor/LEIA.md`.
 
 ```
 cd scripts
