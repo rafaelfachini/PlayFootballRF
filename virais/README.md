@@ -89,3 +89,12 @@ Uma tarefa agendada desta sessão refaz a lista com os mesmos critérios (até 5
    dos vídeos novos e bloquear highlights/transmissões, videogame/simulação, outros esportes e assuntos; corrigir idiomas;
    trocar ou apagar a `nota`.
 4. `build_page.py`, conferir as capturas, republicar o artifact "Virais de Futebol", atualizar este README e enviar ao branch.
+
+## Atualização de 17 de dezembro de 2026 (automática)
+
+- Busca do site liberada de novo: `collect.py` (500 buscas, 15.093 vídeos) e `collect_temas.py` (4.881 buscas, 73.536 vídeos)
+  completas, sem 403. `dados/candidatos_2026-12-17.json`: vídeos com 60 mil+ views na busca.
+- `dados/api_2026-12-17.json`: 286 vídeos de canais com até 5 mil inscritos; `dados/revisao_2026-12-17.json`: revisão manual
+  (98 vídeos novos descartados, quase todos simulações "Messi vs Ronaldo", ASMR, filmes e lances de jogo).
+- Cota usada: ~430 unidades.
+- Semana: português 18, espanhol 30, inglês 17, francês 1, italiano 0. Últimas 24 horas: espanhol 9, português 4, inglês 1.
