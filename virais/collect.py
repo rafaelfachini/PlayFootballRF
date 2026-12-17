@@ -52,6 +52,7 @@ def run(j):
     lang,q,k,p,hl,gl,pages=j
     for att in range(3):
         try: return j, y.search(q,p,hl,gl,pages)
+        except y.Bloqueado: return j, []
         except Exception as e: time.sleep(2+att*3)
     return j, []
 n=0

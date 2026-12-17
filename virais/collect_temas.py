@@ -67,7 +67,8 @@ def temas_da_semana(paths, lang, n=60):
     """Hashtags e nomes próprios mais frequentes nos títulos já coletados naquele idioma."""
     c = collections.Counter()
     for p in paths:
-        for v in json.load(open(p)).values():
+        d = json.load(open(p))
+        for v in (d['videos'] if 'videos' in d else d.values()):  # aceita também a saída de api_collect.py
             if not any(h[0] == lang for h in v.get('hits', [])): continue
             t = v.get('title') or ''
             for h in re.findall(r'#(\w{4,})', t): c[h.lower()] += 1
@@ -94,10 +95,14 @@ def main(out_path, prev):
             for k, p in PARAMS.items(): jobs.append((lang, q, k, p, hl, gl))
     print('buscas:', len(jobs), flush=True)
     out = {}
+    bloq = [0]  # 403 seguidos: com o site bloqueado, para e salva o que já tem
     def run(j):
         lang, q, k, p, hl, gl = j
+        if bloq[0] >= 20: return j, []
         for att in range(3):
-            try: return j, y.search(q, p, hl, gl, PAGES)
+            try:
+                res = y.search(q, p, hl, gl, PAGES); bloq[0] = 0; return j, res
+            except y.Bloqueado: bloq[0] += 1; return j, []
             except Exception: time.sleep(2 + att * 3)
         return j, []
     with cf.ThreadPoolExecutor(8) as ex:
@@ -106,7 +111,10 @@ def main(out_path, prev):
                 e = out.setdefault(r['id'], {**r, 'hits': []})
                 if r.get('views') and (not e.get('views') or r['views'] > e['views']): e['views'] = r['views']
                 e['hits'].append([j[0], j[1], j[2]])
-            if n % 500 == 0: print(n, len(jobs), len(out), flush=True)
+            if n % 500 == 0:
+                print(n, len(jobs), len(out), flush=True)
+                json.dump(out, open(out_path, 'w'), ensure_ascii=False)  # parcial
+    if bloq[0] >= 20: print('BLOQUEADO (403): parou antes do fim', flush=True)
     json.dump(out, open(out_path, 'w'), ensure_ascii=False)
     print('fim', len(out), 'vídeos;', sum(1 for v in out.values() if (v.get('views') or 0) >= 120000), 'com 120 mil+')
 

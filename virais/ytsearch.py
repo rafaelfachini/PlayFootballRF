@@ -45,11 +45,14 @@ def find_cont(o):
     s=json.dumps(o)
     m=re.findall(r'"continuationCommand": \{"token": "([^"]+)"',s)
     return m[-1] if m else None
+class Bloqueado(Exception): pass
 def search(q,params,hl='en',gl='US',pages=5):
     body={'context':ctx(hl,gl),'query':q,'params':params}
     acc=[]
     for p in range(pages):
-        r=S.post(KEY_URL,json=body,timeout=30); d=r.json()
+        r=S.post(KEY_URL,json=body,timeout=30)
+        if r.status_code==403: raise Bloqueado('busca do site bloqueada (403)')
+        d=r.json()
         before=len(acc); walk(d,acc)
         tok=find_cont(d)
         if not tok or len(acc)==before: break
