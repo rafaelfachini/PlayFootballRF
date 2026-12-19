@@ -95,6 +95,20 @@ O exemplo completo de edição é `scripts/edl_garnacho.py`.
    Saem também as folhas de contato (`_folha_*.jpg`) e o relatório.
    Vídeo com música: `--music trilha.wav` (ducking sob a voz, volume baixo, fade-out de 4 s). A trilha tem silêncio total nos
    trechos `bw` do GRADE (corte seco na entrada do P&B e volta seca quando a cor volta); conferir o nível da trilha nesses trechos.
+   **Música num vídeo já pronto, sem renderizar de novo** (feito no vídeo do pai do Neymar, Claude_Duet 02):
+   - No EDL: `MUSICA = dict(volume=0.30, faixas={nome: (arquivo, fim_util)}, partes=[(0, nome), (at("começo da frase"), nome), ...])`.
+     Cada parte começa no início de uma frase da narração, e a faixa de cada trecho segue o clima que o Rafa pediu.
+     O `volume` no EDL é só anotação: o volume que vale é o do comando da mistura abaixo (o `montar_video.py --music` ainda usa 0,22).
+     `fim_util` é o segundo em que a faixa acaba de verdade, antes do fade e do silêncio do fim do arquivo.
+   - Trilha: `python3 scripts/trilha_musica.py <edl> trilha.wav`.
+   - Mistura sobre o vídeo final, copiando a imagem. A narração é a já tratada, com os mesmos cortes do vídeo; T é a duração
+     do vídeo:
+     ```
+     ffmpeg -i final.mp4 -i narracao.m4a -i trilha.wav -filter_complex "[1:a]aresample=48000,apad[v];[2:a]aresample=48000,atrim=0:T,afade=t=in:d=1,afade=t=out:st=<T-4>:d=4,volume=0.30[mus];[v]asplit[n1][n2];[mus][n1]sidechaincompress=threshold=0.02:ratio=8:attack=15:release=400[duck];[n2][duck]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-14:TP=-1.0:LRA=9[a]" -map 0:v -map "[a]" -c:v copy -c:a aac -b:a 320k -ar 48000 -t T -movflags +faststart final_musica.mp4
+     ```
+   - Conferir: −14 LUFS no total (`ebur128`) e a música audível nos trechos sem voz.
+     No vídeo 02, o fim só com música ficou em −33 dB com o volume 0,30; com 0,22 ficava em −35,5 dB, baixo demais.
+     Para mudar o volume, refazer só a mistura.
 2. Conferir as folhas: início, meio e fim de cada cena, cantos, cards (texto centralizado e parado) e se a imagem
    corresponde à fala.
 3. Mandar a prévia sempre em 540p (`ffmpeg -vf scale=960:540 -crf 27`), inteira, por trecho ou só com as correções.

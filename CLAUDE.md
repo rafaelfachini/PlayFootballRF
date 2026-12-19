@@ -24,6 +24,11 @@
 - Guerras e conflitos: só em texto ou card, nunca imagens de míssil ou explosão.
 - Música: Biblioteca de Áudio do YouTube (nem todo vídeo tem música; quando tiver, o Rafa manda as faixas). Volume baixo, para não
   atrapalhar a voz. Nos trechos em P&B (piada dos nomes) a música corta seco e só volta quando a imagem volta a ter cor.
+  A faixa de cada trecho segue o clima que o Rafa pedir. No vídeo do pai do Neymar (Claude_Duet 02) ficou assim:
+  Defying Gravity no começo e, com The Great Pig In The Sty, nos momentos tensos; Duty Calls nos polêmicos; Beat Your
+  Competition no fim, quando a história acalma. A troca de faixa cai no começo de uma frase da narração. Volume aprovado:
+  0,30 com ducking sob a voz (0,22 ficou baixo demais). Se o vídeo já estiver pronto, a música entra sem renderizar de novo
+  (MODELO_EDICAO.md, seção 6).
 - Roteiros: os áudios recebidos já estão verificados; se o roteiro tiver trechos que não estão no áudio, siga o áudio.
 - Créditos das fotos do Commons: `images/credits.jsonl` (vão para a descrição do vídeo).
 - Para cumprir os 10% de motion graphics, cards que podem ficar por cima do vídeo (títulos de estádio, contadores, frases, placares
