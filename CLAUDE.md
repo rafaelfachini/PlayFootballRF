@@ -224,3 +224,7 @@
   `tSub` escolhe quando a faixa entra (padrão 1,3 s).
 - **"+" na palavra grande** ("160 + GOLS"): o "+" fica no meio, entre o número e a palavra, com espaço igual dos dois lados e
   centrado na altura das maiúsculas (no Anton ele fica baixo; o `B.mini` sobe ele sozinho quando a palavra tem " + ").
+
+## Regras acrescentadas no vídeo Grêmio x Mirassol (dezembro de 2026)
+- **Ponto de interrogação nos cards:** a frase que é pergunta sempre termina com "?" ("POR QUE NÃO QUIS EMPATAR?",
+  "COMO UM JOGO MUDOU A REGRA?"), em vez do ícone "?" na frente dela. Pedido do Rafa em 21/12/2026.
