@@ -688,6 +688,42 @@ const B = {
       ctx.fillStyle = C.white; ctx.fillRect(sx, y + h + gy, sw * ks, bh);
       ctx.save(); ctx.beginPath(); ctx.rect(sx, y + h + gy, sw * ks, bh); ctx.clip(); txtMid(P.sub, sx + sw / 2, y + h + gy + bh / 2, { ...o, color: C.black }); ctx.restore(); }
   },
+  // tabela comparando dois times no modelo Placar (feita no vídeo Grêmio x Mirassol): título centralizado no alto,
+  // nomes dos times nas colunas e uma linha por critério entrando com a fala (rowT).
+  // cada linha: [rótulo, valor esquerda, valor direita, destaque, tamanho do valor]; destaque 'win' = linha branca com ✓;
+  // a linha anterior escurece quando a próxima entra (dim: false desliga); tamanho do valor opcional (padrão 70)
+  // params: title, l, r, rows, rowT, w (padrão 920), titleCenter (padrão true); usar com overlay: true
+  tabela(t, dur) {
+    const rows = P.rows, rT = P.rowT, w = P.w || 920, rh = 84, hh = 70, ch = 64;
+    const hgt = ch + rows.length * rh + 20, x = 90, y = H - 90 - hgt;
+    const k = E.out5(prog(t, 0, .45));
+    ctx.save(); ctx.beginPath(); ctx.rect(x - 14, y - hh - 18, (w + 28) * k, hgt + hh + 32); ctx.clip();
+    ctx.fillStyle = ctx.createPattern(woodB, 'repeat'); ctx.fillRect(x - 14, y - hh - 18, w + 28, hh + 14); ctx.fillRect(x - 14, y - 14, w + 28, hgt + 28);
+    const oT = fit(P.title, w - 60, { size: 46, font: 'Bebas Neue', ls: 8 }), tw = Math.round(Math.min(w, measure(P.title, oT) + 60));
+    const tx = P.titleCenter === false ? x : Math.round(x + (w - tw) / 2);
+    ctx.fillStyle = C.white; ctx.fillRect(tx, y - hh - 4, tw, hh); txtMid(P.title, tx + tw / 2, y - hh - 4 + hh / 2, { ...oT, color: C.black });
+    ctx.fillStyle = C.black; ctx.fillRect(x, y, w, hgt);
+    ctx.fillStyle = 'rgba(90,54,34,.3)'; for (let yy = y + 10; yy < y + hgt - 6; yy += 14) for (let xx = x + 10; xx < x + w - 6; xx += 14) ctx.fillRect(xx, yy, 3, 3);
+    const cL = x + 140, cR = x + w - 140, cM = x + w / 2;
+    const oc = { size: 44, font: 'Bebas Neue', ls: 6, color: C.offwhite };
+    txtMid(P.l || 'MIRASSOL', cL, y + ch / 2 + 6, { ...oc, align: 'center' }); txtMid(P.r || 'GRÊMIO', cR, y + ch / 2 + 6, { ...oc, align: 'center' });
+    ctx.fillStyle = 'rgba(246,242,234,.25)'; ctx.fillRect(x + 30, y + ch, w - 60, 2);
+    rows.forEach((r, i) => {
+      const [lab, a, b] = r, hl = r[3] || null, t0 = rT[i], kr = E.out5(prog(t, t0, t0 + .4)); if (kr <= 0) return;
+      const ry = y + ch + 10 + i * rh, cy = ry + rh / 2, nxt = i + 1 < rT.length ? rT[i + 1] : 1e9;
+      const dim = (!hl && t > nxt + .3 && P.dim !== false) ? .55 : 1;
+      ctx.save(); ctx.globalAlpha = kr * dim;
+      if (hl === 'win') { ctx.fillStyle = C.white; ctx.fillRect(x + 24, ry + 6, w - 48, rh - 12); }
+      const col = hl === 'win' ? C.black : C.white;
+      const oL = fit(lab, w - 540, { size: 50, font: 'Bebas Neue', ls: 5 });
+      txtMid(lab, cM, cy, { ...oL, align: 'center', color: hl === 'win' ? C.black : C.offwhite });
+      const ov = fit(String(a).length >= String(b).length ? String(a) : String(b), 230, { size: r[4] || 70 });
+      txtMid(String(a), cL, cy, { ...ov, align: 'center', color: col }); txtMid(String(b), cR, cy, { ...ov, align: 'center', color: col });
+      ctx.restore();
+      if (hl === 'win') mark('ok', x + 52, cy, 40, E.out(prog(t, t0 + .4, t0 + .8)), C.black, 8);
+    });
+    ctx.restore();
+  },
   cta(t, dur) {
     frameB(t);
     txt(P.q1, W / 2, 230, { ...fit(P.q1, W - 300, { size: 70 }), align: 'center', alpha: E.out(prog(t, .2, .6)) });

@@ -760,6 +760,44 @@ def B_mini(t, dur):
         sx = x + w / 2 - sw * ks / 2
         ctx.fillStyle = C['white']; ctx.fillRect(sx, y + h + gy, sw * ks, bh)
         ctx.save(); ctx.beginPath(); ctx.rect(sx, y + h + gy, sw * ks, bh); ctx.clip(); txtMid(P['sub'], sx + sw / 2, y + h + gy + bh / 2, {**o, 'color': C['black']}); ctx.restore()
+def B_tabela(t, dur):
+    # tabela comparando dois times no modelo Placar (feita no vídeo Grêmio x Mirassol): título centralizado no alto,
+    # nomes dos times nas colunas e uma linha por critério entrando com a fala (rowT).
+    # cada linha: [rótulo, valor esquerda, valor direita, destaque, tamanho do valor]; destaque 'win' = linha branca com ✓;
+    # a linha anterior escurece quando a próxima entra (dim: False desliga); tamanho do valor opcional (padrão 70)
+    # params: title, l, r, rows, rowT, w (padrão 920), titleCenter (padrão True); usar com overlay: true
+    rows = P['rows']; rT = P['rowT']; w = P.get('w') or 920; rh = 84; hh = 70; ch = 64
+    hgt = ch + len(rows) * rh + 20; x = 90; y = H - 90 - hgt
+    k = E.out5(prog(t, 0, .45))
+    ctx.save(); ctx.beginPath(); ctx.rect(x - 14, y - hh - 18, (w + 28) * k, hgt + hh + 32); ctx.clip()
+    ctx.fillStyle = ctx.createPattern(woodB); ctx.fillRect(x - 14, y - hh - 18, w + 28, hh + 14); ctx.fillRect(x - 14, y - 14, w + 28, hgt + 28)
+    oT = fit(P['title'], w - 60, {'size': 46, 'font': 'Bebas Neue', 'ls': 8}); tw = jround(min(w, measure(P['title'], oT) + 60))
+    tx = jround(x + (w - tw) / 2) if P.get('titleCenter', True) else x
+    ctx.fillStyle = C['white']; ctx.fillRect(tx, y - hh - 4, tw, hh); txtMid(P['title'], tx + tw / 2, y - hh - 4 + hh / 2, {**oT, 'color': C['black']})
+    ctx.fillStyle = C['black']; ctx.fillRect(x, y, w, hgt); _dots(x, y, w, hgt, 10)
+    cL, cR, cM = x + 140, x + w - 140, x + w / 2
+    oc = {'size': 44, 'font': 'Bebas Neue', 'ls': 6, 'color': C['offwhite']}
+    txtMid(P.get('l', 'MIRASSOL'), cL, y + ch / 2 + 6, {**oc, 'align': 'center'}); txtMid(P.get('r', 'GRÊMIO'), cR, y + ch / 2 + 6, {**oc, 'align': 'center'})
+    ctx.fillStyle = 'rgba(246,242,234,.25)'; ctx.fillRect(x + 30, y + ch, w - 60, 2)
+    for i, r in enumerate(rows):
+        lab, a, b = r[0], r[1], r[2]; hl = r[3] if len(r) > 3 else None
+        t0 = rT[i]; kr = E.out5(prog(t, t0, t0 + .4))
+        if kr <= 0: continue
+        ry = y + ch + 10 + i * rh; cy = ry + rh / 2
+        nxt = rT[i + 1] if i + 1 < len(rT) else 1e9
+        dim = .55 if (hl is None and t > nxt + .3 and P.get('dim', True)) else 1
+        ctx.save(); ctx.globalAlpha = kr * dim
+        if hl == 'win':
+            ctx.fillStyle = C['white']; ctx.fillRect(x + 24, ry + 6, w - 48, rh - 12)
+            col = C['black']
+        else: col = C['white']
+        oL = fit(lab, w - 540, {'size': 50, 'font': 'Bebas Neue', 'ls': 5})
+        txtMid(lab, cM, cy, {**oL, 'align': 'center', 'color': C['black'] if hl == 'win' else C['offwhite']})
+        ov = fit(str(a) if len(str(a)) >= len(str(b)) else str(b), 230, {'size': (r[4] if len(r) > 4 else 70)})
+        txtMid(str(a), cL, cy, {**ov, 'align': 'center', 'color': col}); txtMid(str(b), cR, cy, {**ov, 'align': 'center', 'color': col})
+        ctx.restore()
+        if hl == 'win': mark('ok', x + 52, cy, 40, E.out(prog(t, t0 + .4, t0 + .8)), C['black'], 8)
+    ctx.restore()
 def B_cta(t, dur):
     frameB(t)
     txt(P['q1'], W / 2, 230, {**fit(P['q1'], W - 300, {'size': 70}), 'align': 'center', 'alpha': E.out(prog(t, .2, .6))})
