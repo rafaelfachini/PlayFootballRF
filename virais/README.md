@@ -107,3 +107,12 @@ Uma tarefa agendada desta sessão refaz a lista com os mesmos critérios (até 1
   novos descartados (simulações "Messi vs Ronaldo", ASMR, filmes, transmissões ao vivo e lances de jogo).
 - Cota usada: ~420 unidades.
 - Semana: português 16, espanhol 25, inglês 14, italiano 1, francês 1. Últimas 24 horas: espanhol 14, português 6, italiano 2.
+
+## Atualização de 22 de dezembro de 2026 (volta ao limite de 10 mil inscritos)
+
+- `collect.py` completa (14.721 vídeos). `collect_temas.py` levou 403 do site perto do fim (depois de ~4.500 das 4.881 buscas)
+  e parou sozinha, salvando o parcial: 55.553 vídeos. `dados/candidatos_2026-12-22.json`: vídeos com 60 mil+ views na busca.
+- `dados/api_2026-12-22.json`: 354 vídeos de canais com até 10 mil inscritos; `dados/revisao_2026-12-22.json`: 97 vídeos
+  novos descartados (simulações "Messi vs Ronaldo", ASMR, beisebol, música, transmissões e lances de jogo).
+- Cota usada: ~340 unidades.
+- Semana: português 25, espanhol 38, inglês 22, francês 3, italiano 1. Últimas 24 horas: espanhol 19, português 9.
