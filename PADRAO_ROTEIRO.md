@@ -67,19 +67,19 @@ Use este documento como prompt ou checklist em qualquer chat novo.
 
 ### Encerramento fixo (todos os vídeos)
 
-> Deixa seu like, se inscreve no canal e ativa o sininho pra não perder os próximos vídeos. E se você está vendo esse vídeo pouco tempo depois dele ser lançado, deixa seu hype, que ajuda muito. Então é isso. Fui!
+> Deixa seu like e seu hype. Se inscreve no canal e fica uma frase que levo comigo: [versículo]. Então é isso. Fui!
 
 - "Então é isso" fica **colado no "Fui!"**, no último segundo, para o público não sair antes dos pedidos.
-- "Pouco tempo depois dele ser lançado" é bordão do canal: não trocar.
+- Final definido pelo Rafa em 22/12/2026, no lugar do anterior (com o sininho e o "pouco tempo depois dele ser lançado"). Vale para os próximos roteiros.
 - Nunca colocar informação importante depois do encerramento.
-- O encerramento dura cerca de 12 s e coincide com a **tela final** do YouTube (card de próximo vídeo + botão de inscrição).
+- O encerramento coincide com a **tela final** do YouTube (card de próximo vídeo + botão de inscrição).
 
 ### Versículo no final (todos os vídeos)
 - Todo vídeo termina com um **versículo bíblico curto** exaltando a Deus, diferente a cada vídeo, que combine com a história.
-- Posição: depois dos pedidos do encerramento (like, inscrição, sininho, hype) e antes de "Então é isso. Fui!", que continua sozinho
-  no último segundo. Fórmula usada: "E fica uma frase que eu levo comigo: [versículo]. [Livro] [capítulo], versículo [n]."
-- Ritmo normal, sem pausa longa antes do versículo nem antes do "Então é isso. Fui!". Com o versículo, o encerramento passa de ~12 s
-  para ~19 s (a tela final do YouTube aceita até 20 s): versículo curto, ou só um trecho dele.
+- Posição: depois dos pedidos do encerramento (like, hype, inscrição) e antes de "Então é isso. Fui!", que continua sozinho
+  no último segundo. Fórmula: "…e fica uma frase que levo comigo: [versículo]." A referência não é falada; pode entrar escrita na tela.
+- Ritmo normal, sem pausa longa antes do versículo nem antes do "Então é isso. Fui!". A tela final do YouTube aceita
+  até 20 s: versículo curto, ou só um trecho dele.
 - Texto conferido na tradução **Almeida** (Revista e Corrigida).
 - Conferir e registrar o versículo em [`versiculos_usados.md`](versiculos_usados.md) para não repetir.
 
