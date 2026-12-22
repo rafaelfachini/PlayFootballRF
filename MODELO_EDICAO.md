@@ -4,6 +4,35 @@ Este é o passo a passo que levou o vídeo do Garnacho à aprovação. Use-o com
 As regras de conteúdo e de estilo estão em `CLAUDE.md`, as de voz em `REGRAS_VOZ.md` e as de roteiro em `PADRAO_ROTEIRO.md`.
 O exemplo completo de edição é `scripts/edl_garnacho.py`.
 
+## 0. Fluxo de produção (regra; definido no vídeo Grêmio x Mirassol, dezembro de 2026)
+
+Ordem obrigatória de todo vídeo novo. Foi o jeito mais rápido de fechar um vídeo; as seções 1 a 7 detalham cada etapa e, onde
+alguma delas divergir deste fluxo, vale o fluxo. No Claude_Duet cada etapa tem a sua pasta em `videos/NN_nome/` (copiar `_modelo/`).
+
+1. **Roteiro** (`PADRAO_ROTEIRO.md`): no padrão de retenção dos vídeos que deram certo, sem frase com cara de texto de IA e sem
+   indicação de cena. No fim, checagem dos fatos e fontes. Versículo depois do CTA, diferente dos já usados (`versiculos_usados.md`).
+   Vai para `roteiro/` junto com o texto da voz e os títulos.
+2. **Texto da voz no chat:** dividido em trechos, cada um no seu bloco de código (o botão de copiar facilita colar). O Rafa grava
+   e sobe os trechos em `audios/narracao_bruta/`. Trecho já gravado não muda; correção de roteiro entra nos trechos que faltam.
+   Nunca gerar narração no ElevenLabs sem o Rafa pedir.
+3. **Narração montada:** juntar os trechos na ordem e acelerar mantendo o tom (padrão 1,12x, sem mudar a altura da voz). Pausa
+   pedida pelo Rafa é ajustada em décimos de segundo no ponto que ele indicar. Mandar para aprovação; a aprovada vai para
+   `audios/narracao_final/`.
+4. **Transcrição:** Whisper com tempo por palavra, rodado no PC do Rafa, que sobe o arquivo em `transcricao/`. Cards, cenas e
+   simulações seguem a transcrição (o áudio manda sobre o texto do roteiro).
+5. **Cards e simulações primeiro, na nuvem:** a partir da transcrição, com o tempo de cada um. Mandar folhas com o quadro final de
+   cada card e a prévia das simulações. **Nada de edição antes da aprovação.** Nas correções, mandar só os cards alterados.
+6. **Cortes:** lista de cortes (seção 3). O Rafa baixa no PC e sobe em `cortes/` (acima de 95 MB em partes, com `partes.txt`).
+   Conferir os cortes (seção 4) antes de escrever a EDL.
+7. **Edição na nuvem:** EDL com os cards e simulações aprovados e a música por capítulo (`CLAUDE.md`). Para correções rápidas:
+   renderizar a base cena por cena com cache (trocar um clipe renderiza só aquela cena) e montar os cards por cima depois;
+   a prévia de uma correção renderiza só a janela do trecho.
+8. **Correções e entrega:** o Rafa revisa por minutagem. Mexer só nos trechos que ele citou (nenhum outro clipe muda de lugar),
+   clipe substituto com a mesma duração. Prévia em 540p só com os trechos corrigidos, com a minutagem na tela. Depois da aprovação,
+   conferir o vídeo inteiro (folhas, cortes curtos com detecção de cena, cards) e renderizar o 1080p final uma vez só: abaixo de
+   500 MB e em −14 LUFS. Mandar só o 1080p quando ele pedir só o 1080p.
+9. **Publicação, quando pedida:** descrição, tags e comentário no padrão da seção 8 do `PADRAO_ROTEIRO.md`.
+
 ## 1. Narração
 1. Gerar no ElevenLabs com a voz do Rafa, seguindo `REGRAS_VOZ.md`. Gerar um take por trecho, só com autorização.
 2. Montar a narração com `scripts/montar_edicao.py`: pausas de ~0,3 s, limiar de -62 dB e crossfade, sem time-stretch.
@@ -143,6 +172,23 @@ O exemplo completo de edição é `scripts/edl_garnacho.py`.
   `n` (número em odômetro) ou `big` no meio, `label` embaixo e `sub` na faixa branca centralizada embaixo do quadro, entrando em `tSub`; um " + " no `big` fica no meio das maiúsculas; fica sempre na
   mesma altura, sem precisar de `y`; `scale=0.82` diminui as letras de um card com muito texto, só quando pedido; `→` no `head` fica
   no meio das maiúsculas), `B.timeline` e `B.cta`.
+- **Novos no vídeo Grêmio x Mirassol (dezembro de 2026):**
+  - `A.stamps` (carimbos grandes e tortos no meio da tela, um por fala: `words`, `times`, `rots`): `color="#e0241b"` deixa só o
+    contorno duplo e o texto nessa cor, sem a caixa escura; `noDim=True` não escurece o vídeo por baixo. Sobreposto.
+  - `A.topo` (faixa preta com o texto centralizado no alto, abrindo do meio, como "NO MESMO HORÁRIO"): `text`, `size` (64), `y` (70).
+    Por cima de vídeo ou de simulação.
+  - `A.interroga` (ponto de interrogação gigante no meio da tela, entra grande e diminui até sumir; `dur` = tempo total). Para a
+    pergunta que fica no ar; não substitui o "?" no fim do texto dos cards.
+  - `A.frase`: `ly` desce o rótulo e encurta a barra marrom, `twExtra` dá mais largura ao texto branco, `ty`/`tSize` mudam a
+    posição e o tamanho do texto. Só no card em que o Rafa pedir.
+  - `B.checklist` sobreposto: `ok="none"` deixa só o texto centralizado, sem ✓, ✗ ou "?".
+  - `B.mini`: `h` muda a altura do quadro, `tNum`/`numDur` dizem quando o odômetro começa e quanto tempo leva para chegar ao número
+    (para subir junto com a fala); "ª" e "º" no `big` e no `label` saem menores e no alto, como ordinal ("38ª", "2ª RODADA").
+    Ao lado do placar, o mini fica menor (`w=600, h=250, scale=.76`) e com a base alinhada à base do placar.
+  - `B.tabela` (tabela comparando dois times no modelo Placar, sobreposta): `title` centralizado no alto, `l`/`r` (nomes nas
+    colunas), `rows=[[rótulo, valor esq., valor dir., destaque, tamanho], ...]` com `destaque="win"` (linha branca com ✓),
+    `rowT` (cada linha entra com a fala; a anterior escurece, `dim=False` desliga), `w` (920). Serve para critérios de desempate.
+  - Os mesmos tipos existem no motor em Python das simulações (`mg/simulacao/scripts/motor/cards.py`; usar só se o Rafa pedir).
 - **`B.timeline`** (linha do tempo sobreposta na parte de baixo, para datas seguidas com intervalos):
   `points=[["LIBERTADORES", "CAMPEÃO • 30/11"], ["BRASILEIRÃO", "CAMPEÃO • 08/12"], ["CATAR", "ESTREIA • 11/12"]]` (nome em Anton,
   todos no mesmo tamanho; detalhe em Bebas), `gaps=["8 DIAS", "3 DIAS"]` (escritos na linha entre os pontos), `pos=[0, 8/11, 1]`

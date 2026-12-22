@@ -196,13 +196,14 @@ def stampA(s, x, y, k, kMark, typ='x', rot=-.08, w=520):
 
 def A_stamps(t, dur):
     # carimbos grandes e tortos no meio da tela, um de cada vez (cada um entra na sua fala)
+    # color: carimbo só de contorno duplo, texto nessa cor e sem caixa escura; noDim: não escurece o vídeo por baixo
     tm = P.get('times') or [.2 + i * 1.0 for i in range(len(P['words']))]
     rots = P.get('rots') or [-.07, .05, -.04]
     cur = -1
     for i, x in enumerate(tm):
         if t >= x: cur = i
     if cur < 0: return
-    if OV:
+    if OV and not P.get('noDim'):
         ctx.fillStyle = 'rgba(0,0,0,.28)'; ctx.fillRect(0, 0, W, H)
     if cur > 0:   # o carimbo anterior some rápido quando o próximo bate
         kp = 1 - clamp((t - tm[cur]) / .12)
@@ -214,6 +215,11 @@ def _stamp(s, rot, k, a):
     bw = tw + 160; bh = hc + 150
     sc = lerp(1.9, 1, E.out5(k))
     ctx.save(); ctx.translate(W // 2, H // 2); ctx.rotate(rot); ctx.scale(sc, sc); ctx.globalAlpha = clamp(k * 3) * a
+    col = P.get('color')
+    if col:
+        ctx.strokeStyle = col; ctx.lineWidth = 16; ctx.strokeRect(-bw // 2, -bh // 2, bw, bh)
+        ctx.lineWidth = 6; ctx.strokeRect(-bw // 2 + 26, -bh // 2 + 26, bw - 52, bh - 52)
+        txtMid(s, 0, 0, {**o, 'align': 'center', 'color': col, 'shadow': 'rgba(0,0,0,.55)', 'blur': 18, 'sy': 0}); ctx.restore(); return
     ctx.fillStyle = 'rgba(10,9,8,.9)'; ctx.fillRect(-bw // 2, -bh // 2, bw, bh)
     ctx.strokeStyle = C['white']; ctx.lineWidth = 12; ctx.strokeRect(-bw // 2 + 18, -bh // 2 + 18, bw - 36, bh - 36)
     txtMid(s, 0, 0, {**o, 'align': 'center', 'color': C['white']}); ctx.restore()
@@ -373,14 +379,16 @@ def A_frase(t, dur):
     ctx.fillStyle = g; ctx.fillRect(0, H * .5, W, H * .5)
     t1 = nz(P.get('t1'), .1); t2 = nz(P.get('t2'), .5)
     kb = E.out5(prog(t, t1, t1 + .5))
-    if not P.get('noBar'): ctx.fillStyle = C['brownLight']; ctx.fillRect(110, 760, 14, 230 * kb)
+    # ly: desce o rótulo e encurta a barra; twExtra: mais largura para o texto; ty/tSize: posição e tamanho do texto
+    ly = P.get('ly') or 0; TW = W - 300 + (P.get('twExtra') or 0)
+    if not P.get('noBar'): ctx.fillStyle = C['brownLight']; ctx.fillRect(110, 760 + ly, 14, (230 - ly) * kb)
     if P.get('label'):
         o = fit(P['label'], W - 300, {'size': 58, 'font': 'Bebas Neue', 'ls': 8})
-        lw = measure(P['label'], o) + 50; ctx.fillStyle = C['black']; ctx.fillRect(150, 770, lw * kb, 76)
-        ctx.save(); ctx.beginPath(); ctx.rect(150, 770, lw * kb, 76); ctx.clip(); txtMid(P['label'], 175, 808, {**o, 'align': 'left', 'color': C['offwhite']}); ctx.restore()
-    maskUp(P['text'], 150, 960, prog(t, t2, t2 + .55), {**fit(P['text'], W - 300, {'size': 120, 'ls': 2}), 'shadow': 'rgba(0,0,0,.8)'})
+        lw = measure(P['label'], o) + 50; ctx.fillStyle = C['black']; ctx.fillRect(150, 770 + ly, lw * kb, 76)
+        ctx.save(); ctx.beginPath(); ctx.rect(150, 770 + ly, lw * kb, 76); ctx.clip(); txtMid(P['label'], 175, 808 + ly, {**o, 'align': 'left', 'color': C['offwhite']}); ctx.restore()
+    maskUp(P['text'], 150, 960 + (P.get('ty') or 0), prog(t, t2, t2 + .55), {**fit(P['text'], TW, {'size': P.get('tSize') or 120, 'ls': 2}), 'shadow': 'rgba(0,0,0,.8)'})
     kr = E.out5(prog(t, t2 + .4, t2 + 1)); ctx.fillStyle = C['white']
-    ctx.fillRect(150, 1002, min(measure(P['text'], fit(P['text'], W - 300, {'size': 120, 'ls': 2})), W - 300) * kr, 7)
+    ctx.fillRect(150, 1002 + (P.get('ty') or 0), min(measure(P['text'], fit(P['text'], TW, {'size': P.get('tSize') or 120, 'ls': 2})), TW) * kr, 7)
 def A_age(t, dur):
     n = str(P['n']); oN = {'size': 190}; oA = {'size': 110, 'font': 'Bebas Neue', 'ls': 8}
     wN = measure(n, oN); wA = measure('ANOS', oA); pad = 56; bw = jround(wN + 30 + wA + pad * 2); bh = 230
@@ -701,12 +709,14 @@ def B_checklist(t, dur):
             if ks > 0:
                 ctx.globalAlpha = clamp(ks * 2)
                 bw = pw - 50; bx = x + 25; by = y + 92; bh = 58
-                ctx.fillStyle = C['white'] if ok else 'transparent'; ctx.strokeStyle = C['white']; ctx.lineWidth = 4; rrect(bx, by, bw, bh, 8)
-                ctx.fill() if ok else ctx.stroke()
+                okf = ok is True   # True = ✓; False = ✗; None = '?'; 'none' = só o texto centralizado
+                ctx.fillStyle = C['white'] if okf else 'transparent'; ctx.strokeStyle = C['white']; ctx.lineWidth = 4; rrect(bx, by, bw, bh, 8)
+                ctx.fill() if okf else ctx.stroke()
                 os_ = fit(st, bw - 100, {'size': 40, 'font': 'Bebas Neue', 'ls': 3}); tw = measure(st, os_); cx = bx + bw / 2 + 22
-                if ok is None: txtMid('?', cx - tw / 2 - 34, by + bh / 2, {'size': 46, 'color': C['white'], 'alpha': E.out(ks)})
+                if ok == 'none': cx = bx + bw / 2
+                elif ok is None: txtMid('?', cx - tw / 2 - 34, by + bh / 2, {'size': 46, 'color': C['white'], 'alpha': E.out(ks)})
                 else: mark('ok' if ok else 'x', cx - tw / 2 - 34, by + bh / 2, 30, E.out(ks), C['black'] if ok else C['white'], 7)
-                txtMid(st, cx, by + bh / 2, {**os_, 'color': C['black'] if ok else C['white']})
+                txtMid(st, cx, by + bh / 2, {**os_, 'color': C['black'] if ok is True else C['white']})
             ctx.restore()
         return
     frameB(t); headerB(P['title'], 110, t)
@@ -724,8 +734,19 @@ def B_checklist(t, dur):
             mark('ok' if ok else 'x', x + 478, y + 70, 40, E.out(ks), C['black'] if ok else C['white'], 8)
             txtMid(st, x + 628, y + 70, {**fit(st, 230, {'size': 46, 'font': 'Bebas Neue', 'ls': 3}), 'color': C['black'] if ok else C['white']}); ctx.restore()
     flashOut(t, dur)
+
+def txt_ord(s, cx, y, o):
+    # ª e º menores e no alto (ordinal: "2ª", "38ª RODADA")
+    if 'ª' not in s and 'º' not in s: return txt(s, cx, y, o)
+    import re
+    parts = [p for p in re.split(r'([ªº])', s) if p]; sz = o.get('size') or 80; ks = .6
+    def oo(p): return {**o, 'size': sz * ks, 'align': 'left'} if p in 'ªº' else {**o, 'align': 'left'}
+    tot = sum(measure(p, oo(p)) for p in parts); x = cx - tot / 2; ch = asc('H', {**o})
+    for p in parts:
+        dy = -ch * (1 - ks) if p in 'ªº' else 0
+        txt(p, jround(x), jround(y + dy), oo(p)); x += measure(p, oo(p))
 def B_mini(t, dur):
-    sq = bool(P.get('square')); w = 440 if sq else (P.get('w') or 820); h = 440 if sq else 330
+    sq = bool(P.get('square')); w = 440 if sq else (P.get('w') or 820); h = 440 if sq else (P.get('h') or 330)
     x = 90 if P.get('side') == 'l' else W - 90 - w
     y = nz(P.get('y'), ((H - 90 - 440 if P.get('sub') else H - 50 - h) if sq else H - 50 - 104 - h + 40))
     sc = P.get('scale') or 1
@@ -744,15 +765,16 @@ def B_mini(t, dur):
         cy += hH; txtArrow(P['head'], x + w / 2, cy, {**oH, 'color': C['offwhite'], 'alpha': E.out(prog(t, .2, .5)), 'shadow': 'rgba(255,240,220,.4)', 'blur': 12, 'sy': 0}); cy += g
     cy += hN
     if hasN:
-        if t > .3: odo(P['n'], x + w / 2, cy, ns, prog(t, .3, 1.6), {'align': 'center'})
+        tN = nz(P.get('tNum'), .3)   # tNum: quando o número começa a girar; numDur: quanto tempo leva para chegar nele
+        if t > tN: odo(P['n'], x + w / 2, cy, ns, prog(t, tN, tN + nz(P.get('numDur'), 1.3)), {'align': 'center'})
     elif ' + ' in P['big']:
         ob = {'size': bigS, 'alpha': E.out(prog(t, .3, .7)), 'shadow': 'rgba(255,240,220,.55)', 'blur': 18, 'sy': 0}
         a, b = P['big'].split(' + ', 1); x0 = x + w / 2 - measure(P['big'], ob) / 2
         txt(a, x0, cy, ob); txt(b, x0 + measure(a + ' + ', ob), cy, ob)
         txt('+', x0 + measure(a + ' ', ob), cy - jround(bigS * .12), ob)
-    else: txt(P['big'], x + w / 2, cy, {'size': bigS, 'align': 'center', 'alpha': E.out(prog(t, .3, .7)), 'shadow': 'rgba(255,240,220,.55)', 'blur': 18, 'sy': 0})
+    else: txt_ord(P['big'], x + w / 2, cy, {'size': bigS, 'align': 'center', 'alpha': E.out(prog(t, .3, .7)), 'shadow': 'rgba(255,240,220,.55)', 'blur': 18, 'sy': 0})
     if oL:
-        cy += g + hL; txt(P['label'], x + w / 2, cy, {**oL, 'align': 'center', 'alpha': E.out(prog(t, .9, 1.3)), 'shadow': 'rgba(255,240,220,.45)', 'blur': 14, 'sy': 0})
+        cy += g + hL; txt_ord(P['label'], x + w / 2, cy, {**oL, 'align': 'center', 'alpha': E.out(prog(t, .9, 1.3)), 'shadow': 'rgba(255,240,220,.45)', 'blur': 14, 'sy': 0})
     ctx.restore()
     if P.get('sub'):
         o = fit(P['sub'], w, {'size': 46, 'font': 'Bebas Neue', 'ls': 6}); sw = measure(P['sub'], o) + 50; tS = nz(P.get('tSub'), 1.3); ks = E.out5(prog(t, tS, tS + .5))
@@ -760,6 +782,7 @@ def B_mini(t, dur):
         sx = x + w / 2 - sw * ks / 2
         ctx.fillStyle = C['white']; ctx.fillRect(sx, y + h + gy, sw * ks, bh)
         ctx.save(); ctx.beginPath(); ctx.rect(sx, y + h + gy, sw * ks, bh); ctx.clip(); txtMid(P['sub'], sx + sw / 2, y + h + gy + bh / 2, {**o, 'color': C['black']}); ctx.restore()
+
 def B_tabela(t, dur):
     # tabela comparando dois times no modelo Placar (feita no vídeo Grêmio x Mirassol): título centralizado no alto,
     # nomes dos times nas colunas e uma linha por critério entrando com a fala (rowT).
@@ -777,7 +800,7 @@ def B_tabela(t, dur):
     ctx.fillStyle = C['black']; ctx.fillRect(x, y, w, hgt); _dots(x, y, w, hgt, 10)
     cL, cR, cM = x + 140, x + w - 140, x + w / 2
     oc = {'size': 44, 'font': 'Bebas Neue', 'ls': 6, 'color': C['offwhite']}
-    txtMid(P.get('l', 'MIRASSOL'), cL, y + ch / 2 + 6, {**oc, 'align': 'center'}); txtMid(P.get('r', 'GRÊMIO'), cR, y + ch / 2 + 6, {**oc, 'align': 'center'})
+    txtMid(P.get('l', ''), cL, y + ch / 2 + 6, {**oc, 'align': 'center'}); txtMid(P.get('r', ''), cR, y + ch / 2 + 6, {**oc, 'align': 'center'})
     ctx.fillStyle = 'rgba(246,242,234,.25)'; ctx.fillRect(x + 30, y + ch, w - 60, 2)
     for i, r in enumerate(rows):
         lab, a, b = r[0], r[1], r[2]; hl = r[3] if len(r) > 3 else None
@@ -798,6 +821,22 @@ def B_tabela(t, dur):
         ctx.restore()
         if hl == 'win': mark('ok', x + 52, cy, 40, E.out(prog(t, t0 + .4, t0 + .8)), C['black'], 8)
     ctx.restore()
+def A_topo(t, dur):
+    # faixa preta com texto centralizado no alto da tela ("NO MESMO HORÁRIO"); size, y; overlay: true
+    o = fit(P['text'], W - 400, {'size': P.get('size') or 64, 'font': 'Bebas Neue', 'ls': 8}); tw = measure(P['text'], o) + 80; bh = 96; y = P.get('y') or 70
+    k = E.out5(prog(t, .05, .5)) * (1 - E.inOut(prog(t, dur - .35, dur)))
+    if k <= 0: return
+    x = W / 2 - tw * k / 2
+    ctx.fillStyle = C['black']; ctx.fillRect(x, y, tw * k, bh); ctx.fillStyle = C['brownLight']; ctx.fillRect(x, y + bh - 8, tw * k, 8)
+    ctx.save(); ctx.beginPath(); ctx.rect(x, y, tw * k, bh); ctx.clip(); txtMid(P['text'], W / 2, y + bh / 2 - 3, {**o, 'align': 'center', 'color': C['white']}); ctx.restore()
+def A_interroga(t, dur):
+    # ponto de interrogação gigante: entra grande no meio e vai diminuindo até sumir
+    ki = E.out5(prog(t, 0, .35)); ks = prog(t, .45, dur)
+    sc = lerp(1.25, 1, ki) * (1 - E.inOut(ks)); al = clamp(ki * 2) * (1 - clamp((ks - .85) / .15))
+    if sc <= .01 or al <= 0: return
+    o = {'size': 820}; hc = asc('?', o)
+    ctx.save(); ctx.translate(W / 2, H / 2); ctx.scale(sc, sc); ctx.globalAlpha = al
+    txt('?', 0, hc / 2, {**o, 'align': 'center', 'color': C['white'], 'shadow': 'rgba(0,0,0,.75)', 'blur': 40, 'sy': 0}); ctx.restore()
 def B_cta(t, dur):
     frameB(t)
     txt(P['q1'], W / 2, 230, {**fit(P['q1'], W - 300, {'size': 70}), 'align': 'center', 'alpha': E.out(prog(t, .2, .6))})

@@ -32,6 +32,26 @@ de jogo, como a disputa de pênaltis da final imaginária.
 - O lance mostrado tem que ser o que a fala descreve (goleiro adiantado, paradinha, trave e costas do goleiro, troca de lugar
   com o goleiro, expulsão etc.).
 
+## Jogo com bola rolando (definido no vídeo Grêmio x Mirassol, dezembro de 2026)
+Módulo `anim_jogo.py` (junto das animações dos pênaltis: `mg/simulacao/scripts/` no playfootballrf e
+`videos/04_penaltis/animacoes/scripts/` no Claude_Duet). Exemplos: `python3 anim_jogo.py exemplo saida.mp4` e `campos`.
+- Os dois times com as cores dos clubes (`times(casa=..., fora=...)`: camisa, número e goleiro). Nada de nome de time inventado
+  quando o caso é real.
+- Placar do canal com o relógio do jogo no título ("BRASILEIRÃO • 2ºT 22:16"); cada dígito numa casa fixa, para não tremer.
+  O relógio pode parar no lance, andar normal ou acelerar até o tempo real (`relogio`), sempre batendo com a fala.
+- Passes: a bola fica no pé de quem recebe. Posse sem objetivo = toques de lado entre os zagueiros e o goleiro, com o risco de
+  cada passe na cor do time formando um emaranhado e um contador no canto que acelera até o número real, com a fonte embaixo
+  quando chega nele.
+- Lance marcado: anel pulsando no jogador e rótulo preso a ele (ex.: "ÚLTIMO TOQUE • 2ºT 22:16"); o tempo pode congelar no lance.
+- "Não fazer nada": tudo congela e só o relógio anda.
+- Situação hipotética: rótulo "E SE…" no canto de cima, gol com a rede balançando e o goleiro caindo, e o card com a consequência.
+- Card por cima da simulação (`card_no_campo`): B.mini menor e alinhado à base do placar; B.checklist acima do placar. Quando o card
+  ocupa o canto, o placar vai para o meio (`center=True`).
+- Jogos no mesmo horário (`Campos`): dois campos grandes que viram todos os jogos da rodada, com o relógio sincronizado, o jogo
+  principal destacado e linhas tracejadas levando os resultados ao banco "ao vivo".
+- Câmera perto, sem zoom exagerado (entre 1,4 e 2,5) e sempre em movimento leve: nenhuma simulação fica parada por muito tempo.
+- Simulações e cards vão juntos para aprovação, antes da edição.
+
 ## Som
 - Efeitos sintetizados da própria animação: apito, chute, rede, defesa e trave (`sons/sons.py`, tempos em `sons/eventos.json`).
 - Os efeitos ficam bem abaixo da voz (cerca de 12 dB abaixo na mediana). Apitos a menos de 0,9 s um do outro viram um só.

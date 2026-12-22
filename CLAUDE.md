@@ -228,3 +228,23 @@
 ## Regras acrescentadas no vídeo Grêmio x Mirassol (dezembro de 2026)
 - **Ponto de interrogação nos cards:** a frase que é pergunta sempre termina com "?" ("POR QUE NÃO QUIS EMPATAR?",
   "COMO UM JOGO MUDOU A REGRA?"), em vez do ícone "?" na frente dela. Pedido do Rafa em 21/12/2026.
+- **Fluxo de produção:** seguir a seção 0 do `MODELO_EDICAO.md` (roteiro → texto da voz no chat → narração 1,12x aprovada →
+  transcrição → cards e simulações aprovados → cortes → edição → correções em 540p → 1080p final).
+- **Card de número** entra junto com a fala do número.
+- **Cards sobrepostos:** card ao lado do placar fica menor e com a base alinhada à base do placar; dois cards na tela saem juntos;
+  o card sai quando o clipe troca. Se um card cobre o assunto do clipe, trocar o clipe.
+- **Escolha dos clipes:**
+  - Dar preferência a vídeo oficial, coletiva e treino; evitar vídeo de torcida e vídeo filmado por torcedor.
+  - Nada de estádio filmado de longe nem de encher o trecho com vídeos de estádio ou torcida; não repetir o mesmo clipe.
+  - Nenhum clipe com logo de emissora ou tarja de nome de TV ou site; nada de criança ou pessoa aleatória em destaque.
+  - Jogador enquadrado mais alto na tela (não muito embaixo) e sem zoom exagerado.
+  - Clipe de gol termina quando a bola toca a rede; "mostre o gol" é o gol de fato, não a comemoração.
+  - Pessoa citada: antes da fala dela, outros vídeos dela; quando entra o card com a frase, mostrar ela falando naquela entrevista.
+  - Quando o narrador fala como santista, o trecho fica em P&B (mesma piada da regra dos nomes).
+  - Conferir no vídeo final, com detecção de cena, que nenhum clipe ficou com menos de 1 s (a regra continua sendo 2 s por cena).
+- **Música por capítulo:** começa com Beat Your Competition e só troca na virada de capítulo, quando o clima muda: Defying Gravity
+  no começo, The Great Pig In The Sty nos tensos, Duty Calls nos polêmicos, Beat Your Competition nos calmos e no fim. Like That
+  não tem clima definido.
+- **Card do versículo:** segue o modelo do card do vídeo dos 1000 gols do CR7 (Claude_Duet 05); versículo longo fica em dois cards.
+- **Correções:** mexer só nos trechos que o Rafa citou; nenhum outro clipe muda de lugar. Antes de renderizar o final, conferir o
+  vídeo inteiro e renderizar uma vez só (abaixo de 500 MB, −14 LUFS).
