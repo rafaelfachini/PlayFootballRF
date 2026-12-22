@@ -5,7 +5,7 @@ e nas últimas 24 horas. Critérios: canal com menos de 10.000 inscritos, vídeo
 highlights de jogadores nem melhores momentos, sem Shorts. Canais que postam mais de 1 vídeo por dia são aceitos.
 Os limites ficam no topo de `api_collect.py` (`MIN_VIEWS`, `MAX_SUBS`) e de `build_page.py` (`TOP`, `MAX_UPLOADS_7D`);
 `api_collect.py ... --max-subs 5000 --min-views 120000` muda os limites numa coleta, e a página lê os limites usados no arquivo.
-A coleta de 14/12/2026 (a página atual) usa canais com até 5.000 inscritos.
+De 14/12 a 20/12/2026 o limite foi de 5.000 inscritos; a partir de 22/12/2026, volta a ser de 10.000 (`--max-subs 10000`).
 Regra das 24 horas: só a lista das últimas 24 horas aceita vídeos a partir de 30 mil views (`MIN_VIEWS_24H`,
 `--min-views-24h`); semana e 3 dias continuam com 120 mil.
 
@@ -80,11 +80,11 @@ Se o `langdetect` não compilar, rode antes `pip install --ignore-installed setu
 
 ## Atualização automática (quintas e sextas, 7h de Brasília)
 
-Uma tarefa agendada desta sessão refaz a lista com os mesmos critérios (até 5.000 inscritos, 120 mil views, 30 mil nas 24 h):
+Uma tarefa agendada desta sessão refaz a lista com os mesmos critérios (até 10.000 inscritos, 120 mil views, 30 mil nas 24 h):
 
 1. `collect.py` (busca geral no site) e `collect_temas.py` (busca por tema no site). Se o site responder 403, não insistir:
    usar `api_temas.py` (gasta ~8.100 unidades da cota).
-2. `api_collect.py geral.json,temas.json api.json --no-search --sem-envios --max-subs 5000`.
+2. `api_collect.py geral.json,temas.json api.json --no-search --sem-envios --max-subs 10000`.
 3. Revisão manual: copiar a última `dados/revisao_*.json` para a data do dia (os bloqueios se acumulam), olhar as miniaturas
    dos vídeos novos e bloquear highlights/transmissões, videogame/simulação, outros esportes e assuntos; corrigir idiomas;
    trocar ou apagar a `nota`.
