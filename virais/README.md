@@ -125,3 +125,12 @@ Uma tarefa agendada desta sessão refaz a lista com os mesmos critérios (até 1
   novos descartados (simulações "Messi vs Ronaldo", ASMR, filmes, boxe, ciclismo, transmissões e compilações de lances).
 - Cota usada: ~415 unidades.
 - Semana: português 25, espanhol 38, inglês 42, francês 3, italiano 0. Últimas 24 horas: espanhol 11, português 9.
+
+## Atualização de 25 de dezembro de 2026 (automática, no horário)
+
+- `collect.py`: 15.349 vídeos. `collect_temas.py` foi bloqueado (403) perto do fim, com o parcial guardado (53.806 vídeos);
+  a busca pela API não foi necessária porque o parcial já cobria quase todos os temas.
+- `dados/api_2026-12-25.json`: 383 vídeos de canais com até 10 mil inscritos; `dados/revisao_2026-12-25.json`: 62 vídeos
+  novos descartados (simulações "Messi vs Ronaldo", ASMR, música, filmes, Papai Noel ao vivo, transmissões).
+- Cota usada: ~343 unidades.
+- Semana: português 24, espanhol 35, inglês 28, francês 3, italiano 0. Últimas 24 horas: espanhol 10, português 4, inglês 4.
