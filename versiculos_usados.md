@@ -25,3 +25,4 @@
 | (roteiro) Kerlon, o Foquinha | Filipenses 4:11 (trecho) | "Já aprendi a contentar-me com o que tenho." |
 | (roteiro) Ganso, melhor que o Neymar? | Mateus 20:16 (trecho) | "Assim, os derradeiros serão primeiros, e os primeiros, derradeiros." |
 | (roteiro) O que acontece com quem briga com o Messi | Romanos 12:18 | "Se for possível, quanto estiver em vós, tende paz com todos os homens." |
+| (roteiro) Os jogos mais violentos da história | Mateus 5:9 | "Bem-aventurados os pacificadores, porque eles serão chamados filhos de Deus." |
