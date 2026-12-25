@@ -17,3 +17,4 @@
 | (roteiro) 5 recordes do Messi | Eclesiastes 3:1 | "Tudo tem o seu tempo determinado, e há tempo para todo o propósito debaixo do céu." |
 | (roteiro) Curaçao depois da Copa | Zacarias 4:10 (trecho) | "Porque, quem despreza o dia das coisas pequenas?" |
 | (roteiro) Bola estourada no lance de gol | Provérbios 27:1 | "Não presumas do dia de amanhã, porque não sabes o que produzirá o dia." |
+| (roteiro) E se o Ronaldinho levasse a sério | Salmos 90:12 | "Ensina-nos a contar os nossos dias, de tal maneira que alcancemos corações sábios." |
