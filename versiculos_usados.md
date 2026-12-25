@@ -12,3 +12,4 @@
 | 08 Olise sem patrocínio | Hebreus 13:8 | "Jesus Cristo é o mesmo ontem, e hoje, e eternamente." |
 | 09 Speed × profissionais | Isaías 40:31 (trecho) | "Mas os que esperam no Senhor renovarão as suas forças e subirão com asas como águias; correrão e não se cansarão; caminharão e não se fatigarão." (na narração: "os que esperam no Senhor renovarão as suas forças… correrão e não se cansarão") |
 | 10 Adriano e a favela | João 14:27 | "Deixo-vos a paz, a minha paz vos dou; não vo-la dou como o mundo a dá." |
+| (roteiro) Campeão rebaixado | Provérbios 24:16 (trecho) | "Porque sete vezes cairá o justo e se levantará; mas os ímpios tropeçarão no mal." (na narração: "sete vezes cairá o justo e se levantará") |
