@@ -1,0 +1,803 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:'Anton';src:url(fonts/Anton-Regular.ttf)}
+@font-face{font-family:'Bebas Neue';src:url(fonts/BebasNeue-Regular.ttf)}
+@font-face{font-family:'Archivo Black';src:url(fonts/ArchivoBlack-Regular.ttf)}
+html,body{margin:0;background:transparent}canvas{display:block}
+</style></head><body><canvas id="c"></canvas>
+<script src="common.js"></script>
+<script>
+// Card library — Play Football RF standard: Model A ("Quadra") + Model B ("Placar").
+// Usage: cards.html#{"type":"A.title","dur":5,...}
+const P = JSON.parse(decodeURIComponent(location.hash.slice(1) || '{"type":"A.title","dur":5}'));
+const OV = !!P.overlay; window.OVERLAY_FADE = OV;
+const woodA = makeWood(W + 300, H + 300, P.seed || 11);
+const woodB = makeWood(W, 260, 5);
+
+// centraliza na vertical pela altura das maiúsculas (H), não pelo contorno real do texto.
+// Antes o acento (Ã, Ê, Ô) contava como altura e empurrava a palavra para baixo ("CAMPEÃO", "BRASILEIRÃO", "DEUTERONÔMIO").
+txtMid = function (str, x, cy, o = {}) {
+  const base = cy + asc('H', o) / 2;
+  const xx = (o.align || 'center') === 'center' ? x + (o.ls || 0) / 2 : x;
+  txt(str, xx, base, { align: 'center', ...o });
+};
+// texto centralizado em cx com a seta → subida para o meio das maiúsculas (a da fonte fica rente à base)
+function txtArrow(s, cx, y, o = {}) {
+  const parts = String(s).split('→');
+  if (parts.length < 2) return txt(s, cx + (o.ls || 0) / 2, y, { ...o, align: 'center' });
+  ctx.save(); ctx.font = `${o.weight || ''} ${o.size || 80}px ${o.font || 'Anton'}`; ctx.letterSpacing = (o.ls || 0) + 'px';
+  const m = ctx.measureText('→'); ctx.restore();
+  const dy = Math.round(asc('H', o) / 2 - (m.actualBoundingBoxAscent - m.actualBoundingBoxDescent) / 2);
+  const ws = parts.map(q => measure(q, o)), wa = measure('→', o);
+  let xx = cx - (ws.reduce((a, b) => a + b, 0) + wa * (parts.length - 1) - (o.ls || 0)) / 2;
+  parts.forEach((q, i) => {
+    txt(q, xx, y, { ...o, align: 'left' }); xx += ws[i];
+    if (i < parts.length - 1) { txt('→', xx, y - dy, { ...o, align: 'left' }); xx += wa; }
+  });
+}
+
+/* ============================ MODEL A — QUADRA ============================ */
+function bgA(t, dur, dark = 0) {
+  if (OV) { ctx.fillStyle = 'rgba(0,0,0,.5)'; ctx.fillRect(0, 0, W, H); return; }
+  const z = 1 + t / dur * .05;
+  ctx.save(); ctx.translate(W / 2, H / 2); ctx.scale(z, z); ctx.drawImage(woodA, -W / 2 - 150 - t * 6, -H / 2 - 150); ctx.restore();
+  if (dark) { ctx.fillStyle = `rgba(0,0,0,${dark})`; ctx.fillRect(0, 0, W, H); }
+  grain(t);
+}
+function courtLines(k, cx = 1500, a = 1) {
+  ctx.save(); ctx.globalAlpha = .85 * a; ctx.strokeStyle = C.white; ctx.lineWidth = 10;
+  const L = 2600; ctx.setLineDash([L * k, L]);
+  ctx.beginPath(); ctx.arc(cx, 540, 330, -Math.PI / 2, Math.PI * 1.5); ctx.stroke();
+  ctx.beginPath(); ctx.moveTo(cx, -20); ctx.lineTo(cx, 1100); ctx.stroke();
+  ctx.setLineDash([]); ctx.globalAlpha = a * E.out(prog(k, .6, 1));
+  ctx.fillStyle = C.white; ctx.beginPath(); ctx.arc(cx, 540, 16, 0, 7); ctx.fill(); ctx.restore();
+}
+function wipeOutA(t, dur) {
+  if (OV) return;
+  const k = E.inOut(prog(t, dur - .45, dur)); if (k <= 0) return; ctx.fillStyle = C.black;
+  ctx.beginPath(); ctx.moveTo(-200, H); ctx.lineTo(-200 + k * 2600, H); ctx.lineTo(-200 + k * 2600 + 400, 0); ctx.lineTo(-200, 0); ctx.fill();
+}
+function wipeInA(t) {
+  if (OV) return;
+  const k = E.inOut(prog(t, 0, .45)); if (k >= 1) return; ctx.fillStyle = C.black;
+  ctx.beginPath(); ctx.moveTo(-200 + k * 2600, H); ctx.lineTo(2400, H); ctx.lineTo(2400, 0); ctx.lineTo(-200 + k * 2600 + 400, 0); ctx.fill();
+}
+function stampA(s, x, y, k, kMark, type = 'x', rot = -.08, w = 520) {
+  if (k <= 0) return;
+  const sc = lerp(2.4, 1, E.out5(k));
+  ctx.save(); ctx.translate(x, y); ctx.rotate(rot); ctx.scale(sc, sc); ctx.globalAlpha = clamp(k * 3);
+  ctx.fillStyle = 'rgba(10,9,8,.88)'; ctx.fillRect(-w / 2, -70, w, 140); ctx.strokeStyle = C.white; ctx.lineWidth = 8; ctx.strokeRect(-w / 2, -70, w, 140);
+  mark(type, -w / 2 + 85, 0, 90, kMark, C.white, 14);
+  txtMid(s, 50, 0, fit(s, w - 210, { size: 88 })); ctx.restore();
+}
+
+const A = {
+  bg(t, dur) { bgA(t, dur, .45); vignette(.8); },
+  // full-screen stadium title
+  title(t, dur) {
+    bgA(t, dur, .15); courtLines(E.inOut(prog(t, .2, 1.6))); vignette(.7);
+    const kn = E.back(prog(t, .3, .9));
+    ctx.save(); ctx.translate(250, 640); ctx.scale(kn, kn);
+    txt(P.num, 0, 0, { size: P.num.length > 2 ? 360 : 440, color: null, stroke: C.white, lw: 6, align: 'center', alpha: .9 }); ctx.restore();
+    const ns = P.nameSize || 240;
+    maskUp(P.name, 520, 560, prog(t, .5, 1.1), { size: ns, ls: 6, shadow: 'rgba(0,0,0,.6)' });
+    if (P.count || P.line) {
+      const ks = E.out5(prog(t, .9, 1.5));
+      ctx.fillStyle = C.black; ctx.fillRect(490, 610, ks * 900, 120);
+      ctx.fillStyle = C.brownLight; ctx.fillRect(490, 610, 14, 120 * ks);
+      ctx.save(); ctx.beginPath(); ctx.rect(490, 610, ks * 900, 120); ctx.clip();
+      if (P.count) {
+        txt(fmt(P.count * E.out(prog(t, 1.1, 2.4))), 520, 700, { size: 92 });
+        txt(P.unit || '', 520 + measure(fmt(P.count), { size: 92 }) + 24, 698, { size: 70, font: 'Bebas Neue', ls: 4, color: C.offwhite });
+      } else txt(P.line, 520, 700, { size: 80, font: 'Bebas Neue', ls: 6 });
+      ctx.restore();
+    }
+    if (P.sub) maskUp(P.sub, 524, 800, prog(t, 1.4, 1.9), { size: 64, font: 'Bebas Neue', ls: 10 });
+    if (P.status) stampA(P.status, 1500, 860, prog(t, 2, 2.4), E.out(prog(t, 2.2, 2.6)), 'ok', -.06, 440);
+    if (!P.noOut) wipeOutA(t, dur);
+  },
+  // transparent lower-third over footage
+  lower(t, dur) {
+    const kin = E.out5(prog(t, 0, .5)), kout = E.in(prog(t, dur - .4, dur));
+    const x = 90 - kout * 1500, y = 960;  // faixa branca termina a 50 px da borda de baixo
+    const nw = P.num ? 230 : 0, w = Math.max(measure(P.name, { size: 110, ls: 4 }), measure(P.sub || '', { size: 46, font: 'Bebas Neue', ls: 8 })) + 80;
+    ctx.save(); ctx.translate(Math.round(x), 0);
+    // year block (brown parquet): only a year or nothing, never a shirt number
+    if (P.num) {
+      ctx.save(); ctx.beginPath(); ctx.rect(0, y - 150, nw * kin, 220); ctx.clip();
+      ctx.drawImage(woodA, -200, -200 + 300); ctx.fillStyle = 'rgba(0,0,0,.15)'; ctx.fillRect(0, y - 150, nw, 220);
+      const o = fit(P.num, nw - 50, { size: 120 }); txtMid(P.num, nw / 2, y - 40, { ...o, color: C.white });
+      ctx.restore();
+    }
+    const kb = E.out5(prog(t, .25, .8));
+    ctx.fillStyle = C.black; ctx.fillRect(nw, y - 150, w * kb, 150);
+    ctx.fillStyle = C.white; ctx.fillRect(nw, y, w * kb, 70);
+    ctx.save(); ctx.beginPath(); ctx.rect(nw, y - 150, w * kb, 220); ctx.clip();
+    maskUp(P.name, nw + 40, y - 30, prog(t, .45, .95), { size: 110, ls: 4 });
+    if (P.sub) txtMid(P.sub, nw + w / 2, y + 35, { size: 46, font: 'Bebas Neue', ls: 8, color: C.black, align: 'center', alpha: E.out(prog(t, .7, 1)) });
+    ctx.restore(); ctx.restore();
+  },
+  perfil(t, dur) {
+    // card de perfil em tela cheia (aprovado no vídeo 02 do Claude_Duet, pai do Neymar): fundo de quadra, a pessoa num retângulo de
+    // moldura branca à esquerda (vídeo em quadros JPG ou uma foto) e o nome ao lado. Com tS, o retângulo troca para a segunda pessoa
+    // (varredura com faixa branca), a palavra `drop` sai da segunda linha do nome e entra a faixa branca `tag`.
+    // P: l1, l2 (linhas do nome), drop, tag, tS, a/na (pasta e nº de quadros 0001.jpg... a 30 fps da 1ª pessoa), rateA (<1 desacelera),
+    //    b/nb (2ª pessoa). Pasta absoluta (/...) ou relativa ao mg/. Foto parada: na=1.
+    const S = window.__perfil || (window.__perfil = (() => {   // carrega os quadros antes de o render começar (segura o READY)
+      const F = [[], []]; let left = 0, ready = false, loaded = false;
+      const load = (dir, n, k) => { for (let i = 0; i < n; i++) {
+        const im = new Image(); left++; im.onload = im.onerror = () => { if (--left === 0) loaded = true; };
+        im.src = (dir.startsWith('/') ? 'file://' : '') + `${dir}/${String(i + 1).padStart(4, '0')}.jpg`; F[k][i] = im; } };
+      if (P.a) load(P.a, P.na || 1, 0); if (P.b) load(P.b, P.nb || 1, 1); if (!left) loaded = true;
+      Object.defineProperty(window, 'READY', { get: () => ready && loaded, set: v => { ready = v; }, configurable: true });
+      return { F };
+    })());
+    const RX = 170, RY = 140, RW = 660, RH = 800, tS = P.tS ?? 1e9;
+    const frame = (F, tt, rate = 1) => F[Math.max(0, Math.min(F.length - 1, Math.floor(tt * rate * 30)))];
+    const vid = im => {                                       // aproximação lenta dentro do retângulo
+      if (!im || !im.complete || !im.naturalWidth) return;
+      const z = 1 + .06 * t / dur, w = RW * z, h = RH * z; ctx.drawImage(im, RX - (w - RW) / 2, RY - (h - RH) * .35, w, h);
+    };
+    bgA(t, dur, .25); courtLines(E.inOut(prog(t, .2, 1.6)), 1480, .5); vignette(.75);
+    const kr = E.out5(prog(t, .15, .8)), yb = RY - 12 + (RH + 24) * (1 - kr);   // moldura e vídeo sobem juntos
+    ctx.save(); ctx.translate(0, (1 - kr) * 90); ctx.globalAlpha = clamp(kr * 2);
+    ctx.save(); ctx.shadowColor = 'rgba(0,0,0,.65)'; ctx.shadowBlur = 50; ctx.shadowOffsetY = 18;
+    ctx.fillStyle = C.white; ctx.fillRect(RX - 12, yb, RW + 24, RY + RH + 12 - yb); ctx.restore();
+    ctx.save(); ctx.beginPath(); ctx.rect(RX, Math.max(RY, yb + 12), RW, RY + RH - Math.max(RY, yb + 12)); ctx.clip();
+    vid(frame(S.F[0], t, P.rateA || 1));
+    const ks = E.inOut(prog(t, tS - .05, tS + .45));
+    if (ks > 0 && S.F[1].length) {
+      const xe = RX + ks * (RW + 60);
+      ctx.save(); ctx.beginPath(); ctx.rect(RX, RY, xe - RX - 30, RH); ctx.clip(); vid(frame(S.F[1], t - (tS - .05))); ctx.restore();
+      if (ks < 1) { ctx.fillStyle = C.white; ctx.fillRect(xe - 30, RY, 30, RH); }
+    }
+    ctx.restore(); ctx.restore();
+    const X = 930, o = { ...fit(P.l1, 870, { size: 150, ls: 4 }), shadow: 'rgba(0,0,0,.6)' };
+    ctx.fillStyle = C.brownLight; ctx.fillRect(X - 46, 360, 14, 340 * E.out5(prog(t, .5, 1)));
+    maskUp(P.l1, X, 510, prog(t, .55, 1.05), o);
+    maskUp(P.l2 || '', X, 690, prog(t, .75, 1.25), o);
+    if (P.drop) { const kd = prog(t, .95, 1.45) * (1 - prog(t, tS, tS + .4)); if (kd > 0) maskUp(P.drop, X + measure((P.l2 || '') + ' ', o), 690, kd, o); }
+    if (P.tag) {
+      const ot = { size: 84, font: 'Bebas Neue', ls: 8, color: C.black }, tw = measure(P.tag, ot) + 70, kt = E.out5(prog(t, tS + .25, tS + .75));
+      if (kt > 0) {
+        ctx.fillStyle = C.white; ctx.fillRect(X - 6, 742, tw * kt, 110);
+        ctx.save(); ctx.beginPath(); ctx.rect(X - 6, 742, tw * kt, 110); ctx.clip();
+        txtMid(P.tag, X + 29, 797, { ...ot, align: 'left', alpha: E.out(prog(t, tS + .45, tS + .8)) }); ctx.restore();
+      }
+    }
+    wipeInA(t); wipeOutA(t, dur);
+  },
+  money(t, dur) {
+    bgA(t, dur, .35); vignette(.85); wipeInA(t);
+    const tn = P.tNum ?? 2.2, k = E.out(prog(t, Math.max(.3, tn - 1.6), tn + .2));
+    txt('US$', 262, 420, { size: 100, font: 'Bebas Neue', ls: 6, alpha: E.out(prog(t, .4, .8)), color: C.offwhite });
+    txt(String(Math.round(P.usd * k)), 250, 760, { size: 380, ls: 4, shadow: 'rgba(0,0,0,.6)' });
+    maskUp('BILHÕES', 262, 860, prog(t, .9, 1.4), { size: 110, font: 'Bebas Neue', ls: 14 });
+    txt('(ESTIMATIVA)', 266, 920, { size: 40, font: 'Bebas Neue', ls: 8, color: C.offwhite, alpha: E.out(prog(t, 1.3, 1.8)) });
+    const bx = 1060, by1 = 470, by2 = 680, unit = 48, t2 = P.t2 ?? 5.4;
+    const kb1 = E.out(prog(t, t2 - .5, t2)), kb2 = E.out5(prog(t, t2, t2 + 1.4));
+    txt('BRASIL • COPA 2014', bx, by1 - 20, { size: 46, font: 'Bebas Neue', ls: 6, alpha: kb1, color: C.offwhite });
+    ctx.fillStyle = C.white; ctx.globalAlpha = kb1; ctx.fillRect(bx, by1, unit * kb1, 90); ctx.globalAlpha = 1;
+    txt('CATAR • COPA 2022', bx, by2 - 20, { size: 46, font: 'Bebas Neue', ls: 6, alpha: kb1, color: C.offwhite });
+    ctx.fillStyle = C.black; ctx.fillRect(bx, by2, unit * 15 * kb2, 90);
+    ctx.strokeStyle = C.white; ctx.lineWidth = 3; if (kb2 > 0) ctx.strokeRect(bx, by2, unit * 15 * kb2, 90);
+    for (let i = 1; i < 15 * kb2; i++) { ctx.fillStyle = 'rgba(246,242,234,.25)'; ctx.fillRect(bx + i * unit, by2 + 10, 2, 70); }
+    const kx = E.back(prog(t, t2 + 1.3, t2 + 1.8));
+    ctx.save(); ctx.translate(bx + unit * 15 - 160, by2 + 230); ctx.scale(kx, kx); ctx.rotate(-.06);
+    ctx.fillStyle = C.white; ctx.fillRect(-150, -80, 300, 120); txt('~15x', 0, 22, { size: 100, align: 'center', color: C.black }); ctx.restore();
+    wipeOutA(t, dur);
+  },
+  // two-sided comparison (labels configurable; defaults PROMESSA x REALIDADE)
+  vs(t, dur) {
+    bgA(t, dur, .1);
+    const ks = E.inOut(prog(t, 0, .6)), tr = P.tR ?? 1.5;
+    ctx.fillStyle = C.black; ctx.fillRect(0, 0, W / 2 * ks, H);
+    ctx.fillStyle = C.white; ctx.fillRect(W / 2 * ks - 6, 0, 12, H); vignette(.5);
+    const tT = P.tTitle ?? .3, tl = P.tL ?? .5, ka = E.out(prog(t, tT, tT + .4));
+    if (P.title) { const tw = measure(P.title, { size: 70, font: 'Bebas Neue', ls: 18 }) + 80;
+      ctx.globalAlpha = ka; ctx.fillStyle = C.white; ctx.fillRect(W / 2 - tw / 2, 60, tw, 90); ctx.globalAlpha = 1;
+      txtMid(P.title, W / 2, 105, { size: 70, font: 'Bebas Neue', ls: 18, color: C.black, alpha: ka }); }
+    // both columns share one layout: top / big / sub with equal gaps, the block centred between title and stamp
+    const lt = P.ltop || 'PROMESSA', rt = P.rtop || 'REALIDADE';
+    const oTop = { size: Math.min(fit(lt, W / 2 - 160, { size: 100 }).size, fit(rt, W / 2 - 160, { size: 100 }).size) };
+    const oBig = { size: Math.min(fit(P.lbig, W / 2 - 240, { size: 190 }).size, fit(P.rbig || '0000', W / 2 - 240, { size: 190 }).size) };
+    const oSub = { size: Math.min(fit(P.lsub || '', W / 2 - 160, { size: 54, font: 'Bebas Neue', ls: 6 }).size, fit(P.rsub || '', W / 2 - 160, { size: 54, font: 'Bebas Neue', ls: 6 }).size), font: 'Bebas Neue', ls: 6 };
+    const hT = asc('A', oTop), hB = asc('A', oBig), hS = asc('A', oSub), g = 44;
+    const top0 = P.title ? 170 : 90, bot0 = P.stamp === '' ? H - 90 : 760, blk = hT + g + hB + g + hS;
+    const yT = Math.round((top0 + bot0) / 2 - blk / 2 + hT), yB = Math.round(yT + g + hB), yS = Math.round(yB + g + hS);
+    const side = (x, top, bigS, sub, t0, col) => {
+      maskUp(top, x, yT, prog(t, t0, t0 + .5), { ...oTop, align: 'center', color: col });
+      if (bigS !== undefined) maskUp(bigS, x, yB, prog(t, t0 + .3, t0 + .8), { ...oBig, align: 'center', shadow: 'rgba(0,0,0,.7)' });
+      if (sub) maskUp(sub, x, yS, prog(t, t0 + .5, t0 + 1), { ...oSub, align: 'center', color: col });
+    };
+    side(W / 4, lt, P.lbig, P.lsub, tl, C.offwhite);
+    if (P.rbig) side(W * 3 / 4, rt, P.rbig, P.rsub, tr, C.white);
+    else { side(W * 3 / 4, rt, undefined, P.rsub, tr, C.white);
+      txt(fmt(P.rnum * E.out(prog(t, tr + .3, tr + 1.7))), W * 3 / 4, yB, { ...oBig, align: 'center', alpha: E.out(prog(t, tr + .3, tr + .6)), shadow: 'rgba(0,0,0,.7)' }); }
+    const ts = P.tStamp ?? 3.2, sx = P.stampSide === 'r' ? W * 3 / 4 : P.stampSide === 'c' ? W / 2 : W / 4;
+    if (P.stamp !== '') stampA(P.stamp || 'NO PAPEL', sx, 850, prog(t, ts, ts + .4), E.out(prog(t, ts + .2, ts + .6)), P.stampMark || 'x', -.08, P.stampW || 520);
+    wipeOutA(t, dur);
+  },
+  // status list (974)
+  status(t, dur) {
+    if (OV) {  // compact list in the lower-left corner, over footage
+      // todas as linhas com o mesmo tamanho de letra (o da linha mais longa) e a caixa cresce
+      // de 760 até 1000 px para o texto caber inteiro, em vez de encolher a letra
+      const sep = P.sep ?? ': ';  // separador entre rótulo e valor (sep=' ' tira os dois pontos, só quando pedido)
+      const oS = { font: 'Bebas Neue', ls: 5 }, sz = Math.min(...P.rows.map(([a, b]) => fit(`${a}${sep}${b}`, 820, { ...oS, size: 58 }).size));
+      const need = Math.max(...P.rows.map(([a, b]) => measure(`${a}${sep}${b}`, { ...oS, size: sz })));
+      const x = 90, rw = Math.max(760, Math.min(1000, Math.ceil(need + 180))), rh = 96, gap = 16, y0 = H - 90 - P.rows.length * (rh + gap) + gap;
+      P.rows.forEach(([a, b, m], i) => {
+        const t0 = P.rowT ? P.rowT[i] : .2 + i * .5, k = E.out5(prog(t, t0, t0 + .45)), y = y0 + i * (rh + gap);
+        ctx.fillStyle = 'rgba(10,9,8,.9)'; ctx.fillRect(x, y, rw * k, rh);
+        ctx.fillStyle = m === 'ok' ? C.white : C.brownLight; ctx.fillRect(x, y, 12, rh * k);
+        ctx.save(); ctx.beginPath(); ctx.rect(x, y, rw * k, rh); ctx.clip();
+        // rótulo e valor na mesma fonte e no mesmo tamanho, separados por dois pontos ("GOLEIROS RESERVAS: 2")
+        const oa = { ...oS, size: sz }, la = `${a}${sep}`;
+        txtMid(la, x + 40, y + rh / 2, { ...oa, align: 'left', color: C.offwhite });
+        txtMid(String(b), x + 40 + measure(la, oa), y + rh / 2, { ...oa, align: 'left', color: C.white });
+        ctx.restore();
+        if (m) mark(m, x + rw - 60, y + rh / 2, 54, E.out(prog(t, t0 + .35, t0 + .75)), C.white, 10);
+      });
+      return;
+    }
+    bgA(t, dur, .2); courtLines(E.inOut(prog(t, .1, 1.4)), 1560); vignette(.75); wipeInA(t);
+    maskUp(P.head, 160, 330, prog(t, .3, .8), { ...fit(P.head, 1600, { size: 230, ls: 4 }), shadow: 'rgba(0,0,0,.6)' });
+    P.rows.forEach(([a, b, m], i) => {
+      const t0 = P.rowT ? P.rowT[i] : .9 + i * .55, k = E.out5(prog(t, t0, t0 + .5)), y = 470 + i * 150;
+      ctx.fillStyle = C.black; ctx.fillRect(150, y, 1180 * k, 120);
+      ctx.fillStyle = m === 'ok' ? C.white : C.brownLight; ctx.fillRect(150, y, 14, 120 * k);
+      ctx.save(); ctx.beginPath(); ctx.rect(150, y, 1180 * k, 120); ctx.clip();
+      const sep = P.sep ?? ': ', oa = fit(`${a}${sep}${b}`, 960, { size: 76, font: 'Bebas Neue', ls: 6 }), la = `${a}${sep}`;
+      txtMid(la, 200, y + 60, { ...oa, align: 'left', color: C.offwhite });
+      txtMid(String(b), 200 + measure(la, oa), y + 60, { ...oa, align: 'left', color: C.white });
+      ctx.restore();
+      if (m) mark(m, 1260, y + 60, 70, E.out(prog(t, t0 + .4, t0 + .8)), C.white, 12);
+    });
+    wipeOutA(t, dur);
+  },
+  quote(t, dur) {
+    bgA(t, dur, .3); courtLines(E.inOut(prog(t, 0, 1.6)), W / 2, .35); vignette(.85); wipeInA(t);
+    P.lines.forEach((s, i) => maskUp(s, W / 2, 470 + i * 230, prog(t, (P.delays||[.4,1.2])[i], (P.delays||[.4,1.2])[i] + .5), { ...fit(s, W - 240, { size: i ? 240 : 150, ls: 4 }), align: 'center', color: i ? C.white : C.offwhite, shadow: 'rgba(0,0,0,.6)' }));
+    const k = E.out5(prog(t, (P.delays||[.4,1.2])[1] + .6, (P.delays||[.4,1.2])[1] + 1.2)); ctx.fillStyle = C.white; ctx.fillRect(W / 2 - 400 * k, 800, 800 * k, 10);
+    wipeOutA(t, dur);
+  },
+  // a frase inteira em tela cheia: etiqueta no topo e as linhas entrando por máscara, cada uma junto com a fala (lineT);
+  // box = índice da linha carimbada (caixa branca, texto preto). Linhas com o mesmo tamanho, espaçamento igual, bloco centralizado
+  sentence(t, dur) {
+    bgA(t, dur, .3); courtLines(E.inOut(prog(t, 0, 1.6)), W / 2, .3); vignette(.85); wipeInA(t);
+    const tT = P.tTitle ?? .3, ka = E.out(prog(t, tT, tT + .4));
+    if (P.title) { const ot = { size: 62, font: 'Bebas Neue', ls: 16 }, tw = Math.round(measure(P.title, ot) + 80);
+      ctx.globalAlpha = ka; ctx.fillStyle = C.white; ctx.fillRect(W / 2 - tw / 2, 70, tw, 86); ctx.globalAlpha = 1;
+      txtMid(P.title, W / 2, 113, { ...ot, color: C.black, alpha: ka }); }
+    const L = P.lines, o = { size: Math.min(...L.map(l => fit(l, W - 300, { size: 128, ls: 2 }).size)), ls: 2 };
+    const hc = asc('H', o), g = Math.round(hc * .52), padY = Math.round(hc * .3), blk = L.length * hc + (L.length - 1) * g;
+    let y = Math.round((190 + H - 60) / 2 - blk / 2 + hc);
+    L.forEach((l, i) => {
+      const t0 = (P.lineT || [])[i] ?? .5 + i * .6, k = prog(t, t0, t0 + .5);
+      if (i === P.box) { const bw = Math.round(measure(l, o) + 70), kb = E.out5(prog(t, t0, t0 + .35));
+        if (kb > 0) { ctx.fillStyle = C.white; ctx.fillRect(W / 2 - bw / 2, y - hc - padY, bw * kb, hc + padY * 2);
+          ctx.save(); ctx.beginPath(); ctx.rect(W / 2 - bw / 2, y - hc - padY, bw * kb, hc + padY * 2); ctx.clip();
+          txt(l, W / 2 + 1, y, { ...o, align: 'center', color: C.black }); ctx.restore(); } }
+      else maskUp(l, W / 2 + 1, y, k, { ...o, align: 'center', color: i < (P.split ?? 99) ? C.offwhite : C.white, shadow: 'rgba(0,0,0,.6)' });
+      y += hc + g;
+    });
+    wipeOutA(t, dur);
+  },
+  // quote band over footage: small label + big line, bottom of the frame (use with overlay:true)
+  frase(t, dur) {
+    const g = ctx.createLinearGradient(0, H * .5, 0, H); g.addColorStop(0, 'rgba(10,9,8,0)'); g.addColorStop(1, 'rgba(10,9,8,.85)');
+    ctx.fillStyle = g; ctx.fillRect(0, H * .5, W, H * .5);
+    const t1 = P.t1 ?? .1, t2 = P.t2 ?? .5;
+    // ly: desce o rótulo e encurta a barra marrom; twExtra: mais largura para o texto branco; ty/tSize: posição e tamanho do texto
+    // (só no card em que o Rafa pedir)
+    const ly = P.ly || 0, TW = W - 300 + (P.twExtra || 0), ty = P.ty || 0, oT = fit(P.text, TW, { size: P.tSize || 120, ls: 2 });
+    const kb = E.out5(prog(t, t1, t1 + .5)); if (!P.noBar) { ctx.fillStyle = C.brownLight; ctx.fillRect(110, 760 + ly, 14, (230 - ly) * kb); }
+    if (P.label) { const o = fit(P.label, W - 300, { size: 58, font: 'Bebas Neue', ls: 8 });
+      const lw = measure(P.label, o) + 50; ctx.fillStyle = C.black; ctx.fillRect(150, 770 + ly, lw * kb, 76);
+      ctx.save(); ctx.beginPath(); ctx.rect(150, 770 + ly, lw * kb, 76); ctx.clip(); txtMid(P.label, 175, 808 + ly, { ...o, align: 'left', color: C.offwhite }); ctx.restore(); }
+    maskUp(P.text, 150, 960 + ty, prog(t, t2, t2 + .55), { ...oT, shadow: 'rgba(0,0,0,.8)' });
+    const kr = E.out5(prog(t, t2 + .4, t2 + 1)); ctx.fillStyle = C.white; ctx.fillRect(150, 1002 + ty, Math.min(measure(P.text, oT), TW) * kr, 7);
+  },
+  // age card over footage: "16 ANOS" on a parquet block (+ optional line on a black bar), lower-left
+  age(t, dur) {
+    const n = String(P.n), oN = { size: 190 }, oA = { size: 110, font: 'Bebas Neue', ls: 8 };
+    const wN = measure(n, oN), wA = measure('ANOS', oA), pad = 56, bw = Math.round(wN + 30 + wA + pad * 2), bh = 230;
+    const x = 90, y = P.sub ? H - 90 - 84 - bh : H - 90 - bh, k = E.out5(prog(t, 0, .45));
+    ctx.save(); ctx.beginPath(); ctx.rect(x, y, bw * k, bh); ctx.clip();
+    ctx.drawImage(woodA, x - 300, y - 200); ctx.fillStyle = 'rgba(0,0,0,.12)'; ctx.fillRect(x, y, bw, bh);
+    ctx.strokeStyle = C.white; ctx.lineWidth = 6; ctx.strokeRect(x + 14, y + 14, bw - 28, bh - 28);
+    const base = Math.round(y + bh / 2 + asc(n, oN) / 2);
+    maskUp(n, x + pad, base, prog(t, .15, .6), { ...oN, shadow: 'rgba(0,0,0,.5)' });
+    maskUp('ANOS', x + pad + wN + 30, base, prog(t, .3, .75), oA);
+    ctx.restore();
+    if (P.sub) {
+      const oS = fit(P.sub, W - 400, { size: 52, font: 'Bebas Neue', ls: 8 }), sw = Math.max(bw, Math.round(measure(P.sub, oS) + 80)), ks = E.out5(prog(t, .45, .9));
+      ctx.fillStyle = C.black; ctx.fillRect(x, y + bh, sw * ks, 84);
+      ctx.save(); ctx.beginPath(); ctx.rect(x, y + bh, sw * ks, 84); ctx.clip();
+      txtMid(P.sub, x + sw / 2, y + bh + 42, { ...oS, align: 'center', color: C.white }); ctx.restore();
+    }
+  },
+  // "deixa seu hype" button with the cursor clicking it
+  hype(t, dur) {
+    const k = E.back(prog(t, .1, .6)), kout = E.in(prog(t, dur - .4, dur));
+    ctx.save(); ctx.translate(W / 2, Math.round(900 + kout * 400)); ctx.scale(k, k);
+    const tP = P.tPress ?? 1.2, on = t > tP, label = P.text || 'DEIXA SEU HYPE', o = { size: 76 }, bw = measure(label, o) + 140;
+    ctx.strokeStyle = C.white; ctx.lineWidth = 4; ctx.fillStyle = on ? C.white : C.black; rrect(-bw / 2, -70, bw, 140, 70); ctx.fill(); ctx.stroke();
+    txtMid(label, 0, 0, { ...o, color: on ? C.black : C.white });
+    if (t > tP - 1 && t < tP + .7) {
+      const f = E.inOut(prog(t, tP - .8, tP)), cx = lerp(-200, 40, f), cy = lerp(220, 20, f);
+      ctx.fillStyle = C.white; ctx.strokeStyle = C.black; ctx.lineWidth = 3;
+      ctx.beginPath(); ctx.moveTo(cx, cy); ctx.lineTo(cx, cy + 56); ctx.lineTo(cx + 14, cy + 43); ctx.lineTo(cx + 26, cy + 68); ctx.lineTo(cx + 35, cy + 63); ctx.lineTo(cx + 23, cy + 39); ctx.lineTo(cx + 42, cy + 39); ctx.closePath(); ctx.fill(); ctx.stroke();
+    }
+    ctx.restore();
+  },
+  // transparent subscribe overlay
+  // carimbos grandes e tortos no meio da tela, um de cada vez, cada um entrando na sua fala: words, times, rots.
+  // color: carimbo só de contorno duplo, com o texto nessa cor e sem caixa escura (ex.: '#e0241b', vermelho, "NÃO FAZER NADA");
+  // noDim: não escurece o vídeo por baixo. Usar com overlay: true. Um efeito sonoro baixo pode acompanhar a batida (abaixo da voz).
+  stamps(t, dur) {
+    const tm = P.times || P.words.map((_, i) => .2 + i), rots = P.rots || [-.07, .05, -.04];
+    let cur = -1; tm.forEach((x, i) => { if (t >= x) cur = i; }); if (cur < 0) return;
+    if (OV && !P.noDim) { ctx.fillStyle = 'rgba(0,0,0,.28)'; ctx.fillRect(0, 0, W, H); }
+    const one = (s, rot, k, a) => {
+      const o = fit(s, 1240, { size: 250, ls: 4 }), tw = Math.round(measure(s, o)), hc = asc('H', o), bw = tw + 160, bh = hc + 150;
+      const sc = lerp(1.9, 1, E.out5(k)), al = clamp(k * 3) * a;
+      ctx.save(); ctx.translate(W / 2, H / 2); ctx.rotate(rot); ctx.scale(sc, sc); ctx.globalAlpha = al;
+      if (P.color) {
+        ctx.strokeStyle = P.color; ctx.lineWidth = 16; ctx.strokeRect(-bw / 2, -bh / 2, bw, bh);
+        ctx.lineWidth = 6; ctx.strokeRect(-bw / 2 + 26, -bh / 2 + 26, bw - 52, bh - 52);
+        txtMid(s, 0, 0, { ...o, align: 'center', color: P.color, alpha: al, shadow: 'rgba(0,0,0,.55)', blur: 18, sy: 0 });
+      } else {
+        ctx.fillStyle = 'rgba(10,9,8,.9)'; ctx.fillRect(-bw / 2, -bh / 2, bw, bh);
+        ctx.strokeStyle = C.white; ctx.lineWidth = 12; ctx.strokeRect(-bw / 2 + 18, -bh / 2 + 18, bw - 36, bh - 36);
+        txtMid(s, 0, 0, { ...o, align: 'center', color: C.white, alpha: al });
+      }
+      ctx.restore();
+    };
+    if (cur > 0) { const kp = 1 - clamp((t - tm[cur]) / .12); if (kp > 0) one(P.words[cur - 1], rots[(cur - 1) % rots.length], 1, kp); }
+    one(P.words[cur], rots[cur % rots.length], prog(t, tm[cur], tm[cur] + .22), 1);
+  },
+  // faixa preta com o texto centralizado no alto da tela, abrindo do meio ("NO MESMO HORÁRIO"): text, size (64), y (70).
+  // Usar com overlay: true, por cima de vídeo ou de simulação.
+  topo(t, dur) {
+    const o = fit(P.text, W - 400, { size: P.size || 64, font: 'Bebas Neue', ls: 8 }), tw = measure(P.text, o) + 80, bh = 96, y = P.y || 70;
+    const k = E.out5(prog(t, .05, .5)) * (1 - E.inOut(prog(t, dur - .35, dur))); if (k <= 0) return;
+    const x = W / 2 - tw * k / 2;
+    ctx.fillStyle = C.black; ctx.fillRect(x, y, tw * k, bh); ctx.fillStyle = C.brownLight; ctx.fillRect(x, y + bh - 8, tw * k, 8);
+    ctx.save(); ctx.beginPath(); ctx.rect(x, y, tw * k, bh); ctx.clip(); txtMid(P.text, W / 2, y + bh / 2 - 3, { ...o, align: 'center', color: C.white }); ctx.restore();
+  },
+  // ponto de interrogação gigante no meio da tela: entra grande e vai diminuindo até sumir (dur = tempo total). overlay: true.
+  interroga(t, dur) {
+    const ki = E.out5(prog(t, 0, .35)), ks = prog(t, .45, dur);
+    const sc = lerp(1.25, 1, ki) * (1 - E.inOut(ks)), al = clamp(ki * 2) * (1 - clamp((ks - .85) / .15)); if (sc <= .01 || al <= 0) return;
+    const o = { size: 820 }, hc = asc('?', o);
+    ctx.save(); ctx.translate(W / 2, H / 2); ctx.scale(sc, sc);
+    txt('?', 0, hc / 2, { ...o, align: 'center', color: C.white, alpha: al, shadow: 'rgba(0,0,0,.75)', blur: 40, sy: 0 }); ctx.restore();
+  },
+  subscribe(t, dur) {
+    const k = E.back(prog(t, .1, .6)), kout = E.in(prog(t, dur - .4, dur));
+    const x = W / 2, y = 900 + kout * 400;
+    ctx.save(); ctx.translate(x, y); ctx.scale(k, k);
+    const tL = P.tLike ?? 1.6, tS = P.tSub ?? 2.6, tB = P.tBell ?? 3.5;
+    const pressed = t > tL, sub = t > tS, bell = t > tB;
+    ctx.strokeStyle = C.white; ctx.lineWidth = 4;
+    ctx.fillStyle = pressed ? C.white : C.black; rrect(-610, -65, 200, 130, 65); ctx.fill(); ctx.stroke();
+    txtMid('LIKE', -510, 0, { size: 64, color: pressed ? C.black : C.white });
+    ctx.fillStyle = sub ? C.brownMid : C.black; rrect(-370, -65, 560, 130, 65); ctx.fill(); ctx.stroke();
+    txtMid(sub ? 'INSCRITO' : 'INSCREVA-SE', -90, 0, { size: 72 });
+    const sw = bell ? Math.sin((t - tB) * 22) * Math.exp(-(t - tB) * 3) * .5 : 0;
+    ctx.save(); ctx.translate(320, 0); ctx.rotate(sw);
+    ctx.fillStyle = bell ? C.white : C.black; ctx.beginPath(); ctx.arc(0, 0, 65, 0, 7); ctx.fill(); ctx.stroke();
+    ctx.fillStyle = bell ? C.black : C.white;
+    ctx.beginPath(); ctx.moveTo(-30, 22); ctx.quadraticCurveTo(-28, -38, 0, -38); ctx.quadraticCurveTo(28, -38, 30, 22); ctx.closePath(); ctx.fill();
+    ctx.fillRect(-38, 18, 76, 10); ctx.beginPath(); ctx.arc(0, 36, 9, 0, 7); ctx.fill(); ctx.restore();
+    // cursor visits buttons in the order they are pressed
+    const ev = [[tL, -510], [tS, -90], [tB, 320]].sort((a, b) => a[0] - b[0]);
+    const pts = [[-200, 220, Math.max(.8, ev[0][0] - .9)], ...ev.map(e => [e[1], 20, e[0]])];
+    let cx = pts[0][0], cy = pts[0][1];
+    for (let i = 1; i < pts.length; i++) {
+      const a = Math.max(pts[i - 1][2], pts[i][2] - .7), f = E.inOut(prog(t, a, pts[i][2]));
+      if (t >= a) { cx = lerp(pts[i - 1][0], pts[i][0], f); cy = lerp(pts[i - 1][1], pts[i][1], f); }
+    }
+    if (t > pts[0][2] - .3 && t < tB + .8) {
+      ctx.fillStyle = C.white; ctx.strokeStyle = C.black; ctx.lineWidth = 3;
+      ctx.beginPath(); ctx.moveTo(cx, cy); ctx.lineTo(cx, cy + 56); ctx.lineTo(cx + 14, cy + 43); ctx.lineTo(cx + 26, cy + 68); ctx.lineTo(cx + 35, cy + 63); ctx.lineTo(cx + 23, cy + 39); ctx.lineTo(cx + 42, cy + 39); ctx.closePath(); ctx.fill(); ctx.stroke();
+    }
+    ctx.restore();
+  },
+};
+
+/* ============================ MODEL B — PLACAR ============================ */
+const [dotC, dotG] = mk(1200, 480);
+function led(s, x, y, o = {}) {
+  const cell = o.cell || 10, size = o.size || 200, k = o.k ?? 1;
+  if (cell <= 8) {   // small text: solid font with LED glow (dot matrix is unreadable at this size)
+    txt(s, x, y, { size: size * .92, font: o.font || 'Anton', ls: Math.min(o.ls || 0, 10), align: o.align, color: o.color || C.white,
+                   alpha: clamp(k * 1.5), shadow: 'rgba(255,240,220,.55)', blur: 16, sy: 0 });
+    return measure(s, { size: size * .92, font: o.font || 'Anton' });
+  }
+  dotG.setTransform(1, 0, 0, 1, 0, 0); dotG.clearRect(0, 0, 1200, 480);
+  dotG.font = `${size / cell}px ${o.font || 'Anton'}`; dotG.letterSpacing = ((o.ls || 0) / cell) + 'px';
+  const m = /[^\x00-\x7f]/.test(s) ? Math.ceil(size / cell * .4) : 0;   // margem em cima para o acento não ser cortado
+  const w = Math.min(600, Math.ceil(dotG.measureText(s).width) + 2), h = Math.ceil(size / cell * 1.25) + m, base = Math.round(size / cell) + m;
+  dotG.fillStyle = '#fff'; dotG.fillText(s, 1, base);
+  const id = dotG.getImageData(0, 0, w, h).data;
+  const ox = o.align === 'center' ? x - w * cell / 2 : o.align === 'right' ? x - w * cell : x, oy = y - size - m * cell;
+  const r = rng(99);
+  // acentos (Ã, Ó, Ê, Í...): acima da altura das maiúsculas a matriz grossa vira uma barra reta; ali os pontos têm metade do
+  // tamanho, desenhados de uma cópia do texto com o dobro da resolução, para a forma do acento aparecer
+  const capTop = base - dotG.measureText('H').actualBoundingBoxAscent, accent = m > 0;
+  ctx.save(); ctx.shadowColor = 'rgba(255,240,220,.55)'; ctx.shadowBlur = 14; ctx.fillStyle = o.color || C.white;
+  for (let j = 0; j < h; j++) for (let i = 0; i < w; i++) {
+    if (accent && j + .5 < capTop - .6) continue;
+    if (id[(j * w + i) * 4 + 3] > 110 && (k >= 1 || r() < k * 1.15)) { ctx.beginPath(); ctx.arc(ox + i * cell + cell / 2, oy + j * cell + cell / 2, cell * .38, 0, 7); ctx.fill(); }
+  }
+  if (accent) {
+    const w2 = Math.min(1200, w * 2), h2 = Math.ceil(capTop * 2);
+    dotG.setTransform(1, 0, 0, 1, 0, 0); dotG.clearRect(0, 0, 1200, 480); dotG.setTransform(2, 0, 0, 2, 0, 0);
+    dotG.fillText(s, 1, base); dotG.setTransform(1, 0, 0, 1, 0, 0);
+    const id2 = dotG.getImageData(0, 0, w2, Math.min(480, h2)).data, ww = w2, c2 = cell / 2;
+    for (let j = 0; j < Math.min(480, h2) && j + .5 < (capTop - .6) * 2; j++) for (let i = 0; i < ww; i++) {
+      if (id2[(j * ww + i) * 4 + 3] > 110 && (k >= 1 || r() < k * 1.15)) { ctx.beginPath(); ctx.arc(ox + i * c2 + c2 / 2, oy + j * c2 + c2 / 2, c2 * .42, 0, 7); ctx.fill(); }
+    }
+  }
+  ctx.restore(); return w * cell;
+}
+function frameB(t = 0) {
+  if (OV) { ctx.fillStyle = 'rgba(10,9,8,.62)'; ctx.fillRect(70, 70, W - 140, H - 140); }
+  else {
+    ctx.fillStyle = C.black; ctx.fillRect(0, 0, W, H);
+    ctx.fillStyle = 'rgba(90,54,34,.28)';
+    for (let y = 95; y < H - 95; y += 14) for (let x = 95; x < W - 95; x += 14) ctx.fillRect(x, y, 3, 3);
+    // slow warm glow drifting across the board: continuous motion that never touches the text
+    const gx = W * (.2 + .6 * (.5 + .5 * Math.sin(t * .35))), gl = ctx.createRadialGradient(gx, H * .45, 40, gx, H * .45, 900);
+    gl.addColorStop(0, 'rgba(138,90,58,.16)'); gl.addColorStop(1, 'rgba(138,90,58,0)'); ctx.fillStyle = gl; ctx.fillRect(70, 70, W - 140, H - 140);
+    grain(t, .6);
+  }
+  const p = ctx.createPattern(woodB, 'repeat'); ctx.fillStyle = p;
+  ctx.fillRect(0, 0, W, 70); ctx.fillRect(0, H - 70, W, 70); ctx.fillRect(0, 0, 70, H); ctx.fillRect(W - 70, 0, 70, H);
+  ctx.strokeStyle = 'rgba(0,0,0,.7)'; ctx.lineWidth = 6; ctx.strokeRect(70, 70, W - 140, H - 140);
+  ctx.strokeStyle = 'rgba(246,242,234,.12)'; ctx.lineWidth = 2; ctx.strokeRect(78, 78, W - 156, H - 156);
+}
+function panel(x, y, w, h, k) {
+  ctx.save(); ctx.globalAlpha = E.out(k); ctx.fillStyle = 'rgba(36,20,11,.9)'; rrect(x, y, w, h * E.out5(k), 14); ctx.fill();
+  ctx.strokeStyle = C.brownLight; ctx.lineWidth = 3; ctx.stroke(); ctx.restore();
+}
+function odo(n, x, y, size, k, o = {}) {
+  const s = typeof n === 'string' ? n : fmt(n); const dw = measure('0', { size }) + 6;
+  let cx = x - (o.align === 'center' ? [...s].reduce((a, ch) => a + (/\d/.test(ch) ? dw : dw * .45), 0) / 2 : 0);
+  [...s].forEach((ch, i) => {
+    if (!/\d/.test(ch)) { txt(ch, cx, y, { size }); cx += dw * .45; return; }
+    const kk = E.out5(clamp(k * 1.4 - i * .06)), roll = Number(ch) + (1 - kk) * (10 + i * 3);
+    ctx.save(); ctx.beginPath(); ctx.rect(cx - 4, y - size * 1.02, dw, size * 1.2); ctx.clip();
+    ctx.fillStyle = 'rgba(0,0,0,.6)'; ctx.fillRect(cx - 4, y - size * 1.02, dw - 4, size * 1.2);
+    for (let q = Math.floor(roll) - 1; q <= Math.floor(roll) + 1; q++) txt(String(((q % 10) + 10) % 10), cx + dw / 2 - 5, y + (q - roll) * size * 1.15, { size, align: 'center' });
+    ctx.fillStyle = 'rgba(0,0,0,.45)'; ctx.fillRect(cx - 4, y - size * .42, dw - 4, 3); ctx.restore(); cx += dw;
+  });
+}
+function flashOut(t, dur) { if (OV) return; const k = prog(t, dur - .3, dur); if (k > 0) { ctx.fillStyle = `rgba(0,0,0,${k})`; ctx.fillRect(0, 0, W, H); } }
+function ticker(msg, t, t0, y = 905, bg = C.white, fg = C.black) {
+  const tk = prog(t, t0, t0 + .3); if (tk <= 0) return;
+  ctx.save(); ctx.globalAlpha = tk; ctx.fillStyle = bg; ctx.fillRect(70, y, W - 140, 74);
+  ctx.beginPath(); ctx.rect(70, y, W - 140, 74); ctx.clip();
+  const mw = measure(msg, { size: 58, font: 'Bebas Neue', ls: 6 }); const off = -((t - t0) * 260) % mw;
+  for (let i = 0; i < 4; i++) txt(msg, 70 + off + i * mw, y + 57, { size: 58, font: 'Bebas Neue', ls: 6, color: fg });
+  ctx.restore();
+}
+function bannerB(s, t, t0, y = 790, blinkUntil = .8) {
+  if (t < t0) return; const blink = t < t0 + blinkUntil ? Math.floor(t * 8) % 2 : 1;
+  const o = fit(s, W - 360, { size: 100 }); const w = measure(s, o) + 120;
+  ctx.fillStyle = blink ? C.white : C.black; ctx.fillRect(W / 2 - w / 2, y, w, 150);
+  txtMid(s, W / 2, y + 75, { ...o, color: blink ? C.black : C.white });
+}
+// ª e º menores e no alto, como ordinal ("PELA 2ª VEZ", "38ª RODADA"); fora isso igual ao txt centralizado
+function txtOrd(s, cx, y, o = {}) {
+  if (!/[ªº]/.test(s)) return txt(s, cx, y, o);
+  const parts = s.split(/([ªº])/).filter(p => p), sz = o.size || 80, ks = .6, isO = p => /[ªº]/.test(p);
+  const oo = p => isO(p) ? { ...o, size: sz * ks, align: 'left' } : { ...o, align: 'left' };
+  const tot = parts.reduce((a, p) => a + measure(p, oo(p)), 0), ch = asc('H', o); let x = cx - tot / 2;
+  for (const p of parts) { txt(p, Math.round(x), Math.round(y + (isO(p) ? -ch * (1 - ks) : 0)), oo(p)); x += measure(p, oo(p)); }
+}
+function headerB(s, y, t, t0 = 0) {
+  const fo = fit(s, W - 420, { size: 62, font: 'Bebas Neue', ls: 12 }); const w = measure(s, fo) + 140;
+  panel(W / 2 - w / 2, y, w, 100, prog(t, t0, t0 + .3));
+  if (t > t0 + .2) txtMid(s, W / 2 + 0, y + 50, { size: fo.size, font: 'Bebas Neue', ls: 12, alpha: E.out(prog(t, t0 + .2, t0 + .5)), shadow: 'rgba(255,240,220,.5)', blur: 14, sy: 0 });
+}
+const B = {
+  title(t, dur) {
+    frameB(t);
+    const oL = fit(P.num, W - 520, { size: 74, font: 'Bebas Neue', ls: 14 }), pw = Math.round(measure(P.num, oL) + 140), ph = 116;
+    const nS = Math.min(P.nameSize || 300, fit(P.name, W - 300, { size: P.nameSize || 300 }).size), hN = asc('H', { size: nS }) * 1.04;  // cap height: accents may use the gap above
+    const oS = P.sub ? fit(P.sub, W - 300, { size: 70, font: 'Bebas Neue', ls: 14 }) : null, hS = P.sub ? asc(P.sub, oS) : 0;
+    const g1 = 84, g2 = 56, blk = ph + g1 + hN + (P.sub ? g2 + hS : 0), y0 = Math.round(H / 2 - blk / 2 - (P.ticker ? 50 : 0));
+    panel(W / 2 - pw / 2, y0, pw, ph, prog(t, .1, .5));
+    if (t > .3) txtMid(P.num, W / 2, y0 + ph / 2, { ...oL, alpha: E.out(prog(t, .3, .6)), shadow: 'rgba(255,240,220,.55)', blur: 16, sy: 0 });
+    const yN = Math.round(y0 + ph + g1 + hN);
+    led(P.name, W / 2, yN, { size: nS, cell: P.cell || 12, align: 'center', k: prog(t, .5, 1.1) });
+    if (P.sub) txt(P.sub, W / 2 + 7, Math.round(yN + g2 + hS), { ...oS, align: 'center', color: C.offwhite, alpha: E.out(prog(t, 1.1, 1.5)) });
+    if (P.ticker) ticker(P.ticker, t, 1.4);
+    flashOut(t, dur);
+  },
+  alert(t, dur) {
+    frameB(t);
+    headerB(P.head, 150, t, .1);
+    led(P.big, W / 2, 560, { size: Math.min(260, Math.floor(260 * 7 / Math.max(7, P.big.length))), cell: 11, align: 'center', k: prog(t, .5, 1.1) });
+    if (P.sub) txt(P.sub, W / 2, 680, { ...fit(P.sub, W - 300, { size: 80 }), align: 'center', alpha: E.out(prog(t, P.tSub ?? 1, (P.tSub ?? 1) + .4)) });
+    if (P.banner) bannerB(P.banner, t, P.tBanner || 2);
+    if (P.ticker) ticker(P.ticker, t, 1.2, 905 + 0, C.black, C.white);
+    flashOut(t, dur);
+  },
+  counter(t, dur) {
+    frameB(t);
+    if (P.head) headerB(P.head, 150, t, .1);
+    panel(360, 340, 1200, 300, prog(t, .3, .7));
+    const tn = P.tNum ?? .4;
+    if (t > tn) odo(P.n, W / 2, 570, 210, prog(t, tn, tn + 1.4), { align: 'center' });
+    led(P.label, W / 2, 800, { size: 140, cell: 7, align: 'center', k: prog(t, tn + .6, tn + 1.1) });
+    if (P.sub && !(P.banner && t > (P.tBanner || 3))) txt(P.sub, W / 2, 880, { ...fit(P.sub, W - 300, { size: 60, font: 'Bebas Neue', ls: 12 }), font: 'Bebas Neue', ls: 12, align: 'center', color: C.offwhite, alpha: E.out(prog(t, (P.tSub ?? 1.7), (P.tSub ?? 1.7) + .4)) });
+    if (P.banner) bannerB(P.banner, t, P.tBanner || 3, 838);
+    flashOut(t, dur);
+  },
+  vs(t, dur) {
+    frameB(t);
+    headerB(P.title, 130, t);
+    txt(P.l || 'PROMESSA', 480, 370, { size: 70, font: 'Bebas Neue', ls: 10, align: 'center', color: C.offwhite, alpha: E.out(prog(t, .4, .7)) });
+    txt(P.r || 'REALIDADE', 1440, 370, { size: 70, font: 'Bebas Neue', ls: 10, align: 'center', color: C.offwhite, alpha: E.out(prog(t, .6, .9)) });
+    panel(200, 400, 560, 230, prog(t, .5, .9)); panel(1160, 400, 560, 230, prog(t, .7, 1.1));
+    if (t > .7) odo(P.ln, 480, 580, 150, prog(t, .7, 1.8), { align: 'center' });
+    if (t > 1.2) odo(P.rn, 1440, 580, 150, prog(t, 1.2, 2.6), { align: 'center' });
+    led('X', W / 2, 590, { size: 150, cell: 10, align: 'center', k: prog(t, 1, 1.3) });
+    txt(P.ls, 480, 690, { ...fit(P.ls, 540, { size: 46, font: 'Bebas Neue', ls: 6 }), align: 'center', alpha: E.out(prog(t, 1.4, 1.8)) });
+    txt(P.rs, 1440, 690, { ...fit(P.rs, 540, { size: 46, font: 'Bebas Neue', ls: 6 }), align: 'center', alpha: E.out(prog(t, 2.4, 2.8)) });
+    if (P.banner) bannerB(P.banner, t, P.tBanner || 3.2);
+    flashOut(t, dur);
+  },
+  scores(t, dur) {
+    if (OV) {  // título colado em cima de um placar compacto, canto inferior esquerdo; tudo simétrico (pela tinta das letras)
+      const [h, hs, as, a] = P.rows[0], ph = 150, x = 90, y = H - 90 - ph;
+      const t0 = P.rowT ? P.rowT[0] : .1, k = prog(t, t0, t0 + .4);
+      const on = Math.min(fit(h, 285, { size: 62 }).size, fit(a, 285, { size: 62 }).size), oN = { size: on }, ds = 96;  // mesmo tamanho de letra de antes
+      const ink = (s, o) => { ctx.save(); ctx.font = `${o.size}px ${o.font || 'Anton'}`; ctx.letterSpacing = (o.ls || 0) + 'px';
+        const m = ctx.measureText(s); ctx.restore(); return { W: m.width, l: -m.actualBoundingBoxLeft, r: m.actualBoundingBoxRight }; };
+      const dw = measure('0', { size: ds }) + 6;
+      const dig = v => { const s = String(v); if (s.length === 1) return ink(s, { size: ds }); const W = s.length * dw - 6; return { W, l: 0, r: W }; };
+      const nh = ink(h, oN), na = ink(a, oN), dh = dig(hs), da = dig(as);
+      const PAD = P.pad || 44, G = P.gap || 56, D = 95;
+      // posições relativas ao começo do nome da casa (x = 0)
+      const cH = nh.r + G + dh.W / 2 - dh.l, cX = cH + D, cA = cX + D;   // centro de desenho de cada número e do X
+      const xA = cA - da.W / 2 + da.r + G - na.l, inner0 = nh.l, inner1 = xA + na.r;
+      const oT0 = { size: 46, font: 'Bebas Neue', ls: 8 }, twNat = measure(P.title, oT0) + 60;
+      const w = Math.round(Math.max(inner1 - inner0 + 2 * PAD, Math.min(twNat, P.w || 1000))), pad = (w - (inner1 - inner0)) / 2;
+      const ox = x + pad - inner0;  // desloca tudo para a margem ficar igual nas duas pontas
+      const oT = fit(P.title, w - 60, oT0), th = 70, tw = Math.round(Math.min(w, measure(P.title, oT) + 60));
+      ctx.save(); ctx.globalAlpha = E.out(k);
+      ctx.fillStyle = ctx.createPattern(woodB, 'repeat'); ctx.fillRect(x - 14, y - th - 14, tw + 28, th + 14); ctx.fillRect(x - 14, y - 14, w + 28, ph + 28);
+      ctx.fillStyle = C.white; ctx.fillRect(x, y - th - 4, tw, th);
+      txtMid(P.title, x + tw / 2, y - th - 4 + th / 2, { ...oT, color: C.black });
+      ctx.fillStyle = C.black; ctx.fillRect(x, y, w, ph);
+      ctx.fillStyle = 'rgba(90,54,34,.3)'; for (let yy = y + 10; yy < y + ph - 6; yy += 14) for (let xx = x + 10; xx < x + w - 6; xx += 14) ctx.fillRect(xx, yy, 3, 3);
+      const cy = y + ph / 2;
+      txtMid(h, Math.round(ox), cy, { ...oN, align: 'left' }); txtMid(a, Math.round(ox + xA), cy, { ...oN, align: 'left' });
+      const base = Math.round(cy + asc('0', { size: ds }) / 2);
+      if (t > t0 + .1) { odo(hs, Math.round(ox + cH) + 5, base, ds, prog(t, t0 + .1, t0 + .9), { align: 'center' }); odo(as, Math.round(ox + cA) + 5, base, ds, prog(t, t0 + .1, t0 + .9), { align: 'center' }); }
+      txtMid('X', Math.round(ox + cX), cy, { size: 54, font: 'Bebas Neue', color: C.offwhite });
+      ctx.restore(); return;
+    }
+    frameB(t);
+    headerB(P.title, 110, t);
+    P.rows.forEach(([h, hs, as, a, note], i) => {
+      const t0 = P.rowT ? P.rowT[i] : .5 + i * (P.step || .9), y = 280 + i * 210, k = prog(t, t0, t0 + .4);
+      panel(180, y, W - 360, 170, k); if (k <= 0) return;
+      txt(h, 640, y + 115, { size: 84, align: 'right', alpha: E.out(k) });
+      txt(a, 1280, y + 115, { size: 84, alpha: E.out(k) });
+      odo(hs, 790, y + 125, 110, prog(t, t0 + .2, t0 + 1), { align: 'center' });
+      odo(as, 1130, y + 125, 110, prog(t, t0 + .2, t0 + 1), { align: 'center' });
+      led('X', 960, y + 120, { size: 80, cell: 7, align: 'center', k: 1 });
+      if (note) txt(note, 960, y + 158, { size: fit(note, W - 460, { size: 34, font: 'Bebas Neue', ls: 8 }).size, font: 'Bebas Neue', ls: 8, align: 'center', color: C.offwhite, alpha: E.out(prog(t, t0 + .6, t0 + 1)) });
+    });
+    flashOut(t, dur);
+  },
+  // seats grid: n of cap filled
+  fill(t, dur) {
+    frameB(t);
+    headerB(P.title, 120, t);
+    const cols = 20, rows = 8, cw = 52, ch = 46, x0 = 170, y0 = 300, tot = cols * rows, lit = Math.round(tot * P.n / P.cap);
+    for (let j = 0; j < rows; j++) for (let i = 0; i < cols; i++) {
+      const idx = j * cols + i, on = idx < lit * E.out(prog(t, .8, 2)), seen = prog(t, .3 + idx * .004, .5 + idx * .004);
+      if (seen <= 0) continue; ctx.globalAlpha = seen;
+      ctx.fillStyle = on ? C.white : 'rgba(90,54,34,.6)';
+      if (on) { ctx.shadowColor = 'rgba(255,240,220,.6)'; ctx.shadowBlur = 12; }
+      rrect(x0 + i * cw, y0 + j * ch, cw - 10, ch - 12, 6); ctx.fill(); ctx.shadowBlur = 0; ctx.globalAlpha = 1;
+    }
+    const rx = 1270; panel(rx, 300, 500, 360, prog(t, .6, 1));
+    if (t > .8) { txt(P.nLabel, rx + 250, 370, { size: 46, font: 'Bebas Neue', ls: 8, align: 'center', color: C.offwhite });
+      odo(P.n, rx + 250, 480, 100, prog(t, .9, 2), { align: 'center' });
+      txt(P.capLabel, rx + 250, 560, { size: 46, font: 'Bebas Neue', ls: 8, align: 'center', color: C.offwhite });
+      odo(P.cap, rx + 250, 640, 70, prog(t, 1.2, 2.2), { align: 'center' }); }
+    if (P.banner) bannerB(P.banner, t, P.tBanner || 3, 720);
+    flashOut(t, dur);
+  },
+  // linha do tempo sobre o vídeo, na parte de baixo: pontos que acendem com a fala (ptT), nome em cima,
+  // detalhe embaixo e o intervalo entre dois pontos numa etiqueta branca em cima da linha.
+  // points: [[nome, detalhe], ...]; gaps: ["8 DIAS", ...] (um a menos que os pontos); pos: posições de 0 a 1 (opcional,
+  // ex.: proporcionais aos dias); sem pos, pontos espaçados igualmente.
+  timeline(t, dur) {
+    const n = P.points.length, w = W - 180, h = 250, x = 90, y = H - 60 - h, pad = 190;
+    const pos = P.pos || P.points.map((_, i) => i / (n - 1)), px = i => Math.round(x + pad + pos[i] * (w - 2 * pad));
+    const T = i => (P.ptT || [])[i] ?? .4 + i * 1.2, k = E.out5(prog(t, 0, .45)), ly = y + 140;
+    ctx.save(); ctx.beginPath(); ctx.rect(x - 14, y - 14, (w + 28) * k, h + 28); ctx.clip();
+    ctx.fillStyle = ctx.createPattern(woodB, 'repeat'); ctx.fillRect(x - 14, y - 14, w + 28, h + 28);
+    ctx.fillStyle = 'rgba(10,9,8,.93)'; ctx.fillRect(x, y, w, h);
+    ctx.fillStyle = 'rgba(90,54,34,.3)'; for (let yy = y + 10; yy < y + h - 6; yy += 14) for (let xx = x + 10; xx < x + w - 6; xx += 14) ctx.fillRect(xx, yy, 3, 3);
+    ctx.restore();
+    if (P.title) {  // etiqueta branca colada em cima do painel, à esquerda (como no placar)
+      const oT = { size: 46, font: 'Bebas Neue', ls: 8 }, tw = Math.round(measure(P.title, oT) + 60), th = 70;
+      ctx.save(); ctx.beginPath(); ctx.rect(x - 14, y - th - 18, (tw + 28) * k, th + 18); ctx.clip();
+      ctx.fillStyle = ctx.createPattern(woodB, 'repeat'); ctx.fillRect(x - 14, y - th - 18, tw + 28, th + 18);
+      ctx.fillStyle = C.white; ctx.fillRect(x, y - th - 4, tw, th); txtMid(P.title, x + tw / 2, y - th - 4 + th / 2, { ...oT, color: C.black }); ctx.restore();
+    }
+    ctx.save(); ctx.beginPath(); ctx.rect(x - 14, y - 14, (w + 28) * k, h + 28); ctx.clip();
+    // trilho apagado de ponta a ponta e o trecho aceso crescendo até cada ponto
+    ctx.fillStyle = 'rgba(246,242,234,.18)'; ctx.fillRect(px(0), ly - 3, px(n - 1) - px(0), 6);
+    for (let i = 1; i < n; i++) {
+      const kl = E.inOut(prog(t, T(i) - .7, T(i)));
+      if (kl > 0) { ctx.fillStyle = C.white; ctx.fillRect(px(i - 1), ly - 4, (px(i) - px(i - 1)) * kl, 8); }
+    }
+    const oN = { size: Math.min(...P.points.map(([a]) => fit(a, 420, { size: 58 }).size)) };
+    const oD = { size: 40, font: 'Bebas Neue', ls: 6 };
+    P.points.forEach(([name, det], i) => {
+      const t0 = T(i), kp = E.back(prog(t, t0, t0 + .35)), ka = E.out(prog(t, t0 + .1, t0 + .5)); if (kp <= 0) return;
+      ctx.save(); ctx.translate(px(i), ly); ctx.scale(kp, kp);
+      ctx.fillStyle = C.white; ctx.shadowColor = 'rgba(255,240,220,.7)'; ctx.shadowBlur = 18;
+      ctx.beginPath(); ctx.arc(0, 0, 17, 0, Math.PI * 2); ctx.fill(); ctx.shadowBlur = 0;
+      ctx.fillStyle = C.black; ctx.beginPath(); ctx.arc(0, 0, 7, 0, Math.PI * 2); ctx.fill(); ctx.restore();
+      txtMid(name, px(i), y + 62, { ...oN, alpha: ka, shadow: 'rgba(255,240,220,.4)', blur: 12, sy: 0 });
+      if (det) txtMid(det, px(i), y + 206, { ...fit(det, 2 * pad - 40, oD), color: C.offwhite, alpha: ka });
+    });
+    (P.gaps || []).forEach((g, i) => {
+      const kg = E.out(prog(t, T(i + 1) - .45, T(i + 1) - .1)); if (kg <= 0 || !g) return;
+      const og = { size: 40, font: 'Bebas Neue', ls: 5 }, gw = Math.round(measure(g, og) + 36), cx = (px(i) + px(i + 1)) / 2;
+      ctx.globalAlpha = kg; ctx.fillStyle = C.white; ctx.fillRect(cx - gw / 2, ly - 25, gw, 50); ctx.globalAlpha = 1;
+      txtMid(g, cx, ly, { ...og, color: C.black, alpha: kg });
+    });
+    ctx.restore();
+  },
+  checklist(t, dur) {
+    if (OV) {  // one panel per item across the bottom of the frame, over footage
+      const n = P.rows.length, gap = 18, x0 = 90, ph = 170, fill = !!P.fill;
+      // fill: um quadro por painel do split (largura W/n, divisória branca de 6 px), os das pontas encostados nos cantos do vídeo
+      const sw = W / n, ins = 3 + 10, y = fill ? H - ph - 8 : H - 70 - ph;
+      P.rows.forEach(([name, st, ok], i) => {
+        const x = fill ? Math.round(i * sw + (i > 0 ? ins : 8)) : x0 + i * (Math.floor((W - 180 - gap * (n - 1)) / n) + gap);
+        const pw = fill ? Math.round((i + 1) * sw - (i < n - 1 ? ins : 8)) - x : Math.floor((W - 180 - gap * (n - 1)) / n);
+        const t0 = P.rowT ? P.rowT[i] : .3 + i * .5, k = prog(t, t0, t0 + .35); if (k <= 0) return;
+        ctx.save(); ctx.globalAlpha = E.out(k);
+        ctx.fillStyle = ctx.createPattern(woodB, 'repeat'); ctx.fillRect(x - 8, y - 8, pw + 16, ph + 16);
+        ctx.fillStyle = 'rgba(10,9,8,.92)'; ctx.fillRect(x, y, pw, ph);
+        txtMid(name, x + pw / 2, y + 50, fit(name, pw - 40, { size: 54 }));
+        const ks = prog(t, t0 + .3, t0 + .6);
+        if (ks > 0) { ctx.globalAlpha = clamp(ks * 2);
+          const bw = pw - 50, bx = x + 25, by = y + 92, bh = 58;
+          const okf = ok === true;   // ok: true = ✓ em faixa branca; false = ✗; null = "?"; 'none' = só o texto centralizado, sem ícone
+          ctx.fillStyle = okf ? C.white : 'transparent'; ctx.strokeStyle = C.white; ctx.lineWidth = 4; rrect(bx, by, bw, bh, 8); okf ? ctx.fill() : ctx.stroke();
+          const os = fit(st, bw - 100, { size: 40, font: 'Bebas Neue', ls: 3 }), tw = measure(st, os); let cx = bx + bw / 2 + 22;
+          if (ok === 'none') cx = bx + bw / 2;
+          else if (ok === null) txtMid('?', cx - tw / 2 - 34, by + bh / 2, { size: 46, color: C.white, alpha: E.out(ks) });   // dúvida: ponto de interrogação
+          else mark(okf ? 'ok' : 'x', cx - tw / 2 - 34, by + bh / 2, 30, E.out(ks), okf ? C.black : C.white, 7);
+          txtMid(st, cx, by + bh / 2, { ...os, color: okf ? C.black : C.white }); }
+        ctx.restore();
+      });
+      return;
+    }
+    frameB(t);
+    headerB(P.title, 110, t);
+    P.rows.forEach(([name, st, ok], i) => {
+      const nr = Math.ceil(P.rows.length / 2), col = i % 2, row = Math.floor(i / 2), lone = P.rows.length % 2 && i === P.rows.length - 1, x = lone ? (W - 780) / 2 : 160 + col * 820, y = 270 + Math.max(0, 4 - nr) * 85 + row * 170, t0 = P.rowT ? P.rowT[i] : .4 + i * (P.step || .35);
+      const k = prog(t, t0, t0 + .35); panel(x, y, 780, 140, k); if (k <= 0) return;
+      txt(name, x + 36, y + 90, { ...fit(name, 390, { size: 54 }), alpha: E.out(k) });
+      const ks = prog(t, t0 + .3, t0 + .6);
+      if (ks > 0) { ctx.save(); ctx.globalAlpha = clamp(ks * 2);
+        ctx.fillStyle = ok ? C.white : 'transparent'; ctx.strokeStyle = C.white; ctx.lineWidth = 4;
+        rrect(x + 440, y + 30, 310, 80, 8); ok ? ctx.fill() : ctx.stroke();
+        mark(ok ? 'ok' : 'x', x + 478, y + 70, 40, E.out(ks), ok ? C.black : C.white, 8);
+        txtMid(st, x + 628, y + 70, { ...fit(st, 230, { size: 46, font: 'Bebas Neue', ls: 3 }), color: ok ? C.black : C.white }); ctx.restore(); }
+    });
+    flashOut(t, dur);
+  },
+  // compact LED scoreboard in a corner, over footage (use with overlay:true): number (odometer) or big word, label, sub
+  mini(t, dur) {
+    // o painel retangular fica sempre na mesma altura, com ou sem a faixa branca embaixo
+    // (antes subia quando tinha faixa e os quadros seguidos ficavam desalinhados); desde o vídeo do Caça-Rato fica 40 px mais baixo
+    // e a faixa (18 px abaixo do quadro, 62 px de altura) termina a 34 px da borda
+    const sq = !!P.square, w = sq ? 440 : (P.w || 820), h = sq ? 440 : (P.h || 330), x = P.side === "l" ? 90 : W - 90 - w, y = P.y ?? (sq ? (P.sub ? H - 90 - 440 : H - 50 - h) : H - 50 - 104 - h + 40);
+    const sc = P.scale || 1;  // escala das letras, para um card com muito texto (só quando pedido)
+    const k = E.out5(prog(t, 0, .45));
+    ctx.save(); ctx.beginPath(); ctx.rect(x - 22, y - 22, (w + 44) * k, h + 44); ctx.clip();
+    ctx.fillStyle = ctx.createPattern(woodB, 'repeat'); ctx.fillRect(x - 22, y - 22, w + 44, h + 44);
+    ctx.fillStyle = C.black; ctx.fillRect(x, y, w, h);
+    ctx.fillStyle = 'rgba(90,54,34,.3)'; for (let yy = y + 12; yy < y + h - 6; yy += 14) for (let xx = x + 12; xx < x + w - 6; xx += 14) ctx.fillRect(xx, yy, 3, 3);
+    // stack head / number (or big word) / label with fixed gaps and centre the stack in the board
+    const oH = P.head ? fit(P.head, w - 60, { size: 50 * sc, font: 'Bebas Neue', ls: 8 }) : null;
+    // palavra grande em fonte sólida com brilho: no painel pequeno o LED pontilhado fica ilegível (ARTILHEIRO, CONTRATO...)
+    const ns = (sq ? 190 : 130) * sc, bigS = P.n !== undefined ? 0 : fit(P.big, w - 90, { size: (sq ? 170 : 124) * sc }).size;
+    const oL = P.label ? fit(P.label, w - 60, { size: (sq ? 96 : 62) * sc }) : null;
+    const hH = oH ? asc('A', oH) : 0, hN = P.n !== undefined ? asc('0', { size: ns }) : asc('H', { size: bigS }), hL = oL ? asc('A', oL) : 0, g = Math.round((sq ? 34 : 30) * sc);
+    const blk = (oH ? hH + g : 0) + hN + (oL ? g + hL : 0); let cy = Math.round(y + h / 2 - blk / 2);
+    if (oH) { cy += hH; txtArrow(P.head, x + w / 2, cy, { ...oH, color: C.offwhite, alpha: E.out(prog(t, .2, .5)), shadow: 'rgba(255,240,220,.4)', blur: 12, sy: 0 }); cy += g; }
+    cy += hN;
+    // tNum: quando o odômetro começa a girar; numDur: quanto tempo ele leva para chegar ao número (subir junto com a fala)
+    if (P.n !== undefined) { const tN = P.tNum ?? .3; if (t > tN) odo(P.n, x + w / 2, cy, ns, prog(t, tN, tN + (P.numDur ?? 1.3)), { align: 'center' }); }
+    else if (P.big.includes(' + ')) {
+      // "160 + GOLS": o + vai à parte, centrado na altura das letras (no Anton ele fica baixo)
+      const ob = { size: bigS, alpha: E.out(prog(t, .3, .7)), shadow: 'rgba(255,240,220,.55)', blur: 18, sy: 0 };
+      const [a, b] = P.big.split(' + '), x0 = x + w / 2 - measure(P.big, ob) / 2;
+      txt(a, x0, cy, ob); txt(b, x0 + measure(a + ' + ', ob), cy, ob);
+      txt('+', x0 + measure(a + ' ', ob), cy - Math.round(bigS * .12), ob);  // medido: no Anton o + fica 12% do tamanho abaixo do meio das maiúsculas
+    }
+    else txtOrd(P.big, x + w / 2, cy, { size: bigS, align: 'center', alpha: E.out(prog(t, .3, .7)), shadow: 'rgba(255,240,220,.55)', blur: 18, sy: 0 });
+    if (oL) { cy += g + hL; txtOrd(P.label, x + w / 2, cy, { ...oL, align: 'center', alpha: E.out(prog(t, .9, 1.3)), shadow: 'rgba(255,240,220,.45)', blur: 14, sy: 0 }); }
+    ctx.restore();
+    if (P.sub) { const o = fit(P.sub, w, { size: 46, font: 'Bebas Neue', ls: 6 }), sw = measure(P.sub, o) + 50, tS = P.tSub ?? 1.3, ks = E.out5(prog(t, tS, tS + .5));
+      const gy = sq ? 34 : 18, bh = sq ? 70 : 62;  // faixa: 18 px abaixo do quadro, 62 px de altura
+      const sx = x + w / 2 - sw * ks / 2;  // faixa branca centralizada embaixo do painel, abrindo do meio
+      ctx.fillStyle = C.white; ctx.fillRect(sx, y + h + gy, sw * ks, bh);
+      ctx.save(); ctx.beginPath(); ctx.rect(sx, y + h + gy, sw * ks, bh); ctx.clip(); txtMid(P.sub, sx + sw / 2, y + h + gy + bh / 2, { ...o, color: C.black }); ctx.restore(); }
+  },
+  // tabela comparando dois times no modelo Placar (feita no vídeo Grêmio x Mirassol): título centralizado no alto,
+  // nomes dos times nas colunas e uma linha por critério entrando com a fala (rowT).
+  // cada linha: [rótulo, valor esquerda, valor direita, destaque, tamanho do valor]; destaque 'win' = linha branca com ✓;
+  // a linha anterior escurece quando a próxima entra (dim: false desliga); tamanho do valor opcional (padrão 70)
+  // params: title, l, r, rows, rowT, w (padrão 920), titleCenter (padrão true); usar com overlay: true
+  tabela(t, dur) {
+    const rows = P.rows, rT = P.rowT, w = P.w || 920, rh = 84, hh = 70, ch = 64;
+    const hgt = ch + rows.length * rh + 20, x = 90, y = H - 90 - hgt;
+    const k = E.out5(prog(t, 0, .45));
+    ctx.save(); ctx.beginPath(); ctx.rect(x - 14, y - hh - 18, (w + 28) * k, hgt + hh + 32); ctx.clip();
+    ctx.fillStyle = ctx.createPattern(woodB, 'repeat'); ctx.fillRect(x - 14, y - hh - 18, w + 28, hh + 14); ctx.fillRect(x - 14, y - 14, w + 28, hgt + 28);
+    const oT = fit(P.title, w - 60, { size: 46, font: 'Bebas Neue', ls: 8 }), tw = Math.round(Math.min(w, measure(P.title, oT) + 60));
+    const tx = P.titleCenter === false ? x : Math.round(x + (w - tw) / 2);
+    ctx.fillStyle = C.white; ctx.fillRect(tx, y - hh - 4, tw, hh); txtMid(P.title, tx + tw / 2, y - hh - 4 + hh / 2, { ...oT, color: C.black });
+    ctx.fillStyle = C.black; ctx.fillRect(x, y, w, hgt);
+    ctx.fillStyle = 'rgba(90,54,34,.3)'; for (let yy = y + 10; yy < y + hgt - 6; yy += 14) for (let xx = x + 10; xx < x + w - 6; xx += 14) ctx.fillRect(xx, yy, 3, 3);
+    const cL = x + 140, cR = x + w - 140, cM = x + w / 2;
+    const oc = { size: 44, font: 'Bebas Neue', ls: 6, color: C.offwhite };
+    txtMid(P.l || '', cL, y + ch / 2 + 6, { ...oc, align: 'center' }); txtMid(P.r || '', cR, y + ch / 2 + 6, { ...oc, align: 'center' });
+    ctx.fillStyle = 'rgba(246,242,234,.25)'; ctx.fillRect(x + 30, y + ch, w - 60, 2);
+    rows.forEach((r, i) => {
+      const [lab, a, b] = r, hl = r[3] || null, t0 = rT[i], kr = E.out5(prog(t, t0, t0 + .4)); if (kr <= 0) return;
+      const ry = y + ch + 10 + i * rh, cy = ry + rh / 2, nxt = i + 1 < rT.length ? rT[i + 1] : 1e9;
+      const dim = (!hl && t > nxt + .3 && P.dim !== false) ? .55 : 1;
+      ctx.save(); ctx.globalAlpha = kr * dim;
+      if (hl === 'win') { ctx.fillStyle = C.white; ctx.fillRect(x + 24, ry + 6, w - 48, rh - 12); }
+      const col = hl === 'win' ? C.black : C.white;
+      const oL = fit(lab, w - 540, { size: 50, font: 'Bebas Neue', ls: 5 });
+      txtMid(lab, cM, cy, { ...oL, align: 'center', color: hl === 'win' ? C.black : C.offwhite });
+      const ov = fit(String(a).length >= String(b).length ? String(a) : String(b), 230, { size: r[4] || 70 });
+      txtMid(String(a), cL, cy, { ...ov, align: 'center', color: col }); txtMid(String(b), cR, cy, { ...ov, align: 'center', color: col });
+      ctx.restore();
+      if (hl === 'win') mark('ok', x + 52, cy, 40, E.out(prog(t, t0 + .4, t0 + .8)), C.black, 8);
+    });
+    ctx.restore();
+  },
+  cta(t, dur) {
+    frameB(t);
+    txt(P.q1, W / 2, 230, { ...fit(P.q1, W - 300, { size: 70 }), align: 'center', alpha: E.out(prog(t, .2, .6)) });
+    txt(P.q2, W / 2, 320, { ...fit(P.q2, W - 300, { size: 70 }), align: 'center', alpha: E.out(prog(t, .5, .9)) });
+    const pick = P.tPulse || 2.6;
+    [[(P.opts||['QUEBROU','ESPERTO'])[0], 520], [(P.opts||['QUEBROU','ESPERTO'])[1], 1400]].forEach(([s, x], i) => {
+      const k = prog(t, .9 + i * .4, 1.3 + i * .4); panel(x - 380, 430, 760, 330, k);
+      const oo = fit(s, 620, { size: 190 }); if (k > 0) txt(s, x, Math.round(595 + asc('H', oo) / 2), { ...oo, align: 'center', alpha: E.out(prog(t, 1 + i * .4, 1.4 + i * .4)), shadow: 'rgba(255,240,220,.55)', blur: 20, sy: 0 });  // sólida: o til do NÃO em LED ficava estranho
+      const pulse = t > pick + i * .6 ? .5 + .5 * Math.sin((t - pick - i * .6) * 9) : 0;
+      if (pulse) { ctx.strokeStyle = `rgba(246,242,234,${pulse})`; ctx.lineWidth = 6; rrect(x - 395, 415, 790, 360, 20); ctx.stroke(); }
+    });
+    { const kx = E.out(prog(t, 1.6, 1.9));  // X sólido (em LED ficava estranho), com o centro na mesma altura do centro de SIM e NÃO
+      if (kx > 0) txtMid('X', W / 2, 595, { size: 150, alpha: kx, shadow: 'rgba(255,240,220,.55)', blur: 20, sy: 0 }); }
+    ticker(P.ticker || 'COMENTA AÍ: QUEBROU OU ESPERTO   •   ', t, P.tTicker || 1.8, 870);
+    flashOut(t, dur);
+  },
+};
+
+const [st, fn] = P.type.split('.');
+boot([{ dur: P.dur || 5, draw: (st === 'A' ? A : B)[fn] }]);
+</script></body></html>

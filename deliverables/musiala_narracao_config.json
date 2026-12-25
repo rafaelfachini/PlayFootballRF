@@ -1,0 +1,89 @@
+{
+ "nota": "Narração do Musiala (voz real do Rafa, não ElevenLabs). Pausas comuns de 0,3 s; 10 pausas longas e 1 média (0,9 s) (tensão/dúvida, intervalos de anúncio) pedidas pelo Rafa. Sem pausa longa depois de '…o que vai acontecer com ele' (o Rafa achou longa demais), depois de 'com um menino doente no meio', depois da pergunta do CTA e antes do 'Fui' (regra do vídeo do Garnacho: na dúvida, ritmo normal). pausa_depois = pausa desejada - 0,18 s (o montador deixa 0,12 s antes e 0,06 s depois de cada corte). O início pula um estalo antes de 2,72 s.",
+ "pausa": 0.3,
+ "final": 1.0,
+ "segmentos": [
+  {
+   "arquivo": "audio/musiala.mp3",
+   "de": 2.72,
+   "ate": 90.83,
+   "pausa_depois": 1.32,
+   "nota": "pausa longa 1.5 s: …voltar um ano e meio no tempo (tensão)"
+  },
+  {
+   "arquivo": "audio/musiala.mp3",
+   "de": 91.43,
+   "ate": 157.2,
+   "pausa_depois": 1.62,
+   "nota": "pausa longa 1.8 s: Seis meses fora (tensão, anúncio)"
+  },
+  {
+   "arquivo": "audio/musiala.mp3",
+   "de": 157.99,
+   "ate": 168.7,
+   "pausa_depois": 1.62,
+   "nota": "pausa longa 1.8 s: O lado dele nunca confirmou (dúvida)"
+  },
+  {
+   "arquivo": "audio/musiala.mp3",
+   "de": 169.33,
+   "ate": 196.19,
+   "pausa_depois": 1.82,
+   "nota": "pausa longa 2.0 s: Duas quedas em quatro dias… (tensão, anúncio)"
+  },
+  {
+   "arquivo": "audio/musiala.mp3",
+   "de": 196.59,
+   "ate": 239.9,
+   "pausa_depois": 1.32,
+   "nota": "pausa longa 1.5 s: Veio mais uma crise (tensão)"
+  },
+  {
+   "arquivo": "audio/musiala.mp3",
+   "de": 240.26,
+   "ate": 264.77,
+   "pausa_depois": 1.82,
+   "nota": "pausa longa 2.0 s: …só se controla com remédio (tensão, anúncio)"
+  },
+  {
+   "arquivo": "audio/musiala.mp3",
+   "de": 265.2,
+   "ate": 305.63,
+   "pausa_depois": 0.72,
+   "nota": "pausa 0,9 s (o Rafa pediu um pouco menor): …fora até 2027 (tensão)"
+  },
+  {
+   "arquivo": "audio/musiala.mp3",
+   "de": 306.31,
+   "ate": 310.62,
+   "pausa_depois": 2.32,
+   "nota": "pausa longa 2.5 s: …deixa de ser médico e fica sombrio (virada, anúncio)"
+  },
+  {
+   "arquivo": "audio/musiala.mp3",
+   "de": 311.79,
+   "ate": 377.22,
+   "pausa_depois": 1.82,
+   "nota": "pausa longa 2.0 s: Saiu de lá com outra lesão (tensão, anúncio)"
+  },
+  {
+   "arquivo": "audio/musiala.mp3",
+   "de": 378.03,
+   "ate": 427.39,
+   "pausa_depois": 1.32,
+   "nota": "pausa longa 1.5 s: …tratado a portas fechadas (tensão)"
+  },
+  {
+   "arquivo": "audio/musiala.mp3",
+   "de": 428.07,
+   "ate": 473.33,
+   "pausa_depois": 1.82,
+   "nota": "pausa longa 2.0 s: …mas o corpo deixa? (dúvida, anúncio)"
+  },
+  {
+   "arquivo": "audio/musiala.mp3",
+   "de": 473.94,
+   "ate": null
+  }
+ ]
+}

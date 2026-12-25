@@ -19,6 +19,7 @@ Regras para gerar a narração dos vídeos do canal no **ElevenLabs** com a voz 
 | Velocidade | 1,0 (só ajustar 5–10% se o vídeo passar de 11 min, ver `PADRAO_ROTEIRO.md`) |
 
 - Como gerar pelo conector do ElevenLabs (Claude): voz **Rafa** = `voice_id Fzjbv7nWQV8LEibmDIT8` (a voz profissional da conta, PT-BR; não confundir com as vozes "Rafa" da biblioteca, que são de outras pessoas). Criar um fluxo, um nó `tts` por trecho com `model_id eleven_v4`, `language_code pt` e `voice_settings {"stability": 0.5, "similarity": 1.0}`, e rodar **uma única vez**, sem passar `generations_count` (fica no padrão: o ElevenLabs já entrega 2 versões para escolher, sem custo extra; escolher a mais parecida com a voz real).
+- **Nunca gerar narração no ElevenLabs por conta própria.** A geração só acontece quando o Rafa pedir explicitamente; o normal é entregar o texto da voz (`deliverables/<video>_texto_voz.md`) para ele gerar.
 - **Nunca** gerar mais de uma versão por trecho (nada de `generations_count` 3 ou mais) e nunca rodar de novo um trecho já gerado sem o Rafa autorizar. No vídeo do Garnacho foram geradas 3 versões por trecho (~24 mil créditos), e isso não pode se repetir. A ferramenta rápida (`creative_generate_speech`) não aceita os ajustes de voz: usar os nós.
 - **Intensidade da clonagem:** o Eleven v4 pelo conector só expõe estabilidade e similaridade. Se for um ajuste do site, conferir no fluxo (no navegador) se ele está em 100%.
 - Se a ferramenta usar outro nome para algum desses ajustes, confirme qual é antes de gerar e anote aqui.
@@ -64,7 +65,10 @@ Só o verbo. Não mexer em estádio, estrela, Estados Unidos, estreia etc.
 - vamos → **vamo**, sempre.
 - nós (pronome) → **nóis**. O "nos" sem acento ("nos mostra") não muda.
 
-### 3.5. Nomes, siglas e números
+### 3.5. "Este" e "neste" viram "esse" e "nesse"
+O Rafa fala "esse", nunca "este": este → **esse**, esta → **essa**, estes → **esses**, estas → **essas**, neste → **nesse**, nesta → **nessa**, deste → **desse**, desta → **dessa** (e os plurais). Não confundir com o verbo **está** (com acento), que segue a regra 3.3.
+
+### 3.6. Nomes, siglas e números
 - Cada roteiro traz uma **tabela de pronúncia** dos nomes estrangeiros (ex.: Garnacho → Garnátcho). Aplicar no texto da voz e conferir na transcrição.
 - Siglas que a voz pode soletrar errado vão escritas como se falam: CR7 → **cê érre sete**, Vini Jr. → **Vini Júnior**.
 - Números e símbolos: seguir `PADRAO_ROTEIRO.md` (por extenso quando houver risco, nunca £, €, %, x ou 2-1).
@@ -72,7 +76,7 @@ Só o verbo. Não mexer em estádio, estrela, Estados Unidos, estreia etc.
 ## 4. Checklist antes de enviar a narração
 
 - [ ] Modelo, voz e ajustes da seção 1
-- [ ] Texto da voz com todas as regras da seção 3 (verbos, Z, estar, vamo, nóis, nomes)
+- [ ] Texto da voz com todas as regras da seção 3 (verbos, Z, estar, vamo, nóis, esse/nesse, nomes)
 - [ ] Uma geração (2 versões) por trecho, comparadas com a voz real; estimativa de créditos aprovada pelo Rafa
 - [ ] Transcrição conferida: nenhuma frase faltando ou trocada
 - [ ] Narração completa enviada ao Rafa **antes** de começar a edição

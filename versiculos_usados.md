@@ -1,0 +1,14 @@
+# Versículos já usados
+
+| Vídeo | Versículo | Texto (Almeida) |
+|---|---|---|
+| 01 Neymar × Caça-Rato | Romanos 11:36 | "Porque dele, e por ele, e para ele são todas as coisas." (não está na narração: entra como card de fundo do inscreva-se e do hype, feito fora do modelo, no Claude_Duet) |
+| 02 Pai do Neymar | Filipenses 4:13 | "Tudo posso naquele que me fortalece." (Almeida Revista e Atualizada, como está na narração) |
+| 03 Mundial injusto | Deuteronômio 32:4 | "Deus é a verdade, e não há nele injustiça; justo e reto é." |
+| 04 Pênaltis infinitos | Salmos 136:1 | "Louvai ao Senhor, porque ele é bom; porque a sua benignidade é para sempre." |
+| 05 Gol 1000 do CR7 | Salmos 147:5 | "Grande é o nosso Senhor e de grande poder; o seu entendimento é infinito." |
+| 06 Grêmio × Mirassol | Provérbios 16:9 | "O coração do homem considera o seu caminho, mas o Senhor lhe dirige os passos." |
+| 07 Barcelona grátis | Efésios 2:8 | "Porque pela graça sois salvos, por meio da fé; e isso não vem de vós; é dom de Deus." |
+| 08 Olise sem patrocínio | Hebreus 13:8 | "Jesus Cristo é o mesmo ontem, e hoje, e eternamente." |
+| 09 Speed × profissionais | Isaías 40:31 (trecho) | "Mas os que esperam no Senhor renovarão as suas forças e subirão com asas como águias; correrão e não se cansarão; caminharão e não se fatigarão." (na narração: "os que esperam no Senhor renovarão as suas forças… correrão e não se cansarão") |
+| 10 Adriano e a favela | João 14:27 | "Deixo-vos a paz, a minha paz vos dou; não vo-la dou como o mundo a dá." |

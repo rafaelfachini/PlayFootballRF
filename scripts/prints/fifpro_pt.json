@@ -1,0 +1,123 @@
+{
+ "img": "build/prints/fifpro_sem_titulo.png",
+ "size": [
+  1920,
+  1080
+ ],
+ "blocks": [
+  {
+   "clear": [],
+   "bg": "transparent",
+   "x": 233,
+   "y": 125,
+   "w": 1200,
+   "font": "Fira Sans",
+   "weight": 500,
+   "size": 41.5,
+   "lh": 57,
+   "color": "#fff",
+   "paras": [
+    "Comunicado da FIFPRO: os comentários públicos do Bayern de Munique sobre Jamal Musiala"
+   ]
+  },
+  {
+   "clear": [
+    [
+     350,
+     440,
+     1215,
+     440
+    ],
+    [
+     0,
+     918,
+     1905,
+     50
+    ]
+   ],
+   "bg": "#fffdf1",
+   "x": 355,
+   "y": 443,
+   "w": 1195,
+   "font": "Fira Sans",
+   "weight": 300,
+   "size": 18,
+   "lh": 27,
+   "pgap": 23,
+   "color": "rgb(12,7,43)",
+   "paras": [
+    "A FIFPRO está profundamente preocupada com as repetidas declarações públicas da direção do FC Bayern de Munique que colocam em dúvida o contrato de Jamal Musiala no momento em que ele volta de lesão.",
+    "O presidente de honra, o diretor-executivo e o ex-diretor-executivo do Bayern questionaram publicamente o contrato de Musiala, um logo depois do outro. Na visão da FIFPRO, trata-se de uma estratégia coordenada para pressionar Musiala e seus representantes antes de qualquer negociação. Um clube do tamanho do Bayern deveria saber agir melhor.",
+    "O Bayern tem o dever de cuidar de Musiala. Em todo o futebol profissional, a incerteza sobre o futuro de um jogador pode afetar a saúde mental dele, principalmente quando ele está se recuperando de uma lesão. Transformar a saúde e o futuro de Musiala em assunto de debate público aumenta essa pressão. Qualquer preocupação com o contrato deveria ser tratada em particular, com ele e com seus representantes.",
+    "Contratos existem para ser respeitados. Uma lesão ou uma queda de rendimento não dá a um clube motivo para reabrir condições com as quais concordou, assim como uma sequência de grandes atuações não dá a um jogador direito automático a um aumento. Clubes, ligas e sindicatos de jogadores concordaram, no âmbito da FIFA, que a estabilidade contratual é um princípio fundamental do jogo. Ela protege os clubes tanto quanto protege os jogadores.",
+    "A FIFPRO está ao lado de Jamal Musiala e de todos os jogadores que honram seus compromissos. Esperamos que os empregadores deles façam o mesmo."
+   ]
+  },
+  {
+   "clear": [
+    [
+     640,
+     47,
+     272,
+     28
+    ]
+   ],
+   "bg": "rgb(42,49,121)",
+   "x": 597,
+   "y": 49,
+   "w": 200,
+   "align": "center",
+   "font": "Fira Sans",
+   "weight": 600,
+   "size": 18,
+   "lh": 24,
+   "color": "#fff",
+   "paras": [
+    "Quem somos"
+   ]
+  },
+  {
+   "clear": [],
+   "bg": "rgb(42,49,121)",
+   "x": 749,
+   "y": 49,
+   "w": 200,
+   "align": "center",
+   "font": "Fira Sans",
+   "weight": 600,
+   "size": 18,
+   "lh": 24,
+   "color": "#fff",
+   "paras": [
+    "O que fazemos"
+   ]
+  },
+  {
+   "clear": [
+    [
+     1086,
+     48,
+     112,
+     24
+    ]
+   ],
+   "bg": "rgb(19,205,104)",
+   "x": 1042,
+   "y": 51,
+   "w": 200,
+   "align": "center",
+   "font": "Fira Sans",
+   "weight": 400,
+   "size": 15.5,
+   "lh": 20,
+   "color": "rgb(12,7,43)",
+   "paras": [
+    "Meu sindicato"
+   ]
+  }
+ ],
+ "hl": {
+  "block": 1,
+  "phrase": "uma estratégia coordenada para pressionar Musiala"
+ }
+}
