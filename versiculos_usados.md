@@ -21,3 +21,4 @@
 | (roteiro) O recorde do Pelé que ninguém vai bater | Lucas 1:37 | "Porque para Deus nada é impossível." |
 | (roteiro) Mbappé perto do recorde do Cristiano | Eclesiastes 7:8 (trecho) | "Melhor é o fim das coisas do que o princípio delas." |
 | (roteiro) Espanha depois da Copa | Provérbios 16:18 | "A soberba precede a ruína, e a altivez do espírito precede a queda." |
+| (roteiro) A queda do Luan | 2 Timóteo 4:7 | "Combati o bom combate, acabei a carreira, guardei a fé." |
