@@ -27,3 +27,4 @@
 | (roteiro) O que acontece com quem briga com o Messi | Romanos 12:18 | "Se for possível, quanto estiver em vós, tende paz com todos os homens." |
 | (roteiro) Os jogos mais violentos da história | Mateus 5:9 | "Bem-aventurados os pacificadores, porque eles serão chamados filhos de Deus." |
 | (roteiro) O que está acontecendo com o Lamine Yamal? | 2 Coríntios 12:9 (trecho) | "A minha graça te basta, porque o meu poder se aperfeiçoa na fraqueza." |
+| (roteiro) O melhor emprego do futebol: terceiro goleiro | Eclesiastes 4:6 | "Melhor é a mão cheia com descanso do que ambas as mãos cheias com trabalho e aflição de espírito." |
