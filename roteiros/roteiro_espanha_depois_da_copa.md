@@ -109,6 +109,8 @@ Tem gente que acha que é o começo de uma dinastia. Que essa geração vai faze
 
 E tem quem olhe pra derrota em Madri e veja o primeiro aviso. Porque, em dois mil e catorze, também ninguém acreditava que aquele time ia cair.
 
+E jogar a próxima Copa em casa não garante nada. Pergunta pro Brasil, que recebeu a Copa de dois mil e catorze com a melhor geração em anos e saiu dela com um sete a um.
+
 E pra você: a Espanha vai virar uma dinastia ou já está entrando na ressaca? Comenta aqui: DINASTIA ou RESSACA.
 
 Deixa seu like e seu hype. Se inscreve no canal e fica uma frase que levo comigo: a soberba precede a ruína, e a altivez do espírito precede a queda. Então é isso. Fui!
@@ -145,7 +147,7 @@ Deixa seu like e seu hype. Se inscreve no canal e fica uma frase que levo comigo
 
 **Re-ganchos:** ~3 min ("oito anos de caos") e ~6 min (a Bola de Ouro e o Kane).
 
-**Duração estimada:** 1.281 palavras narradas, cerca de 8:43 a ~147 palavras/min (antes de encurtar as pausas).
+**Duração estimada:** 1.317 palavras narradas, cerca de 8:58 a ~147 palavras/min (antes de encurtar as pausas).
 
 **Versículo:** Provérbios 16:18, Almeida Revista e Corrigida: "A soberba precede a ruína, e a altivez do espírito precede a queda." Registrado em `versiculos_usados.md`.
 
