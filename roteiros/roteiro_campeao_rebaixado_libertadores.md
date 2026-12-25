@@ -89,7 +89,7 @@ No Paraguai, o General Caballero chega à final da Copa do Paraguai já rebaixad
 
 Campeão. E sem Libertadores.
 
-A vaga, que era o prêmio do campeão… foi pro 2 de Mayo. O time que tinha acabado de perder a final. Que entrou na fase preliminar e caiu no primeiro jogo, dois a zero pro Guaraní.
+A vaga, que era o prêmio do campeão… foi pro 2 de Mayo. O time que tinha acabado de perder a final. Que ainda eliminou o Alianza Lima, do Peru, e só caiu nos pênaltis pro Sporting Cristal.
 
 E o Brasil quase viu isso acontecer neste ano.
 
@@ -139,7 +139,8 @@ Deixa seu like e seu hype. Se inscreve no canal e fica uma frase que levo comigo
 | Tigre | Tigre (como em português) |
 | General Caballero | General Cabajêro |
 | Sportivo 2 de Mayo | Sportivo Dos de Maio |
-| Guaraní | Guaraní |
+| Alianza Lima | Aliança Lima |
+| Sporting Cristal | Spórting Cristal |
 | Mirassol | Mirassol |
 
 **Pausas para anúncio** (1,2 a 2,5 s, nos momentos de tensão):
@@ -150,7 +151,7 @@ Deixa seu like e seu hype. Se inscreve no canal e fica uma frase que levo comigo
 
 **Re-ganchos:** ~3 min ("Até que um clube argentino levou essa regra até o limite") e ~6 min (a primeira promessa paga, com o General Caballero).
 
-**Duração estimada:** 1.390 palavras narradas, cerca de 9:30 a ~147 palavras/min (antes de encurtar as pausas). Fica acima do mínimo de 1.300 e um pouco abaixo da meta de 1.400–1.550.
+**Duração estimada:** 1.391 palavras narradas, cerca de 9:28 a ~147 palavras/min (antes de encurtar as pausas).
 
 **Versículo:** Provérbios 24:16 (trecho), Almeida Revista e Corrigida: "Porque sete vezes cairá o justo e se levantará; mas os ímpios tropeçarão no mal." Na narração vai só "sete vezes cairá o justo e se levantará". Registrado em `versiculos_usados.md`.
 
@@ -173,7 +174,8 @@ Deixa seu like e seu hype. Se inscreve no canal e fica uma frase que levo comigo
 | Regra da primeira divisão em vigor desde 2021, com exceção para campeões de copa nacional; a exceção caiu entre as edições de 2023 e 2024 ("há dois anos") | Confirmado pela imprensa (Lance, D'Ponta News); o texto atual está no manual | Lance, D'Ponta News |
 | Texto do manual: "Como regla general, los clubes participantes deberán pertenecer —en todos los casos— a la competición de la División Principal de la Asociación Miembro en el año que se disputa la competición continental" | Confirmado no documento oficial (item 3.6, "a") | Manual de Clubes CONMEBOL Libertadores 2026 |
 | "El último campeón de la CONMEBOL Libertadores será inscripto como primer clasificado (Nº1)"; o manual não trata do campeão rebaixado | Confirmado no documento oficial (item 3.6.1) | Manual de Clubes 2026 |
-| General Caballero JLM já rebaixado e campeão da Copa do Paraguai 2025 (1 x 0 no Sportivo 2 de Mayo, final única); sem Libertadores; vaga para o 2 de Mayo, eliminado na fase preliminar (0 x 2 para o Guaraní, jogo único) | Confirmado | Agência IP, ABC Color, Infonegocios |
+| General Caballero JLM já rebaixado e campeão da Copa do Paraguai 2025 (1 x 0 no Sportivo 2 de Mayo, final única); sem Libertadores; vaga para o 2 de Mayo | Confirmado | Agência IP, ABC Color, Infonegocios |
+| Na Libertadores 2026, o 2 de Mayo eliminou o Alianza Lima na fase 1 (1 x 0 em Pedro Juan Caballero e 1 x 1 em Lima) e caiu na fase 2 para o Sporting Cristal (2 x 2 e 0 x 0, 4 x 5 nos pênaltis). Corrigido em 25/12/2026: a versão anterior dizia "caiu no primeiro jogo, dois a zero pro Guaraní", o que estava errado | Confirmado | RPP, ESPN, beIN Sports |
 | Os dois finalistas da Copa do Brasil têm vaga na Libertadores a partir de 2026; o Grêmio estava na zona em novembro; se caísse, a vaga iria para o Brasileirão (G8) | Confirmado | Tribuna de Jundiaí, Lance, Revista Oeste |
 | Clubes afetados pela vaga do Grêmio: Santos, Atlético-MG, Bragantino e Vasco | Confirmado (Revista Oeste) | Revista Oeste |
 | Grêmio 1 x 0 Mirassol na última rodada (2/12), escapou com as derrotas de Botafogo e Inter; perdeu a final para o Palmeiras em 6/12 (2 x 1, Brasília) e manteve a vaga | Confirmado | Gazeta Esportiva, O Liberal, O Povo, CBF |
@@ -212,6 +214,9 @@ Deixa seu like e seu hype. Se inscreve no canal e fica uma frase que levo comigo
 - [Revista Oeste — se o Grêmio for rebaixado, perde a vaga?](https://revistaoeste.com/esporte/gremio-rebaixado-perde-vaga-libertadores-2027/)
 - [CONMEBOL — Manual de Clubes Libertadores 2026 (item 3.6)](https://cdn.conmebol.com/wp-content/uploads/2025/12/CL-2026-Manual-de-Clubes-ESP-Jun.pdf)
 - [Agência IP — General Caballero campeão da Copa do Paraguai](https://www.ip.gov.py/ip/2025/11/17/general-caballero-campeon-de-la-copa-paraguay/)
+- [RPP — Alianza Lima 0 x 1 2 de Mayo (fase 1)](https://rpp.pe/futbol/copa-libertadores/alianza-lima-vs-2-de-mayo-en-vivo-hoy-ver-espn-gratis-transmision-en-directo-fase-1-copa-libertadores-2026-en-directo-link-online-partidos-de-hoy-noticia-1674175)
+- [RPP — Sporting Cristal 2 x 2 2 de Mayo (fase 2, ida)](https://rpp.pe/futbol/copa-libertadores/sporting-cristal-vs-2-de-mayo-en-vivo-ver-espn-como-seguir-transmision-online-ida-fase-2-copa-libertadores-2026-link-streaming-partidos-de-hoy-noticia-1676052)
+- [ESPN — Sporting Cristal x 2 de Mayo (fase 2, volta)](https://www.espn.com/soccer/match/_/gameId/401842651)
 - [ABC Color — 2 de Mayo classificado à Libertadores 2026](https://www.abc.com.py/deportes/futbol/2-de-mayo/2025/11/06/oficial-e-historico-2-de-mayo-clasifico-a-la-copa-libertadores-2026/)
 - [Infonegocios — General Caballero campeão da Copa do Paraguai 2025](https://infonegocios.com.py/infodeportes/general-caballero-jlm-hace-historia-y-se-consagra-campeon-de-la-copa-paraguay-2025)
 - [Tribuna de Jundiaí — por que o Grêmio pode perder a vaga](https://tribunadejundiai.com.br/mais/esportes/libertadores-2027-entenda-por-que-o-gremio-pode-perder-a-vaga/)
