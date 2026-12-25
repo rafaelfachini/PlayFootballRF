@@ -80,7 +80,7 @@ Esse é o terceiro momento. O drible vendeu o Kerlon pra Europa antes de o corpo
 
 Daí em diante, a carreira vira uma lista de lugares. Japão, num clube da terceira divisão, onde o rosto dele foi parar em propaganda de refrigerante. Estados Unidos. Malta. Barbados. Clubes pequenos de Minas. Paraná, onde, segundo a Goal, ele não conseguiu completar noventa minutos em nenhum jogo. E, por fim, a Eslováquia.
 
-A conta final dos médicos: oito cirurgias. Seis no joelho e duas no tornozelo.
+A conta final dos médicos: oito cirurgias. Seis no joelho e duas no tornozelo. Pra um jogador cujo talento dependia de arrancar em velocidade com a bola na testa, cada uma dessas cirurgias levava um pedaço do drible.
 
 Ele contou como era jogar nessa fase: a cada três piques, sentia uma fisgada. Na Eslováquia, eram lesões musculares em sequência, vinte dias parado, sem conseguir emendar jogos.
 
@@ -141,7 +141,7 @@ Deixa seu like e seu hype. Se inscreve no canal e fica uma frase que levo comigo
 
 **Re-ganchos:** ~3 min ("o drible é legal?") e ~5 min (a conversa com o Mourinho).
 
-**Duração estimada:** 1.296 palavras narradas, cerca de 8:49 a ~147 palavras/min (antes de encurtar as pausas).
+**Duração estimada:** 1.320 palavras narradas, cerca de 8:59 a ~147 palavras/min (antes de encurtar as pausas).
 
 **Versículo:** Filipenses 4:11 (trecho), Almeida Revista e Corrigida: "Já aprendi a contentar-me com o que tenho." Registrado em `versiculos_usados.md`.
 
