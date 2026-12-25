@@ -19,3 +19,4 @@
 | (roteiro) Bola estourada no lance de gol | Provérbios 27:1 | "Não presumas do dia de amanhã, porque não sabes o que produzirá o dia." |
 | (roteiro) E se o Ronaldinho levasse a sério | Salmos 90:12 | "Ensina-nos a contar os nossos dias, de tal maneira que alcancemos corações sábios." |
 | (roteiro) O recorde do Pelé que ninguém vai bater | Lucas 1:37 | "Porque para Deus nada é impossível." |
+| (roteiro) Mbappé perto do recorde do Cristiano | Eclesiastes 7:8 (trecho) | "Melhor é o fim das coisas do que o princípio delas." |
