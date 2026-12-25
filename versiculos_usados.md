@@ -22,3 +22,4 @@
 | (roteiro) Mbappé perto do recorde do Cristiano | Eclesiastes 7:8 (trecho) | "Melhor é o fim das coisas do que o princípio delas." |
 | (roteiro) Espanha depois da Copa | Provérbios 16:18 | "A soberba precede a ruína, e a altivez do espírito precede a queda." |
 | (roteiro) A queda do Luan | 2 Timóteo 4:7 | "Combati o bom combate, acabei a carreira, guardei a fé." |
+| (roteiro) Kerlon, o Foquinha | Filipenses 4:11 (trecho) | "Já aprendi a contentar-me com o que tenho." |
