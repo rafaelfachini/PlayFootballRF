@@ -87,7 +87,7 @@ Títulos de Champions.
 
 O Cristiano ganhou cinco: um com o Manchester United e quatro com o Real Madrid. E isso não é só troféu. Quem chega na final joga mais jogos. No formato de agora, são quinze partidas, até dezessete se o time passar pelos playoffs. Quem cai nas quartas joga doze.
 
-E os dezessete gols do Cristiano em dois mil e catorze vieram numa campanha de título. Os quinze dele em dois mil e dezesseis, também. Os quinze de dois mil e dezoito, também.
+E os dezessete gols do Cristiano em dois mil e catorze vieram numa campanha de título. Os dezesseis de dois mil e dezesseis, também. Os quinze de dois mil e dezoito, também.
 
 Agora olha o Mbappé. Com o PSG, perdeu a final de dois mil e vinte pro Bayern. Saiu do PSG, foi pro Real Madrid, o clube das quinze Champions… e o PSG ganhou duas seguidas sem ele, em vinte e cinco e vinte e seis. O clube que ele deixou pra ganhar a Champions ganhou a Champions logo depois que ele saiu.
 
