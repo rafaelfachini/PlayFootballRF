@@ -28,3 +28,4 @@
 | (roteiro) Os jogos mais violentos da história | Mateus 5:9 | "Bem-aventurados os pacificadores, porque eles serão chamados filhos de Deus." |
 | (roteiro) O que está acontecendo com o Lamine Yamal? | 2 Coríntios 12:9 (trecho) | "A minha graça te basta, porque o meu poder se aperfeiçoa na fraqueza." |
 | (roteiro) O melhor emprego do futebol: terceiro goleiro | Eclesiastes 4:6 | "Melhor é a mão cheia com descanso do que ambas as mãos cheias com trabalho e aflição de espírito." |
+| (roteiro) As novas regras da Libertadores 2027 | Provérbios 4:26 | "Pondera a vereda de teus pés, e todos os teus caminhos sejam bem ordenados." |
