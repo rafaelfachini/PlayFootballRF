@@ -40,9 +40,9 @@ No mesmo dia, o Messi responde no Instagram. Diz que quem fala dos jogadores tem
 
 Um jogador expondo o diretor do próprio clube em público. O presidente, Josep Maria Bartomeu, volta mais cedo de uma viagem a Bruxelas e faz uma reunião de duas horas. E decide manter o Abidal.
 
-Só que o ano do Barcelona termina numa noite em Lisboa. Quartas de final da Champions, oito a dois pro Bayern. Um dia depois, cai o técnico Quique Setién. Dois dias depois, cai o Abidal.
+Só que o ano do Barcelona termina numa noite em Lisboa. Quartas de final da Champions, oito a dois pro Bayern. Três dias depois, cai o técnico Quique Setién. No dia seguinte, cai o Abidal.
 
-Três dias. Foi o tempo entre a maior humilhação da história recente do clube e a saída do homem que tinha criticado os jogadores.
+Quatro dias. Foi o tempo entre a maior humilhação da história recente do clube e a saída do homem que tinha criticado os jogadores.
 
 **BLOCO 3 — O PRESIDENTE**
 
@@ -145,7 +145,7 @@ Deixa seu like e seu hype. Se inscreve no canal e fica uma frase que levo comigo
 | Kylian | Kilian |
 
 **Pausas para anúncio** (1,2 a 2,5 s):
-1. Bloco 2, depois de "Dois dias depois, cai o Abidal." (~1:50)
+1. Bloco 2, depois de "No dia seguinte, cai o Abidal." (~1:50)
 2. Bloco 3, depois de "deteve o Bartomeu." (~3:20)
 3. Bloco 4, depois de "Vai pra lá." (~4:20)
 4. Bloco 6, depois de "Mas a história real é outra." (~6:40)
@@ -164,7 +164,7 @@ Deixa seu like e seu hype. Se inscreve no canal e fica uma frase que levo comigo
 |---|---|---|
 | Fev. 2020: Abidal culpa jogadores pela queda do Valverde (substituído por Setién em 13/1/2020); Messi responde no Instagram pedindo nomes e responsabilidade dos diretores | Confirmado | ESPN, SI, Fox Sports (AP) |
 | Bartomeu volta de Bruxelas, reunião de duas horas com Abidal e Óscar Grau, decide mantê-lo | Confirmado | ESPN |
-| 8 x 2 do Bayern nas quartas da Champions (Lisboa); Setién demitido; Abidal sai um dia depois, três dias após o jogo | Confirmado | ESPN, Folha PE, TSN |
+| 8 x 2 do Bayern nas quartas da Champions (Lisboa); jogo em 14/8/2020; Setién demitido em 17/8 e Abidal no dia seguinte, 18/8 (quatro dias após o jogo) | Confirmado | ESPN, Folha PE, TSN, Sky Sports |
 | Burofax de agosto de 2020; cláusula de saída contestada; multa de 700 milhões de euros; Messi fica para não ir à Justiça | Confirmado | ESPN ("Messi, rencores y un burofax") |
 | Bartomeu renuncia em outubro de 2020 sob pressão de moção de censura | Registro geral (data exata: 27/10/2020, conferir) | ESPN, TUDN |
 | Barçagate revelado pela Cadena SER em fevereiro de 2020: empresas contratadas para atacar opositores e jogadores nas redes | Confirmado | TUDN, Ara |
