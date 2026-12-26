@@ -134,3 +134,16 @@ Uma tarefa agendada desta sessão refaz a lista com os mesmos critérios (até 1
   novos descartados (simulações "Messi vs Ronaldo", ASMR, música, filmes, Papai Noel ao vivo, transmissões).
 - Cota usada: ~343 unidades.
 - Semana: português 24, espanhol 35, inglês 28, francês 3, italiano 0. Últimas 24 horas: espanhol 10, português 4, inglês 4.
+
+## Busca especial de 26 de dezembro de 2026 (pedido avulso, fora da agenda)
+
+- Critérios só desta vez: canais com até 40.000 inscritos, vídeos a partir de 50 mil views, só os períodos de 3 dias e 24 horas,
+  até 100 vídeos por idioma. A página das quintas e sextas não mudou.
+- `collect.py` completa (15.198 vídeos). `collect_temas.py` levou 403 perto do fim e parou sozinha, salvando o parcial (52.159
+  vídeos); a busca pela API não foi necessária.
+- `api_collect.py ... --max-subs 40000 --min-views 50000 --min-views-24h 50000 --raw-min 35000` → `dados/api_especial_2026-12-26.json`
+  (1.342 vídeos de canais pequenos; cota ~400 unidades). `--raw-min` é opção nova: o piso do pré-filtro da busca (padrão 60 mil).
+- Revisão: `dados/revisao_especial_2026-12-26.json` (parte da de 25/12; 264 vídeos novos olhados, 177 descartados).
+- `build_page.py ... --top 100 --periodos 3dias,24h` (opções novas; sem elas a página continua igual) → `especial_2026-12-26.html`,
+  num artifact separado ("Virais de Futebol — busca especial de 26/12").
+- 3 dias: português 28, inglês 32, espanhol 35, italiano 4, francês 2. Últimas 24 horas: inglês 8, português 4, espanhol 4.

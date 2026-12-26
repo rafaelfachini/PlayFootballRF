@@ -93,17 +93,17 @@ details ul{margin:6px 0 0;padding-left:20px}
 {
 const DATA=/*DATA*/null;
 const LANGS=[["pt","Português"],["en","Inglês"],["es","Espanhol"],["it","Italiano"],["fr","Francês"]];
-const PER=[["semana","Semana","nos últimos 7 dias"],["3dias","3 dias","nos últimos 3 dias"],["24h","24 horas","nas últimas 24 horas"]];
+const PER=[["semana","Semana","nos últimos 7 dias"],["3dias","3 dias","nos últimos 3 dias"],["24h","24 horas","nas últimas 24 horas"]].filter(p=>p[0] in ((DATA.lists||{}).pt||{}));
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const nf=new Intl.NumberFormat("pt-BR");
 const short=n=>n>=1e6?(n/1e6).toLocaleString("pt-BR",{maximumFractionDigits:1})+" mi":n>=1e3?Math.round(n/1e3)+" mil":String(n);
 const ago=h=>h<1?"há menos de 1 h":h<48?`há ${Math.round(h)} h`:`há ${Math.round(h/24)} dias`;
 const dur=s=>{s=+s||0;const h=Math.floor(s/3600),m=Math.floor(s%3600/60),x=s%60;return (h?h+":"+String(m).padStart(2,"0"):m)+":"+String(x).padStart(2,"0")};
-let lang="pt",per="semana";
+let lang="pt",per=PER[0][0];
 const TOP=DATA.top||50,CR=DATA.crit||{max_subs:10000,min_views:120000};
 document.getElementById("lede").textContent=`Os ${TOP} vídeos mais vistos por idioma em cada período, do mais visto para o menos visto.`;
 document.getElementById("crit").innerHTML=[`Canal com menos de ${nf.format(CR.max_subs)} inscritos`,`Mais de ${nf.format(CR.min_views/1000)} mil views`+(CR.min_views_24h&&CR.min_views_24h<CR.min_views?` (${nf.format(CR.min_views_24h/1000)} mil nas últimas 24 horas)`:""),"Sem highlights de jogadores nem melhores momentos","Sem Shorts"].map(t=>`<li>${esc(t)}</li>`).join("");
-const read=()=>{const m=(location.hash.slice(1)).match(/^(pt|en|es|it|fr)-(semana|3dias|24h)$/);if(m){lang=m[1];per=m[2]}};
+const read=()=>{const m=(location.hash.slice(1)).match(/^(pt|en|es|it|fr)-(semana|3dias|24h)$/);if(m&&PER.some(p=>p[0]===m[2])){lang=m[1];per=m[2]}};
 const langsEl=document.getElementById("langs"),perEl=document.getElementById("periods");
 function render(){
   langsEl.innerHTML=LANGS.map(([k,n])=>`<button role="tab" id="tab-${k}" aria-selected="${k===lang}" data-l="${k}">${n}</button>`).join("");

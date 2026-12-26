@@ -14,6 +14,7 @@ def _arg(name, default):
 MAX_SUBS = _arg('--max-subs', MAX_SUBS)     # ex.: --max-subs 5000
 MIN_VIEWS = _arg('--min-views', MIN_VIEWS)
 MIN_VIEWS_24H = _arg('--min-views-24h', MIN_VIEWS_24H)
+RAW_MIN = _arg('--raw-min', RAW_MIN)            # ex.: --raw-min 35000 numa busca com piso menor
 RECENTE = re.compile(r'segund|second|minut|hora|hour|\bore\b|heure|\b1 (dia|día|day|giorno|jour)\b', re.I)  # 'há 5 horas', '1 day ago'...
 S = requests.Session()
 units = 0
