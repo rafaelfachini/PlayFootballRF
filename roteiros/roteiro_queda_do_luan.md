@@ -176,7 +176,7 @@ Deixa seu like e seu hype. Se inscreve no canal e fica uma frase que levo comigo
 | No Grêmio até 2019: 257 jogos, 78 gols e 35 assistências (cadastro citado em 2023) | Confirmado | Bahia Notícias |
 | Cerca de 200 torcedores no aeroporto Salgado Filho, gritando "Luan, Luan, Luan"; 259 dias sem jogar | Confirmado | Bahia Notícias (27/7/2023) |
 | 5 jogos e nenhum gol pelo Grêmio em 2023 | Confirmado | Wikipedia |
-| Vitória 2024: cerca de 95 dias, 6 jogos, 188 minutos, sem gols; último jogo em 27/3/2024, Vitória 3 x 1 Treze (Copa do Nordeste), 69 minutos e uma assistência | Confirmado | Correio (24/2/2026) |
+| Vitória 2024: cerca de 95 dias, 6 jogos, 188 minutos, sem gols; último jogo em 27/3/2024, Vitória 3 x 0 Treze (Copa do Nordeste), 69 minutos e uma assistência | Confirmado (o placar foi 3 x 0, conforme os melhores momentos publicados; a narração não cita o placar) | Correio (24/2/2026) |
 | Sem jogar há dois anos, dores no quadril, lesão crônica no tornozelo, cansaço da rotina e da pressão (segundo pessoas próximas), interesse dos clubes praticamente nulo, só voltaria por proposta "irrecusável" | Confirmado (paráfrase da reportagem) | Correio (24/2/2026) |
 | O Luan não comentou | Confirmado (o Correio diz que ele não respondeu) | Correio |
 
