@@ -72,7 +72,7 @@ E agora volta aquele nome. O Ken Aston, o juiz da Batalha de Santiago, era o che
 
 Nasciam os cartões. Eles estrearam na Copa de setenta. E o primeiro jogador expulso com cartão vermelho numa Copa foi justamente um chileno, o Carlos Caszely, em setenta e quatro.
 
-O Rattín morreu em julho deste ano, aos oitenta e quatro anos. O jogador que fez o futebol inventar o cartão vermelho.
+O Rattín morreu em julho deste ano, aos oitenta e nove anos. O jogador que fez o futebol inventar o cartão vermelho.
 
 **BLOCO 5 — NUREMBERG**
 
@@ -177,7 +177,7 @@ Deixa seu like e seu hype. Se inscreve no canal e fica uma frase que levo comigo
 | Ramsey chama os argentinos de "animals" | Registro geral (não verificado nesta pesquisa) | — |
 | Ken Aston, chefe da comissão de árbitros, tem a ideia dos cartões num semáforo depois de 1966; cartões estreiam na Copa de 1970; primeiro vermelho mostrado numa Copa em 1974 | Confirmado (datas: algumas fontes dizem 1967 para a criação) | FIFA, Ken Aston (Wikipedia), History.com, Fox Sports |
 | Primeiro vermelho em Copa: Carlos Caszely (Chile), 1974, contra a Alemanha Ocidental | Registro geral | Lance ("O primeiro cartão vermelho da história das Copas") |
-| Rattín morreu em julho de 2026, aos 84 anos | Confirmado | Fox Sports, Folha PE |
+| Rattín morreu em 11/7/2026, aos 89 anos (nasceu em 16/5/1937; a manchete da Fox Sports dizia 84) | Confirmado | Flashscore, Emol, La Capital |
 | Nuremberg, 25/6/2006: Portugal 1 x 0 Holanda (Maniche); árbitro Valentin Ivanov; 16 amarelos e 4 vermelhos, recorde em Copa (16 amarelos igualados por Alemanha x Camarões 2002) | Confirmado | Wikipedia, Al Jazeera, NPR |
 | Cabeçada de Figo em van Bommel (amarelo); Scolari: "Jesus Cristo pode oferecer a outra face, mas o Figo não é Jesus Cristo" | Registro geral (conferir a frase antes de gravar) | Wikipedia (Battle of Nuremberg) |
 | Deco e van Bronckhorst sentados juntos após expulsão; companheiros no Barcelona; Blatter: o juiz merecia um amarelo | Registro geral | Wikipedia, These Football Times |
