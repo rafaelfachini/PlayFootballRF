@@ -126,9 +126,14 @@ def render_card(job):
 # ---------- clip windows ----------
 _sc = {}
 def scenes(f):
+    # a detecção de cena num corte longo leva minutos: o resultado fica guardado em build/scenes (chave: nome, tamanho e data do arquivo)
     if f not in _sc:
-        r = subprocess.run(["ffmpeg", "-i", f, "-vf", "select='gt(scene,0.2)',showinfo", "-f", "null", "-"], capture_output=True, text=True)
-        _sc[f] = [float(l.split("pts_time:")[1].split()[0]) for l in r.stderr.splitlines() if "pts_time:" in l]
+        st = os.stat(f); ck = f"build/scenes/{os.path.basename(f)}_{st.st_size}_{int(st.st_mtime)}.json"
+        if os.path.exists(ck): _sc[f] = json.load(open(ck))
+        else:
+            r = subprocess.run(["ffmpeg", "-i", f, "-vf", "select='gt(scene,0.2)',showinfo", "-f", "null", "-"], capture_output=True, text=True)
+            _sc[f] = [float(l.split("pts_time:")[1].split()[0]) for l in r.stderr.splitlines() if "pts_time:" in l]
+            os.makedirs("build/scenes", exist_ok=True); json.dump(_sc[f], open(ck, "w"))
     return _sc[f]
 
 
