@@ -228,6 +228,8 @@
 ## Regras acrescentadas no vídeo Grêmio x Mirassol (dezembro de 2026)
 - **Ponto de interrogação nos cards:** a frase que é pergunta sempre termina com "?" ("POR QUE NÃO QUIS EMPATAR?",
   "COMO UM JOGO MUDOU A REGRA?"), em vez do ícone "?" na frente dela. Pedido do Rafa em 21/12/2026.
+- **Ordinal nos cards:** em todo card, o "ª" e o "º" ("1ª", "2º", "38ª RODADA") saem menores que o número e no alto, como
+  ordinal, nunca do mesmo tamanho do número. Pedido do Rafa em 21/12/2026.
 - **Fluxo de produção:** seguir a seção 0 do `MODELO_EDICAO.md` (roteiro → texto da voz no chat → narração 1,12x aprovada →
   transcrição → cards e simulações aprovados → cortes → edição → correções em 540p → 1080p final).
 - **Card de número** entra junto com a fala do número.
