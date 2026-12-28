@@ -5,6 +5,7 @@
 **Avisos sobre a premissa:**
 - Nunca um campeão da Champions caiu no mesmo ano por resultado de campo. A premissa é inventada, mas as regras e os casos são reais.
 - Fio condutor: o Tottenham. Perdeu a vaga da Champions em 2012 por causa do título do Chelsea, entrou na Champions em 2025 terminando o Inglês em 17º e, nesta temporada, jogou a Champions e quase caiu.
+- Gancho atualizado em 28/12/2026: o Manchester United passou o Natal de 2026 em último na Premier League. O texto diz só o que já é fato ("neste Natal"), então continua certo mesmo que o United saia da lanterna antes de o vídeo sair. Se o vídeo sair depois de fevereiro, trocar "neste Natal" por "no Natal de 2026".
 - A Libertadores é outro vídeo (`roteiro_campeao_rebaixado_libertadores.md`). Este só cita a diferença no fim, sem contar a resposta.
 
 **Títulos sugeridos:**
@@ -19,11 +20,13 @@
 
 Domingo: o seu time cai da Premier League. Sábado: o seu time é campeão da Champions.
 
-Na Europa, a ordem é ao contrário da nossa. O campeonato acaba antes da final. Neste ano, a última rodada do Campeonato Inglês foi num domingo, e a final da Champions, em Budapeste, no sábado seguinte. Seis dias.
+Na Europa, a ordem é ao contrário da nossa. O campeonato acaba antes da final. Na temporada passada, a última rodada do Campeonato Inglês foi num domingo, e a final da Champions, em Budapeste, no sábado seguinte. Seis dias.
 
 Então, se acontecesse, o seu time ia entrar em campo na final da Champions… já rebaixado.
 
 E naquele domingo, tinha um time que jogou essa Champions brigando pra não cair. O Tottenham. Escapou na última rodada, por dois pontos. E um ano antes, o mesmo Tottenham tinha levantado uma taça europeia terminando o Inglês em décimo sétimo lugar.
+
+E neste Natal, quem estava em último lugar na Premier League era o Manchester United. Três vezes campeão da Europa. A última vez que o United tinha passado o Natal na lanterna foi em mil novecentos e trinta e seis. E naquela temporada… ele caiu.
 
 Ou seja, essa pergunta está mais perto do que parece. Se um time ganhar a Champions e cair, ele defende o título no ano seguinte? Enfrenta o Real Madrid numa terça e um time da segunda divisão no sábado?
 
@@ -161,7 +164,7 @@ Deixa seu like e seu hype. Se inscreve no canal e fica uma frase que levo comigo
 
 **Re-ganchos:** ~3 min ("Guarda esse nome, porque o Tottenham ainda volta nessa história") e ~6 min ("Mas tem um caso ainda mais estranho").
 
-**Duração estimada:** 1.483 palavras narradas, cerca de 10:05 a ~147 palavras/min (antes de encurtar as pausas).
+**Duração estimada:** 1.528 palavras narradas, cerca de 10:24 a ~147 palavras/min (antes de encurtar as pausas).
 
 **Versículo:** Eclesiastes 9:11 (trecho), Almeida Revista e Corrigida: "Voltei-me e vi debaixo do sol que não é dos ligeiros a carreira, nem dos fortes a batalha, nem tampouco dos sábios o pão, nem tampouco dos prudentes as riquezas, nem tampouco dos entendidos o favor, mas que o tempo e a ocasião sucedem a todos." Na narração vai só "não é dos ligeiros a carreira, nem dos fortes a batalha". Registrado em `versiculos_usados.md`.
 
@@ -173,6 +176,7 @@ Deixa seu like e seu hype. Se inscreve no canal e fica uma frase que levo comigo
 |---|---|---|
 | Última rodada da Premier League 2025-26 num domingo (24/5/2026); final da Champions em Budapeste no sábado seguinte (30/5) | Confirmado | Al Jazeera, Premier League, UEFA |
 | Tottenham jogou a Champions 2025-26 e escapou da queda na última rodada (1 x 0 no Everton, gol de Palhinha), dois pontos à frente do West Ham, que caiu mesmo vencendo o Leeds | Confirmado | ESPN, Premier League, Sky Sports |
+| Manchester United em último lugar na Premier League no Natal de 2026 (derrota de 3 x 2 para o Arsenal em 20/12), a primeira vez desde 1936; naquela temporada (1936-37) o United foi rebaixado; três títulos europeus (1968, 1999, 2008) | Confirmado | The Analyst (Opta), Irish News, BetLogic |
 | Tottenham campeão da Liga Europa 2025 (1 x 0 no Manchester United, Brennan Johnson, em Bilbao) terminando o Inglês 2024-25 em 17º | Confirmado | UEFA, Al Jazeera, Goal |
 | Campeão da Liga Europa ganha vaga na fase de liga da Champions | Confirmado | UEFA |
 | Inglaterra com seis times na Champions 2025-26 (os cinco primeiros do campeonato mais o Tottenham) | Confirmado pela regra e pela classificação (Liverpool, Arsenal, City, Chelsea e Newcastle + Tottenham) | UEFA |
@@ -203,6 +207,9 @@ Deixa seu like e seu hype. Se inscreve no canal e fica uma frase que levo comigo
 - [ESPN — Tottenham escapa do rebaixamento contra o Everton](https://www.espn.com.sg/soccer/story/_/id/48804476/tottenham-salvage-premier-league-status-avoid-relegation)
 - [Sky Sports — a temporada 2025-26 do Tottenham](https://www.skysports.com/football/news/11095/13546772/tottenhams-2025-26-season-how-catastrophic-campaign-unfolded-as-spurs-narrowly-escape-premier-league-relegation)
 - [UEFA — PSG bicampeão sobre o Arsenal nos pênaltis (30/5/2026)](https://www.uefa.com/uefachampionsleague/news/02a5-20c02e59f219-15e92acdc717-1000--paris-retain-champions-league-holders-edge-arsenal-on-penalties/)
+- [The Analyst — Manchester United em último no Natal depois da derrota para o Arsenal](https://theanalyst.com/articles/manchester-united-bottom-premier-league-table-christmas-arsenal-defeat)
+- [Irish News — Pochettino: estar em último no Natal é um desastre](https://www.irishnews.com/sport/soccer/being-bottom-at-christmas-a-disaster-for-man-united-mauricio-pochettino-GHHBZU3YBBJIBAZL4STDOKMROQ/)
+- [BetLogic — a tabela da Premier League no Natal de 2026](https://www.betlogic.eu/news-hub/premier-league-table-at-christmas-2026-arsenal-top-man-utd-bottom-26-december-2026)
 - [UEFA — Tottenham 1 x 0 Manchester United, final da Liga Europa 2025](https://www.uefa.com/uefaeuropaleague/news/0299-1dcffd82d4a0-c280ee5f9c62-1000/)
 - [UEFA — como o Tottenham se classificou para a Champions](https://www.uefa.com/uefaeuropaleague/news/0297-1d507af6baee-d28951679d00-1000--how-tottenham-have-qualified-for-the-league-phase-of-the-c/)
 - [Goal — Tottenham na Champions saindo do 17º lugar](https://www.goal.com/it/liste/il-trionfo-in-europa-league-e-non-solo-il-tottenham-vola-in-champions-da-17-in-premier-league/blt0a01792207447c30)
