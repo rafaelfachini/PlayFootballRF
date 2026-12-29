@@ -39,19 +39,19 @@ E o calendário deixa. Na Europa, o campeonato acaba antes da final. Em dois mil
 
 E no caminho tem duas histórias. A primeira é uma regra que nasceu porque um campeão da Champions ficou em quinto lugar na liga de seu país. Anos depois, essa mesma regra deixou outro time de fora da Champions. Adivinha quem. E o primeiro campeão da história da Champions League, que foi mandado pra segunda divisão… e quem saiu ganhando com isso foi um time brasileiro.
 
-Mas antes, uma coisa que o torcedor do United não vai gostar de ouvir: a Inglaterra já passou raspando por isso. Três vezes.
+Mas antes, vamos falar sobre como a Inglaterra já passou raspando por essa situação estranha. E não foi uma. Foram três vezes.
 
 **BLOCO 2 — QUASE ACONTECEU**
 
-O primeiro é o Birmingham. Final da Copa da Liga Inglesa, contra o Arsenal. Faltando um minuto, o goleiro e o zagueiro do Arsenal se atrapalham, a bola sobra, e o Birmingham ganha de dois a um. Três meses depois, perde na última rodada e cai. Perde de quem? Do Tottenham.
+A primeira foi em dois mil e onze, com o Birmingham. Final da Copa da Liga Inglesa, contra o Arsenal. Faltando um minuto, o goleiro e o zagueiro do Arsenal se atrapalham, a bola sobra, e o Birmingham ganha de dois a um. Três meses depois, perde na última rodada e cai. Perde de quem? Do Tottenham.
 
-Dois anos depois, o Wigan. Final da Copa da Inglaterra, contra o Manchester City, o time mais rico do país. Acréscimos, escanteio, cabeçada. Um a zero. O primeiro título grande da história do clube.
+A segunda, dois anos depois, foi com o Wigan. Final da Copa da Inglaterra, contra o Manchester City, o time mais rico do país. Acréscimos, escanteio, cabeçada. Um a zero. O primeiro título grande da história do clube.
 
 Três dias depois… o Wigan perde de quatro a um pro Arsenal e cai.
 
-Os dois foram jogar a Liga Europa como times da segunda divisão. Copa nacional dá vaga europeia, e não importa em que lugar da tabela você terminou.
+Não era a Champions, mas era a mesma situação estranha: ganhar uma taça e cair no mesmo ano. Os dois foram jogar a Liga Europa como times da segunda divisão. Copa nacional dá vaga europeia, e não importa em que lugar da tabela você terminou.
 
-Mas o mais perto foi o terceiro. E esse passou pelo United.
+Mas a mais perto foi a terceira. E essa passou pelo United.
 
 Final da Liga Europa, em Bilbau. Tottenham contra Manchester United. Um a zero, gol do Brennan Johnson. E no Campeonato Inglês, o Tottenham tinha terminado em décimo sétimo. O último lugar antes da zona.
 
@@ -164,7 +164,7 @@ Deixa seu like e seu hype. Se inscreve no canal e fica uma frase que levo comigo
 3. Bloco 4, depois de "Empate, pênaltis, Chelsea campeão." (~6:20)
 4. Bloco 5, antes de "São Paulo três, Milan dois." (~8:40)
 
-**Re-ganchos:** ~1 min ("a Inglaterra já passou raspando por isso. Três vezes"), ~3:30 ("Agora olha o United") e ~6:30 ("Mas teve um que foi mandado pra segunda divisão quase em seguida").
+**Re-ganchos:** ~1 min ("a Inglaterra já passou raspando por essa situação estranha. E não foi uma. Foram três vezes"), ~3:30 ("Agora olha o United") e ~6:30 ("Mas teve um que foi mandado pra segunda divisão quase em seguida").
 
 **Duração estimada:** 1.462 palavras narradas, cerca de 9:57 a ~147 palavras/min (antes de encurtar as pausas).
 
