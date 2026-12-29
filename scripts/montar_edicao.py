@@ -6,9 +6,13 @@ config.json:
 {
   "pausa": 0.3,                      # silêncios internos maiores que isso viram 0,3 s
   "final": 1.0,                      # silêncio depois da última fala
-  "velocidade": 1.025,               # opcional, NÃO USAR na voz: o time-stretch deixou a voz robótica (ver CLAUDE.md); para acelerar, encurte as pausas
+  "velocidade": 1.12,                # opcional: acelera mantendo o tom (padrão do fluxo, MODELO_EDICAO.md seção 0)
+  "acelerar_com": "atempo",          # opcional: "atempo" (WSOLA; no vídeo 09 mudou menos o timbre) ou "rubberband" (padrão antigo)
+  "volume_fixo_db": 0,               # opcional: ganho fixo no fim, no lugar do loudnorm (quando o Rafa pede só ajuste de volume)
   "segmentos": [
     {"arquivo": "audio/rafa_v2/parte_01.mp3", "de": 0, "ate": 34.04, "pausa_depois": 0.3},
+    {"arquivo": "audio/trechos_6_e_8.mp3", "de": 0, "ate": null, "ganho_db": 1.4, "manter_pausas": true},
+                                     # ganho_db: volume fixo do segmento; manter_pausas: arquivo já editado à mão pelo Rafa
     ...
   ],
   "correcoes": [                     # opcional: baixa uma faixa de frequência num trecho curto do arquivo de origem
@@ -82,10 +86,10 @@ for k, s in enumerate(cfg["segmentos"]):
     else:
         c = [x for x in sil if ate - 1.2 <= x[0] <= ate + 0.1]
         en = (max(c, key=lambda x: x[0])[0] + 0.12) if c else ate - 0.03
-    seg = a[int(st * SR): int(en * SR)].copy()
+    seg = a[int(st * SR): int(en * SR)].copy() * 10 ** (s.get("ganho_db", 0) / 20)
     # encurta silêncios internos para a pausa padrão: mantém o começo e o fim do próprio silêncio (respiro e ambiente
     # originais) e junta os dois com crossfade, sem inserir silêncio digital (evita estalos)
-    inner = silences(seg, min_len=0.2)
+    inner = [] if s.get("manter_pausas") else silences(seg, min_len=0.2)
     xf = int(0.02 * SR); half = cfg["pausa"] / 2
     outp, pos = [], 0
     for x0, x1 in inner:
@@ -107,6 +111,8 @@ for k, s in enumerate(cfg["segmentos"]):
 y = np.concatenate(pieces)
 pcm = (np.clip(y, -1, 1) * 32767).astype(np.int16).tobytes()
 subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "s16le", "-ar", str(SR), "-ac", "1", "-i", "-",
-                "-af", (f"rubberband=tempo={cfg['velocidade']}:pitchq=quality:window=short:formant=preserved," if cfg.get("velocidade", 1.0) != 1.0 else "") + "loudnorm=I=-16:TP=-1.5:LRA=11", "-ar", str(SR), "-b:a", "192k", out], input=pcm, check=True)
+                "-af", ((f"atempo={cfg['velocidade']}," if cfg.get("acelerar_com") == "atempo" else
+                         f"rubberband=tempo={cfg['velocidade']}:pitchq=quality:window=short:formant=preserved,") if cfg.get("velocidade", 1.0) != 1.0 else "")
+                + (f"volume={cfg['volume_fixo_db']}dB" if "volume_fixo_db" in cfg else "loudnorm=I=-16:TP=-1.5:LRA=11"), "-ar", str(SR), "-b:a", "192k", out], input=pcm, check=True)
 json.dump(dict(duracao=round(len(y) / SR / cfg.get("velocidade", 1.0), 2), velocidade=cfg.get("velocidade", 1.0), segmentos=log), open(out + ".json", "w"), ensure_ascii=False, indent=1)
 print("duração", round(len(y) / SR / cfg.get("velocidade", 1.0), 1), "s")
