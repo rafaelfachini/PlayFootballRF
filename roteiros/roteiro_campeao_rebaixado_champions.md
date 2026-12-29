@@ -49,7 +49,7 @@ O segundo, dois anos depois, foi o Wigan. Final da Copa da Inglaterra, contra o 
 
 Três dias depois… o Wigan perde de quatro a um pro Arsenal e cai.
 
-Não era a Champions, mas foi quase isso: ganhar uma taça e cair no mesmo ano. Os dois foram jogar a Liga Europa como times da segunda divisão. Copa nacional dá vaga europeia, e não importa em que lugar da tabela você terminou.
+Não era a Champions, mas foi quase isso: ganhar uma taça e cair no mesmo ano. Esses dois times foram jogar a Liga Europa como times da segunda divisão. Copa nacional dá vaga europeia, e não importa em que lugar da tabela você terminou.
 
 Mas o que chegou mais perto foi o terceiro. E esse passou pelo United.
 
