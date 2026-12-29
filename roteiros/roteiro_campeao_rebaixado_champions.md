@@ -93,13 +93,13 @@ O Tottenham tinha terminado em quarto. Vaga garantida… desde que o Chelsea nã
 
 Naquela semana, a torcida do Tottenham virou torcedora do Bayern. Não adiantou. Empate, pênaltis, Chelsea campeão. E o Tottenham, que tinha feito tudo certo no campeonato, foi parar na Liga Europa.
 
-Depois, a UEFA mudou a regra. A vaga do campeão passou a ser a mais, e ninguém do país perde lugar. E em nenhum lugar ela pergunta em que divisão o campeão vai estar. Então a resposta é: sim. Se o United ganhar a Champions e cair, ele joga a Champions seguinte saindo da segunda divisão.
+Depois, a UEFA mudou a regra de novo. A vaga do campeão passou a ser uma vaga adicional. Então, se isso acontecesse de novo, ninguém do país perderia o lugar pro campeão da Champions. E tem outro detalhe: nenhuma regra diz que o campeão perde a vaga se for rebaixado. Então a resposta é: sim. Se o United ganhar a Champions e cair, ele joga a Champions seguinte, mesmo estando na segunda divisão.
 
 **BLOCO 5 — O CAMPEÃO QUE FOI PRA SEGUNDA DIVISÃO**
 
-Campeão europeu cair não é novidade. O próprio Manchester United já caiu seis anos depois de ser campeão da Europa. O Aston Villa, cinco anos depois. O Nottingham Forest, que foi bicampeão, e o Hamburgo também caíram anos depois.
+Campeão europeu cair não é novidade. O próprio Manchester United já caiu seis anos depois de ser campeão da Europa. O Aston Villa caiu cinco anos depois do título. O Nottingham Forest e o Hamburgo também já passaram por isso.
 
-Mas teve um que foi mandado pra segunda divisão quase em seguida.
+Mas teve um campeão da Europa que caiu de um jeito diferente. Não foi por perder jogos: um ano depois de ganhar a Champions, ele foi punido e mandado pra segunda divisão.
 
 O primeiro campeão da história da Champions League, com esse nome, é o Olympique de Marseille. Um a zero no Milan, gol de cabeça do zagueiro Basile Boli.
 
