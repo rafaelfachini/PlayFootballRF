@@ -131,7 +131,7 @@ alguma delas divergir deste fluxo, vale o fluxo. No Claude_Duet cada etapa tem a
      `fim_util` é o segundo em que a faixa acaba de verdade, antes do fade e do silêncio do fim do arquivo.
    - Trilha: `python3 scripts/trilha_musica.py <edl> trilha.wav`.
    - Narração do ElevenLabs no volume original: misturar com `python3 scripts/mixar_musica.py <voz.wav> trilha.wav
-     mistura.wav <volume>` (ducking com as pausas curtas seguradas; volume 0,127 com a voz em -23,5 LUFS) e levar ao volume do vídeo com `masterizar_narracao.py final mistura.wav
+     mistura.wav <volume>` (ducking com as pausas curtas seguradas; volume 0,19 com a voz em -20 LUFS) e levar ao volume do vídeo com `masterizar_narracao.py final mistura.wav
      video.wav -14`, no lugar do sidechaincompress e do loudnorm do comando abaixo (vídeo 09).
    - Mistura sobre o vídeo final, copiando a imagem. A narração é a já tratada, com os mesmos cortes do vídeo; T é a duração
      do vídeo:

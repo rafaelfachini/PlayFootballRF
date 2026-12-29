@@ -118,11 +118,13 @@
 - **Volume da narração: cada arquivo no volume original** (pedido do Rafa em 29/12/2026: "deixe todos arquivos no volume que estava no
   original e só mexa no ganho geral se necessário"). Nada de igualar arquivos nem de nivelar frase por frase: o nivelamento
   (`masterizar_narracao.py nivelar`) criou variações de volume que o Rafa não ouvia no original e foi reprovado. Só um ganho geral, e só
-  quando precisa (no vídeo 09 a narração ficou em -23,5 LUFS, sem ganho).
-- **Volume do vídeo:** a voz mono conta 3 dB a mais no estéreo. No vídeo 09 (narração em -23,5, mistura com música em -20,5), levar o
-  vídeo a -14 LUFS (`masterizar_narracao.py final mistura.wav video.wav -14`) fez o limitador reduzir mais de 1 dB em 2,3% do tempo
-  (no máximo 4,4 dB, só nos picos); a -16, 0,8%. Nunca levar o arquivo mono sozinho a -14: o limitador cortava até 12 dB em 27% da fala.
-- **Música sob a voz:** `scripts/mixar_musica.py`, com o volume proporcional ao da voz: 0,30 com a voz em -16 LUFS (vídeo 02), 0,127 com a voz em -23,5 (vídeo 09). A música desce
+  quando precisa. Depois, o Rafa achou o trecho do KSI alto demais e a versão em -20 LUFS mais clara: ficou aprovado o ajuste lento
+  (`masterizar_narracao.py suave`: só onde o volume de 3 s sai de ±1,5 dB da mediana, no máximo ±4 dB e ~1 dB/s, sem degrau entre
+  frases) e o ganho geral até -20 LUFS (`final`).
+- **Volume do vídeo:** a voz mono conta 3 dB a mais no estéreo. No vídeo 09 (narração em -20, mistura com música em -17), levar o
+  vídeo a -14 LUFS (`masterizar_narracao.py final mistura.wav video.wav -14`) fez o limitador reduzir mais de 1 dB em 1,8% do tempo
+  (no máximo 2,8 dB, só nos picos); a -16, 0,1%. Nunca levar o arquivo mono sozinho a -14: o limitador cortava até 12 dB em 27% da fala.
+- **Música sob a voz:** `scripts/mixar_musica.py`, com o volume proporcional ao da voz: 0,30 com a voz em -16 LUFS (vídeo 02), 0,19 com a voz em -20 (vídeo 09). A música desce
   14 dB antes da voz, fica baixa nas pausas curtas (até 0,8 s) e sobe em 0,5 s só nas pausas de verdade. O sidechaincompress antigo
   (release de 400 ms) subia a música 16 dB em cada pausa de 0,3 s e cobria o fim das palavras fracas (o "trinta" do vídeo 09).
 

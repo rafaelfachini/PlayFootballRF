@@ -1,6 +1,11 @@
-"""Mix básico da narração. ATENÇÃO (29/12/2026): o Rafa reprovou o `ganhos` e o `nivelar` ("deixe todos arquivos no volume que
-estava no original e só mexa no ganho geral se necessário"); ficam aqui só como registro. Use só o `final`, quando precisar de ganho.
+"""Mix básico da narração. Caminho aprovado no vídeo 09 (29/12/2026): cada arquivo no volume original ("deixe todos arquivos no
+volume que estava no original e só mexa no ganho geral se necessário"), `suave` e `final`. O `ganhos` e o `nivelar` foram
+reprovados (o nivelamento frase por frase criou variações de volume que o Rafa não ouvia no original) e ficam só como registro.
 
+suave: python3 scripts/masterizar_narracao.py suave <narracao_montada.wav> <saida.wav>
+   Ajuste lento, como quem mexe devagar no fader: só onde o volume de 3 s fica mais de 1,5 dB acima ou abaixo da mediana
+   (no vídeo 09, o trecho do KSI ficava +3 dB). No máximo ±4 dB, mudando no máximo ~1 dB/s e sem degrau entre frases, para
+   não mudar a intenção da fala. No vídeo 09: ganho de -3,1 a +2,4 dB; tempo fora de ±3 dB da mediana: 12% -> 1%.
  (pedido do Rafa no vídeo 09: "faça só o básico, a qualidade do ElevenLabs já é boa").
 
 1) ganhos: volume de cada arquivo para o mesmo nível (só ganho, sem EQ). Os valores vão como "ganho_db" no config do
@@ -13,7 +18,7 @@ estava no original e só mexa no ganho geral se necessário"); ficam aqui só co
    Etapa 2: o volume de 3 s (o que o ouvido percebe como "subiu/desceu") fica a ±1 dB da mediana.
    No vídeo 09 o ElevenLabs deixou frases até 6 dB mais baixas ("o nervoso me pegou", "o Speed pede desculpa"); o tempo com o
    volume a mais de 2 dB da mediana caiu de 26% para 7%. Gera <saida>.txt com cada correção.
-3) final: depois do nivelamento e da aceleração ("acelerar_com": "rubberband3").
+3) final: depois do `suave` e da aceleração ("acelerar_com": "rubberband3").
        python3 scripts/masterizar_narracao.py final <narracao_montada.wav> <saida.wav> [alvo_lufs=-20]
    Só volume até o alvo, com limitador nos picos (-1,2 dBTP). Nada de EQ, compressor, de-esser ou passa-alta: o R3 não muda
    o timbre (±0,6 dB). (O PSOLA pedia passa-alta em 70 Hz e +1,2 dB acima de 7 kHz para desfazer o que ele mudava.)
@@ -24,7 +29,7 @@ vídeo pediu só +3 dB, e o limitador reduziu mais de 1 dB em 1,5% do tempo (no 
 mono sozinho a -14, o limitador cortava até 12 dB em 27% da fala e mudava o timbre em até 4 dB. A versão anterior deste
 script (EQ de casamento, compressão, presença, de-esser, -14 LUFS no arquivo mono) mudou o timbre e foi reprovada pelo Rafa.
 4) música e volume do vídeo: scripts/trilha_musica.py e scripts/mixar_musica.py, com o volume da música proporcional ao da voz
-   (0,30 com a voz em -16 LUFS; 0,127 com a voz em -23,5).
+   (0,30 com a voz em -16 LUFS; 0,19 com a voz em -20).
    Depois, `final <mistura> <saída> -14` leva o vídeo a -14 LUFS.
 """
 import re, subprocess, sys   # nivelar usa numpy, scipy e pyloudnorm (pip install scipy pyloudnorm)
@@ -133,8 +138,41 @@ def final(inp, out, alvo=-20.0):
         g += alvo - I
 
 
+
+def suave(fi, fo, T=1.5, MX=4.0, SU=3.0):
+    import numpy as np, pyloudnorm as pyln
+    from scipy.signal import lfilter
+    from scipy.ndimage import gaussian_filter1d
+    SR = 44100; B = int(.1 * SR)
+    x = np.frombuffer(subprocess.run(["ffmpeg", "-v", "error", "-i", fi, "-ac", "1", "-ar", str(SR), "-f", "f32le", "-"],
+                                     capture_output=True, check=True).stdout, np.float32).astype(np.float64)
+    z = x.copy()
+    for fl in pyln.Meter(SR)._filters.values(): z = lfilter(fl.b, fl.a, z)       # ponderação K (BS.1770)
+    n = len(z) // B; e0 = np.mean(z[:n * B].reshape(n, B) ** 2, 1); act = 10 * np.log10(e0 + 1e-14) > -50
+
+    def curva(g):                                                               # volume de 3 s, só fala, relativo à mediana
+        e = e0 * 10 ** (g / 10); out = np.full(n, np.nan)
+        for i in range(n):
+            lo, hi = max(0, i - 15), min(n, i + 15); m = act[lo:hi]
+            if m.sum() > 8: out[i] = 10 * np.log10(np.mean(e[lo:hi][m]))
+        return out - np.nanmedian(out)
+
+    g = np.zeros(n)
+    for _ in range(6):
+        c = curva(g)
+        dev = np.where(np.isnan(c), 0, np.sign(c) * np.maximum(0, np.abs(c) - T))
+        g = gaussian_filter1d(np.clip(g - 0.7 * dev, -MX, MX), SU * 10 / 2.355)  # SU s de suavização: sem degrau
+    c0, c = curva(np.zeros(n)), curva(g)
+    fora = lambda c, t: np.mean(np.abs(c[~np.isnan(c)]) > t) * 100
+    print(f"fora de ±3 dB da mediana: {fora(c0, 3):.0f}% -> {fora(c, 3):.0f}% | ganho {g.min():+.1f} a {g.max():+.1f} dB | "
+          f"mudança máx {np.max(np.abs(np.diff(g))) * 10:.1f} dB/s")
+    y = x * 10 ** (np.interp(np.arange(len(x)), np.arange(n) * B + B / 2, g) / 20)
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "f64le", "-ar", str(SR), "-ac", "1", "-i", "-", "-c:a", "pcm_f32le", fo],
+                   input=y.tobytes(), check=True)
+
 if __name__ == "__main__":
     if len(sys.argv) >= 3 and sys.argv[1] == "ganhos": ganhos(sys.argv[2:])
     elif len(sys.argv) >= 5 and sys.argv[1] == "nivelar": nivelar(*sys.argv[2:5])
+    elif len(sys.argv) >= 4 and sys.argv[1] == "suave": suave(sys.argv[2], sys.argv[3])
     elif len(sys.argv) >= 4 and sys.argv[1] == "final": final(sys.argv[2], sys.argv[3], float(sys.argv[4]) if len(sys.argv) > 4 else -20.0)
     else: print(__doc__)
