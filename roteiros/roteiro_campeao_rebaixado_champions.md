@@ -4,7 +4,7 @@
 
 **Avisos sobre a premissa:**
 - Nunca um campeão da Champions caiu no mesmo ano por resultado de campo. A premissa é inventada, mas as regras e os casos são reais.
-- Protagonista: o Manchester United (pedido do Rafa em 29/12/2026, no lugar de "o seu time"). O United passou o Natal de 2026 em último na Premier League e está vivo na Champions 2026-27 (8 pontos em 6 jogos na fase de liga). O texto diz só fatos de dezembro, então continua certo mesmo que a situação mude antes de o vídeo sair (se sair depois de fevereiro, conferir se o United ainda está na Champions).
+- Protagonista: o Manchester United (pedido do Rafa em 29/12/2026, no lugar de "o seu time"). O United passou o Natal de 2026 em último na Premier League e está vivo na Champions 2026-27 (8 pontos em 6 jogos na fase de liga). **Sem prazo de validade (pedido do Rafa em 29/12/2026):** tudo o que é de 2026 está no passado e com a data dita ("no Natal de dois mil e vinte e seis o United estava em último", "naquele mesmo Natal estava vivo na Champions", "em dois mil e vinte e seis a última rodada…", os prêmios "na Champions de dois mil e vinte e seis"). O United campeão e rebaixado é sempre uma hipótese ("imagina"), sem "hoje", "agora", "ainda" ou "temporada passada". Datas no passado não envelhecem: continuam verdadeiras em qualquer ano. Ao mexer no texto, manter assim.
 - Linha secundária: o Tottenham (perdeu a vaga em 2012 por causa do Chelsea, entrou na Champions em 2025 sendo 17º ao ganhar do United a final da Liga Europa, e quase caiu em 2025-26).
 - A Libertadores é outro vídeo (`roteiro_campeao_rebaixado_libertadores.md`). Este só cita a diferença no fim, sem contar a resposta.
 
@@ -29,13 +29,13 @@
 
 Natal de mil novecentos e trinta e seis. O Manchester United passa a festa em último lugar no Campeonato Inglês. E naquela temporada… ele cai.
 
-Natal de dois mil e vinte e seis. Noventa anos depois, o United está em último de novo. Agora na Premier League. Três vezes campeão da Europa, e lanterna.
+Natal de dois mil e vinte e seis. Noventa anos depois, o United estava em último de novo. Dessa vez na Premier League. Três vezes campeão da Europa, e lanterna.
 
-Só que tem um detalhe que pouca gente está olhando. Esse mesmo United ainda está vivo na Champions. Oito pontos em seis jogos, brigando por uma vaga no mata-mata.
+Só que tinha um detalhe. Naquele mesmo Natal, o United estava vivo na Champions. Oito pontos em seis jogos, brigando por uma vaga no mata-mata.
 
-Então vamos levar isso até o fim. O Manchester United cai na Premier League… e ganha a Champions. Na mesma temporada.
+Então vamos levar isso até o fim. Imagina o Manchester United caindo na Premier League… e ganhando a Champions. Na mesma temporada.
 
-E o calendário deixa. Na Europa, o campeonato acaba antes da final. Na temporada passada, a última rodada do Inglês foi num domingo, e a final da Champions, em Budapeste, no sábado seguinte. Seis dias entre a queda e a decisão.
+E o calendário deixa. Na Europa, o campeonato acaba antes da final. Em dois mil e vinte e seis, a última rodada do Inglês foi num domingo, e a final da Champions, em Budapeste, no sábado seguinte. Seis dias entre a queda e a decisão.
 
 No caminho tem duas histórias. Uma regra que só existe porque um campeão da Europa terminou em quinto no próprio país… e que, anos depois, tirou a vaga de um time que tinha feito tudo certo. Adivinha quem. E o primeiro campeão da história da Champions League, que foi mandado pra segunda divisão… e quem saiu ganhando com isso foi um time brasileiro.
 
@@ -61,7 +61,7 @@ E na Champions o Tottenham foi bem. Terminou entre os oito primeiros da primeira
 
 Domingo, última rodada. Tottenham um, Everton zero, gol do Palhinha. O West Ham ganhou o jogo dele e caiu do mesmo jeito. O Tottenham escapou por dois pontos.
 
-Agora olha o United. Perdeu aquela final, ficou vendo o Tottenham jogar a Champions com o rebaixamento atrás dele… e hoje está no mesmo lugar. Só que pior: em último.
+Agora olha o United. Perdeu aquela final, viu o Tottenham jogar a Champions com o rebaixamento atrás dele… e, um ano e meio depois, estava no mesmo lugar. Só que pior: em último.
 
 **BLOCO 3 — A FINAL DO REBAIXADO**
 
@@ -69,9 +69,9 @@ Primeira pergunta: se o United ganhar a Champions, a taça salva? Não salva. Ne
 
 E na Inglaterra nem daria tempo de discutir. A queda seria confirmada antes da final. O United ia jogar a decisão mais importante da Europa sabendo que, na temporada seguinte, a viagem era pra estádio de vinte mil lugares.
 
-Mas olha o que ele levaria pra casa. Só de chegar à final, a UEFA paga dezoito milhões e meio de euros. Ganhando, mais seis milhões e meio. Somando a campanha inteira, o campeão pode passar de cem milhões de euros. Mais de seiscentos milhões de reais.
+Mas olha o que ele levaria pra casa. Na Champions de dois mil e vinte e seis, só de chegar à final, a UEFA pagava dezoito milhões e meio de euros. Ganhando, mais seis milhões e meio. Somando a campanha inteira, o campeão podia passar de cem milhões de euros. Mais de seiscentos milhões de reais.
 
-Então o United cai, mas cai rico. E com a quarta Champions da história dele.
+Então o United cai, mas cai rico. E com mais uma Champions na sala de troféus.
 
 A pergunta é o que ele faz com essa taça no ano seguinte. E a resposta começa justo no maior rival do United: o Liverpool.
 
@@ -93,7 +93,7 @@ O Tottenham tinha terminado em quarto. Vaga garantida… desde que o Chelsea nã
 
 Naquela semana, a torcida do Tottenham virou torcedora do Bayern. Não adiantou. Empate, pênaltis, Chelsea campeão. E o Tottenham, que tinha feito tudo certo no campeonato, foi parar na Liga Europa.
 
-Hoje a regra é outra. A vaga do campeão é a mais, e ninguém do país perde lugar. E em nenhum lugar ela pergunta em que divisão o campeão vai estar. Então a resposta é: sim. Se o United ganhar a Champions e cair, ele joga a Champions seguinte saindo da segunda divisão.
+Depois, a UEFA mudou a regra. A vaga do campeão passou a ser a mais, e ninguém do país perde lugar. E em nenhum lugar ela pergunta em que divisão o campeão vai estar. Então a resposta é: sim. Se o United ganhar a Champions e cair, ele joga a Champions seguinte saindo da segunda divisão.
 
 **BLOCO 5 — O CAMPEÃO QUE FOI PRA SEGUNDA DIVISÃO**
 
@@ -181,7 +181,7 @@ Deixa seu like e seu hype. Se inscreve no canal e fica uma frase que levo comigo
 | Manchester United em último lugar na Premier League no Natal de 2026 (derrota de 3 x 2 para o Arsenal em 20/12), a primeira vez desde 1936; naquela temporada (1936-37) o United foi rebaixado; três títulos europeus (1968, 1999, 2008) | Confirmado | The Analyst (Opta), Irish News, BetLogic |
 | Manchester United na Champions 2026-27: 8 pontos em 6 jogos da fase de liga (2 vitórias, 2 empates, 2 derrotas; último jogo: 1 x 1 com o RB Leipzig em 8/12), ainda na briga por vaga no mata-mata | Confirmado (a posição na tabela varia entre as fontes, por isso o roteiro não diz a posição) | Wikipedia, Khel Now |
 | Liverpool, o maior rival do Manchester United | Conhecimento geral (o clássico do noroeste da Inglaterra) | — |
-| "A quarta Champions da história dele": o United tem três (1968, 1999, 2008) | Confirmado | The Analyst |
+| "Três vezes campeão da Europa": 1968, 1999 e 2008 | Confirmado | The Analyst |
 | Tottenham campeão da Liga Europa 2025 (1 x 0 no Manchester United, Brennan Johnson, em Bilbao) terminando o Inglês 2024-25 em 17º | Confirmado | UEFA, Al Jazeera, Goal |
 | Campeão da Liga Europa ganha vaga na fase de liga da Champions | Confirmado | UEFA |
 | Inglaterra com seis times na Champions 2025-26 (os cinco primeiros do campeonato mais o Tottenham) | Confirmado pela regra e pela classificação (Liverpool, Arsenal, City, Chelsea e Newcastle + Tottenham) | UEFA |
@@ -191,7 +191,7 @@ Deixa seu like e seu hype. Se inscreve no canal e fica uma frase que levo comigo
 | Conversão: € 100 milhões ≈ R$ 630 milhões (câmbio de ~R$ 6,30 usado no vídeo do Mundial) | Aproximação | — |
 | Liverpool 2005: 3 x 0 contra no primeiro tempo, empate em seis minutos, título nos pênaltis; 5º no Inglês, atrás do Everton; a exceção da UEFA virou regra | Confirmado | UEFA |
 | Chelsea 2012: 6º no Inglês, campeão da Champions sobre o Bayern em Munique (pênaltis); o Tottenham, 4º, perdeu a vaga pelo limite de quatro por país e foi para a Liga Europa; a torcida do Tottenham torceu pelo Bayern | Confirmado | Inside World Football, Bleacher Report, Wikipedia |
-| Hoje a vaga do campeão não tira lugar de ninguém do país (o caso do Tottenham em 2025-26 mostra isso) | Confirmado | UEFA |
+| Depois da mudança, a vaga do campeão não tira lugar de ninguém do país (o caso do Tottenham em 2025-26 mostra isso) | Confirmado | UEFA |
 | Birmingham 2 x 1 Arsenal, final da Copa da Liga 2011, gol no fim depois de confusão entre o goleiro e o zagueiro do Arsenal; rebaixado na última rodada perdendo para o Tottenham (2 x 1) | Confirmado | Sports Mole, UEFA |
 | Wigan 1 x 0 Manchester City, final da Copa da Inglaterra 2013 (cabeçada nos acréscimos em escanteio); rebaixado três dias depois (Arsenal 4 x 1) | Confirmado | Wikipedia, Al Jazeera |
 | Birmingham e Wigan jogaram a Liga Europa na Championship (segunda divisão) | Confirmado | Wikipedia |
