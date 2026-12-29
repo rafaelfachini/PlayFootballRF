@@ -7,7 +7,8 @@ uso: python3 scripts/montar_video.py scripts/edl_<jogador>.py <saida.mp4> [--mus
   --res 960x540      resolução de saída (prévia em 540p; os cards são renderizados em 1080p e reduzidos)
   --trechos "a-b,c-d" --audio mix.wav   prévia só dos trechos corrigidos (segundos do vídeo): renderiza só as cenas e os cards
                      desses trechos e junta os trechos num arquivo só, com a minutagem do vídeo no canto e o áudio da mix
-  --dump <arq.json>  grava o trecho escolhido de cada cena (para travar as cenas que não mudam numa correção: clip(..., fix=True))
+  --dump <arq.json>  grava o trecho escolhido de cada cena (para travar as cenas que não mudam numa correção: clip(..., fix=True));
+                     com --so-dump, só grava e sai
 
 Regras do CLAUDE.md aplicadas aqui: janela sem corte interno em cada clipe (detecção de cena), cena mínima de 2 s,
 nenhum trecho repetido em menos de 60 s, recorte de logo/placar, sem bordas pretas (fundo desfocado para fonte
@@ -176,6 +177,7 @@ if "--dump" in args:  # trecho escolhido de cada cena, para travar as cenas que 
     dp = args[args.index("--dump") + 1]
     json.dump([dict(t=s["t"], k=s["k"], cut=s.get("cut"), ss=s.get("ss"), ss0=s.get("ss0"), slow=s.get("slow"), dur=s["dur"])
                for s in shots], open(dp, "w"), indent=0)
+    if "--so-dump" in args: sys.exit(0)
 
 
 def cropdet(f, ss, d):

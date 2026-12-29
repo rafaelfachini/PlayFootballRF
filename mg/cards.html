@@ -727,15 +727,16 @@ const B = {
     // o painel retangular fica sempre na mesma altura, com ou sem a faixa branca embaixo
     // (antes subia quando tinha faixa e os quadros seguidos ficavam desalinhados); desde o vídeo do Caça-Rato fica 40 px mais baixo
     // e a faixa (18 px abaixo do quadro, 62 px de altura) termina a 34 px da borda
-    const sq = !!P.square, w = sq ? 440 : (P.w || 820), h = sq ? 440 : (P.h || 330), x = P.side === "l" ? 90 : W - 90 - w, y = P.y ?? (sq ? (P.sub ? H - 90 - 440 : H - 50 - h) : H - 50 - 104 - h + 40);
-    const sc = P.scale || 1;  // escala das letras, para um card com muito texto (só quando pedido)
+    // sqSize: lado do quadro quadrado (padrão 440); menor só no card em que o Rafa pedir, com as letras na mesma proporção
+    const q = P.sqSize || 440, sq = !!P.square, w = sq ? q : (P.w || 820), h = sq ? q : (P.h || 330), x = P.side === "l" ? 90 : W - 90 - w, y = P.y ?? (sq ? (P.sub ? H - 90 - q : H - 50 - h) : H - 50 - 104 - h + 40);
+    const sc = (P.scale || 1) * (sq ? q / 440 : 1);  // escala das letras, para um card com muito texto (só quando pedido)
     const k = E.out5(prog(t, 0, .45));
     ctx.save(); ctx.beginPath(); ctx.rect(x - 22, y - 22, (w + 44) * k, h + 44); ctx.clip();
     ctx.fillStyle = ctx.createPattern(woodB, 'repeat'); ctx.fillRect(x - 22, y - 22, w + 44, h + 44);
     ctx.fillStyle = C.black; ctx.fillRect(x, y, w, h);
     ctx.fillStyle = 'rgba(90,54,34,.3)'; for (let yy = y + 12; yy < y + h - 6; yy += 14) for (let xx = x + 12; xx < x + w - 6; xx += 14) ctx.fillRect(xx, yy, 3, 3);
     // stack head / number (or big word) / label with fixed gaps and centre the stack in the board
-    const oH = P.head ? fit(P.head, w - 60, { size: 50 * sc, font: 'Bebas Neue', ls: 8 }) : null;
+    const oH = P.head ? fit(P.head, w - 60, { size: (P.headSize || 50) * sc, font: 'Bebas Neue', ls: P.headLs ?? 8 }) : null;  // headSize/headLs: só no card em que o Rafa pedir a linha de cima maior
     // palavra grande em fonte sólida com brilho: no painel pequeno o LED pontilhado fica ilegível (ARTILHEIRO, CONTRATO...)
     const ns = (sq ? 190 : 130) * sc, bigS = P.n !== undefined ? 0 : fit(P.big, w - 90, { size: (sq ? 170 : 124) * sc }).size;
     const oL = P.label ? fit(P.label, w - 60, { size: (sq ? 96 : 62) * sc }) : null;
