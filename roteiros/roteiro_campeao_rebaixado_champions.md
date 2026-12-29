@@ -16,9 +16,9 @@
 - Fatos em comum (são o próprio assunto): os seis dias entre a última rodada e a final, a regra do campeão que nasceu com o Liverpool em 2005, o Tottenham 17º na Champions, o Wigan e o Marseille de 1993. Cada um é contado com outras palavras e outro foco.
 
 **Títulos sugeridos:**
-1. O Manchester United Pode Ser Campeão da Europa na Segunda Divisão?
-2. Campeão da Champions e Rebaixado: O United Jogaria a Champions de Novo?
-3. O Que Acontece Se um Time Ganhar a Champions e Cair no Mesmo Ano? (título do pedido; é quase a tradução do título do vídeo de referência, por isso fica como terceira opção)
+1. **O Que Acontece Se um Time Ganhar a Champions e Cair no Mesmo Ano?** (escolhido pelo Rafa em 29/12/2026)
+2. O Manchester United Pode Ser Campeão da Europa na Segunda Divisão? (reserva)
+3. Campeão da Champions e Rebaixado: O United Jogaria a Champions de Novo? (reserva)
 
 **Thumbnail:** sem pedido. Sugestão: jogador do United com a taça da Champions na frente e a tabela da Premier League com o United em último atrás, escrito "REBAIXADO?".
 
