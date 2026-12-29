@@ -5,11 +5,11 @@
        python3 scripts/masterizar_narracao.py ganhos Speed_1.wav Speed_2.wav ...
 2) nivelar: depois da montagem e da aceleração, com as palavras do Whisper (tempo de início e fim de cada palavra):
        python3 scripts/masterizar_narracao.py nivelar <narracao_montada.wav> <palavras.json> <saida.wav>
-   Ganho por frase, como o clip gain de um editor: mede o nível da fala de cada frase (K-weighted, só os trechos com voz) e
-   compara com a mediana da narração. Frase mais de 0,75 dB abaixo sobe até a mediana; frase mais de 2 dB acima desce até
-   1,5 dB acima (a ênfase continua). A troca de ganho fica no silêncio entre as frases (rampa de 40 ms). Não muda o timbre.
-   No vídeo 09 o ElevenLabs deixou frases até 6 dB mais baixas ("o nervoso me pegou", "o Speed pede desculpa"), que o
-   Rafa ouviu como queda de volume; o desvio entre as frases caiu de 2,9 para 0,95 dB. Gera <saida>.txt com cada correção.
+   Ganho por frase, como o clip gain de um editor, trocado no silêncio entre as frases (rampa de 40 ms); não muda o timbre.
+   Etapa 1: frase mais de 1 dB abaixo da mediana sobe até ela (frase curta junta com a vizinha de volume mais parecido).
+   Etapa 2: o volume de 3 s (o que o ouvido percebe como "subiu/desceu") fica a ±1 dB da mediana.
+   No vídeo 09 o ElevenLabs deixou frases até 6 dB mais baixas ("o nervoso me pegou", "o Speed pede desculpa"); o tempo com o
+   volume a mais de 2 dB da mediana caiu de 26% para 7%. Gera <saida>.txt com cada correção.
 3) final: depois do nivelamento e da aceleração ("acelerar_com": "rubberband3").
        python3 scripts/masterizar_narracao.py final <narracao_montada.wav> <saida.wav> [alvo_lufs=-20]
    Só volume até o alvo, com limitador nos picos (-1,2 dBTP). Nada de EQ, compressor, de-esser ou passa-alta: o R3 não muda
