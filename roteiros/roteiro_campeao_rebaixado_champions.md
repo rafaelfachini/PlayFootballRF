@@ -101,7 +101,7 @@ Campeão europeu cair não é novidade. O próprio Manchester United já caiu se
 
 Mas teve um campeão da Europa que caiu de um jeito diferente. Não foi por perder jogos: um ano depois de ganhar a Champions, ele foi punido e mandado pra segunda divisão.
 
-O primeiro campeão da história da Champions League, com esse nome, é o Olympique de Marseille. Um a zero no Milan, gol de cabeça do zagueiro Basile Boli.
+Esse campeão é o Olympique de Marseille, em mil novecentos e noventa e três. Naquele ano, a antiga Copa dos Campeões tinha acabado de virar Champions League. E o Marseille foi o primeiro campeão com o nome novo: um a zero no Milan, gol de cabeça do zagueiro Basile Boli.
 
 Só que, seis dias antes dessa final, o Marseille joga pelo Campeonato Francês contra o Valenciennes. E a investigação descobre que jogadores do Valenciennes receberam dinheiro pra facilitar o jogo. A ideia, segundo as investigações, era o Marseille chegar inteiro na final.
 
@@ -197,7 +197,7 @@ Deixa seu like e seu hype. Se inscreve no canal e fica uma frase que levo comigo
 | Wigan 1 x 0 Manchester City, final da Copa da Inglaterra 2013 (cabeçada nos acréscimos em escanteio); rebaixado três dias depois (Arsenal 4 x 1) | Confirmado | Wikipedia, Al Jazeera |
 | Birmingham e Wigan jogaram a Liga Europa na Championship (segunda divisão) | Confirmado | Wikipedia |
 | Campeões europeus rebaixados anos depois: Manchester United (campeão em 1968, caiu em 1974), Aston Villa (1982, caiu em 1987), Nottingham Forest (1979 e 1980, caiu em 1993), Hamburgo (1983, caiu em 2018) | Confirmado (Aston Villa com fonte; os outros são dados históricos conhecidos, conferir antes de gravar) | Wikipedia |
-| Marseille, primeiro campeão da Champions League (1993), 1 x 0 no Milan, gol de Basile Boli | Confirmado | UEFA |
+| Marseille, primeiro campeão da Champions League (1993; a Copa dos Campeões passou a se chamar Champions League na temporada 1992-93), 1 x 0 no Milan, gol de Basile Boli | Confirmado | UEFA |
 | Caso VA-OM: jogo contra o Valenciennes seis dias antes da final; título francês retirado; o PSG recusou; campeonato sem campeão; exclusão da Champions 1993-94, da Supercopa e do Intercontinental; rebaixamento pela federação francesa; a Champions foi mantida | Confirmado | Wikipedia, The New European, site do Marseille |
 | Milan no lugar do Marseille no Intercontinental de 1993, em Tóquio; São Paulo 3 x 2 Milan, gol do título de Müller no fim; São Paulo bicampeão, com Telê Santana | Confirmado | RSSSF, Wikipedia |
 
