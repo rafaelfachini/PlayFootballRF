@@ -165,7 +165,7 @@ async function boot(scenes) {
     s.draw(lt, s.dur, s);
     ctx.setTransform(1, 0, 0, 1, 0, 0);
     if (window.OVERLAY_FADE) {                                     // overlays fade in/out instead of wiping
-      const a = Math.min(clamp(lt / .35), clamp((s.dur - lt) / .35));
+      const a = Math.min(clamp(lt / .35), window.OVERLAY_FADE_OUT === false ? 1 : clamp((s.dur - lt) / .35));
       ctx.globalCompositeOperation = 'destination-in'; ctx.fillStyle = `rgba(0,0,0,${a})`; ctx.fillRect(0, 0, W, H);
       ctx.globalCompositeOperation = 'source-over';
     }

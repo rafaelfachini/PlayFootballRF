@@ -10,7 +10,7 @@ html,body{margin:0;background:transparent}canvas{display:block}
 // Card library — Play Football RF standard: Model A ("Quadra") + Model B ("Placar").
 // Usage: cards.html#{"type":"A.title","dur":5,...}
 const P = JSON.parse(decodeURIComponent(location.hash.slice(1) || '{"type":"A.title","dur":5}'));
-const OV = !!P.overlay; window.OVERLAY_FADE = OV;
+const OV = !!P.overlay; window.OVERLAY_FADE = OV; window.OVERLAY_FADE_OUT = !P.noFadeOut;  // noFadeOut: o card fica inteiro até o último quadro (o versículo do fim do vídeo 09)
 const woodA = makeWood(W + 300, H + 300, P.seed || 11);
 const woodB = makeWood(W, 260, 5);
 
