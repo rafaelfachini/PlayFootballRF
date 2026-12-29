@@ -7,7 +7,7 @@ Dois passos, antes e depois da montagem (scripts/montar_edicao.py):
        python3 scripts/masterizar_narracao.py igualar <pasta_saida> Speed_1.wav Speed_2.wav ...
    Grava <pasta_saida>/igualado_<nome>.wav; esses arquivos entram no config do montar_edicao (com volume_fixo_db 0).
 
-2) master: tratamento da voz e volume final, depois da montagem e da aceleração.
+2) master: tratamento da voz e volume final, depois da montagem e da aceleração (montar_edicao com "acelerar_com": "psola").
        python3 scripts/masterizar_narracao.py master <narracao_montada.wav> <saida.wav> [presenca_db=1.0]
    passa-alta 80 Hz -> rotação de fase (picos de vogal mais baixos) -> compressão RMS 2:1 a partir de -20 dB ->
    compressão de picos 4:1 a partir de -18 dB -> EQ de casamento que devolve o timbre da gravação original (+1 dB de

@@ -106,6 +106,9 @@
   (`scripts/montar_edicao.py`). Conferir depois que não há corte seco no fim de fala.
 - **Não acelerar a voz com time-stretch** (rubberband/atempo): mesmo 2,5% deixou o timbre diferente, robótico e com estalos.
   Para deixar a narração mais rápida, encurtar as pausas (`pausa`/`pausa_depois` no config de `scripts/montar_edicao.py`).
+  Quando o Rafa pedir 1,12x numa narração gravada por ele, acelerar com PSOLA (`"acelerar_com": "psola"`, Praat via
+  `pip install praat-parselmouth`): no vídeo 09 o atempo acelerou de forma irregular (trechos de 40 ms a até 1,6x) e cortou sílabas
+  ("não é novidade pra ele", "Roberto Carlos", "respondeu pra ele", o "e" de "10 e 35"); o PSOLA tira ciclos inteiros da voz por igual.
 - Deixar 1 s de silêncio depois da última fala; a música termina com fade-out de 4 s.
 - Tratar a voz (passa-alta, de-esser, EQ de presença, compressão e limitador; **sem redução de ruído** em áudio gerado por IA) e mixar a música em
   ducking abaixo da voz; loudness final -14 LUFS.

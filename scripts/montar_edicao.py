@@ -7,7 +7,8 @@ config.json:
   "pausa": 0.3,                      # silêncios internos maiores que isso viram 0,3 s
   "final": 1.0,                      # silêncio depois da última fala
   "velocidade": 1.12,                # opcional: acelera mantendo o tom (padrão do fluxo, MODELO_EDICAO.md seção 0)
-  "acelerar_com": "atempo",          # opcional: "atempo" (WSOLA; no vídeo 09 mudou menos o timbre) ou "rubberband" (padrão antigo)
+  "acelerar_com": "psola",          # opcional: "psola" (Praat, recomendado para voz gravada), "atempo" (acelera de forma irregular:
+                                     # soou como cortes no vídeo 09) ou rubberband (padrão antigo, deixou a voz robótica)
   "volume_fixo_db": 0,               # opcional: ganho fixo no fim, no lugar do loudnorm (quando o Rafa pede só ajuste de volume)
   "segmentos": [
     {"arquivo": "audio/rafa_v2/parte_01.mp3", "de": 0, "ate": 34.04, "pausa_depois": 0.3},
@@ -109,10 +110,22 @@ for k, s in enumerate(cfg["segmentos"]):
     print(f"{k+1:02d} {f.split('/')[-1]:24s} {st:6.2f}–{en:6.2f}  pausa {gap}", flush=True)
 
 y = np.concatenate(pieces)
+dur_saida = len(y) / SR / cfg.get("velocidade", 1.0)
+if cfg.get("velocidade", 1.0) != 1.0 and cfg.get("acelerar_com") == "psola":
+    # PSOLA (Praat): tira ciclos inteiros da voz, de forma uniforme. O atempo acelera de forma irregular (trechos de 40 ms
+    # entre 1,0x e 1,5x) e, no vídeo 09, isso soou como cortes em sílabas rápidas ("pra ele", "Roberto Carlos").
+    import parselmouth
+    from parselmouth.praat import call
+    snd = parselmouth.Sound(y.astype(np.float64), sampling_frequency=SR)
+    y = call(snd, "Lengthen (overlap-add)", 75, 400, 1 / cfg["velocidade"]).values[0].astype(np.float32)
+    acelera = ""
+elif cfg.get("velocidade", 1.0) != 1.0:
+    acelera = (f"atempo={cfg['velocidade']}," if cfg.get("acelerar_com") == "atempo" else
+               f"rubberband=tempo={cfg['velocidade']}:pitchq=quality:window=short:formant=preserved,")
+else:
+    acelera = ""
 pcm = (np.clip(y, -1, 1) * 32767).astype(np.int16).tobytes()
 subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "s16le", "-ar", str(SR), "-ac", "1", "-i", "-",
-                "-af", ((f"atempo={cfg['velocidade']}," if cfg.get("acelerar_com") == "atempo" else
-                         f"rubberband=tempo={cfg['velocidade']}:pitchq=quality:window=short:formant=preserved,") if cfg.get("velocidade", 1.0) != 1.0 else "")
-                + (f"volume={cfg['volume_fixo_db']}dB" if "volume_fixo_db" in cfg else "loudnorm=I=-16:TP=-1.5:LRA=11"), "-ar", str(SR), "-b:a", "192k", out], input=pcm, check=True)
-json.dump(dict(duracao=round(len(y) / SR / cfg.get("velocidade", 1.0), 2), velocidade=cfg.get("velocidade", 1.0), segmentos=log), open(out + ".json", "w"), ensure_ascii=False, indent=1)
-print("duração", round(len(y) / SR / cfg.get("velocidade", 1.0), 1), "s")
+                "-af", acelera + (f"volume={cfg['volume_fixo_db']}dB" if "volume_fixo_db" in cfg else "loudnorm=I=-16:TP=-1.5:LRA=11"), "-ar", str(SR), "-b:a", "192k", out], input=pcm, check=True)
+json.dump(dict(duracao=round(dur_saida, 2), velocidade=cfg.get("velocidade", 1.0), segmentos=log), open(out + ".json", "w"), ensure_ascii=False, indent=1)
+print("duração", round(dur_saida, 1), "s")
