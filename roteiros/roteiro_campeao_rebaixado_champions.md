@@ -85,9 +85,9 @@ O campeão da Europa ia ficar fora da Champions seguinte.
 
 A UEFA abre uma exceção. E depois disso, vira regra: quem ganha a Champions tem lugar garantido no ano seguinte, mesmo sem se classificar pelo campeonato do país.
 
-Só que essa regra tinha uma pegadinha. Cada país podia ter no máximo quatro times na Champions. E ela aparece alguns anos depois.
+Só que essa regra tinha uma pegadinha: cada país podia ter no máximo quatro times na Champions. E isso virou um problema sete anos depois.
 
-O Chelsea faz uma temporada horrorosa no Inglês e termina em sexto. Mas chega à final da Champions. Contra o Bayern, na Alemanha, no estádio do Bayern.
+Em dois mil e doze, o Chelsea faz uma temporada horrorosa no Inglês e termina em sexto. Mas chega à final da Champions. Contra o Bayern, na Alemanha, no estádio do Bayern.
 
 O Tottenham tinha terminado em quarto. Vaga garantida… desde que o Chelsea não fosse campeão. Porque, se o Chelsea ganhasse, ele entrava como campeão e alguém do país tinha que sair. E esse alguém era o quarto colocado.
 
