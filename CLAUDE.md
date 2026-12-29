@@ -265,6 +265,9 @@
   não tem clima definido. No vídeo 09 (Speed) o Rafa pediu preferência para Like That e Beat Your Competition (começa e termina com
   Beat Your Competition, que continua no capítulo 1; Like That do capítulo 2 ao 4, e a Beat Your Competition volta do começo
   no último capítulo); não precisa trocar em toda virada de capítulo, mas toda troca cai numa virada.
-- **Card do versículo:** segue o modelo do card do vídeo dos 1000 gols do CR7 (Claude_Duet 05); versículo longo fica em dois cards.
+- **Card do versículo:** segue o modelo do card do vídeo dos 1000 gols do CR7 (Claude_Duet 05), que o Rafa mostrou em prints em
+  29/12/2026: é o `A.frase` **por cima do vídeo** (barra marrom, a referência no rótulo preto, o versículo numa linha em Anton e o
+  traço branco embaixo), não um card de tela cheia (`A.verse` e `A.sentence` com título não são esse modelo). Versículo longo fica em
+  dois cards seguidos, com a mesma referência e o mesmo tamanho de letra (`tSize`); as aspas abrem no primeiro e fecham no último.
 - **Correções:** mexer só nos trechos que o Rafa citou; nenhum outro clipe muda de lugar. Antes de renderizar o final, conferir o
   vídeo inteiro e renderizar uma vez só (abaixo de 500 MB, −14 LUFS).
