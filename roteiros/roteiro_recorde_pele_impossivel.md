@@ -27,7 +27,7 @@ Cinquenta e seis anos depois do último título dele, ninguém igualou. Nem o Me
 
 Tem recorde que dura porque ninguém liga. Esse dura porque é quase impossível. E neste vídeo eu vou te mostrar a matemática disso: por que nem o próprio Brasil, com a melhor geração de todas, conseguiu repetir.
 
-Mas tem uma coisa que aconteceu em julho deste ano, naquela final em Nova Jersey, que muda a conversa. Pela primeira vez em mais de meio século, tem gente em campo com idade, tempo e time pra tentar.
+Mas tem uma coisa que aconteceu em julho de dois mil e vinte e seis, naquela final em Nova Jersey, que muda a conversa. Pela primeira vez em mais de meio século, tem gente em campo com idade, tempo e time pra tentar.
 
 E no fim eu te digo quanto eu acho que esse "impossível" vale hoje.
 

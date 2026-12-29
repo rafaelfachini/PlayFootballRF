@@ -17,7 +17,7 @@
 
 **BLOCO 1 — OS MENINOS DA VILA**
 
-Dezembro deste ano. Depois de oito temporadas, o Fluminense anuncia a saída do Ganso. Trezentos e quarenta e um jogos, a Libertadores de dois mil e vinte e três, e um recado: obrigado, maestro.
+Dezembro de dois mil e vinte e seis. Depois de oito temporadas, o Fluminense anuncia a saída do Ganso. Trezentos e quarenta e um jogos, a Libertadores de dois mil e vinte e três, e um recado: obrigado, maestro.
 
 Na mesma semana, o Neymar conta que conversou com ele e tentou convencer o Ganso a jogar no Santos em dois mil e vinte e sete.
 

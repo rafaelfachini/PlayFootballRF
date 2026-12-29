@@ -25,7 +25,7 @@ Só que tem alguém subindo nessa lista mais rápido do que qualquer um esperava
 
 Setenta e oito parece longe de cento e quarenta. E é. Mas neste vídeo eu vou te mostrar um número que muda essa conta, e que devia preocupar muito mais o Cristiano do que o placar atual.
 
-Antes disso, tem um recorde do Cristiano que o Mbappé já quebrou neste ano. E tem uma coisa que o Cristiano tem cinco e o Mbappé tem zero. É ela que pode decidir tudo.
+Antes disso, tem um recorde do Cristiano que o Mbappé já quebrou em dois mil e vinte e seis. E tem uma coisa que o Cristiano tem cinco e o Mbappé tem zero. É ela que pode decidir tudo.
 
 **BLOCO 2 — O QUE JÁ CAIU**
 
@@ -59,7 +59,7 @@ E pra responder isso, tem que olhar a idade.
 
 **BLOCO 4 — O NÚMERO QUE ASSUSTA**
 
-O Mbappé fez vinte e oito anos agora, em dezembro. Com setenta e oito gols na Champions.
+O Mbappé fez vinte e oito anos em dezembro. Com setenta e oito gols na Champions.
 
 Agora volta no tempo. Quando o Cristiano fez vinte e oito anos, em fevereiro de dois mil e treze, ele tinha uns cinquenta gols na Champions.
 

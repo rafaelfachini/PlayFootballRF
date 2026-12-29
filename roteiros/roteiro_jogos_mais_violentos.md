@@ -18,7 +18,7 @@
 
 **BLOCO 1 — CINQUENTA E TRÊS**
 
-Novembro deste ano, Minas Gerais. Semifinal do campeonato mineiro sub-vinte, Uberlândia contra Mamoré.
+Novembro de dois mil e vinte e seis, Minas Gerais. Semifinal do campeonato mineiro sub-vinte, Uberlândia contra Mamoré.
 
 Nos acréscimos, começa uma briga. E não para. Entra jogador do banco, entra comissão técnica, entra dirigente. O árbitro desiste de apitar e encerra o jogo.
 
@@ -72,7 +72,7 @@ E agora volta aquele nome. O Ken Aston, o juiz da Batalha de Santiago, era o che
 
 Nasciam os cartões. Eles estrearam na Copa de setenta. E o primeiro jogador expulso com cartão vermelho numa Copa foi justamente um chileno, o Carlos Caszely, em setenta e quatro.
 
-O Rattín morreu em julho deste ano, aos oitenta e nove anos. O jogador que fez o futebol inventar o cartão vermelho.
+O Rattín morreu em julho de dois mil e vinte e seis, aos oitenta e nove anos. O jogador que fez o futebol inventar o cartão vermelho.
 
 **BLOCO 5 — NUREMBERG**
 
@@ -104,13 +104,13 @@ A Espanha ganhou com gol do Iniesta na prorrogação. Mas o título do jogo mais
 
 **BLOCO 7 — ANTES OU HOJE?**
 
-E aí a gente volta pro começo. Em dois mil e onze, num jogo da quinta divisão da Argentina, Claypole contra Victoriano Arenas, o juiz expulsou todos os vinte e dois jogadores, os reservas e parte da comissão técnica. Trinta e seis cartões vermelhos. Ficou quinze anos como recorde. Até novembro deste ano, em Minas.
+E aí a gente volta pro começo. Em dois mil e onze, num jogo da quinta divisão da Argentina, Claypole contra Victoriano Arenas, o juiz expulsou todos os vinte e dois jogadores, os reservas e parte da comissão técnica. Trinta e seis cartões vermelhos. Ficou quinze anos como recorde. Até novembro de dois mil e vinte e seis, em Minas.
 
 Então, o futebol era mais violento antes ou hoje?
 
 Tem quem diga que antes. Em sessenta e dois, a polícia entrava em campo e o juiz nem via o soco. Hoje tem câmera em todo canto, tem VAR, tem punição depois do jogo. Numa Copa de hoje, uma Batalha de Santiago seria quase impossível.
 
-E tem quem diga que a violência só mudou de lugar. Saiu dos grandes jogos, onde todo mundo está olhando, e foi pra onde ninguém olha. O recorde de cartões vermelhos não foi batido numa Copa. Foi num jogo de garotos de vinte anos, neste ano, aqui no Brasil.
+E tem quem diga que a violência só mudou de lugar. Saiu dos grandes jogos, onde todo mundo está olhando, e foi pra onde ninguém olha. O recorde de cartões vermelhos não foi batido numa Copa. Foi num jogo de garotos de vinte anos, em dois mil e vinte e seis, aqui no Brasil.
 
 E pra você: o futebol era mais violento antes ou é mais violento hoje? Comenta aqui: ANTES ou HOJE.
 

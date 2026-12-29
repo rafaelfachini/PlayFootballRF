@@ -17,7 +17,7 @@
 
 **BLOCO 1 — DOIS MILHÕES**
 
-Vinte de julho deste ano. Quase dois milhões de pessoas nas ruas de Madri. A Espanha é campeã do mundo pela segunda vez.
+Vinte de julho de dois mil e vinte e seis. Quase dois milhões de pessoas nas ruas de Madri. A Espanha é campeã do mundo pela segunda vez.
 
 Da última vez que isso aconteceu, a história terminou assim: quatro anos depois, na estreia da Copa seguinte, a Espanha levou cinco gols da Holanda. E voltou pra casa depois de dois jogos.
 
@@ -65,11 +65,11 @@ Foi aí que chegou um técnico que quase ninguém conhecia fora da Espanha.
 
 Luis de la Fuente. Ele assume em dezembro de dois mil e vinte e dois, logo depois da eliminação pro Marrocos. Vinha das seleções de base. Tinha sido campeão europeu sub-dezenove, campeão europeu sub-vinte e um e medalha de prata na Olimpíada de Tóquio.
 
-E esse detalhe explica muita coisa. Três titulares da final da Copa deste ano jogaram com ele naquela Olimpíada: o goleiro Unai Simón, o Dani Olmo e o Oyarzabal. Ele não chegou pra conhecer o elenco. Ele já conhecia todo mundo desde garoto.
+E esse detalhe explica muita coisa. Três titulares da final da Copa de dois mil e vinte e seis jogaram com ele naquela Olimpíada: o goleiro Unai Simón, o Dani Olmo e o Oyarzabal. Ele não chegou pra conhecer o elenco. Ele já conhecia todo mundo desde garoto.
 
 E a Espanha começa a ganhar de novo. Liga das Nações em dois mil e vinte e três. Euro em dois mil e vinte e quatro, com sete vitórias em sete jogos e um garoto de dezessete anos chamado Lamine Yamal. Vice da Liga das Nações em vinte e cinco, perdendo nos pênaltis pra Portugal.
 
-E aí, em julho deste ano, a Copa. Final contra a Argentina, zero a zero no tempo normal, gol do Ferran Torres na prorrogação. Dezesseis anos depois, a Espanha é campeã do mundo de novo.
+E aí, em julho de dois mil e vinte e seis, a Copa. Final contra a Argentina, zero a zero no tempo normal, gol do Ferran Torres na prorrogação. Dezesseis anos depois, a Espanha é campeã do mundo de novo.
 
 Só que a pergunta deste vídeo é o depois. E o depois começou rápido.
 

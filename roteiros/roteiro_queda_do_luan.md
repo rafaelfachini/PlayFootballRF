@@ -23,7 +23,7 @@ O Luan recebe na entrada da área, dribla o goleiro e toca por cima. Gol. O Grê
 
 Ele termina aquela Libertadores eleito o melhor jogador da competição. No fim do ano, é eleito o melhor jogador da América do Sul. Tinha vinte e quatro anos e uma medalha de ouro olímpica.
 
-Agora corta pra fevereiro deste ano. Uma reportagem conta que o Luan, com trinta e dois anos, está sem jogar há duas temporadas. Sem clube. E que deve se aposentar em silêncio, sem anúncio.
+Agora corta pra fevereiro de dois mil e vinte e seis. Uma reportagem conta que o Luan, com trinta e dois anos, está sem jogar há duas temporadas. Sem clube. E que deve se aposentar em silêncio, sem anúncio.
 
 Do melhor da América ao esquecimento em menos de nove anos.
 
@@ -103,7 +103,7 @@ Desde então, nada. Nenhum clube, nenhum anúncio.
 
 Os números da carreira dele param em trezentos e noventa e sete jogos, oitenta e sete gols e quarenta e sete assistências. Só que quase tudo isso foi até dois mil e dezenove. Dali em diante, foram poucos jogos espalhados por quatro clubes. Desde dois mil e vinte e dois, segundo a reportagem, ele entrou em campo só vinte e duas vezes.
 
-A reportagem do Correio, de fevereiro deste ano, conta o que se sabe. Dores no quadril que incomodam até nas tarefas do dia a dia. Uma lesão crônica no tornozelo que se arrasta há anos. E, segundo pessoas próximas, um cansaço da rotina e da pressão de ter que render.
+A reportagem do Correio, de fevereiro de dois mil e vinte e seis, conta o que se sabe. Dores no quadril que incomodam até nas tarefas do dia a dia. Uma lesão crônica no tornozelo que se arrasta há anos. E, segundo pessoas próximas, um cansaço da rotina e da pressão de ter que render.
 
 O interesse dos clubes, segundo a reportagem, é praticamente zero. E ele só voltaria por uma proposta que não desse pra recusar, num projeto competitivo.
 

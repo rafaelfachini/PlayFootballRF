@@ -103,7 +103,7 @@ Fim da Copa. E agora vem a parte que quase ninguém acompanhou.
 
 Depois de uma Copa assim, o normal é a seleção se desmanchar. O técnico velho se aposenta, os jogadores mais experientes param, e o país pequeno volta pro lugar dele.
 
-Curaçao fez o contrário. O Advocaat, que tinha dito que ia parar depois da Copa, renovou. Contrato até julho do ano que vem, quando ele vai estar com setenta e nove anos. A federação falou em continuidade e estabilidade. E o técnico ainda elogiou o elenco: um grupo fantástico de trabalhar.
+Curaçao fez o contrário. O Advocaat, que tinha dito que ia parar depois da Copa, renovou. Contrato até julho de dois mil e vinte e sete, quando ele vai estar com setenta e nove anos. A federação falou em continuidade e estabilidade. E o técnico ainda elogiou o elenco: um grupo fantástico de trabalhar.
 
 E aí começa a Liga das Nações da Concacaf. Primeira rodada: Costa Rica contra Curaçao, no Saprissa, um dos estádios mais difíceis da América Central.
 

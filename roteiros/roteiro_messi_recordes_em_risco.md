@@ -41,7 +41,7 @@ O Messi ganhou quatro seguidas. Depois, mais quatro, espalhadas ao longo de mais
 
 O segundo da lista é o Cristiano Ronaldo, com cinco. E ele tem quarenta e um anos.
 
-Neste ano, a Bola de Ouro foi pro Harry Kane. A primeira dele, aos trinta e três anos, numa cerimônia em Londres. Ele passou na frente do Mbappé e do Lamine Yamal.
+Em dois mil e vinte e seis, a Bola de Ouro foi pro Harry Kane. A primeira dele, aos trinta e três anos, numa cerimônia em Londres. Ele passou na frente do Mbappé e do Lamine Yamal.
 
 E aqui está o problema pra quem quer pegar o Messi: o Mbappé, com vinte e sete anos, ainda não tem nenhuma. O Yamal levou de novo o prêmio de melhor jovem, mas a principal ainda não.
 
@@ -95,7 +95,7 @@ E logo atrás dele está um brasileiro. O Marquinhos, zagueiro e capitão do PSG
 
 Agora pensa no cenário. O Marquinhos tem trinta e dois anos e joga no clube que mais ganha na Europa. O PSG foi campeão da Champions dois anos seguidos. Ganha o Campeonato Francês quase todo ano, e ainda tem copa, supercopa, Intercontinental.
 
-Só que o Messi não parou. Neste ano, ganhou mais um título com o Inter Miami. Então é uma corrida em que os dois continuam correndo.
+Só que o Messi não parou. Em dois mil e vinte e seis, ganhou mais um título com o Inter Miami. Então é uma corrida em que os dois continuam correndo.
 
 A diferença está em quatro ou cinco títulos. Pro PSG, isso é uma temporada boa.
 

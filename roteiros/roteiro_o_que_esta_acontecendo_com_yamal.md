@@ -39,7 +39,7 @@ Antes de falar do problema, você precisa entender o tamanho do jogador.
 
 O Yamal ganhou a Eurocopa de dois mil e vinte e quatro um dia antes de fazer dezessete anos. Na final da Copa de dois mil e vinte e seis, contra a Argentina, tinha acabado de fazer dezenove. Virou o primeiro jogador da história a disputar uma final de Eurocopa e uma final de Copa do Mundo ainda adolescente.
 
-Na Bola de Ouro deste ano, ficou em terceiro, atrás do Harry Kane e do Mbappé. E levou de novo o troféu de melhor jogador jovem.
+Na Bola de Ouro de dois mil e vinte e seis, ficou em terceiro, atrás do Harry Kane e do Mbappé. E levou de novo o troféu de melhor jogador jovem.
 
 E nesta temporada, até a lesão de dezembro, os números eram absurdos. Quinze gols e dezesseis assistências em dezenove jogos. Mais de uma participação em gol por partida. Só na Champions, foram três gols e quatro assistências em quatro jogos.
 

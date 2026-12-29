@@ -19,7 +19,7 @@
 
 Sábado: o seu time é campeão da Libertadores. Quarta-feira: o seu time cai pra Série B.
 
-Parece exagero, mas o calendário deixa. Neste ano, a final da Libertadores foi num sábado, no fim de novembro. A última rodada do Brasileirão foi na quarta seguinte. Quatro dias entre a taça e a queda.
+Parece exagero, mas o calendário deixa. Em dois mil e vinte e seis, a final da Libertadores foi num sábado, no fim de novembro. A última rodada do Brasileirão foi na quarta seguinte. Quatro dias entre a taça e a queda.
 
 E naquela quarta caíram dois clubes que, somando, têm três Libertadores. O Botafogo, campeão da América dois anos atrás. E o Internacional, bicampeão.
 
@@ -37,9 +37,9 @@ Primeiro, a parte que dói. Não existe regra que salve um campeão do rebaixame
 
 E isso já aconteceu com um gigante. O Palmeiras ganha a Copa do Brasil sem perder um jogo, na final contra o Coritiba. Festa em julho. Em novembro, termina o Brasileirão em décimo oitavo e cai.
 
-Então o seu time cai, isso é certo. Mas o título fica. A taça vai pro museu, a estrela vai pra camisa, e o dinheiro vai pro caixa: neste ano, o campeão da Libertadores levou vinte e cinco milhões de dólares só pelo título. Somando a campanha inteira, pode chegar a quarenta milhões de dólares. Mais de duzentos milhões de reais.
+Então o seu time cai, isso é certo. Mas o título fica. A taça vai pro museu, a estrela vai pra camisa, e o dinheiro vai pro caixa: em dois mil e vinte e seis, o campeão da Libertadores levou vinte e cinco milhões de dólares só pelo título. Somando a campanha inteira, pode chegar a quarenta milhões de dólares. Mais de duzentos milhões de reais.
 
-E tem uma coisa que ele também não perde: o Mundial. O Intercontinental da FIFA é disputado em dezembro, no mesmo ano. Neste ano, começou uma semana depois da última rodada do Brasileirão. Ou seja, quando entra em campo, o seu time ainda é da Série A.
+E tem uma coisa que ele também não perde: o Mundial. O Intercontinental da FIFA é disputado em dezembro, no mesmo ano. O de dois mil e vinte e seis começou uma semana depois da última rodada do Brasileirão. Ou seja, quando entra em campo, o seu time ainda é da Série A.
 
 Com esse calendário, ele ia cair numa quarta… e estrear no Catar, valendo título mundial, na quarta seguinte.
 
@@ -91,7 +91,7 @@ Campeão. E sem Libertadores.
 
 A vaga, que era o prêmio do campeão… foi pro 2 de Mayo. O time que tinha acabado de perder a final. Que ainda eliminou o Alianza Lima, do Peru, e só caiu nos pênaltis pro Sporting Cristal.
 
-E o Brasil quase viu isso acontecer neste ano.
+E o Brasil quase viu isso acontecer em dois mil e vinte e seis.
 
 A CBF passou a dar vaga na Libertadores pros dois finalistas da Copa do Brasil. Um deles era o Grêmio. Que, em novembro, estava na zona de rebaixamento.
 

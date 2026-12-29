@@ -20,7 +20,7 @@
 
 **BLOCO 1 — TRÊS CONFRONTOS PROIBIDOS**
 
-Lembra das oitavas de final da Libertadores deste ano? Independiente Rivadavia contra Fluminense. Cerro Porteño contra Palmeiras. LDU contra Mirassol.
+Lembra das oitavas de final da Libertadores de dois mil e vinte e seis? Independiente Rivadavia contra Fluminense. Cerro Porteño contra Palmeiras. LDU contra Mirassol.
 
 Em dois mil e vinte e sete, nenhum desses três jogos poderia acontecer.
 
@@ -34,9 +34,9 @@ E no fim eu quero saber se, pra você, a Libertadores melhorou ou piorou.
 
 Começa pela mais visível.
 
-Até este ano, o sorteio das oitavas era quase livre. Os primeiros colocados de grupo pegavam os segundos colocados, e pronto. Podia acontecer de dois times que já tinham se enfrentado duas vezes na fase de grupos se cruzarem de novo logo na primeira fase do mata-mata.
+Até dois mil e vinte e seis, o sorteio das oitavas era quase livre. Os primeiros colocados de grupo pegavam os segundos colocados, e pronto. Podia acontecer de dois times que já tinham se enfrentado duas vezes na fase de grupos se cruzarem de novo logo na primeira fase do mata-mata.
 
-Foi o que aconteceu com Fluminense, Palmeiras e Mirassol neste ano. Cada um pegou nas oitavas um time que já tinha enfrentado no grupo. Quatro jogos contra o mesmo adversário em poucos meses: dois na fase de grupos e mais dois no mata-mata. Pro torcedor, parecia reprise. E o Palmeiras, que passou pelo Cerro Porteño, terminou a competição campeão.
+Foi o que aconteceu com Fluminense, Palmeiras e Mirassol em dois mil e vinte e seis. Cada um pegou nas oitavas um time que já tinha enfrentado no grupo. Quatro jogos contra o mesmo adversário em poucos meses: dois na fase de grupos e mais dois no mata-mata. Pro torcedor, parecia reprise. E o Palmeiras, que passou pelo Cerro Porteño, terminou a competição campeão.
 
 A partir de dois mil e vinte e sete, isso acabou. Quem dividiu o grupo não pode se enfrentar nas oitavas. Segundo a Folha de Pernambuco, é a primeira vez que a Conmebol coloca esse tipo de restrição numa fase de mata-mata.
 
@@ -68,7 +68,7 @@ E aí vem a regra com apelido.
 
 Antes, um detalhe que pouca gente conhece. Na Libertadores, cada clube manda pra Conmebol uma lista de jogadores inscritos, a chamada lista de boa-fé. Só quem está nela pode jogar. E o regulamento diz em quais momentos do torneio essa lista pode ser alterada.
 
-Na Libertadores deste ano, o Estudiantes enfrentou o Flamengo na semifinal. E, antes desse confronto, conseguiu inscrever o zagueiro Marcos Rojo, aproveitando uma brecha do regulamento.
+Na Libertadores de dois mil e vinte e seis, o Estudiantes enfrentou o Flamengo na semifinal. E, antes desse confronto, conseguiu inscrever o zagueiro Marcos Rojo, aproveitando uma brecha do regulamento.
 
 Em plena reta final da competição, um clube reforçou o elenco pro jogo mais importante do ano. E a Conmebol decidiu fechar essa porta.
 
