@@ -39,7 +39,7 @@ E o calendário deixa. Na Europa, o campeonato acaba antes da final. Em dois mil
 
 E no caminho tem duas histórias. A primeira é uma regra que nasceu porque um campeão da Champions ficou em quinto lugar na liga de seu país. Anos depois, essa mesma regra deixou outro time de fora da Champions. Adivinha quem. E o primeiro campeão da história da Champions League, que foi mandado pra segunda divisão… e quem saiu ganhando com isso foi um time brasileiro.
 
-Mas antes, uma coisa: na Inglaterra, nenhum time ganhou a Champions e caiu no mesmo ano. Mas três já chegaram perto dessa situação estranha.
+Mas antes, uma coisa: nenhum time na história ganhou a Champions e caiu no mesmo ano. Mas a Inglaterra já viu uma outra situação estranha, bem parecida com essa. E com três times.
 
 **BLOCO 2 — QUASE ACONTECEU**
 
@@ -49,7 +49,7 @@ O segundo, dois anos depois, foi o Wigan. Final da Copa da Inglaterra, contra o 
 
 Três dias depois… o Wigan perde de quatro a um pro Arsenal e cai.
 
-Não era a Champions, mas era a mesma situação estranha: ganhar uma taça e cair no mesmo ano. Os dois foram jogar a Liga Europa como times da segunda divisão. Copa nacional dá vaga europeia, e não importa em que lugar da tabela você terminou.
+Não era a Champions, mas foi quase isso: ganhar uma taça e cair no mesmo ano. Os dois foram jogar a Liga Europa como times da segunda divisão. Copa nacional dá vaga europeia, e não importa em que lugar da tabela você terminou.
 
 Mas o que chegou mais perto foi o terceiro. E esse passou pelo United.
 
@@ -164,7 +164,7 @@ Deixa seu like e seu hype. Se inscreve no canal e fica uma frase que levo comigo
 3. Bloco 4, depois de "Empate, pênaltis, Chelsea campeão." (~6:20)
 4. Bloco 5, antes de "São Paulo três, Milan dois." (~8:40)
 
-**Re-ganchos:** ~1 min ("nenhum time ganhou a Champions e caiu no mesmo ano. Mas três já chegaram perto"), ~3:30 ("Agora olha o United") e ~6:30 ("Mas teve um que foi mandado pra segunda divisão quase em seguida").
+**Re-ganchos:** ~1 min ("nenhum time na história ganhou a Champions e caiu no mesmo ano. Mas a Inglaterra já viu uma outra situação estranha"), ~3:30 ("Agora olha o United") e ~6:30 ("Mas teve um que foi mandado pra segunda divisão quase em seguida").
 
 **Duração estimada:** 1.462 palavras narradas, cerca de 9:57 a ~147 palavras/min (antes de encurtar as pausas).
 
@@ -181,6 +181,7 @@ Deixa seu like e seu hype. Se inscreve no canal e fica uma frase que levo comigo
 | "Dezembro de 2026… voltou a ficar em último naquela altura do campeonato" e "Dezembro de 1936… em último… caiu": Manchester United em último lugar na Premier League no Natal de 2026 (derrota de 3 x 2 para o Arsenal em 20/12), a primeira vez desde 1936; naquela temporada (1936-37) o United foi rebaixado; três títulos europeus (1968, 1999, 2008) | Confirmado | The Analyst (Opta), Irish News, BetLogic |
 | Manchester United na Champions 2026-27: 8 pontos em 6 jogos da fase de liga (2 vitórias, 2 empates, 2 derrotas; último jogo: 1 x 1 com o RB Leipzig em 8/12), ainda na briga por vaga no mata-mata | Confirmado (a posição na tabela varia entre as fontes, por isso o roteiro não diz a posição) | Wikipedia, Khel Now |
 | Liverpool, o maior rival do Manchester United | Conhecimento geral (o clássico do noroeste da Inglaterra) | — |
+| "Nenhum time na história ganhou a Champions e caiu no mesmo ano" | Confirmado: nenhum campeão europeu (Copa dos Campeões ou Champions League) foi rebaixado na mesma temporada. O caso mais próximo é o Marseille, campeão em maio de 1993 e mandado para a segunda divisão só em 1994, por decisão da liga (bloco 5) | Wikipedia |
 | "Três vezes campeão da Europa": 1968, 1999 e 2008 | Confirmado | The Analyst |
 | Tottenham campeão da Liga Europa 2025 (1 x 0 no Manchester United, Brennan Johnson, em Bilbao) terminando o Inglês 2024-25 em 17º | Confirmado | UEFA, Al Jazeera, Goal |
 | Campeão da Liga Europa ganha vaga na fase de liga da Champions | Confirmado | UEFA |
