@@ -37,7 +37,7 @@ Então vamos levar isso até o fim. Imagina o Manchester United caindo na Premie
 
 E o calendário deixa. Na Europa, o campeonato acaba antes da final. Em dois mil e vinte e seis, a última rodada do Inglês foi num domingo, e a final da Champions, em Budapeste, no sábado seguinte. Seis dias entre a queda e a decisão.
 
-No caminho tem duas histórias. A primeira é uma regra que nasceu porque um campeão da Europa ficou em quinto no próprio país. Anos depois, essa mesma regra deixou outro time fora da Champions. Adivinha quem. E o primeiro campeão da história da Champions League, que foi mandado pra segunda divisão… e quem saiu ganhando com isso foi um time brasileiro.
+E no caminho tem duas histórias. A primeira é uma regra que nasceu porque um campeão da Champions ficou em quinto lugar na liga de seu país. Anos depois, essa mesma regra deixou outro time de fora da Champions. Adivinha quem. E o primeiro campeão da história da Champions League, que foi mandado pra segunda divisão… e quem saiu ganhando com isso foi um time brasileiro.
 
 Mas antes, uma coisa que o torcedor do United não vai gostar de ouvir: a Inglaterra já passou raspando por isso. Três vezes.
 
