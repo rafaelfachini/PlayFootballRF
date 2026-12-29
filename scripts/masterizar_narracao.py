@@ -1,4 +1,7 @@
-"""Mix básico da narração (pedido do Rafa no vídeo 09: "faça só o básico, a qualidade do ElevenLabs já é boa").
+"""Mix básico da narração. ATENÇÃO (29/12/2026): o Rafa reprovou o `ganhos` e o `nivelar` ("deixe todos arquivos no volume que
+estava no original e só mexa no ganho geral se necessário"); ficam aqui só como registro. Use só o `final`, quando precisar de ganho.
+
+ (pedido do Rafa no vídeo 09: "faça só o básico, a qualidade do ElevenLabs já é boa").
 
 1) ganhos: volume de cada arquivo para o mesmo nível (só ganho, sem EQ). Os valores vão como "ganho_db" no config do
    scripts/montar_edicao.py (com "acelerar_com": "psola" e "volume_fixo_db": 0).
@@ -20,8 +23,8 @@ mais: -20 mono vira -17 no vídeo, e a música soma um pouco. No vídeo 09, com 
 vídeo pediu só +3 dB, e o limitador reduziu mais de 1 dB em 1,5% do tempo (no máximo 2,7 dB). Sem nivelar e medindo o arquivo
 mono sozinho a -14, o limitador cortava até 12 dB em 27% da fala e mudava o timbre em até 4 dB. A versão anterior deste
 script (EQ de casamento, compressão, presença, de-esser, -14 LUFS no arquivo mono) mudou o timbre e foi reprovada pelo Rafa.
-4) música e volume do vídeo: scripts/trilha_musica.py e a mistura do MODELO_EDICAO.md (seção 6). Com a voz em -20 (e não -16,
-   como no vídeo 02), a música vai a 0,19 em vez de 0,30 e o limiar do ducking a 0.0126 em vez de 0.02: a mesma proporção.
+4) música e volume do vídeo: scripts/trilha_musica.py e scripts/mixar_musica.py, com o volume da música proporcional ao da voz
+   (0,30 com a voz em -16 LUFS; 0,127 com a voz em -23,5).
    Depois, `final <mistura> <saída> -14` leva o vídeo a -14 LUFS.
 """
 import re, subprocess, sys   # nivelar usa numpy, scipy e pyloudnorm (pip install scipy pyloudnorm)

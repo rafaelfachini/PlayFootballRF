@@ -112,18 +112,17 @@
   ronco em 63 Hz (+6 dB), abafou o agudo e abriu buracos de 10 ms no começo de palavras; o R3 ficou uniforme (até 1,25x), sem
   buracos e com o timbre a ±0,5 dB do original. O rubberband do ffmpeg é o motor antigo (R2), que deixou a voz robótica.
 - Deixar 1 s de silêncio depois da última fala; a música termina com fade-out de 4 s.
-- **Mix da voz: só o básico** (pedido do Rafa em 29/12/2026: "a qualidade que vem do ElevenLabs já é boa"): igualar o volume dos
-  arquivos (só ganho) e normalizar (`scripts/masterizar_narracao.py`), **sem EQ, compressor, de-esser nem redução de ruído**. No vídeo
-  09 o EQ de casamento + compressão + presença + -14 LUFS mudou o timbre da voz e incomodou o Rafa. Mixar a música em ducking abaixo da voz.
+- **Mix da voz: só o básico** (pedido do Rafa em 29/12/2026: "a qualidade que vem do ElevenLabs já é boa"), **sem EQ, compressor,
+  de-esser nem redução de ruído**. No vídeo 09 o EQ de casamento + compressão + presença + -14 LUFS mudou o timbre da voz e incomodou o Rafa.
   A EDL usa `VOZ_TRATADA = True` para o `montar_video.py` não tratar a voz.
-- **Nivelar as frases** (`masterizar_narracao.py nivelar`, só ganho por frase, trocado no silêncio entre as frases): o ElevenLabs deixa
-  algumas frases até 6 dB mais baixas ("o nervoso me pegou", "o Speed pede desculpa" no vídeo 09), e o Rafa ouve isso como queda de
-  volume. Duas etapas: frase baixa sobe até a mediana, e o volume de 3 s (o que o ouvido percebe como "subiu/desceu") fica a ±1 dB da
-  mediana. Não abaixar uma frase só porque ela tem uma palavra forte: no vídeo 09 isso criou um pico seguido de queda (2:15).
-- **Volume:** a narração mono fica em -20 LUFS; no vídeo estéreo ela conta 3 dB a mais (-17). Com as frases niveladas e a música, -14 LUFS
-  no vídeo pede só +3 dB e o limitador quase não age (1,5% do tempo, até 2,7 dB, no vídeo 09). Nunca levar o arquivo mono sozinho a -14:
-  o limitador cortava até 12 dB em 27% da fala e mudava o timbre.
-- **Música sob a voz:** `scripts/mixar_musica.py` (volume 0,19 com a voz em -20, a mesma proporção do 0,30 do vídeo 02). A música desce
+- **Volume da narração: cada arquivo no volume original** (pedido do Rafa em 29/12/2026: "deixe todos arquivos no volume que estava no
+  original e só mexa no ganho geral se necessário"). Nada de igualar arquivos nem de nivelar frase por frase: o nivelamento
+  (`masterizar_narracao.py nivelar`) criou variações de volume que o Rafa não ouvia no original e foi reprovado. Só um ganho geral, e só
+  quando precisa (no vídeo 09 a narração ficou em -23,5 LUFS, sem ganho).
+- **Volume do vídeo:** a voz mono conta 3 dB a mais no estéreo. No vídeo 09 (narração em -23,5, mistura com música em -20,5), levar o
+  vídeo a -14 LUFS (`masterizar_narracao.py final mistura.wav video.wav -14`) fez o limitador reduzir mais de 1 dB em 2,3% do tempo
+  (no máximo 4,4 dB, só nos picos); a -16, 0,8%. Nunca levar o arquivo mono sozinho a -14: o limitador cortava até 12 dB em 27% da fala.
+- **Música sob a voz:** `scripts/mixar_musica.py`, com o volume proporcional ao da voz: 0,30 com a voz em -16 LUFS (vídeo 02), 0,127 com a voz em -23,5 (vídeo 09). A música desce
   14 dB antes da voz, fica baixa nas pausas curtas (até 0,8 s) e sobe em 0,5 s só nas pausas de verdade. O sidechaincompress antigo
   (release de 400 ms) subia a música 16 dB em cada pausa de 0,3 s e cobria o fim das palavras fracas (o "trinta" do vídeo 09).
 
@@ -262,7 +261,8 @@
 - **Música por capítulo:** começa com Beat Your Competition e só troca na virada de capítulo, quando o clima muda: Defying Gravity
   no começo, The Great Pig In The Sty nos tensos, Duty Calls nos polêmicos, Beat Your Competition nos calmos e no fim. Like That
   não tem clima definido. No vídeo 09 (Speed) o Rafa pediu preferência para Like That e Beat Your Competition (começa e termina com
-  Beat Your Competition, que continua no capítulo 1); não precisa trocar em toda virada de capítulo, mas toda troca cai numa virada.
+  Beat Your Competition, que continua no capítulo 1; Like That do capítulo 2 ao 4, e a Beat Your Competition volta do começo
+  no último capítulo); não precisa trocar em toda virada de capítulo, mas toda troca cai numa virada.
 - **Card do versículo:** segue o modelo do card do vídeo dos 1000 gols do CR7 (Claude_Duet 05); versículo longo fica em dois cards.
 - **Correções:** mexer só nos trechos que o Rafa citou; nenhum outro clipe muda de lugar. Antes de renderizar o final, conferir o
   vídeo inteiro e renderizar uma vez só (abaixo de 500 MB, −14 LUFS).

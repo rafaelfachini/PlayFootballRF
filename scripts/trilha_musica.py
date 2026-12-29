@@ -2,7 +2,8 @@
 uso: python3 scripts/trilha_musica.py scripts/edl_<jogador>.py <saida.wav>
 
 O EDL define MUSICA = dict(faixas={nome: (arquivo, fim_util)}, partes=[(inicio, nome), ...]) (uma faixa só = uma parte):
-- cada parte toca a faixa a partir de onde ela parou da última vez (sem repetir o começo);
+- cada parte toca a faixa a partir de onde ela parou da última vez (sem repetir o começo); uma parte (inicio, nome, "do_inicio")
+  recomeça a faixa do começo (no vídeo 09, a Beat Your Competition volta inteira no último capítulo em vez de dar a volta 15 s depois);
   se a faixa acabar (fim_util = antes do fade/silêncio do final do arquivo), volta ao início com crossfade de 2 s;
 - troca de faixa com crossfade curto (0,5 s);
 - P&B (GRADE "bw" do EDL): a música some seco no início e volta seco quando a cor volta (continua correndo por baixo);
@@ -27,8 +28,9 @@ tracks = {k: (load(f), int(end * SR)) for k, (f, end) in M["faixas"].items()}
 pos = {k: 0 for k in tracks}
 bed = np.zeros((int(TOTAL * SR), 2), np.float32)
 XF, WRAP = int(.5 * SR), int(2 * SR)
-parts = M["partes"] + [(TOTAL, None)]
-for (t0, k), (t1, _) in zip(parts, parts[1:]):
+parts = [tuple(p) + ("",) * (3 - len(p)) for p in M["partes"]] + [(TOTAL, None, "")]
+for (t0, k, modo), (t1, _, _) in zip(parts, parts[1:]):
+    if modo == "do_inicio": pos[k] = 0
     a, b = int(t0 * SR), min(int(t1 * SR) + XF, len(bed))   # cada parte sobra 0,5 s por baixo da seguinte (crossfade)
     x, end = tracks[k]; need = b - a; seg = np.zeros((need, 2), np.float32); p = pos[k]; i = 0
     while i < need:
