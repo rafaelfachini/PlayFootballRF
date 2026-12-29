@@ -4,6 +4,9 @@ uso: python3 scripts/montar_video.py scripts/edl_<jogador>.py <saida.mp4> [--mus
   --final       codificação final (mais lenta e com mais qualidade); sem ele, sai uma prévia rápida em 1080p
   --music       trilha da Biblioteca de Áudio do YouTube (vai em ducking sob a voz, fade-out de 4 s)
   --sheet-only  não renderiza nada: só confere as regras e lista as cenas
+  --res 960x540      resolução de saída (prévia em 540p; os cards são renderizados em 1080p e reduzidos)
+  --trechos "a-b,c-d" --audio mix.wav   prévia só dos trechos corrigidos (segundos do vídeo): renderiza só as cenas e os cards
+                     desses trechos e junta os trechos num arquivo só, com a minutagem do vídeo no canto e o áudio da mix
   --dump <arq.json>  grava o trecho escolhido de cada cena (para travar as cenas que não mudam numa correção: clip(..., fix=True))
 
 Regras do CLAUDE.md aplicadas aqui: janela sem corte interno em cada clipe (detecção de cena), cena mínima de 2 s,
@@ -30,6 +33,9 @@ OUT = args[1]
 FINAL = "--final" in args; SHEET_ONLY = "--sheet-only" in args
 MUSIC = args[args.index("--music") + 1] if "--music" in args else None
 FPS, SR, Wd, Hd = 30, 48000, 1920, 1080
+if "--res" in args: Wd, Hd = map(int, args[args.index("--res") + 1].split("x"))
+TRECHOS = [tuple(map(float, x.split("-"))) for x in args[args.index("--trechos") + 1].split(",")] if "--trechos" in args else None
+no_trecho = lambda a, b: TRECHOS is None or any(a < y and x < b for x, y in TRECHOS)
 B = "build/" + os.path.splitext(os.path.basename(OUT))[0]; os.makedirs(f"{B}/shots", exist_ok=True); os.makedirs("build/cards", exist_ok=True)
 ENC = ["-c:v", "libx264", "-preset", "medium" if FINAL else "veryfast", "-crf", "17" if FINAL else "21", "-pix_fmt", "yuv420p", "-an"]
 
@@ -237,6 +243,9 @@ if SHEET_ONLY:
     for s in shots: print(f"{s['t']:7.2f} {s['dur']:5.2f} {s['k']:4s} {label(s)} {s.get('ss0', '')}")
     sys.exit(0)
 
+if TRECHOS:  # só os cards dos trechos
+    jobs = [(s["params"], False) for s in shots if s["k"] == "card" and no_trecho(s["t"], s["end"])] + \
+           [(o["params"], True) for o in edl.OVER if no_trecho(o["t0"], o["t1"])]
 with ThreadPoolExecutor(4) as ex:
     for r in ex.map(render_card, jobs): pass
 print("cards ok", flush=True)
@@ -251,7 +260,7 @@ RCODE = hashlib.md5(open(__file__, "rb").read()).hexdigest().encode()  # código
 
 def render(s):
     out = f"{B}/shots/{s['i']:03d}.mp4"; n = s["n"]
-    key = hashlib.md5(json.dumps({k: v for k, v in s.items() if k not in ("i",)}, sort_keys=True, default=str).encode() + str(FINAL).encode() + (card_file(s["params"], False).encode() if s["k"] == "card" else b"") + (open("mg/insta.html", "rb").read() + open(f"images/{s['img']}", "rb").read()[:4096] if s["k"] == "insta" else b"") + RCODE).hexdigest()
+    key = hashlib.md5(json.dumps({k: v for k, v in s.items() if k not in ("i",)}, sort_keys=True, default=str).encode() + str(FINAL).encode() + f"{Wd}x{Hd}".encode() + (card_file(s["params"], False).encode() if s["k"] == "card" else b"") + (open("mg/insta.html", "rb").read() + open(f"images/{s['img']}", "rb").read()[:4096] if s["k"] == "insta" else b"") + RCODE).hexdigest()
     if os.path.exists(out) and os.path.exists(out + ".key") and open(out + ".key").read() == key: return s
     if s.get("missing"):
         what = esc("FALTA BAIXAR: " + label(s)); fnt = "mg/fonts/BebasNeue-Regular.ttf"
@@ -280,7 +289,7 @@ def render(s):
         fl.append(f"[{last}]drawbox=x=0:y=0:w={Wd}:h={Hd}:color=0x0a0908@0:t=fill" + "".join(f",drawbox=x={j * pw - 3}:y=0:w=6:h={Hd}:color=0xf6f2ea:t=fill" for j in range(1, N)) + ",setsar=1[v]")
         sh("ffmpeg", "-y", "-v", "error", *ins, "-filter_complex", ";".join(fl), "-map", "[v]", "-frames:v", str(n), *ENC, out)
     elif s["k"] == "card":
-        sh("ffmpeg", "-y", "-v", "error", "-i", card_file(s["params"], False), "-vf", f"fps={FPS},tpad=stop_mode=clone:stop_duration=2,setsar=1", "-frames:v", str(n), *ENC, out)
+        sh("ffmpeg", "-y", "-v", "error", "-i", card_file(s["params"], False), "-vf", f"fps={FPS},scale={Wd}:{Hd},tpad=stop_mode=clone:stop_duration=2,setsar=1", "-frames:v", str(n), *ENC, out)
     elif s["k"] == "img":
         f = f"images/{s['f']}"; W0, H0 = wh(f)
         z0, z1 = s["z0"], s["z1"]; fx, fy = s["fx"], s["fy"]; px, py = s.get("px", fx), s.get("py", fy)
@@ -332,6 +341,33 @@ def render(s):
     open(out + ".key", "w").write(key)
     return s
 
+
+if TRECHOS:
+    shots_r = [s for s in shots if no_trecho(s["t"], s["end"])]
+    with ThreadPoolExecutor(3) as ex:
+        for s in ex.map(render, shots_r): print(f"{s['i']:03d} {s['t']:7.2f} {s['dur']:5.2f} {s['k']:4s} {label(s)}", flush=True)
+    MIX = args[args.index("--audio") + 1]; segs = []
+    for j, (a, b) in enumerate(TRECHOS):
+        ss_ = [s for s in shots if s["t"] < b and a < s["end"]]; t0s = ss_[0]["t"]
+        lst = f"{B}/trecho_{j}.txt"; open(lst, "w").write("".join(f"file 'shots/{s['i']:03d}.mp4'\n" for s in ss_))
+        base = f"{B}/trecho_{j}_base.mp4"; sh("ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", lst, "-c", "copy", base)
+        ovs = [o for o in sorted(edl.OVER, key=lambda o: o["t0"]) if o["t0"] < b and a < o["t1"]]
+        ins, fl, last = ["-i", base], [], "0:v"
+        for k, o in enumerate(ovs):
+            ins += ["-itsoffset", f"{fr(o['t0']) / FPS - t0s:.4f}", "-i", card_file(o["params"], True)]
+            fl.append(f"[{k + 1}:v]scale={Wd}:{Hd},format=rgba[o{k}];[{last}][o{k}]overlay=eof_action=pass:format=auto[v{k}]"); last = f"v{k}"
+        if b >= TOTAL - 1e-3: fl.append(f"[{last}]fade=t=out:st={TOTAL - 1 - t0s:.3f}:d=1[vf]"); last = "vf"
+        fl.append(f"[{last}]trim=start={a - t0s:.3f}:end={b - t0s:.3f},setpts=PTS-STARTPTS,"
+                  f"drawtext=fontfile=mg/fonts/BebasNeue-Regular.ttf:text='%{{pts\\:hms\\:{a:.3f}}}':x=16:y=12:fontsize={Hd // 18}:"
+                  f"fontcolor=white:box=1:boxcolor=black@0.6:boxborderw=8[v]")
+        seg = f"{B}/trecho_{j}.mp4"
+        sh("ffmpeg", "-y", "-v", "error", *ins, "-ss", f"{a:.3f}", "-t", f"{b - a:.3f}", "-i", MIX, "-filter_complex", ";".join(fl),
+           "-map", "[v]", "-map", f"{len(ovs) + 1}:a", "-c:v", "libx264", "-preset", "veryfast", "-crf", "21", "-pix_fmt", "yuv420p",
+           "-c:a", "aac", "-b:a", "192k", "-ar", str(SR), "-ac", "2", "-t", f"{b - a:.3f}", seg); segs.append(seg)
+        print(f"trecho {j}: {a:.2f}-{b:.2f}", flush=True)
+    open(f"{B}/trechos.txt", "w").write("".join(f"file '{os.path.basename(x)}'\n" for x in segs))
+    sh("ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", f"{B}/trechos.txt", "-c", "copy", "-movflags", "+faststart", OUT)
+    print("OUT", OUT); sys.exit(0)
 
 with ThreadPoolExecutor(3) as ex:
     for s in ex.map(render, shots): print(f"{s['i']:03d} {s['t']:7.2f} {s['dur']:5.2f} {s['k']:4s} {label(s)}", flush=True)
