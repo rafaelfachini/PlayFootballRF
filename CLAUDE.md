@@ -109,6 +109,8 @@
 - Deixar 1 s de silêncio depois da última fala; a música termina com fade-out de 4 s.
 - Tratar a voz (passa-alta, de-esser, EQ de presença, compressão e limitador; **sem redução de ruído** em áudio gerado por IA) e mixar a música em
   ducking abaixo da voz; loudness final -14 LUFS.
+- Narração gravada pelo Rafa em vários arquivos: igualar timbre e volume entre os arquivos e masterizar a narração montada com
+  `scripts/masterizar_narracao.py` (vídeo 09); a EDL desse vídeo usa `VOZ_TRATADA = True` para o `montar_video.py` não tratar a voz de novo.
 
 ## Revisão antes de entregar
 - Conferir os 4 cantos de cada clipe ampliados (marcas d'água pequenas como "4K Qatar Walks", "AA" da Anadolu, "J UTAH"

@@ -362,8 +362,9 @@ video = cur
 # ---------- audio ----------
 nar = f"{B}/voz.wav"
 # voz gerada por IA: passa-alta, EQ (tira embolado, presença e ar), de-esser, compressão e limitador. SEM redução de ruído.
-VOICE = ("highpass=f=80,equalizer=f=250:t=q:w=1.2:g=-2,equalizer=f=3200:t=q:w=1.0:g=2,equalizer=f=9500:t=q:w=0.8:g=1.2,"
-         "deesser=i=0.35:m=0.5:f=0.5,acompressor=threshold=-20dB:ratio=2.5:attack=8:release=120:makeup=2,alimiter=limit=0.93:level=false")
+VOICE = "anull" if getattr(edl, "VOZ_TRATADA", False) else (  # VOZ_TRATADA: narração já masterizada (scripts/masterizar_narracao.py)
+        "highpass=f=80,equalizer=f=250:t=q:w=1.2:g=-2,equalizer=f=3200:t=q:w=1.0:g=2,equalizer=f=9500:t=q:w=0.8:g=1.2,"
+        "deesser=i=0.35:m=0.5:f=0.5,acompressor=threshold=-20dB:ratio=2.5:attack=8:release=120:makeup=2,alimiter=limit=0.93:level=false")
 sh("ffmpeg", "-y", "-v", "error", "-i", edl.AUDIO, "-af", VOICE, "-ar", str(SR), "-ac", "2", nar)
 # batida grave nas pausas longas (sub sintetizado, decaimento de 1,2 s)
 n = int(TOTAL * SR); hits = np.zeros(n, np.float32)
