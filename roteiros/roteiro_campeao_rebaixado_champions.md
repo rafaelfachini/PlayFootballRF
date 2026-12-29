@@ -4,15 +4,15 @@
 
 **Avisos sobre a premissa:**
 - Nunca um campeão da Champions caiu no mesmo ano por resultado de campo. A premissa é inventada, mas as regras e os casos são reais.
-- Protagonista: o Manchester United (pedido do Rafa em 29/12/2026, no lugar de "o seu time"). O United passou o Natal de 2026 em último na Premier League e está vivo na Champions 2026-27 (8 pontos em 6 jogos na fase de liga). **Sem prazo de validade (pedido do Rafa em 29/12/2026):** tudo o que é de 2026 está no passado e com a data dita ("no Natal de dois mil e vinte e seis o United estava em último", "naquele mesmo Natal estava vivo na Champions", "em dois mil e vinte e seis a última rodada…", os prêmios "na Champions de dois mil e vinte e seis"). O United campeão e rebaixado é sempre uma hipótese ("imagina"), sem "hoje", "agora", "ainda" ou "temporada passada". Datas no passado não envelhecem: continuam verdadeiras em qualquer ano. Ao mexer no texto, manter assim.
+- Protagonista: o Manchester United (pedido do Rafa em 29/12/2026, no lugar de "o seu time"). O United ficou em último na Premier League em dezembro de 2026 (passou o Natal na lanterna) e estava vivo na Champions 2026-27 (8 pontos em 6 jogos na fase de liga). **O texto não fala de Natal** (pedido do Rafa em 29/12/2026: o vídeo sai em 3 de janeiro); diz "dezembro". O Ano-Novo também ficou de fora: a posição do United na virada do ano não estava confirmada quando o texto foi fechado (uma fonte de 27/12 já o punha em 17º). **Sem prazo de validade (pedido do Rafa em 29/12/2026):** tudo o que é de 2026 está no passado e com a data dita ("em dezembro de dois mil e vinte e seis o United voltou a ficar em último", "naquele mesmo mês estava vivo na Champions", "em dois mil e vinte e seis a última rodada…", os prêmios "na Champions de dois mil e vinte e seis"). O United campeão e rebaixado é sempre uma hipótese ("imagina"), sem "hoje", "agora", "ainda" ou "temporada passada". Datas no passado não envelhecem: continuam verdadeiras em qualquer ano. Ao mexer no texto, manter assim.
 - Linha secundária: o Tottenham (perdeu a vaga em 2012 por causa do Chelsea, entrou na Champions em 2025 sendo 17º ao ganhar do United a final da Liga Europa, e quase caiu em 2025-26).
 - A Libertadores é outro vídeo (`roteiro_campeao_rebaixado_libertadores.md`). Este só cita a diferença no fim, sem contar a resposta.
 
 **Vídeo de referência e o que é diferente (conferido em 29/12/2026):** a ideia veio de "¿Qué pasa si ganas la Champions pero desciendes?", do Football Archive (`Wtlel16aNkE`), que também usa o United como protagonista. Para não ser uma versão dele:
-- Abertura própria: o Natal de 1936 (o United em último e rebaixado) contra o Natal de 2026, noventa anos depois. O original abre com uma cena inventada da final de 2027 em Madri e uma lista de perguntas; aqui não há lista de perguntas nem a cena da final.
+- Abertura própria: dezembro de 1936 (o United em último e rebaixado) contra dezembro de 2026, noventa anos depois. O original abre com uma cena inventada da final de 2027 em Madri e uma lista de perguntas; aqui não há lista de perguntas nem a cena da final.
 - Ordem própria: primeiro os três casos que passaram raspando (Birmingham, Wigan e o Tottenham que ganhou do United), depois a taça, a regra do Liverpool com o caso do Chelsea e do Tottenham em 2012, e o Marseille com o título do São Paulo. O original segue taça → Tottenham → regra → licença da UEFA → Marseille → segunda temporada → dinheiro → terceira divisão → "até quando".
 - Fica de fora o que é do original: a licença e o pedido especial da UEFA, o contrato da Adidas, os salários, o pote 1 do sorteio, as duas Champions seguidas, a terceira divisão, o Newport County e o Wrexham, a pergunta "até quando isso vai", as piadas e o fechamento ("firmam?") e os dados de forma do United que ele usa (Carrick, Pochettino, Opta, vitórias sobre City e Arsenal).
-- O que só este vídeo tem: o gancho de 1936, o limite de quatro por país e o Tottenham fora em 2012, o Birmingham, o Tottenham escapando da queda em 2026, a premiação em euros e reais, o Liverpool como rival do United, o PSG recusando o título francês, o São Paulo bicampeão por causa da punição e a ponte para o vídeo da Libertadores.
+- O que só este vídeo tem: o gancho de dezembro de 1936, o limite de quatro por país e o Tottenham fora em 2012, o Birmingham, o Tottenham escapando da queda em 2026, a premiação em euros e reais, o Liverpool como rival do United, o PSG recusando o título francês, o São Paulo bicampeão por causa da punição e a ponte para o vídeo da Libertadores.
 - Fatos em comum (são o próprio assunto): os seis dias entre a última rodada e a final, a regra do campeão que nasceu com o Liverpool em 2005, o Tottenham 17º na Champions, o Wigan e o Marseille de 1993. Cada um é contado com outras palavras e outro foco.
 
 **Títulos sugeridos:**
@@ -27,11 +27,11 @@
 
 **BLOCO 1 — NOVENTA ANOS**
 
-Natal de mil novecentos e trinta e seis. O Manchester United passa a festa em último lugar no Campeonato Inglês. E naquela temporada… ele cai.
+Dezembro de mil novecentos e trinta e seis. O Manchester United estava em último lugar no Campeonato Inglês. E naquela temporada… ele caiu.
 
-Natal de dois mil e vinte e seis. Noventa anos depois, o United estava em último de novo. Dessa vez na Premier League. Três vezes campeão da Europa, e lanterna.
+Dezembro de dois mil e vinte e seis. Noventa anos depois, o United voltou a ficar em último naquela altura do campeonato. Dessa vez, na Premier League. Três vezes campeão da Europa, e lanterna.
 
-Só que tinha um detalhe. Naquele mesmo Natal, o United estava vivo na Champions. Oito pontos em seis jogos, brigando por uma vaga no mata-mata.
+Só que tinha um detalhe. Naquele mesmo mês, o United estava vivo na Champions. Oito pontos em seis jogos, brigando por uma vaga no mata-mata.
 
 Então vamos levar isso até o fim. Imagina o Manchester United caindo na Premier League… e ganhando a Champions. Na mesma temporada.
 
@@ -61,7 +61,7 @@ E na Champions o Tottenham foi bem. Terminou entre os oito primeiros da primeira
 
 Domingo, última rodada. Tottenham um, Everton zero, gol do Palhinha. O West Ham ganhou o jogo dele e caiu do mesmo jeito. O Tottenham escapou por dois pontos.
 
-Agora olha o United. Perdeu aquela final, viu o Tottenham jogar a Champions com o rebaixamento atrás dele… e, um ano e meio depois, estava no mesmo lugar. Só que pior: em último.
+Agora olha o United. Perdeu aquela final, viu o Tottenham jogar a Champions com o rebaixamento atrás dele… e, um ano e meio depois, estava no mesmo lugar. Só que pior: chegou a ficar em último.
 
 **BLOCO 3 — A FINAL DO REBAIXADO**
 
@@ -178,7 +178,7 @@ Deixa seu like e seu hype. Se inscreve no canal e fica uma frase que levo comigo
 |---|---|---|
 | Última rodada da Premier League 2025-26 num domingo (24/5/2026); final da Champions em Budapeste no sábado seguinte (30/5) | Confirmado | Al Jazeera, Premier League, UEFA |
 | Tottenham jogou a Champions 2025-26 e escapou da queda na última rodada (1 x 0 no Everton, gol de Palhinha), dois pontos à frente do West Ham, que caiu mesmo vencendo o Leeds | Confirmado | ESPN, Premier League, Sky Sports |
-| Manchester United em último lugar na Premier League no Natal de 2026 (derrota de 3 x 2 para o Arsenal em 20/12), a primeira vez desde 1936; naquela temporada (1936-37) o United foi rebaixado; três títulos europeus (1968, 1999, 2008) | Confirmado | The Analyst (Opta), Irish News, BetLogic |
+| "Dezembro de 2026… voltou a ficar em último naquela altura do campeonato" e "Dezembro de 1936… em último… caiu": Manchester United em último lugar na Premier League no Natal de 2026 (derrota de 3 x 2 para o Arsenal em 20/12), a primeira vez desde 1936; naquela temporada (1936-37) o United foi rebaixado; três títulos europeus (1968, 1999, 2008) | Confirmado | The Analyst (Opta), Irish News, BetLogic |
 | Manchester United na Champions 2026-27: 8 pontos em 6 jogos da fase de liga (2 vitórias, 2 empates, 2 derrotas; último jogo: 1 x 1 com o RB Leipzig em 8/12), ainda na briga por vaga no mata-mata | Confirmado (a posição na tabela varia entre as fontes, por isso o roteiro não diz a posição) | Wikipedia, Khel Now |
 | Liverpool, o maior rival do Manchester United | Conhecimento geral (o clássico do noroeste da Inglaterra) | — |
 | "Três vezes campeão da Europa": 1968, 1999 e 2008 | Confirmado | The Analyst |
