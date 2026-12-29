@@ -285,6 +285,23 @@ const A = {
     wipeOutA(t, dur);
   },
   // quote band over footage: small label + big line, bottom of the frame (use with overlay:true)
+  // versículo em tela cheia (modelo do canal: vídeos 01 e 05): quadra escura com o círculo central, a referência numa caixa
+  // clara (Bebas preto espaçado) e o texto em Anton claro entrando linha a linha com a fala (lineT); escurece no fim
+  verse(t, dur) {
+    bgA(t, dur, .3); courtLines(E.inOut(prog(t, 0, 1.6)), W / 2, .3); vignette(.85);
+    const ka = E.out(prog(t, .1, .5)), ot = { size: 58, font: 'Bebas Neue', ls: 16 }, tw = Math.round(measure(P.ref, ot) + 90);
+    ctx.globalAlpha = ka; ctx.fillStyle = C.offwhite; ctx.fillRect(W / 2 - tw / 2, 228, tw, 86); ctx.globalAlpha = 1;
+    txtMid(P.ref, W / 2, 271, { ...ot, color: C.black, alpha: ka });
+    const L = P.lines, o = { size: Math.min(...L.map(l => fit(l, W - 260, { size: 118, ls: 2 }).size)), ls: 2 };
+    const hc = asc('H', o), g = Math.round(hc * .55);
+    let y = 314 + 64 + hc;
+    L.forEach((l, i) => {
+      const t0 = (P.lineT || [])[i] ?? .5 + i * .8;
+      maskUp(l, W / 2 + 1, y, prog(t, t0, t0 + .5), { ...o, align: 'center', color: C.offwhite, shadow: 'rgba(0,0,0,.6)' });
+      y += hc + g;
+    });
+    const kf = prog(t, dur - .5, dur); if (kf > 0) { ctx.fillStyle = `rgba(0,0,0,${.75 * kf})`; ctx.fillRect(0, 0, W, H); }
+  },
   frase(t, dur) {
     const g = ctx.createLinearGradient(0, H * .5, 0, H); g.addColorStop(0, 'rgba(10,9,8,0)'); g.addColorStop(1, 'rgba(10,9,8,.85)');
     ctx.fillStyle = g; ctx.fillRect(0, H * .5, W, H * .5);

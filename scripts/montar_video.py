@@ -4,6 +4,7 @@ uso: python3 scripts/montar_video.py scripts/edl_<jogador>.py <saida.mp4> [--mus
   --final       codificação final (mais lenta e com mais qualidade); sem ele, sai uma prévia rápida em 1080p
   --music       trilha da Biblioteca de Áudio do YouTube (vai em ducking sob a voz, fade-out de 4 s)
   --sheet-only  não renderiza nada: só confere as regras e lista as cenas
+  --dump <arq.json>  grava o trecho escolhido de cada cena (para travar as cenas que não mudam numa correção: clip(..., fix=True))
 
 Regras do CLAUDE.md aplicadas aqui: janela sem corte interno em cada clipe (detecção de cena), cena mínima de 2 s,
 nenhum trecho repetido em menos de 60 s, recorte de logo/placar, sem bordas pretas (fundo desfocado para fonte
@@ -142,6 +143,8 @@ def pick(s):
     cut = s["cut"]; f = cut_file(cut); s["file"] = f
     if not os.path.exists(f): return s["ss"]
     need = s["dur"] * s["slow"]; D = dur_of(f) - 0.1; bad = edl.EXCLUDE.get(cut, [])
+    if s.get("fix"):  # trecho travado (correções: a cena fica igual à versão aprovada; ver --dump)
+        used.setdefault(cut, []).append((s["ss"], s["ss"] + need, s["t"])); return s["ss"]
     # falsos cortes (câmera rápida) conferidos quadro a quadro: SCENE_IGNORE = {corte: [(a, b), ...]} no EDL
     sc = [c for c in scenes(f) if not any(a < c < b for a, b in getattr(edl, "SCENE_IGNORE", {}).get(cut, []))]
     ok = lambda x: x >= 0 and x + need <= D and not any(x - .04 < c < x + need + .04 for c in sc) and not any(x < b1 and b0 < x + need for b0, b1 in bad)
@@ -160,7 +163,13 @@ for s in shots:
     if s["k"] == "clip": s["ss0"] = pick(s)
     if s["k"] == "split":
         for q in s["panels"]:
-            sub = dict(cut=q["cut"], ss=q["ss"], slow=q.get("slow", 1), dur=s["end"] - q["t"], t=q["t"]); q["ss0"] = pick(sub); q["file"] = cut_file(q["cut"])
+            sub = dict(cut=q["cut"], ss=q["ss"], slow=q.get("slow", 1), dur=s["end"] - q["t"], t=q["t"], fix=q.get("fix")); q["ss0"] = pick(sub); q["file"] = cut_file(q["cut"])
+
+
+if "--dump" in args:  # trecho escolhido de cada cena, para travar as cenas que não mudam numa correção
+    dp = args[args.index("--dump") + 1]
+    json.dump([dict(t=s["t"], k=s["k"], cut=s.get("cut"), ss=s.get("ss"), ss0=s.get("ss0"), slow=s.get("slow"), dur=s["dur"])
+               for s in shots], open(dp, "w"), indent=0)
 
 
 def cropdet(f, ss, d):
