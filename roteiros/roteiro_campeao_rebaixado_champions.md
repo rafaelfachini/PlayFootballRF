@@ -154,6 +154,7 @@ Deixa seu like e seu hype. Se inscreve no canal e fica uma frase que levo comigo
 | Hamburgo | Hamburgo |
 | Nottingham Forest | Nóttingam Fórest |
 | Olympique de Marseille | Olimpíque de Marsêi |
+| Marseille | Marsêi |
 | Valenciennes | Valanciêne |
 | Basile Boli | Bazíl Bolí |
 | Müller | Míler |
