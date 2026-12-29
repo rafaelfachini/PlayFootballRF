@@ -130,6 +130,9 @@ alguma delas divergir deste fluxo, vale o fluxo. No Claude_Duet cada etapa tem a
      O `volume` no EDL é só anotação: o volume que vale é o do comando da mistura abaixo (o `montar_video.py --music` ainda usa 0,22).
      `fim_util` é o segundo em que a faixa acaba de verdade, antes do fade e do silêncio do fim do arquivo.
    - Trilha: `python3 scripts/trilha_musica.py <edl> trilha.wav`.
+   - Narração do ElevenLabs em -20 LUFS (`masterizar_narracao.py`): misturar com `python3 scripts/mixar_musica.py <voz.wav> trilha.wav
+     mistura.wav` (ducking com as pausas curtas seguradas) e levar ao volume do vídeo com `masterizar_narracao.py final mistura.wav
+     video.wav -14`, no lugar do sidechaincompress e do loudnorm do comando abaixo (vídeo 09).
    - Mistura sobre o vídeo final, copiando a imagem. A narração é a já tratada, com os mesmos cortes do vídeo; T é a duração
      do vídeo:
      ```

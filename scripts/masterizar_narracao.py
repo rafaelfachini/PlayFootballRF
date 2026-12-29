@@ -51,22 +51,53 @@ def nivelar(inp, wj, out):
     J = json.load(open(wj))
     if J and isinstance(J[0], dict) and "words" in J[0]: J = [w for s_ in J for w in s_["words"]]   # scripts/transcribe.py
     W = [(w["w"].strip(), w["s"], w["e"]) if isinstance(w, dict) else (str(w[0]).strip(), w[-2], w[-1]) for w in J]
-    ph, cur = [], []
+    ph, cur = [], []        # frases: pontuação ou pausa de verdade entre as palavras
     for i, (w, a, b) in enumerate(W):
         cur.append((w, a, b))
         nxt = W[i + 1][1] if i + 1 < len(W) else 1e9
         if w.endswith((".", "?", "!", ",", ":", ";")) or nxt - b > 0.25 or i == len(W) - 1: ph.append(cur); cur = []
-    P = []
-    for p in ph:
-        a, b = p[0][1], p[-1][2]
-        e = eb[int(a / .05):max(int(a / .05) + 1, int(b / .05))]; d = 10 * np.log10(e + 1e-14)
+    def lv(p):                                                      # energia da frase, só a parte com voz
+        i0 = int(p[0][1] / .05); i1 = max(i0 + 1, int(p[-1][2] / .05)); e = eb[i0:i1]; d = 10 * np.log10(e + 1e-14)
         act = e[(d > d.max() - 20) & (d > -55)]
-        if len(act): P.append(dict(a=a, b=b, l=-0.691 + 10 * np.log10(np.mean(act)), t=" ".join(w for w, _, _ in p)))
-    dur = np.array([p["b"] - p["a"] for p in P]); L = np.array([p["l"] for p in P])
-    o = np.argsort(L); alvo = L[o][np.searchsorted(np.cumsum(dur[o]), dur.sum() / 2)]      # mediana ponderada pela duração
-    for p in P:
-        d = p["l"] - alvo
-        p["g"] = float(np.clip(-d if d < -0.75 else -(d - 1.5) if d > 2.0 else 0.0, -6, 6))
+        return -0.691 + 10 * np.log10(np.mean(act)) if len(act) else -99.0
+    k = 0                   # frase curta ("o KSI,") não tem nível confiável: junta com a vizinha de volume mais parecido
+    while k < len(ph):
+        if ph[k][-1][2] - ph[k][0][1] < 1.0 and len(ph) > 1:
+            l = lv(ph[k]); dp = abs(lv(ph[k - 1]) - l) if k > 0 else 1e9; dn = abs(lv(ph[k + 1]) - l) if k + 1 < len(ph) else 1e9
+            if dn <= dp: ph[k + 1] = ph[k] + ph[k + 1]
+            else: ph[k - 1] = ph[k - 1] + ph[k]
+            del ph[k]
+        else: k += 1
+    # 1) frase por frase (energia da frase, só a parte com voz): frase mais de 1 dB abaixo da mediana sobe até ela ("o nervoso
+    #    me pegou" e "o Speed pede desculpa", no vídeo 09, estavam 5-6 dB abaixo). Frase alta só desce se passar de +4 dB.
+    # 2) curto prazo (janela de 3 s, como o ouvido percebe "subiu/desceu"): os trechos que ficam mais de 1 dB acima ou
+    #    abaixo da mediana (1 dB) são corrigidos nas frases que os formam. Medir só a frase isolada errava: no vídeo 09 "O KSI
+    #    manda..." tem uma palavra forte, foi abaixada à toa e o Rafa ouviu um pico seguido de queda (2:15).
+    P = [dict(a=p[0][1], b=p[-1][2], t=" ".join(w for w, _, _ in p)) for p in ph]
+    E = eb; dB = 10 * np.log10(E + 1e-14) - 0.691; vz = dB > -50
+    blk = [(int(p["a"] / .05), max(int(p["a"] / .05) + 1, int(p["b"] / .05))) for p in P]
+    for p, (i0, i1) in zip(P, blk):
+        d = dB[i0:i1]; act = E[i0:i1][(d > d.max() - 20) & (d > -55)]
+        p["l"] = -0.691 + 10 * np.log10(np.mean(act)) if len(act) else np.nan
+    dur = np.array([p["b"] - p["a"] for p in P]); L = np.array([p["l"] for p in P]); ok = ~np.isnan(L)
+    o = np.argsort(L[ok]); alvo_f = L[ok][o][np.searchsorted(np.cumsum(dur[ok][o]), dur[ok].sum() / 2)]
+    G = np.clip([0.0 if np.isnan(l) else -(l - alvo_f + 0.25) if l - alvo_f < -1.0 else -(l - alvo_f - 3.0) if l - alvo_f > 4.0 else 0.0
+                  for l in L], -6, 6)
+    def curto(gb):                                                  # loudness de 3 s (só os blocos com voz)
+        en = E * 10 ** (gb / 10) * vz; c = np.convolve(en, np.ones(60), "same"); nv = np.convolve(vz * 1.0, np.ones(60), "same")
+        return np.where(nv > 15, 10 * np.log10(c / np.maximum(nv, 1) + 1e-14) - 0.691, np.nan)
+    gb = np.zeros(len(E))
+    for k, (i0, i1) in enumerate(blk): gb[i0:i1] = G[k]
+    c0 = curto(np.zeros(len(E))); alvo = np.nanmedian(c0[vz])
+    for _ in range(12):
+        c = curto(gb)
+        for k, (i0, i1) in enumerate(blk):
+            m = vz[i0:i1] & ~np.isnan(c[i0:i1])
+            if not m.any(): continue
+            d = np.mean(c[i0:i1][m]) - alvo
+            if abs(d) > 1.0: G[k] = float(np.clip(G[k] - 0.6 * (d - np.sign(d) * 1.0), -6, 6)); gb[i0:i1] = G[k]
+    c1 = curto(gb)
+    for k, p in enumerate(P): p["g"] = round(float(G[k]), 1)
     bounds = []                                    # troca de ganho no ponto mais silencioso entre uma frase e a seguinte
     for k in range(1, len(P)):
         a0, a1 = P[k - 1]["b"] - 0.06, P[k]["a"] + 0.06
@@ -80,9 +111,10 @@ def nivelar(inp, wj, out):
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "f64le", "-ar", str(SR), "-ac", "1", "-i", "-", "-c:a", "pcm_f32le", out],
                    input=(x * 10 ** (g / 20)).tobytes(), check=True)
     G = np.array([p["g"] for p in P]); mm = lambda t: f"{int(t // 60)}:{t % 60:04.1f}"
-    rel = [f"mediana da fala {alvo:.1f} LUFS | {len(P)} frases, {int((G != 0).sum())} corrigidas | "
-           f"desvio entre as frases {np.std(L - alvo):.2f} -> {np.std(L + G - alvo):.2f} dB"]
-    rel += [f"{mm(p['a']):>7s}  {p['l'] - alvo:+5.1f} dB  ganho {p['g']:+4.1f} dB  {p['t'][:90]}" for p in P if p["g"]]
+    fora = lambda c: np.mean(np.abs(c[vz & ~np.isnan(c)] - alvo) > 2) * 100
+    rel = [f"mediana {alvo:.1f} LUFS (3 s, só fala) | {len(P)} frases, {int((G != 0).sum())} corrigidas | "
+           f"tempo com o volume a mais de 2 dB da mediana: {fora(c0):.1f}% -> {fora(c1):.1f}%"]
+    rel += [f"{mm(p['a']):>7s}  frase {p['l'] - alvo_f:+5.1f} dB  ganho {p['g']:+4.1f} dB  {p['t'][:90]}" for p in P if p["g"]]
     open(out + ".txt", "w").write("\n".join(rel) + "\n"); print(rel[0])
 
 
