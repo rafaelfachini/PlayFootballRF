@@ -106,7 +106,7 @@
   (`scripts/montar_edicao.py`). Conferir depois que não há corte seco no fim de fala.
 - **Não acelerar a voz com time-stretch** (rubberband/atempo): mesmo 2,5% deixou o timbre diferente, robótico e com estalos.
   Para deixar a narração mais rápida, encurtar as pausas (`pausa`/`pausa_depois` no config de `scripts/montar_edicao.py`).
-  Quando o Rafa pedir 1,12x numa narração já pronta, acelerar com o Rubber Band R3 (`"acelerar_com": "rubberband3"`, CLI
+  Quando o Rafa pedir aceleração numa narração já pronta (1,12x; no vídeo 09 ele baixou para 1,08x), acelerar com o Rubber Band R3 (`"acelerar_com": "rubberband3"`, CLI
   `apt-get install rubberband-cli`, versão 3). No vídeo 09: o atempo acelerou de forma irregular (trechos de 40 ms a até 1,6x) e
   cortou sílabas ("não é novidade pra ele", "Roberto Carlos", "respondeu pra ele", o "e" de "10 e 35"); o PSOLA (Praat) criou
   ronco em 63 Hz (+6 dB), abafou o agudo e abriu buracos de 10 ms no começo de palavras; o R3 ficou uniforme (até 1,25x), sem
@@ -116,9 +116,12 @@
   arquivos (só ganho) e normalizar (`scripts/masterizar_narracao.py`), **sem EQ, compressor, de-esser nem redução de ruído**. No vídeo
   09 o EQ de casamento + compressão + presença + -14 LUFS mudou o timbre da voz e incomodou o Rafa. Mixar a música em ducking abaixo da voz.
   A EDL usa `VOZ_TRATADA = True` para o `montar_video.py` não tratar a voz.
-- **Volume:** a voz do ElevenLabs tem picos ~23 dB acima do volume médio. Para chegar a -14 LUFS o limitador corta até 12 dB dos picos
-  em 27% da fala e o timbre muda até 4 dB (medido no vídeo 09); a -20 LUFS muda no máximo 0,4 dB. A narração do vídeo 09 foi entregue
-  em -20 LUFS; o volume do vídeo final (-14 LUFS ou menos) é decisão do Rafa.
+- **Nivelar as frases** (`masterizar_narracao.py nivelar`, só ganho por frase): o ElevenLabs deixa algumas frases até 6 dB mais baixas
+  ("o nervoso me pegou", "o Speed pede desculpa" no vídeo 09), e o Rafa ouve isso como queda de volume.
+- **Volume:** a narração mono fica em -20 LUFS; no vídeo estéreo ela conta 3 dB a mais (-17). Com as frases niveladas e a música, -14 LUFS
+  no vídeo pede só +3 dB e o limitador quase não age (1,5% do tempo, até 2,7 dB, no vídeo 09). Nunca levar o arquivo mono sozinho a -14:
+  o limitador cortava até 12 dB em 27% da fala e mudava o timbre. Música com a voz em -20: volume 0,19 e limiar do ducking 0.0126
+  (a mesma proporção do 0,30 do vídeo 02, que tinha a voz em -16).
 
 ## Revisão antes de entregar
 - Conferir os 4 cantos de cada clipe ampliados (marcas d'água pequenas como "4K Qatar Walks", "AA" da Anadolu, "J UTAH"
@@ -254,7 +257,8 @@
   - Conferir no vídeo final, com detecção de cena, que nenhum clipe ficou com menos de 1 s (a regra continua sendo 2 s por cena).
 - **Música por capítulo:** começa com Beat Your Competition e só troca na virada de capítulo, quando o clima muda: Defying Gravity
   no começo, The Great Pig In The Sty nos tensos, Duty Calls nos polêmicos, Beat Your Competition nos calmos e no fim. Like That
-  não tem clima definido.
+  não tem clima definido. No vídeo 09 (Speed) o Rafa pediu preferência para Like That e Beat Your Competition (começa e termina com
+  Beat Your Competition); não precisa trocar em toda virada de capítulo, mas toda troca cai numa virada.
 - **Card do versículo:** segue o modelo do card do vídeo dos 1000 gols do CR7 (Claude_Duet 05); versículo longo fica em dois cards.
 - **Correções:** mexer só nos trechos que o Rafa citou; nenhum outro clipe muda de lugar. Antes de renderizar o final, conferir o
   vídeo inteiro e renderizar uma vez só (abaixo de 500 MB, −14 LUFS).
