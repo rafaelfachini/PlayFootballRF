@@ -106,14 +106,19 @@
   (`scripts/montar_edicao.py`). Conferir depois que não há corte seco no fim de fala.
 - **Não acelerar a voz com time-stretch** (rubberband/atempo): mesmo 2,5% deixou o timbre diferente, robótico e com estalos.
   Para deixar a narração mais rápida, encurtar as pausas (`pausa`/`pausa_depois` no config de `scripts/montar_edicao.py`).
-  Quando o Rafa pedir 1,12x numa narração gravada por ele, acelerar com PSOLA (`"acelerar_com": "psola"`, Praat via
-  `pip install praat-parselmouth`): no vídeo 09 o atempo acelerou de forma irregular (trechos de 40 ms a até 1,6x) e cortou sílabas
-  ("não é novidade pra ele", "Roberto Carlos", "respondeu pra ele", o "e" de "10 e 35"); o PSOLA tira ciclos inteiros da voz por igual.
+  Quando o Rafa pedir 1,12x numa narração já pronta, acelerar com o Rubber Band R3 (`"acelerar_com": "rubberband3"`, CLI
+  `apt-get install rubberband-cli`, versão 3). No vídeo 09: o atempo acelerou de forma irregular (trechos de 40 ms a até 1,6x) e
+  cortou sílabas ("não é novidade pra ele", "Roberto Carlos", "respondeu pra ele", o "e" de "10 e 35"); o PSOLA (Praat) criou
+  ronco em 63 Hz (+6 dB), abafou o agudo e abriu buracos de 10 ms no começo de palavras; o R3 ficou uniforme (até 1,25x), sem
+  buracos e com o timbre a ±0,5 dB do original. O rubberband do ffmpeg é o motor antigo (R2), que deixou a voz robótica.
 - Deixar 1 s de silêncio depois da última fala; a música termina com fade-out de 4 s.
-- Tratar a voz (passa-alta, de-esser, EQ de presença, compressão e limitador; **sem redução de ruído** em áudio gerado por IA) e mixar a música em
-  ducking abaixo da voz; loudness final -14 LUFS.
-- Narração gravada pelo Rafa em vários arquivos: igualar timbre e volume entre os arquivos e masterizar a narração montada com
-  `scripts/masterizar_narracao.py` (vídeo 09); a EDL desse vídeo usa `VOZ_TRATADA = True` para o `montar_video.py` não tratar a voz de novo.
+- **Mix da voz: só o básico** (pedido do Rafa em 29/12/2026: "a qualidade que vem do ElevenLabs já é boa"): igualar o volume dos
+  arquivos (só ganho) e normalizar (`scripts/masterizar_narracao.py`), **sem EQ, compressor, de-esser nem redução de ruído**. No vídeo
+  09 o EQ de casamento + compressão + presença + -14 LUFS mudou o timbre da voz e incomodou o Rafa. Mixar a música em ducking abaixo da voz.
+  A EDL usa `VOZ_TRATADA = True` para o `montar_video.py` não tratar a voz.
+- **Volume:** a voz do ElevenLabs tem picos ~23 dB acima do volume médio. Para chegar a -14 LUFS o limitador corta até 12 dB dos picos
+  em 27% da fala e o timbre muda até 4 dB (medido no vídeo 09); a -20 LUFS muda no máximo 0,4 dB. A narração do vídeo 09 foi entregue
+  em -20 LUFS; o volume do vídeo final (-14 LUFS ou menos) é decisão do Rafa.
 
 ## Revisão antes de entregar
 - Conferir os 4 cantos de cada clipe ampliados (marcas d'água pequenas como "4K Qatar Walks", "AA" da Anadolu, "J UTAH"

@@ -7,8 +7,8 @@ config.json:
   "pausa": 0.3,                      # silêncios internos maiores que isso viram 0,3 s
   "final": 1.0,                      # silêncio depois da última fala
   "velocidade": 1.12,                # opcional: acelera mantendo o tom (padrão do fluxo, MODELO_EDICAO.md seção 0)
-  "acelerar_com": "psola",          # opcional: "psola" (Praat, recomendado para voz gravada), "atempo" (acelera de forma irregular:
-                                     # soou como cortes no vídeo 09) ou rubberband (padrão antigo, deixou a voz robótica)
+  "acelerar_com": "rubberband3",    # opcional: "rubberband3" (R3, recomendado: uniforme e sem mudar o timbre), "psola" (ronco em 63 Hz e
+                                     # buracos no começo de palavras), "atempo" (cortava sílabas) ou o rubberband R2 do ffmpeg (robótico)
   "volume_fixo_db": 0,               # opcional: ganho fixo no fim, no lugar do loudnorm (quando o Rafa pede só ajuste de volume)
   "segmentos": [
     {"arquivo": "audio/rafa_v2/parte_01.mp3", "de": 0, "ate": 34.04, "pausa_depois": 0.3},
@@ -111,7 +111,19 @@ for k, s in enumerate(cfg["segmentos"]):
 
 y = np.concatenate(pieces)
 dur_saida = len(y) / SR / cfg.get("velocidade", 1.0)
-if cfg.get("velocidade", 1.0) != 1.0 and cfg.get("acelerar_com") == "psola":
+if cfg.get("velocidade", 1.0) != 1.0 and cfg.get("acelerar_com") == "rubberband3":
+    # Rubber Band R3 ("finer", CLI rubberband 3.x: apt-get install rubberband-cli): no vídeo 09 foi o mais uniforme (40 ms entre
+    # 1,0x e 1,25x), sem mudar o timbre (±0,6 dB) e sem buracos. O PSOLA criava ronco em 63 Hz (+6 dB), abafava o agudo e
+    # abria buracos de 10 ms no começo de palavras ("respondeu pra ele"); o atempo cortava sílabas.
+    import tempfile, wave as _wave
+    with tempfile.TemporaryDirectory() as td:
+        src, dst = f"{td}/in.wav", f"{td}/out.wav"
+        with _wave.open(src, "wb") as w:
+            w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes((np.clip(y, -1, 1) * 32767).astype(np.int16).tobytes())
+        subprocess.run(["rubberband", "-3", "-q", "-T", str(cfg["velocidade"]), src, dst], check=True)
+        y = load(dst)
+    acelera = ""
+elif cfg.get("velocidade", 1.0) != 1.0 and cfg.get("acelerar_com") == "psola":
     # PSOLA (Praat): tira ciclos inteiros da voz, de forma uniforme. O atempo acelera de forma irregular (trechos de 40 ms
     # entre 1,0x e 1,5x) e, no vídeo 09, isso soou como cortes em sílabas rápidas ("pra ele", "Roberto Carlos").
     import parselmouth
