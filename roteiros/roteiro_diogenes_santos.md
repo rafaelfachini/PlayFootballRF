@@ -1,22 +1,22 @@
 # QUEM FOI DIÓGENES, O GOLEIRO QUE ESPEROU QUATRO ANOS PELA CHANCE NO SANTOS
 
-*Roteiro para a voz clonada (versão 2). Os títulos dos blocos não são lidos. As reticências (…) marcam as pausas dramáticas.*
+*Roteiro para a voz clonada (versão 3). Os títulos dos blocos não são lidos. As reticências (…) marcam as pausas dramáticas.*
 
 ---
 
-**BLOCO 1 — A NOITE DO MORUMBIS**
+**BLOCO 1 — QUEM FOI O DIÓGENES**
 
-Acréscimos no Morumbis. O Santos ganha do São Paulo por dois a um. A bola sobra na entrada da área, o chute sai de primeira… e o goleiro do Santos pega. Foram oito defesas naquela noite.
+Diógenes Vinicius da Silva. 25 anos, um metro e noventa, goleiro do Santos. Filho da Vilma, irmão do Isaac, companheiro da Maria Clara e pai do Miguel.
 
-Um mês antes, ele era o reserva.
+Esse vídeo é sobre ele: quem ele foi e a carreira que ele construiu.
 
-O nome dele é Diógenes. E menos de três meses depois desse jogo, ele morreu num acidente. Tinha 25 anos.
+O Diógenes começou no futebol como zagueiro e nem queria ser goleiro. Esperou quatro anos pra estrear no Santos. E, quando a chance veio, virou titular e ajudou o time a voltar pra Libertadores.
 
-Do acidente, você já viu tudo em todo lugar. Aqui eu quero te contar quem ele foi. O menino que nem queria ser goleiro. O cara que esperou quatro anos por um jogo. O pai do Miguel.
+E tem uma coisa que se repete na história dele: sempre que faltou alguém no gol, era ele que aparecia.
 
-E tem uma coisa que se repete na vida dele inteira: sempre que faltou alguém no gol… era ele que aparecia.
+Daqui a pouco, eu te conto pra quem ele dedicou a vitória contra o São Paulo, no Morumbis, num jogo em que ele fez oito defesas. E, no final, a defesa que ele fez com uma mão só, contra o Botafogo.
 
-Daqui a pouco, eu te conto pra quem ele dedicou aquela noite do Morumbis. E no final, a defesa que ele fez com uma mão só, no último jogo da vida dele.
+Mas vamos do começo.
 
 **BLOCO 2 — O ZAGUEIRO QUE FOI PRO GOL**
 
@@ -144,7 +144,7 @@ Foi o último jogo dele.
 
 **BLOCO 11 — QUEM FAZ FALTA**
 
-Nas férias, num passeio de lancha com a família em Búzios, o Diógenes perdeu a vida. Com ele, morreram a mãe, Vilma, o filho, Miguel, e a babá do menino, Kátia. A Maria Clara e o irmão dele, o Isaac, sobreviveram.
+Nas férias, num passeio de lancha com a família em Búzios, o Diógenes perdeu a vida, junto com a mãe, Vilma, o filho, Miguel, e a babá do menino, Kátia. A Maria Clara e o irmão dele, o Isaac, sobreviveram.
 
 É só isso que eu vou falar do acidente.
 
@@ -168,7 +168,7 @@ Se essa história te tocou, se inscreve no canal. E fica uma frase que levo comi
 
 ## Avisos antes de gravar
 
-- **Foco:** o roteiro é sobre a vida e a carreira. O acidente ocupa uma frase no gancho e um parágrafo curto no fim, sem causa, sem buscas e sem investigação.
+- **Foco:** o roteiro é sobre a vida e a carreira. A abertura já apresenta o Diógenes, sem drama, e não fala do acidente. Ele aparece só num parágrafo curto do Bloco 11, sem causa, sem buscas e sem investigação. A palavra "morreu" não é usada na narração.
 - **Sem falhas:** a pedido do Rafa, ficaram de fora os lances em que ele foi cobrado e as questões disciplinares. O texto também não afirma nada que contradiga isso (não diz, por exemplo, que ele "nunca" teve problema no clube).
 - **Reconferir no dia de publicar:** velório e sepultamento (até 30/12/2026 as fontes só diziam que o Santos ofereceu as dependências) e o estado de saúde dos sobreviventes.
 - **Thumbnail:** foto dele de uniforme, defendendo ou sorrindo. Nada de lancha, mar, buscas ou foto do bebê, e nenhuma frase entre aspas que ele não disse. Frase real que serve: "NÃO ESTOU AQUI DE GRAÇA".
@@ -201,12 +201,12 @@ Se essa história te tocou, se inscreve no canal. E fica uma frase que levo comi
 **Tom:** calmo e próximo, sem voz de tragédia. O Bloco 11 vai mais devagar. Sem trecho de piada em P&B neste vídeo.
 
 **Pausas para anúncio** (1,2 a 2,5 s). Nenhuma nos blocos 10 e 11, para o anúncio não cair em cima da despedida:
-1. Bloco 3, depois de "Goleiro reserva… espera." (~2:45)
-2. Bloco 4, depois de "Só que não." (~3:50)
-3. Bloco 6, depois de "você é merecedor, irmão." (~5:45)
-4. Bloco 8, depois de "que sorte a minha ter vocês." (~7:55)
+1. Bloco 3, depois de "Goleiro reserva… espera." (~2:40)
+2. Bloco 4, depois de "Só que não." (~3:45)
+3. Bloco 6, depois de "você é merecedor, irmão." (~5:40)
+4. Bloco 8, depois de "que sorte a minha ter vocês." (~7:50)
 
-**Duração estimada:** cerca de 1602 palavras narradas, perto de 10:54 no ritmo de ≈147 palavras/min.
+**Duração estimada:** cerca de 1588 palavras narradas, perto de 10:48 no ritmo de ≈147 palavras/min.
 
 ---
 
@@ -233,7 +233,7 @@ Se essa história te tocou, se inscreve no canal. E fica uma frase que levo comi
 - **Santos 0 x 0 Palmeiras:** 28/10/2026, Vila Belmiro, com defesas em Flaco López (29 do segundo tempo), Murilo (33) e Vitor Roque (43).
 - **Santos 4 x 0 Botafogo:** 2/12/2026, última rodada. Cebolinha fez três e Rollheiser fechou. A defesa com uma mão, em chute do Vitinho, foi aos 13 do segundo tempo (Terra). O Santos terminou em 7º, com 56 pontos, na fase preliminar da Libertadores, que não disputava desde 2021.
 - **Número de jogos:** 17 oficiais (Terra, Exame, Gazeta, Lance), 15 deles em 2026. A nota do Santos fala em 20; o Diário do Peixe também conta amistosos (Coritiba e RB Leipzig), o que explica pelo menos parte da diferença.
-- **Acidente:** 29/12/2026, Armação dos Búzios (RJ); corpo encontrado em 30/12. Morreram também Vilma Maria Silva, Miguel (11 meses) e Kátia Regina Nunes. Sobreviveram Maria Clara Coutinho e Isaac Soares, 17 anos, goleiro da base do Palmeiras. O Santos decretou luto de três dias.
+- **Acidente:** 29/12/2026, Armação dos Búzios (RJ); corpo encontrado em 30/12. Também perderam a vida Vilma Maria Silva, Miguel (11 meses) e Kátia Regina Nunes. Sobreviveram Maria Clara Coutinho e Isaac Soares, 17 anos, goleiro da base do Palmeiras. O Santos decretou luto de três dias.
 - **Homenagens:** a frase de Gabriel Bontempo está no Bolavip. Os clubes rivais se manifestaram nas redes no mesmo dia.
 - **Fora do roteiro por falta de confirmação:** textos que falam em pênaltis defendidos por ele em 2026. Não achei nenhum lance que confirme.
 - **Versículo:** Salmos 34:18 (trecho), Almeida Revista e Corrigida.

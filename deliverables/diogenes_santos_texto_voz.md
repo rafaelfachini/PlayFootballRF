@@ -3,20 +3,20 @@
 Gerado de `roteiros/roteiro_diogenes_santos.md` com as regras de `REGRAS_VOZ.md` (`scripts/texto_voz.py`). **Este texto não é o roteiro:** a grafia foi mudada de propósito para a voz falar do jeito do Rafa.
 Gere cada trecho separado (uma única geração por trecho, que já traz 2 versões para escolher; Eleven v4, estabilidade 50%, similaridade 100%, intensidade da clonagem 100%). Os títulos `## Trecho` não são lidos.
 
-## Trecho 01 — A NOITE DO MORUMBIS (768 caracteres)
+## Trecho 01 — QUEM FOI O DIÓGENES (740 caracteres)
 
 ```text
-Acréscimos no Morumbis. O Santos ganha do São Paulo por dois a um. A bola sobra na entrada da área, o chute sai de primeira… e o goleiro do Santos pega. Foram oito defesas naquela noite.
+Diógenes Vinicius da Silva. 25 anos, um metro e noventa, goleiro do Santos. Filho da Vilma, irmão do Isaac, companheiro da Maria Clara e pai do Miguel.
 
-Um mês antes, ele era o reserva.
+Esse vídeo é sobre ele: quem ele foi e a carreira que ele construiu.
 
-O nome dele é Diógenes. E menos de três meses depois desse jogo, ele morreu num acidente. Tinha 25 anos.
+O Diógenes começou no futebol como zagueiro e nem queria sê goleiro. Esperou quatro anos pra estreá no Santos. E, quando a chance veio, virou titular e ajudou o time a voltá pra Libertadores.
 
-Do acidente, você já viu tudo em todo lugar. Aqui eu quero te contá quem ele foi. O menino que nem queria sê goleiro. O cara que esperou quatro anos por um jogo. O pai do Miguel.
+E tem uma coisa que se repete na história dele: sempre que faltou alguém no gol, era ele que aparecia.
 
-E tem uma coisa que se repete na vida dele inteira: sempre que faltou alguém no gol… era ele que aparecia.
+Daqui a pouco, eu te conto pra quem ele dedicou a vitória contra o São Paulo, no Morumbis, num jogo em que ele feis oito defesas. E, no final, a defesa que ele feis com uma mão só, contra o Botafogo.
 
-Daqui a pouco, eu te conto pra quem ele dedicou aquela noite do Morumbis. E no final, a defesa que ele feis com uma mão só, no último jogo da vida dele.
+Mas vamo do começo.
 ```
 
 ## Trecho 02 — O ZAGUEIRO QUE FOI PRO GOL (640 caracteres)
@@ -161,10 +161,10 @@ O jogo termina quatro a zero. O Santos vai pra Libertadores. E o Diógenes sai d
 Foi o último jogo dele.
 ```
 
-## Trecho 11 — QUEM FAZ FALTA (1269 caracteres)
+## Trecho 11 — QUEM FAZ FALTA (1261 caracteres)
 
 ```text
-Nas férias, num passeio de lancha com a família em Búzios, o Diógenes perdeu a vida. Com ele, morreram a mãe, Vilma, o filho, Miguel, e a babá do menino, Kátia. A Maria Clara e o irmão dele, o Isaac, sobreviveram.
+Nas férias, num passeio de lancha com a família em Búzios, o Diógenes perdeu a vida, junto com a mãe, Vilma, o filho, Miguel, e a babá do menino, Kátia. A Maria Clara e o irmão dele, o Isaac, sobreviveram.
 
 É só isso que eu vou falá do acidente.
 
@@ -185,4 +185,4 @@ E pra você, qual foi a maior noite do Diógenes? As oito defesas contra o São 
 Se essa história te tocou, se inscreve no canal. E fica uma frase que levo comigo: perto está o Senhor dos que têm o coração quebrantado. Então é isso. Fui!
 ```
 
-**Total:** 8424 caracteres em 11 trechos.
+**Total:** 8388 caracteres em 11 trechos.
