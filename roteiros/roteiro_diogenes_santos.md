@@ -1,6 +1,6 @@
 # QUEM FOI DIÓGENES, O GOLEIRO QUE ESPEROU QUATRO ANOS PELA CHANCE NO SANTOS
 
-*Roteiro para a voz clonada (versão 1). Os títulos dos blocos não são lidos. As reticências (…) marcam as pausas dramáticas.*
+*Roteiro para a voz clonada (versão 2). Os títulos dos blocos não são lidos. As reticências (…) marcam as pausas dramáticas.*
 
 ---
 
@@ -162,7 +162,7 @@ Agora, quem faz falta é ele.
 
 E pra você, qual foi a maior noite do Diógenes? As oito defesas contra o São Paulo ou a despedida contra o Botafogo? Comenta aqui: MORUMBIS ou VILA.
 
-Deixa seu like e seu hype. Se inscreve no canal e fica uma frase que levo comigo: perto está o Senhor dos que têm o coração quebrantado. Então é isso. Fui!
+Se essa história te tocou, se inscreve no canal. E fica uma frase que levo comigo: perto está o Senhor dos que têm o coração quebrantado. Então é isso. Fui!
 
 ---
 
@@ -173,7 +173,7 @@ Deixa seu like e seu hype. Se inscreve no canal e fica uma frase que levo comigo
 - **Reconferir no dia de publicar:** velório e sepultamento (até 30/12/2026 as fontes só diziam que o Santos ofereceu as dependências) e o estado de saúde dos sobreviventes.
 - **Thumbnail:** foto dele de uniforme, defendendo ou sorrindo. Nada de lancha, mar, buscas ou foto do bebê, e nenhuma frase entre aspas que ele não disse. Frase real que serve: "NÃO ESTOU AQUI DE GRAÇA".
 - **Isaac é menor de idade:** citar só na fala, sem imagem dele em destaque. Evitar também imagens do Miguel.
-- **Encerramento mais leve (opcional):** se "like e hype" soar mal numa homenagem, usar "Se essa história te tocou, se inscreve no canal. E fica uma frase que levo comigo: perto está o Senhor dos que têm o coração quebrantado. Então é isso. Fui!"
+- **Encerramento:** versão leve, sem pedir like e hype, escolhida pelo Rafa para esta homenagem. O encerramento fixo do canal continua igual nos outros vídeos.
 
 **Títulos (2 opções):**
 1. QUEM FOI DIÓGENES, O GOLEIRO DO SANTOS QUE ESPEROU 4 ANOS POR UMA CHANCE 🖤
@@ -206,7 +206,7 @@ Deixa seu like e seu hype. Se inscreve no canal e fica uma frase que levo comigo
 3. Bloco 6, depois de "você é merecedor, irmão." (~5:45)
 4. Bloco 8, depois de "que sorte a minha ter vocês." (~7:55)
 
-**Duração estimada:** cerca de 1603 palavras narradas, perto de 10:54 no ritmo de ≈147 palavras/min.
+**Duração estimada:** cerca de 1602 palavras narradas, perto de 10:54 no ritmo de ≈147 palavras/min.
 
 ---
 
