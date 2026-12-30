@@ -52,6 +52,22 @@ Módulo `anim_jogo.py` (junto das animações dos pênaltis: `mg/simulacao/scrip
 - Câmera perto, sem zoom exagerado (entre 1,4 e 2,5) e sempre em movimento leve: nenhuma simulação fica parada por muito tempo.
 - Simulações e cards vão juntos para aprovação, antes da edição.
 
+## Tabela e vagas (definido no vídeo do campeão rebaixado, dezembro de 2026)
+Páginas em HTML no estilo do canal, renderizadas pelo `scripts/render_mg.js`. Modelo: `mg/simulacao/exemplos/tabela_e_vagas.html` (copiar para a
+`edicao/` do vídeo e trocar os dados). Aprovadas pelo Rafa sem correção.
+- **Quando usar:** posição na tabela, zona de rebaixamento, número de vagas, quem entra e quem sai, sequência de casos com ano do título e
+  ano da queda. No meio de vídeo real, no lugar de clipe genérico.
+- **Situação hipotética:** selo "SIMULAÇÃO" no canto de cima e só o time do vídeo com nome; os outros ficam como linhas sem nome.
+  **Caso real:** a tabela real, com as posições conferidas na pesquisa e sem o selo.
+- **O movimento é a explicação:** a linha do time desce para a zona, a quinta vaga acende, o quarto colocado sai quando o campeão entra. Cada
+  movimento acontece na fala dele e o resultado é carimbado na palavra-chave.
+- Fundo de quadra marrom com movimento leve até o fim; texto parado depois de entrar; ordinais ("17º") menores e no alto.
+- **Duração:** do começo da frase até a cena seguinte (de 3 a 8,5 s). Espalhar pelo vídeo, com vídeo real entre elas; duas seguidas só
+  quando uma completa a outra (o time ganha a final e, na frase seguinte, cai na tabela).
+- **Taça:** desenho próprio só com formas, sem copiar o desenho nem a marca de ninguém.
+- **Final imaginária com bola rolando:** `anim_jogo.py` com as cores do clube do vídeo e o adversário sem nome; exemplo em
+  `mg/simulacao/exemplos/jogo_final_imaginaria.py`.
+
 ## Som
 - Efeitos sintetizados da própria animação: apito, chute, rede, defesa e trave (`sons/sons.py`, tempos em `sons/eventos.json`).
 - Os efeitos ficam bem abaixo da voz (cerca de 12 dB abaixo na mediana). Apitos a menos de 0,9 s um do outro viram um só.

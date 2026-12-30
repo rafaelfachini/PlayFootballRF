@@ -102,8 +102,9 @@
   acelerar 1,12x mantendo o tom, igualar o volume por parte, prévia para aprovação). Esse método substitui o anterior
   (pausas encurtadas sem aceleração). A transcrição segue a mesma seção.
 - Deixar 1 s de silêncio depois da última fala; a música termina com fade-out de 4 s.
-- Tratar a voz (passa-alta, de-esser, EQ de presença, compressão e limitador; **sem redução de ruído** em áudio gerado por IA) e mixar a música em
-  ducking abaixo da voz; loudness final -14 LUFS.
+- **Voz só com o básico na mixagem** (pedido do Rafa em 29/12/2026: "a qualidade que vem do eleven labs já é boa"): sem EQ, compressão,
+  de-esser nem redução de ruído, sem nivelar frase por frase; só um ganho geral e o limitador nos picos. Música em ducking abaixo da voz;
+  loudness final -14 LUFS. Substitui o tratamento antigo (passa-alta, de-esser, EQ e compressão). O `scripts/montar_rapido.py` já mistura assim.
 
 ## Revisão antes de entregar
 - Conferir os 4 cantos de cada clipe ampliados (marcas d'água pequenas como "4K Qatar Walks", "AA" da Anadolu, "J UTAH"
@@ -245,3 +246,29 @@
 - **Card do versículo:** segue o modelo do card do vídeo dos 1000 gols do CR7 (Claude_Duet 05); versículo longo fica em dois cards.
 - **Correções:** mexer só nos trechos que o Rafa citou; nenhum outro clipe muda de lugar. Antes de renderizar o final, conferir o
   vídeo inteiro e renderizar uma vez só (abaixo de 500 MB, −14 LUFS).
+
+## Regras acrescentadas no vídeo do campeão rebaixado (Champions, Claude_Duet 13, dezembro de 2026)
+O Rafa aprovou a edição quase sem correções e pediu para guardar o que ela teve de diferente como padrão. O exemplo completo está em
+`videos/13_campeao_rebaixado_champions/edicao/` do Claude_Duet; o passo a passo técnico, na seção 5.1 do `MODELO_EDICAO.md`.
+- **Simulações em animação no meio do vídeo real:** o que nunca aconteceu (o time campeão e rebaixado), a tabela e a conta das vagas viram
+  simulação em vez de clipe genérico. Foram 9 cenas, de 3 a 8,5 s, somando 54 s em 8:48 de vídeo (na abertura e nos trechos que explicam a
+  regra). Cada uma começa na palavra que ela mostra e cada movimento acontece na fala dele (o time cai de posição em "é rebaixado").
+  Estilos e regras em `REGRAS_SIMULACAO.md`.
+- **Data na abertura:** quando a primeira frase é uma data ("Dezembro de 2026"), ela aparece escrita junto com a fala
+  (`A.frase` com `noBar=True`), por cima do primeiro clipe.
+- **Time que abre um caso:** cada caso começa com um card com o nome do time (`A.lower`: ano no bloco marrom, nome, e "O PRIMEIRO CASO",
+  "O SEGUNDO CASO" na faixa branca). Entra com a primeira imagem do time, sai na troca do clipe e o modelo é o mesmo em todos os casos.
+- **Fala sobre título ou sobre o clube mostra gente, não lugar:** nada de corredor, fachada ou estádio vazio nem torcida quando dá para
+  mostrar o time comemorando com a taça ou os jogadores do clube. Variar o ambiente do clube: jogo, treino e também fora de campo.
+- **Pedido de "os jogadores do clube" pede mais de um jogador**, com a cara do clube (foto oficial do elenco, viagem, vestiário, evento). Um
+  jogador sozinho em entrevista ou podcast não serve: o Rafa recusou o Mbeumo no sofá de um estúdio. Se nenhum corte baixado tem a imagem pedida, procurar no YouTube e
+  mandar os scripts do Mac, em vez de encaixar uma imagem parecida.
+- **Diminuir o zoom:** só quando o zoom é do nosso recorte. Se o arquivo inteiro já está na tela, não dá para afastar: manter o clipe e avisar o
+  Rafa, sem trocar por outro plano por conta própria.
+- **Crianças que entram com os times (mascotes):** recortar ou escolher outro momento, para nenhuma ficar em destaque.
+- **Card do versículo de uma linha:** rótulo perto da frase e barra lateral menor, com o mesmo espaço em cima e embaixo da frase
+  (`A.frase` com `tSize=84, ly=24`).
+- **Nome mais curto que a linha de apoio** no `A.lower` ("WIGAN" sobre "O SEGUNDO CASO"): o nome fica centralizado na caixa preta (o
+  `mg/cards.html` já faz sozinho).
+- **Correção não acrescenta card:** um clipe substituto entra sozinho. Card que não estava na versão anterior só aparece se o Rafa pedir.
+- **Mixagem:** voz só com o básico, música por capítulo a 0,30 com ducking e troca de faixa só na virada de capítulo (ver "Áudio").

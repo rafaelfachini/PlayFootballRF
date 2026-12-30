@@ -155,6 +155,26 @@ ffmpeg -i narracao_1x.wav -af "atempo=1.12,loudnorm=I=-16:TP=-1.5:LRA=11" -ar 44
   Também lista as cenas. Corrigir até ficar só "regras: ok" (ou só os avisos de A/B que o Rafa pediu).
 - **Procurar à mão:** clipe seguido dele mesmo, ou o mesmo clipe voltando depois de uma cena.
 
+## 5.1 Montagem e checagem usadas no vídeo do campeão rebaixado (Claude_Duet 13, dezembro de 2026)
+Edição aprovada quase sem correções. É o exemplo mais recente: `videos/13_campeao_rebaixado_champions/edicao/` no Claude_Duet.
+- **Montar com `scripts/montar_rapido.py <edl.py> build/<nome>.mp4`** no lugar do `montar_video.py`: mesmo motor, com cache por cena e
+  por trecho (~12 trechos). Trocar um clipe ou um card refaz só o trecho dele. Também gera a trilha e mistura a voz só com o básico.
+- **Corte escondido que não é corte:** quando a detecção de cena acusa um flash ou uma fusão dentro de uma janela boa, o montador troca a janela
+  por outra e avisa ("janela pedida X -> Y"). Ler esse aviso sempre. Se os quadros mostram que não há corte, acertar o `ss` ou liberar o ponto
+  em `SCENE_IGNORE = {corte: [(a, b)]}`.
+- **Simulações no EDL:** uma função `sim(nome, t0, t1, motor, **p)` registra a cena e os tempos da fala; `edicao/simulacoes.py` renderiza cada uma
+  em `footage/cuts/sim_<nome>.mp4` e só refaz a que mudou. Regras e modelos em `REGRAS_SIMULACAO.md`.
+- **Checagem das cenas prontas** (`build/<nome>/shots/`), antes de mandar a prévia:
+  `python3 scripts/conferir_cenas.py <edl.py> build/<nome> cantos|bordas|cortes [início fim]`
+  - `cantos`: folha com os 4 cantos ampliados de cada clipe (marca d'água pequena, placar, tarja);
+  - `bordas`: fusão ou flash do vídeo original nos primeiros e nos últimos quadros da cena;
+  - `cortes`: troca de plano, quadro preto ou imagem parada no meio da cena.
+  O que ele acusa é para olhar quadro a quadro: câmera rápida e flash de fotógrafo também aparecem.
+- **Card e clipe trocam juntos:** nome, lista de status e linha do tempo saem na troca do clipe. Capítulo fica pelo menos ~4 s.
+- **Final:** 1 s de silêncio depois da última fala, com a imagem em fade-out e a música descendo em 4 s.
+- **Correções:** comparar o EDL novo com o aprovado (início de todas as cenas igual, lista do que mudou em cenas e em cards) e conferir que só
+  mudou o que o Rafa pediu. `scripts/trechos_correcoes.py` monta o arquivo só com os trechos corrigidos.
+
 ## 6. Prévia, revisão e entrega
 1. Renderizar com `python3 scripts/montar_video.py scripts/edl_<jogador>.py deliverables/<jogador>_previewN.mp4`.
    Saem também as folhas de contato (`_folha_*.jpg`) e o relatório.
@@ -186,9 +206,9 @@ ffmpeg -i narracao_1x.wav -af "atempo=1.12,loudnorm=I=-16:TP=-1.5:LRA=11" -ar 44
 5. Entregar em 1080p; para o upload, usar `--final` (crf 17). Subir como não listado e esperar a verificação de direitos autorais.
 
 ## 7. Cards (mg/cards.html)
-- **Modelo A, "Quadra":** `A.title`, `A.lower` (nome + linha embaixo, centralizada), `A.vs` (`ltop`/`rtop` com dois pontos quando
+- **Modelo A, "Quadra":** `A.title`, `A.lower` (nome + linha embaixo, as duas centralizadas; `num` põe o ano no bloco marrom), `A.vs` (`ltop`/`rtop` com dois pontos quando
   apresentam o valor de baixo), `A.status` ("RÓTULO: VALOR", tudo na mesma fonte e no mesmo tamanho em todas as linhas; `sep=" "`
-  tira os dois pontos, só quando pedido), `A.quote`, `A.frase` (rótulo + frase), `A.age` ("16 ANOS" + linha centralizada), `A.hype` e
+  tira os dois pontos, só quando pedido), `A.quote`, `A.frase` (rótulo + frase; `noBar=True` tira a barra, `ly=24` aproxima o rótulo da frase e encurta a barra), `A.age` ("16 ANOS" + linha centralizada), `A.hype` e
   `A.subscribe`; `A.sentence` (a frase inteira em tela cheia, cada linha entrando com a fala, `box` = linha carimbada).
 - **`A.perfil`** (card de perfil em tela cheia, aprovado no vídeo do pai do Neymar, Claude_Duet 02): fundo de quadra, a pessoa num
   retângulo de moldura branca à esquerda (vídeo ou foto, com aproximação lenta) e o nome ao lado em duas linhas (`l1`, `l2`). Serve
