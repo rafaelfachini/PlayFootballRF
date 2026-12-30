@@ -15,11 +15,11 @@ alguma delas divergir deste fluxo, vale o fluxo. No Claude_Duet cada etapa tem a
 2. **Texto da voz no chat:** dividido em trechos, cada um no seu bloco de código (o botão de copiar facilita colar). O Rafa grava
    e sobe os trechos em `audios/narracao_bruta/`. Trecho já gravado não muda; correção de roteiro entra nos trechos que faltam.
    Nunca gerar narração no ElevenLabs sem o Rafa pedir.
-3. **Narração montada:** juntar os trechos na ordem e acelerar mantendo o tom (padrão 1,12x, sem mudar a altura da voz). Pausa
-   pedida pelo Rafa é ajustada em décimos de segundo no ponto que ele indicar. Mandar para aprovação; a aprovada vai para
-   `audios/narracao_final/`.
-4. **Transcrição:** Whisper com tempo por palavra, rodado no PC do Rafa, que sobe o arquivo em `transcricao/`. Cards, cenas e
-   simulações seguem a transcrição (o áudio manda sobre o texto do roteiro).
+3. **Narração montada:** pelo método de edição de áudio da seção 1 (partes na ordem, 0,3 s entre elas, 1,12x mantendo o tom,
+   volume igualado por parte). Mandar a prévia para aprovação; a aprovada vai para `audios/narracao_final/`.
+4. **Transcrição:** Whisper com tempo por palavra, em `transcricao/`. Se a narração foi editada direto pelo Claude Code, ele mesmo
+   faz a transcrição pelo Whisper. Se o áudio foi editado primeiro pelo Claude Duet, o áudio editado é enviado ao Claude Code para
+   ele gerar a transcrição. Cards, cenas e simulações seguem a transcrição (o áudio manda sobre o texto do roteiro).
 5. **Cards e simulações primeiro, na nuvem:** a partir da transcrição, com o tempo de cada um. Mandar folhas com o quadro final de
    cada card e a prévia das simulações. **Nada de edição antes da aprovação.** Nas correções, mandar só os cards alterados.
 6. **Cortes:** lista de cortes (seção 3). O Rafa baixa no PC e sobe em `cortes/` (acima de 95 MB em partes, com `partes.txt`).
@@ -33,12 +33,48 @@ alguma delas divergir deste fluxo, vale o fluxo. No Claude_Duet cada etapa tem a
    500 MB e em −14 LUFS. Mandar só o 1080p quando ele pedir só o 1080p.
 9. **Publicação, quando pedida:** descrição, tags e comentário no padrão da seção 8 do `PADRAO_ROTEIRO.md`.
 
-## 1. Narração
-1. Gerar no ElevenLabs com a voz do Rafa, seguindo `REGRAS_VOZ.md`. Gerar um take por trecho, só com autorização.
-2. Montar a narração com `scripts/montar_edicao.py`: pausas de ~0,3 s, limiar de -62 dB e crossfade, sem time-stretch.
-   Mandar ao Rafa e esperar a aprovação antes de editar.
-3. Transcrever por palavra com o Whisper (`scripts/transcribe.py`), gerando `transcripts/<jogador>_final_words.json`.
-4. Comparar com o roteiro e registrar as diferenças em `deliverables/diferencas_roteiro_audio.md`. Cards e imagens seguem o áudio.
+## 1. Narração (método de edição de áudio)
+
+Este é o método de edição da narração. Ele substitui o anterior (pausas encurtadas com `scripts/montar_edicao.py`, sem aceleração).
+
+1. **Gerar:** no ElevenLabs com a voz do Rafa, seguindo `REGRAS_VOZ.md`, só quando ele pedir. Normalmente ele mesmo grava e manda
+   as partes (`parte_01.mp3`, `parte_02.mp3`... ou o nome que ele der), que ficam em `audios/narracao_bruta/`.
+2. **Conferir as partes:** duração, formato e volume de cada uma (`ffprobe`, `volumedetect`) e onde estão os silêncios
+   (`silencedetect=n=-40dB:d=0.25`). Não cortar nada do conteúdo nem mexer nas pausas internas sem o Rafa pedir.
+3. **Aparar só as pontas de cada parte:** tirar o silêncio do começo e do fim com limiar de -45 dB, deixando 0,08 s de folga
+   depois da última fala para não comer o fim das palavras (o "s" final decai devagar antes do silêncio real).
+4. **Igualar o volume por parte:** normalizar cada parte separadamente (`loudnorm=I=-16:TP=-1.5:LRA=11`), para nenhuma soar mais
+   alta que a outra. Ajuste de volume é sempre por parte ou por frase inteira, nunca palavra por palavra.
+5. **Juntar na ordem:** partes em ordem com 0,3 s de silêncio entre elas (concat do ffmpeg, mono, 44,1 kHz). Guardar essa base
+   sem aceleração (`*_1x.wav`) para refazer qualquer velocidade sem perder qualidade.
+6. **Acelerar mantendo o tom:** `atempo=1.12` (padrão 1,12x, salvo outro valor pedido pelo Rafa), seguido de
+   `loudnorm=I=-16:TP=-1.5:LRA=11` no arquivo inteiro. Exportar em MP3 192 kbps.
+7. **Prévia para aprovação:** mandar a prévia com a duração. Nada vai para o repositório antes da aprovação. A aprovada vai para
+   `audios/narracao_final/<video>_completa_112x.mp3`.
+
+Comando de referência (uma parte e depois a montagem):
+
+```bash
+# cada parte: apara as pontas e normaliza
+ffmpeg -i parte_01.mp3 -af "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.03,areverse,silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.08,areverse,loudnorm=I=-16:TP=-1.5:LRA=11" -ar 44100 -ac 1 p01.wav
+# 0,3 s de silêncio entre as partes
+ffmpeg -f lavfi -i anullsrc=r=44100:cl=mono -t 0.3 gap.wav
+# lista.txt: p01.wav, gap.wav, p02.wav, gap.wav ... (sem gap depois da última)
+ffmpeg -f concat -safe 0 -i lista.txt -c copy narracao_1x.wav
+ffmpeg -i narracao_1x.wav -af "atempo=1.12,loudnorm=I=-16:TP=-1.5:LRA=11" -ar 44100 -ac 1 -c:a libmp3lame -b:a 192k narracao_112x.mp3
+```
+
+**Ajustes e correções**
+- **Pausa pedida pelo Rafa:** ajustar em passos de 0,1 s no ponto que ele indicar, medida como o silêncio antes da próxima frase.
+- **Troca de uma parte:** substituir só aquela parte e refazer a montagem (passos 3 a 6); as outras partes, os 0,3 s e a
+  velocidade ficam iguais.
+- **Correção numa narração já aprovada:** só por emenda ou ganho local no trecho citado, sem refazer o resto.
+
+**Transcrição**
+- Whisper com tempo por palavra (`scripts/transcribe.py`), gerando `transcricao/<video>_final_words.json`.
+- Se a narração foi editada direto pelo Claude Code, ele mesmo faz a transcrição pelo Whisper.
+- Se o áudio foi editado primeiro pelo Claude Duet, o áudio editado é enviado ao Claude Code para ele gerar a transcrição.
+- Comparar com o roteiro e registrar as diferenças em `deliverables/diferencas_roteiro_audio.md`. Cards e imagens seguem o áudio.
 
 ## 2. Pesquisa de imagens (da nuvem)
 - **YouTube:** buscar com `scripts/yt_search.sh "<tag>" "<busca>" n` e conferir as miniaturas a 25/50/75% com

@@ -98,14 +98,9 @@
 ## Áudio
 - Narração gerada no ElevenLabs com a voz clonada do Rafa: seguir `REGRAS_VOZ.md` (configuração, escolha da versão
   comparando com a voz real e as regras de pronúncia do Rafa). A narração é enviada ao Rafa antes da edição.
-- Encurtar as pausas da narração para ~0,3 s, deixando o vídeo dinâmico. Pausa longa só nos momentos que o Rafa considera
-  dramáticos ou pede; no vídeo do Garnacho ele vetou pausa longa depois de "perguntou por ele", depois de "Então, ele destruiu a
-  própria carreira?" e antes do "Então é isso. Fui!": nesses pontos, ritmo normal. Na dúvida, ritmo normal.
-- **Nunca cortar o fim das palavras:** o "s" final decai devagar (até ~-55 dB) antes do silêncio real (~-75 dB). Cortes e
-  encurtamento de pausas usam limiar de -62 dB, com crossfade, nunca silêncio digital emendado a seco
-  (`scripts/montar_edicao.py`). Conferir depois que não há corte seco no fim de fala.
-- **Não acelerar a voz com time-stretch** (rubberband/atempo): mesmo 2,5% deixou o timbre diferente, robótico e com estalos.
-  Para deixar a narração mais rápida, encurtar as pausas (`pausa`/`pausa_depois` no config de `scripts/montar_edicao.py`).
+- **Edição da narração:** seguir o método da seção 1 do `MODELO_EDICAO.md` (juntar as partes com 0,3 s entre elas,
+  acelerar 1,12x mantendo o tom, igualar o volume por parte, prévia para aprovação). Esse método substitui o anterior
+  (pausas encurtadas sem aceleração). A transcrição segue a mesma seção.
 - Deixar 1 s de silêncio depois da última fala; a música termina com fade-out de 4 s.
 - Tratar a voz (passa-alta, de-esser, EQ de presença, compressão e limitador; **sem redução de ruído** em áudio gerado por IA) e mixar a música em
   ducking abaixo da voz; loudness final -14 LUFS.
