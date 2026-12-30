@@ -237,7 +237,7 @@ RCODE = hashlib.md5(open(__file__, "rb").read()).hexdigest().encode()  # código
 
 def render(s):
     out = f"{B}/shots/{s['i']:03d}.mp4"; n = s["n"]
-    key = hashlib.md5(json.dumps({k: v for k, v in s.items() if k not in ("i",)}, sort_keys=True, default=str).encode() + str(FINAL).encode() + (card_file(s["params"], False).encode() if s["k"] == "card" else b"") + (open("mg/insta.html", "rb").read() + open(f"images/{s['img']}", "rb").read()[:4096] if s["k"] == "insta" else b"") + RCODE).hexdigest()
+    key = hashlib.md5(json.dumps({k: v for k, v in s.items() if k not in ("i",)}, sort_keys=True, default=str).encode() + str(FINAL).encode() + (b"previa" if os.environ.get("PREVIA") and s.get("interp") else b"") + (card_file(s["params"], False).encode() if s["k"] == "card" else b"") + (open("mg/insta.html", "rb").read() + open(f"images/{s['img']}", "rb").read()[:4096] if s["k"] == "insta" else b"") + RCODE).hexdigest()
     if os.path.exists(out) and os.path.exists(out + ".key") and open(out + ".key").read() == key: return s
     if s.get("missing"):
         what = esc("FALTA BAIXAR: " + label(s)); fnt = "mg/fonts/BebasNeue-Regular.ttf"
@@ -306,7 +306,9 @@ def render(s):
                       f"[b]scale=-2:{Hd}[fg];[bg][fg]overlay=(W-w)/2:0")
         else:
             vf.append(f"scale={Wd}:{Hd}:force_original_aspect_ratio=increase,crop={Wd}:{Hd}")
-        if interp: vf.append(f"setpts=PTS/{slow},minterpolate=fps={FPS}:mi_mode=mci:mc_mode=aobmc:me_mode=bidir:vsbmc=1")
+        if interp:  # PREVIA=1 (prévia em 540p): interpola em 960x540, ~4x mais rápido; o final interpola em tela cheia
+            pv = bool(os.environ.get("PREVIA")) and not FINAL
+            vf.append((f"scale={Wd // 2}:{Hd // 2}," if pv else "") + f"setpts=PTS/{slow},minterpolate=fps={FPS}:mi_mode=mci:mc_mode=aobmc:me_mode=bidir:vsbmc=1" + (f",scale={Wd}:{Hd}" if pv else ""))
         vf.append("setsar=1")
         sh("ffmpeg", "-y", "-v", "error", "-ss", f"{ss:.3f}", "-t", f"{need + 0.3:.3f}", "-i", f, "-filter_complex", ",".join(vf),
            "-frames:v", str(n), *ENC, out)

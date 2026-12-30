@@ -1,6 +1,6 @@
 # Narração final: vídeo do Diógenes (Santos)
 
-Voz real do Rafa, já editada. Enviada a pedido dele em 30/12/2026 para o vídeo ser montado em outro chat.
+Voz real do Rafa, já editada. A edição do vídeo está em `videos/diogenes_santos/edicao/` (em 30/12/2026 o Rafa pediu para montar no mesmo chat da narração).
 
 | Arquivo | O que é |
 |---|---|
@@ -11,9 +11,9 @@ Voz real do Rafa, já editada. Enviada a pedido dele em 30/12/2026 para o vídeo
 - **O áudio está pronto:** 1,09x só neste vídeo (não 1,12x), com redução de ruído, compressor e volume já aplicados no arquivo inteiro. Não acelerar nem tratar de novo.
 - **Os tempos são do arquivo final.** Os cortes do Diógenes estão em `videos/diogenes_santos/cortes/` (as partes dos cortes longos, em `partes.txt`) e a lista em `videos/diogenes_santos/lista_cortes.md`.
 
-## Cortes que ainda não estão no branch (30/12/2026, 21:42 UTC)
+## Cortes
 
-Faltam o 39 e do 49 ao 67. Entre eles estão os lances das defesas (49, 50, 56, 58, 60, 62 e 63) e as pessoas citadas: Brazão (64), João Paulo (65), Cuca (66) e Bontempo (67, que saiu da fala). O Rafa envia do Mac com `enviar_cortes_diogenes.sh`; conferir a pasta antes de fechar a EDL.
+Todos os 72 cortes da lista estão em `videos/diogenes_santos/cortes/` desde 30/12/2026.
 
 ## Pedidos do Rafa para este vídeo
 
@@ -21,10 +21,12 @@ Faltam o 39 e do 49 ao 67. Entre eles estão os lances das defesas (49, 50, 56, 
 - Foco em quem foi o Diógenes e na carreira, não no acidente. Sem drama e sem a palavra "morreu".
 - Não falar das falhas dele.
 - Não usar o vidIQ.
+- Prévia em 540p e sem música até ele pedir.
+- Maioria das cenas com o Diógenes, bem enquadrado, sem cortar o rosto; nenhum card na frente do rosto dele nem da bola.
 
 ## Atenção: o áudio mudou em relação ao roteiro
 
-Os 70 cards de `videos/diogenes_santos/cards/` foram feitos com o roteiro antigo e ainda não foram aprovados. O áudio manda. Principais diferenças:
+Os 70 cards de `videos/diogenes_santos/cards/` foram feitos com o roteiro antigo e não valem mais: os cards do vídeo estão na EDL (`edicao/edl_diogenes.py`) e seguem o áudio. Principais diferenças:
 
 - **Não são mais ditos:** a apresentação da família na abertura (card 02), a frase "não estou aqui de graça" (33), "minha família é meu maior presente" (37), "que sorte a minha ter vocês" (52), o lance do Hulk, o parágrafo do acidente (62), a despedida do Gabriel Bontempo (63 e 64), "toda vez que faltou… ele foi" (66), "quem faz falta é ele" (67), a pergunta MORUMBIS ou VILA (68) e o pedido de inscrição (69).
 - **A contagem de "vezes que faltou alguém no gol" (09, 25, 30, 39 e 42) também saiu.** A fala agora é só "Sempre que faltava um goleiro, o Diógenes estava lá", em 1:05.

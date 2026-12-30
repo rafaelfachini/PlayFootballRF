@@ -1,0 +1,27 @@
+# Edição: vídeo do Diógenes (Santos)
+
+Vídeo específico. **Nada desta pasta vai para o main**, a pedido do Rafa (30/12/2026). Sem música até ele pedir.
+
+| Arquivo | O que é |
+|---|---|
+| `edl_diogenes.py` | A edição: 165 cenas e 72 cards, com os tempos tirados da transcrição da narração |
+| `crops.json` | Enquadramento de cada cena (tira o logo e deixa o rosto inteiro), gerado por `ferramentas/autocrop.py` |
+| `ferramentas/prep.py` e `ferramentas/trechos_derivados.sh` | Recriam os trechos derivados dos cortes (fotos com movimento, vídeos verticais recortados, logos apagados) |
+| `ferramentas/verifica_cards.py` | Acusa card na frente de rosto ou de bola |
+| `ferramentas/folha_cards.py`, `folha_shots.py`, `olha.py` | Folhas para revisar cards e cenas |
+
+## Como montar de novo
+
+1. Criar uma pasta com links para `mg/`, `scripts/` e os cortes de `videos/diogenes_santos/cortes/` em `footage/cuts/`; copiar para ela a EDL, o `crops.json`, as ferramentas e os dois arquivos da narração.
+2. Para as ferramentas de checagem: instalar `opencv-python-headless` e pôr os modelos `yunet.onnx` (rosto) e `yolov8m.onnx` (bola) na pasta `mod/`, ao lado da pasta da edição. Rodar `prep.py` e `trechos_derivados.sh`. As fotos do card de abertura ficam na pasta `perfil/` (168 quadros).
+3. Prévia: `PREVIA=1 python3 scripts/montar_rapido.py edl_diogenes.py build/diogenes.mp4` e reduzir para 540p.
+4. Versão final em 1080p: o mesmo comando sem `PREVIA=1` e com `--final`.
+
+Neste branch, `mg/cards.html` ganhou o parâmetro `tf` (`{"s": tamanho, "x": px, "y": px}`), que muda o tamanho e a posição de um card sobreposto sem mexer no modelo.
+
+## Decisões deste vídeo
+
+- Sem preto e branco em "Eu, que sou santista": é uma homenagem, e o P&B é piada do canal.
+- Os nomes dos capítulos estão em fonte sólida, e o capítulo 1 é "O INÍCIO".
+- O chute do John Kennedy não existe nos vídeos recebidos; nesse trecho entra outra imagem do Diógenes.
+- Cuca: só imagens da coletiva. O Rafa recusou o vídeo dele de óculos escuros no vestiário.

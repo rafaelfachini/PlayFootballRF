@@ -158,7 +158,7 @@ const A = {
     maskUp(P.l2 || '', X, 690, prog(t, .75, 1.25), o);
     if (P.drop) { const kd = prog(t, .95, 1.45) * (1 - prog(t, tS, tS + .4)); if (kd > 0) maskUp(P.drop, X + measure((P.l2 || '') + ' ', o), 690, kd, o); }
     if (P.tag) {
-      const ot = { size: 84, font: 'Bebas Neue', ls: 8, color: C.black }, tw = measure(P.tag, ot) + 70, kt = E.out5(prog(t, tS + .25, tS + .75));
+      const ot = { ...fit(P.tag, W - X - 160, { size: 84, font: 'Bebas Neue', ls: 8 }), color: C.black }, tw = measure(P.tag, ot) + 70, kt = E.out5(prog(t, tS + .25, tS + .75));
       if (kt > 0) {
         ctx.fillStyle = C.white; ctx.fillRect(X - 6, 742, tw * kt, 110);
         ctx.save(); ctx.beginPath(); ctx.rect(X - 6, 742, tw * kt, 110); ctx.clip();
@@ -202,7 +202,7 @@ const A = {
     const oTop = { size: Math.min(fit(lt, W / 2 - 160, { size: 100 }).size, fit(rt, W / 2 - 160, { size: 100 }).size) };
     const oBig = { size: Math.min(fit(P.lbig, W / 2 - 240, { size: 190 }).size, fit(P.rbig || '0000', W / 2 - 240, { size: 190 }).size) };
     const oSub = { size: Math.min(fit(P.lsub || '', W / 2 - 160, { size: 54, font: 'Bebas Neue', ls: 6 }).size, fit(P.rsub || '', W / 2 - 160, { size: 54, font: 'Bebas Neue', ls: 6 }).size), font: 'Bebas Neue', ls: 6 };
-    const hT = asc('A', oTop), hB = asc('A', oBig), hS = asc('A', oSub), g = 44;
+    const hT = asc('A', oTop), hB = asc('A', oBig), hS = asc('A', oSub), g = P.gap ?? 44;
     const top0 = P.title ? 170 : 90, bot0 = P.stamp === '' ? H - 90 : 760, blk = hT + g + hB + g + hS;
     const yT = Math.round((top0 + bot0) / 2 - blk / 2 + hT), yB = Math.round(yT + g + hB), yS = Math.round(yB + g + hS);
     const side = (x, top, bigS, sub, t0, col) => {
@@ -286,8 +286,11 @@ const A = {
   },
   // quote band over footage: small label + big line, bottom of the frame (use with overlay:true)
   frase(t, dur) {
-    const g = ctx.createLinearGradient(0, H * .5, 0, H); g.addColorStop(0, 'rgba(10,9,8,0)'); g.addColorStop(1, 'rgba(10,9,8,.85)');
-    ctx.fillStyle = g; ctx.fillRect(0, H * .5, W, H * .5);
+    // com tf (card deslocado para o alto), a sombra acompanha: fica em cima em vez de embaixo e nunca é escalada junto com o texto
+    const alto = OV && P.tf && (P.tf.y || 0) < -400;
+    const g = alto ? ctx.createLinearGradient(0, H * .5, 0, 0) : ctx.createLinearGradient(0, H * .5, 0, H);
+    g.addColorStop(0, 'rgba(10,9,8,0)'); g.addColorStop(1, 'rgba(10,9,8,.85)');
+    ctx.save(); ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.fillStyle = g; ctx.fillRect(0, alto ? 0 : H * .5, W, H * .5); ctx.restore();
     const t1 = P.t1 ?? .1, t2 = P.t2 ?? .5;
     // ly: desce o rótulo e encurta a barra marrom; twExtra: mais largura para o texto branco; ty/tSize: posição e tamanho do texto
     // (só no card em que o Rafa pedir)
@@ -799,5 +802,11 @@ const B = {
 };
 
 const [st, fn] = P.type.split('.');
-boot([{ dur: P.dur || 5, draw: (st === 'A' ? A : B)[fn] }]);
+// tf: muda o tamanho e o lugar de um card sobreposto, para ele não cobrir o rosto de ninguém nem a bola.
+// { s: escala (1), x, y: deslocamento em px já na tela }; a escala parte do canto inferior esquerdo da tela (0, 1080).
+const TF = OV && P.tf ? { s: 1, x: 0, y: 0, ...P.tf } : null;
+boot([{ dur: P.dur || 5, draw: (t, dur, s) => {
+  if (TF) ctx.setTransform(TF.s, 0, 0, TF.s, Math.round(TF.x), Math.round(TF.y + H * (1 - TF.s)));
+  (st === 'A' ? A : B)[fn](t, dur, s);
+} }]);
 </script></body></html>
