@@ -27,9 +27,9 @@ Faltam o 39 e do 49 ao 67. Entre eles estão os lances das defesas (49, 50, 56, 
 Os 70 cards de `videos/diogenes_santos/cards/` foram feitos com o roteiro antigo e ainda não foram aprovados. O áudio manda. Principais diferenças:
 
 - **Não são mais ditos:** a apresentação da família na abertura (card 02), a frase "não estou aqui de graça" (33), "minha família é meu maior presente" (37), "que sorte a minha ter vocês" (52), o lance do Hulk, o parágrafo do acidente (62), a despedida do Gabriel Bontempo (63 e 64), "toda vez que faltou… ele foi" (66), "quem faz falta é ele" (67), a pergunta MORUMBIS ou VILA (68) e o pedido de inscrição (69).
-- **A contagem de "vezes que faltou alguém no gol" (09, 25, 30, 39 e 42) também saiu.** A fala agora é só "Sempre que faltava um goleiro, o Diógenes estava lá", em 0:24.
+- **A contagem de "vezes que faltou alguém no gol" (09, 25, 30, 39 e 42) também saiu.** A fala agora é só "Sempre que faltava um goleiro, o Diógenes estava lá", em 1:05.
 - **Falas dele que viraram citação indireta:** a coragem de se jogar na bola (08), a dedicatória para a Maria Clara (48 e 49) e o calibre do Brazão (50 e 51). Rever se o card continua entre aspas.
-- **Dado que mudou de lugar:** as oito defesas (04) agora são ditas no trecho do Morumbis (6:02), não na abertura.
+- **Dado que mudou de lugar:** as oito defesas (04) agora são ditas no trecho do Morumbis (6:40), não na abertura.
 - **Placar que saiu da fala:** o 0 a 0 contra o Palmeiras (56).
 - **Versículo novo (70):** "O choro pode durar uma noite, mas a alegria vem ao amanhecer" (Salmo 30:5), em 9:22.
 - **Trechos novos:** abertura em primeira pessoa (0:00), João Paulo cogitado para a seleção (5:11), a probabilidade de a chance vir pouco antes do fim da carreira (5:47) e a mensagem para o Isaac (8:50).
