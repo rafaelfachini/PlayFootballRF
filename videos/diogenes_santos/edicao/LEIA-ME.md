@@ -4,7 +4,7 @@ Vídeo específico. **Nada desta pasta vai para o main**, a pedido do Rafa (30/1
 
 | Arquivo | O que é |
 |---|---|
-| `edl_diogenes.py` | A edição: 165 cenas e 72 cards, com os tempos tirados da transcrição da narração |
+| `edl_diogenes.py` | A edição: 164 cenas e 71 cards, com os tempos tirados da transcrição da narração |
 | `crops.json` | Enquadramento de cada cena (tira o logo e deixa o rosto inteiro), gerado por `ferramentas/autocrop.py` |
 | `ferramentas/prep.py` e `ferramentas/trechos_derivados.sh` | Recriam os trechos derivados dos cortes (fotos com movimento, vídeos verticais recortados, logos apagados) |
 | `ferramentas/verifica_cards.py` | Acusa card na frente de rosto ou de bola |
@@ -15,7 +15,7 @@ Vídeo específico. **Nada desta pasta vai para o main**, a pedido do Rafa (30/1
 1. Criar uma pasta com links para `mg/`, `scripts/` e os cortes de `videos/diogenes_santos/cortes/` em `footage/cuts/`; copiar para ela a EDL, o `crops.json`, as ferramentas e os dois arquivos da narração.
 2. Para as ferramentas de checagem: instalar `opencv-python-headless` e pôr os modelos `yunet.onnx` (rosto) e `yolov8m.onnx` (bola) na pasta `mod/`, ao lado da pasta da edição. Rodar `prep.py` e `trechos_derivados.sh`. As fotos do card de abertura ficam na pasta `perfil/` (168 quadros).
 3. Prévia: `PREVIA=1 python3 scripts/montar_rapido.py edl_diogenes.py build/diogenes.mp4` e reduzir para 540p.
-4. Versão final em 1080p: o mesmo comando sem `PREVIA=1` e com `--final`.
+4. Versão final em 1080p: o mesmo comando sem `PREVIA=1` e com `--final`. `CENAS=4` faz 4 cenas ao mesmo tempo.
 
 Neste branch, `mg/cards.html` ganhou o parâmetro `tf` (`{"s": tamanho, "x": px, "y": px}`), que muda o tamanho e a posição de um card sobreposto sem mexer no modelo.
 
@@ -24,4 +24,5 @@ Neste branch, `mg/cards.html` ganhou o parâmetro `tf` (`{"s": tamanho, "x": px,
 - Sem preto e branco em "Eu, que sou santista": é uma homenagem, e o P&B é piada do canal.
 - Os nomes dos capítulos estão em fonte sólida, e o capítulo 1 é "O INÍCIO".
 - O chute do John Kennedy não existe nos vídeos recebidos; nesse trecho entra outra imagem do Diógenes.
+- Correções da prévia, em 31/12/2026: saiu a frase "Uma das defesas mais espetaculares do campeonato" (com o card e o clipe) e entrou a foto do irmão aos 8:49. O resto não mudou de posição.
 - Cuca: só imagens da coletiva. O Rafa recusou o vídeo dele de óculos escuros no vestiário.

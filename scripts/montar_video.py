@@ -321,7 +321,7 @@ def render(s):
     return s
 
 
-with ThreadPoolExecutor(3) as ex:
+with ThreadPoolExecutor(int(os.environ.get("CENAS", 3))) as ex:
     for s in ex.map(render, shots): print(f"{s['i']:03d} {s['t']:7.2f} {s['dur']:5.2f} {s['k']:4s} {label(s)}", flush=True)
 
 with open(f"{B}/list.txt", "w") as fl:

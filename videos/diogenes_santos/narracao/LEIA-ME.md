@@ -4,9 +4,11 @@ Voz real do Rafa, já editada. A edição do vídeo está em `videos/diogenes_sa
 
 | Arquivo | O que é |
 |---|---|
-| `narracao_diogenes_final_109x.mp3` | Narração completa, 9:29, mono, −22,7 LUFS. Já inclui 1 s de silêncio no fim |
-| `diogenes_final_words.json` | Transcrição com o tempo de cada palavra, no mesmo formato de `transcripts/musiala_final_words.json` |
-| `diogenes_transcricao.txt` | Texto corrido por parágrafo, com a minutagem |
+| `narracao_diogenes_final_109x_v2.mp3` | **A narração que vale:** 9:26, mono. É a de baixo sem a frase "Uma das defesas mais espetaculares do campeonato", que o Rafa mandou tirar em 31/12/2026 |
+| `diogenes_final_words_v2.json` | Tempo de cada palavra na v2: depois de 8:13, tudo vem 3,333 s (100 quadros) antes |
+| `narracao_diogenes_final_109x.mp3` | Versão anterior, 9:29, mono, −22,7 LUFS. Já inclui 1 s de silêncio no fim |
+| `diogenes_final_words.json` | Tempo de cada palavra na versão anterior, no mesmo formato de `transcripts/musiala_final_words.json` |
+| `diogenes_transcricao.txt` | Texto corrido por parágrafo, com a minutagem da versão anterior |
 
 - **O áudio está pronto:** 1,09x só neste vídeo (não 1,12x), com redução de ruído, compressor e volume já aplicados no arquivo inteiro. Não acelerar nem tratar de novo.
 - **Os tempos são do arquivo final.** Os cortes do Diógenes estão em `videos/diogenes_santos/cortes/` (as partes dos cortes longos, em `partes.txt`) e a lista em `videos/diogenes_santos/lista_cortes.md`.
@@ -35,4 +37,4 @@ Os 70 cards de `videos/diogenes_santos/cards/` foram feitos com o roteiro antigo
 - **Placar que saiu da fala:** o 0 a 0 contra o Palmeiras (56).
 - **Versículo novo (70):** "O choro pode durar uma noite, mas a alegria vem ao amanhecer" (Salmo 30:5), em 9:22.
 - **Trechos novos:** abertura em primeira pessoa (0:00), João Paulo cogitado para a seleção (5:11), a probabilidade de a chance vir pouco antes do fim da carreira (5:47) e a mensagem para o Isaac (8:50).
-- **Isaac é menor de idade:** sem imagem dele em destaque.
+- **Isaac:** aos 8:49 entra a foto dele que o Rafa enviou, parada, sem zoom nem efeito. Nenhuma outra imagem dele.

@@ -1,4 +1,4 @@
-"""Roteiro de cenas (EDL) do vídeo do Diógenes (Santos), sincronizado com narracao_diogenes_final_109x.mp3 (9:29).
+"""Roteiro de cenas (EDL) do vídeo do Diógenes (Santos), sincronizado com narracao_diogenes_final_109x_v2 (9:26; sem "Uma das defesas mais espetaculares do campeonato", a pedido do Rafa).
 
 Vídeo-homenagem: nada do acidente, sem falhas dele, sem música até o Rafa pedir. Este vídeo não vai para o main.
 Cada cena começa numa palavra da narração: at("frase", depois) = início da primeira palavra (Whisper com tempo por palavra).
@@ -8,7 +8,7 @@ e acompanhando o rosto ou a bola: 07a 07b 09a 09b 28a 30a 30b 30c 47a-47d 48a-48
 import json, re, unicodedata, os
 
 ROOT = os.getcwd()
-_words = [w for s in json.load(open("diogenes_final_words.json")) for w in s["words"]]
+_words = [w for s in json.load(open("diogenes_final_words_v2.json")) for w in s["words"]]
 
 
 def _n(t):
@@ -29,7 +29,7 @@ def at(phrase, after=0.0, end=False):
     raise KeyError(f"frase não encontrada: {phrase!r} depois de {after}")
 
 
-AUDIO = "narracao_diogenes_final_109x.mp3"
+AUDIO = "narracao_diogenes_final_109x_v2.wav"
 PLAYER = ("Diógenes", "diogenes")
 PAUSES = []; GRADE = []
 WATERMARK_CROP = {}
@@ -282,10 +282,9 @@ ov(o + .3, p - .03, type="B.mini", head="LONGE DA LIBERTADORES HÁ", n=5, label=
 q = at("o botafogo tenta reagir") - .08; sh(p, clip("24_2", 12.9)); ov(p + .05, q - .03, type="A.lower", name="CEBOLINHA", sub="3 GOLS EM MENOS DE 30 MINUTOS")
 r = at("o alex telles") + .05; s = at("o tiquinho cabeceia") - .05; t = at("no segundo tempo o vitinho") - .32
 sh(q, clip("48e", 0.0, .93)); sh(r, clip("62_1", 47.95, .98, crop=(0, .12, .88, 1))); sh(s, clip("62_1", 77.05, .75, crop=(0, .12, .88, 1)))
-u = at("ele bate e o diógenes") - 1.5; v = at("uma das defesas mais espetaculares") - .8; w = at("o jogo termina 4 a 0") - .05
-sh(t, clip("24_2", 107.75, .72)); sh(u, clip("48c", 3.05, .55)); sh(v, clip("24a", .02, .87))
-ov(v + .85, w - .03, type="A.lower", name="ESPETACULAR", sub="UMA DAS DEFESAS DO CAMPEONATO", tf={"s": .9})
-x = at("naquele dia o diógenes saiu"); sh(w, clip("24_2_2", 15.75, .87)); ov(w, x - .03, type="B.scores", title="BRASILEIRÃO • 02/12/2026", rows=[["SANTOS", 4, 0, "BOTAFOGO"]], tf={"s": .85, "x": 1085, "y": -640})
+u = at("ele bate e o diógenes") - 1.5; w = at("o jogo termina 4 a 0") - .05; v = w - .737
+sh(t, clip("24_2", 107.75, .72)); sh(u, clip("48c", 3.05, .55)); sh(v, clip("24_2_2", 15.11, .87))
+x = at("naquele dia o diógenes saiu"); ov(w, x - .03, type="B.scores", title="BRASILEIRÃO • 02/12/2026", rows=[["SANTOS", 4, 0, "BOTAFOGO"]], tf={"s": .85, "x": 1085, "y": -640})
 y = at("contrato renovado") - .1; z = at("algo que ele esperou"); sh(x, clip("09_1", 5.3, crop=(0, .1, 1, .68))); sh(y, clip("35_1", 12.2, .52))
 ov(at("sem levar nenhum gol naquele"), z - .03, type="A.status", rows=[["GOLS SOFRIDOS NO JOGO", "0", "ok"], ["CONTRATO", "RENOVADO", "ok"], ["NO TIME", "TITULAR", "ok"]], tf={"s": .8, "x": 1207},
    cue={"rowT.0": at("sem levar nenhum gol naquele") + .2, "rowT.1": at("contrato renovado"), "rowT.2": at("e firmado no time")})
@@ -294,7 +293,8 @@ c = at("17 jogos oficiais"); d = at("quem olha só o número") + .5; e = at("só
 ov(c, d - .03, type="B.mini", head="NO PROFISSIONAL, FORAM", n=17, label="JOGOS OFICIAIS", tf={"s": .85, "x": 320})
 f = at("agora eu quero falar") - .15; sh(d, clip("42_1", 30.2, .72, crop=(.18, 0, 1, .82))); sh(e, card(type="A.sentence", lines=["ESSE NÚMERO NÃO CONTA", "OS ANOS DE ESPERA", "E TRABALHO", "POR CADA UM DELES"], box=2,
    cue={"lineT.0": e + .1, "lineT.1": at("os anos de espera"), "lineT.2": at("e trabalho", e), "lineT.3": at("por cada um deles")}))
-sh(f, clip("16_1_4", 81.4)); g = at("o irmão do diógenes"); sh(g, clip("01_1", 129.0)); h = at("eu não sei se ele vai"); sh(h, clip("17_1", 165.3))
+# ftirmao = foto do irmão enviada pelo Rafa: parada, sem zoom nem efeito
+sh(f, clip("16_1_4", 81.4)); g = at("o irmão do diógenes"); sh(g, clip("ftirmao", 0, crop=(0, 0, 1, 1))); h = at("eu não sei se ele vai"); sh(h, clip("17_1", 165.3))
 i = at("eu quero pedir para que você"); sh(i, clip("01_1", 9.45, .53)); j = at("é difícil entender") + 1.1
 ov(at("não desista dos seus sonhos"), j - .03, type="A.frase", label="PARA O ISAAC:", text="NÃO DESISTA DOS SEUS SONHOS", tSize=100, ty=4)
 sh(j, clip("04_1", 47.95, .9)); k = at("mas eu tenho certeza"); sh(k, clip("16_1_2", 157.5, .7)); l = at("e se a dor deixou"); sh(l, clip("19_1_3", 88.6))

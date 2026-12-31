@@ -19,3 +19,4 @@ ffmpeg -y -ss 5.3 -t 2.4 -i footage/cuts/27_1.mp4 -vf "fps=30,delogo=x=808:y=170
 ffmpeg -y -ss 85.72 -t 3.12 -i footage/cuts/50_1.mp4 -vf "delogo=x=1090:y=18:w=160:h=100,fps=30" -an -c:v libx264 -preset veryfast -crf 14 -pix_fmt yuv420p footage/cuts/50a.mp4
 ffmpeg -y -ss 28.8 -t 3.8 -i footage/cuts/14_1.mp4 -vf "crop=882:496:165:112,scale=1920:1080:flags=lanczos,fps=30" -an -c:v libx264 -preset veryfast -crf 14 -pix_fmt yuv420p footage/cuts/14a.mp4
 ffmpeg -y -ss 85.7 -t 3.0 -i footage/cuts/14_1.mp4 -vf "crop=882:496:165:112,scale=1920:1080:flags=lanczos,fps=30" -an -c:v libx264 -preset veryfast -crf 14 -pix_fmt yuv420p footage/cuts/14b.mp4
+ffmpeg -y -loop 1 -framerate 30 -t 8 -i foto/irmao_final.png -c:v libx264 -preset slow -crf 10 -pix_fmt yuv420p footage/cuts/ftirmao.mp4   # foto do irmão, parada; feita por junta_foto.py com as duas fotos que o Rafa enviou (foto/irmao1.png e irmao2.png), que não estão no repositório porque ele é público
