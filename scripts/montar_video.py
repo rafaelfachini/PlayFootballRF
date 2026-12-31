@@ -232,7 +232,7 @@ print("cards ok", flush=True)
 def esc(t): return t.replace("\\", "\\\\").replace(":", "\\:").replace("'", "’")
 
 
-RCODE = hashlib.md5(open(__file__, "rb").read()).hexdigest().encode()  # código mudou: renderiza de novo
+RCODE = (os.environ.get("RCODE") or hashlib.md5(open(__file__, "rb").read()).hexdigest()).encode()  # código mudou: renderiza de novo
 
 
 def render(s):
@@ -298,7 +298,12 @@ def render(s):
         if wm:
             vf.append(f"crop=iw*{wm[2] - wm[0]:.3f}:ih*{wm[3] - wm[1]:.3f}:iw*{wm[0]:.3f}:ih*{wm[1]:.3f}"); w, h = w * (wm[2] - wm[0]), h * (wm[3] - wm[1])
         interp = slow != 1 and s.get("interp")  # câmera lenta forte num trecho curto: quadros intermediários por movimento (suave)
-        if interp: pass
+        nat = min(w * 9 / 16, h)  # altura útil do clipe depois do recorte
+        if s["cut"] in getattr(edl, "NATIVO_720", ()): nat = min(nat, 720)  # trecho ampliado de vídeo vertical: não tem mais detalhe que isso
+        cedo = interp and not os.environ.get("PREVIA") and nat < 1070
+        if cedo:  # interpola na resolução original do recorte e só depois amplia: mesma imagem, bem mais rápido
+            e = nat / min(w * 9 / 16, h); vf.append(f"scale={2 * round(w * e / 2)}:{2 * round(h * e / 2)},setpts=PTS/{slow},minterpolate=fps={FPS}:mi_mode=mci:mc_mode=aobmc:me_mode=bidir:vsbmc=1")
+        elif interp: pass
         elif slow != 1: vf.append(f"setpts=PTS/{slow},framerate=fps={FPS}")
         else: vf.append(f"fps={FPS}")
         if w / h < 1.6:
@@ -306,7 +311,7 @@ def render(s):
                       f"[b]scale=-2:{Hd}[fg];[bg][fg]overlay=(W-w)/2:0")
         else:
             vf.append(f"scale={Wd}:{Hd}:force_original_aspect_ratio=increase,crop={Wd}:{Hd}")
-        if interp:  # PREVIA=1 (prévia em 540p): interpola em 960x540, ~4x mais rápido; o final interpola em tela cheia
+        if interp and not cedo:  # PREVIA=1 (prévia em 540p): interpola em 960x540, ~4x mais rápido; o final interpola em tela cheia
             pv = bool(os.environ.get("PREVIA")) and not FINAL
             vf.append((f"scale={Wd // 2}:{Hd // 2}," if pv else "") + f"setpts=PTS/{slow},minterpolate=fps={FPS}:mi_mode=mci:mc_mode=aobmc:me_mode=bidir:vsbmc=1" + (f",scale={Wd}:{Hd}" if pv else ""))
         vf.append("setsar=1")

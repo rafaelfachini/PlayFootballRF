@@ -1,6 +1,6 @@
 # Edição: vídeo do Diógenes (Santos)
 
-Vídeo específico. **Nada desta pasta vai para o main**, a pedido do Rafa (30/12/2026). Sem música até ele pedir.
+Vídeo específico. **Nada desta pasta vai para o main**, a pedido do Rafa (30/12/2026). Música: só as duas que ele enviou em 31/12/2026.
 
 | Arquivo | O que é |
 |---|---|
@@ -25,4 +25,5 @@ Neste branch, `mg/cards.html` ganhou o parâmetro `tf` (`{"s": tamanho, "x": px,
 - Os nomes dos capítulos estão em fonte sólida, e o capítulo 1 é "O INÍCIO".
 - O chute do John Kennedy não existe nos vídeos recebidos; nesse trecho entra outra imagem do Diógenes.
 - Correções da prévia, em 31/12/2026: saiu a frase "Uma das defesas mais espetaculares do campeonato" (com o card e o clipe) e entrou a foto do irmão aos 8:49. O resto não mudou de posição.
+- Música só deste vídeo, quase inteira para não trocar muito: Good Gig In the Clouds (Joel Cummins) em 0:00, 3:59 e 7:42; Bright Tones (Syntropy) em 2:06 e 6:02. Volume 0,30 com ducking. Os arquivos ficam em `mus/`, fora do repositório; `ferramentas/mistura_musica.sh` refaz só o áudio.
 - Cuca: só imagens da coletiva. O Rafa recusou o vídeo dele de óculos escuros no vestiário.

@@ -23,7 +23,7 @@ Todos os 72 cortes da lista estão em `videos/diogenes_santos/cortes/` desde 30/
 - Foco em quem foi o Diógenes e na carreira, não no acidente. Sem drama e sem a palavra "morreu".
 - Não falar das falhas dele.
 - Não usar o vidIQ.
-- Prévia em 540p e sem música até ele pedir.
+- Prévia em 540p. Música: só as duas que ele enviou (ver `edicao/LEIA-ME.md`).
 - Maioria das cenas com o Diógenes, bem enquadrado, sem cortar o rosto; nenhum card na frente do rosto dele nem da bola.
 
 ## Atenção: o áudio mudou em relação ao roteiro

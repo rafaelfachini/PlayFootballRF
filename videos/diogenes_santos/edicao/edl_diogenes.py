@@ -301,3 +301,12 @@ sh(j, clip("04_1", 47.95, .9)); k = at("mas eu tenho certeza"); sh(k, clip("16_1
 m = at("o choro pode durar") - .2; sh(m, clip("10_1", 39.85)); n = at("então é isso") - .1
 ov(m + .05, n - .03, type="A.frase", label="SALMOS 30:5", text="“O CHORO PODE DURAR UMA NOITE, MAS A ALEGRIA VEM AO AMANHECER”", tSize=84, ly=24)
 sh(n, clip("27b", 1.15, .45))
+
+# Música (31/12/2026): só estas duas, a pedido do Rafa, quase inteiras; cada parte começa a faixa do início e a troca cai na virada de capítulo
+_cap = [t for t, x in S if x["k"] == "card" and x["p"].get("type") == "B.title"]    # inícios dos capítulos 1 a 7
+_G, _B = ("mus/good_gig.wav", 131.0), ("mus/bright_tones.wav", 115.0)                # Joel Cummins - Good Gig In the Clouds; Syntropy - Bright Tones
+MUSICA = dict(volume=0.30, faixas=dict(good1=_G, bright1=_B, good2=_G, bright2=_B, good3=_G),
+              partes=[(0, "good1"), (_cap[1], "bright1"), (_cap[3], "good2"), (_cap[5], "bright2"), (_cap[6], "good3")])
+
+# trechos 16:9 tirados de vídeos verticais (reframe.py): a câmera lenta é calculada em 720p e ampliada depois
+NATIVO_720 = {"07a", "07b", "09a", "09b", "28a", "30a", "30b", "30c", "47a", "47b", "47c", "47d", "48a", "48b", "48c", "48d", "48e", "49a", "49b"}
