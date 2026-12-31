@@ -78,7 +78,7 @@ Se o `langdetect` não compilar, rode antes `pip install --ignore-installed setu
 - Cota usada: ~8.200 unidades.
 - Semana: português 23, espanhol 20, inglês 11, francês 1, italiano 0. Cobertura menor que a de 4/12 por causa do bloqueio.
 
-## Atualização automática (quintas e sextas, 7h de Brasília)
+## Atualização automática (toda segunda-feira, 6h de Brasília)
 
 Uma tarefa agendada desta sessão refaz a lista com os mesmos critérios (até 10.000 inscritos, 120 mil views, 30 mil nas 24 h):
 
