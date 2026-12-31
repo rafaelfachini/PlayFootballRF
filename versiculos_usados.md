@@ -12,4 +12,4 @@
 | 08 Olise sem patrocínio | Hebreus 13:8 | "Jesus Cristo é o mesmo ontem, e hoje, e eternamente." |
 | 09 Speed × profissionais | Isaías 40:31 (trecho) | "Mas os que esperam no Senhor renovarão as suas forças e subirão com asas como águias; correrão e não se cansarão; caminharão e não se fatigarão." (na narração: "os que esperam no Senhor renovarão as suas forças… correrão e não se cansarão") |
 | 10 Adriano e a favela | João 14:27 | "Deixo-vos a paz, a minha paz vos dou; não vo-la dou como o mundo a dá." |
-| Diógenes, goleiro do Santos | Salmos 34:18 (trecho) | "Perto está o Senhor dos que têm o coração quebrantado." |
+| Diógenes, goleiro do Santos | Salmos 30:5 (trecho) | "O choro pode durar uma noite, mas a alegria vem ao amanhecer." (como está na narração) |
