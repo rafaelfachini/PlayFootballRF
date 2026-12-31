@@ -126,6 +126,18 @@ Uma tarefa agendada desta sessão refaz a lista com os mesmos critérios (até 1
 - Cota usada: ~415 unidades.
 - Semana: português 25, espanhol 38, inglês 42, francês 3, italiano 0. Últimas 24 horas: espanhol 11, português 9.
 
+## Atualização de 31 de dezembro de 2026 (automática, no horário)
+
+- `collect.py`: 15.281 vídeos. `collect_temas.py` foi bloqueado (403) perto do fim, com o parcial guardado (51.465 vídeos);
+  a busca pela API não foi necessária porque o parcial já cobria quase todos os temas.
+- `dados/api_2026-12-31.json`: 415 vídeos de canais com até 10 mil inscritos; `dados/revisao_2026-12-31.json`: 199 vídeos
+  novos descartados (31 simulações "Messi vs Ronaldo", 5 highlights e jogos, filmes, música, política, notícias de celebridade,
+  vídeos em indonésio); 4 vídeos de River Plate marcados como espanhol.
+- Cota usada: ~334 unidades.
+- Semana: português 34, inglês 36, espanhol 30, italiano 1, francês 0. Três dias: espanhol 10, inglês 9, português 8.
+  Últimas 24 horas: português 13, espanhol 12, inglês 3, francês 1.
+- A morte do goleiro Diógenes (Santos) domina o português: 6 vídeos, incluindo o 1º da semana (827 mil views).
+
 ## Atualização de 25 de dezembro de 2026 (automática, no horário)
 
 - `collect.py`: 15.349 vídeos. `collect_temas.py` foi bloqueado (403) perto do fim, com o parcial guardado (53.806 vídeos);
