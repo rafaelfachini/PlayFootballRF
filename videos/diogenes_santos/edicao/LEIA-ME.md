@@ -26,5 +26,5 @@ Neste branch, `mg/cards.html` ganhou o parâmetro `tf` (`{"s": tamanho, "x": px,
 - O chute do John Kennedy não existe nos vídeos recebidos; nesse trecho entra outra imagem do Diógenes.
 - Correções da prévia, em 31/12/2026: saiu a frase "Uma das defesas mais espetaculares do campeonato" (com o card e o clipe) e entrou a foto do irmão aos 8:49. O resto não mudou de posição.
 - Música só deste vídeo, quase inteira para não trocar muito: Good Gig In the Clouds (Joel Cummins) em 0:00, 3:59 e 7:42; Bright Tones (Syntropy) em 2:06 e 6:02. Volume 0,202 com ducking (ajustado pelo Rafa a partir de 0,30: -3 dB, -0,6 dB e +0,3 dB). Os arquivos ficam em `mus/`, fora do repositório; `ferramentas/mistura_musica.sh` refaz só o áudio.
-- 1080p final: o motor gerou 580 MB (acima do limite de 500 MB); `ferramentas/compacta.sh` compacta em duas passadas e já põe o áudio aprovado, e `ferramentas/confere_final.py` compara o resultado com a prévia aprovada, quadro a quadro.
+- 1080p final: 580 MB. O Rafa pediu sem compactar, em duas partes para ele juntar, com o corte num ponto parado e sem voz: `ferramentas/divide_final.sh` (corte em 6:02, no começo do card do capítulo 6). `ferramentas/confere_final.py` compara o final com a prévia aprovada, quadro a quadro.
 - Cuca: só imagens da coletiva. O Rafa recusou o vídeo dele de óculos escuros no vestiário.
